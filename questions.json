@@ -1,0 +1,4810 @@
+{
+ "biology": [
+  {
+   "id": "bio-001",
+   "source": "JAMB 2019",
+   "question": "Which of the following is a behavioural adaptation that protects prey from predators?",
+   "options": {
+    "A": "Hibernation",
+    "B": "Shedding of leaves",
+    "C": "Secreting irritating fluid",
+    "D": "Dormancy"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-002",
+   "source": "JAMB 2019",
+   "question": "The period of inactivity seen in some animals during long period of heat or drought is",
+   "options": {
+    "A": "Migration",
+    "B": "Aestivation",
+    "C": "Hibernation",
+    "D": "Adaptation"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-003",
+   "source": "JAMB 2019",
+   "question": "The insect trapping movements of the leaves of the venus fly trap is a behavioural adaptation for",
+   "options": {
+    "A": "support",
+    "B": "surviving adverse weather conditions",
+    "C": "obtaining food",
+    "D": "dormancy"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-004",
+   "source": "JAMB 2019",
+   "question": "Animals are said to be gregarious when",
+   "options": {
+    "A": "they survive adverse conditions of cold weather",
+    "B": "they transmit information from one individual to another",
+    "C": "they are of the same species moving together in a group",
+    "D": "they give an alarm to alert others when danger threatens"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-005",
+   "source": "JAMB 2019",
+   "question": "The type of nutrition shown by Spirogyra is",
+   "options": {
+    "A": "Symbiosis",
+    "B": "Holozoic",
+    "C": "Chemosynthetic",
+    "D": "Holophytic"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-006",
+   "source": "JAMB 2019",
+   "question": "Raw materials required by green plants to manufacture their food are",
+   "options": {
+    "A": "mainly fluids",
+    "B": "inorganic substances",
+    "C": "living materials",
+    "D": "mainly gases"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-007",
+   "source": "JAMB 2019",
+   "question": "Which of the following pairs of organisms are photosynthetic?",
+   "options": {
+    "A": "Amoeba and Paramecium",
+    "B": "Euglena and Chlamydomonas",
+    "C": "Volvox and Rhizopus",
+    "D": "Nostoc and Plasmodium"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-008",
+   "source": "JAMB 2019",
+   "question": "The type of nutrition in which two organisms of different species live together and derive nutrients from each other is",
+   "options": {
+    "A": "symbiotic nutrition",
+    "B": "saprophytic nutrition",
+    "C": "holozoic nutrition",
+    "D": "holophytic nutrition"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-009",
+   "source": "JAMB 2019",
+   "question": "Which of the following statements about the similarities in plant and animal transport is correct?",
+   "options": {
+    "A": "Materials and hormones are transported in fluid form",
+    "B": "The transport medium is made up of only tissues",
+    "C": "Their materials are transported in the same vessels",
+    "D": "Diffusion is not required"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-010",
+   "source": "JAMB 2019",
+   "question": "Which of the following describes a function of lymph?",
+   "options": {
+    "A": "Temperature regulation",
+    "B": "Production of antibodies",
+    "C": "Engulfing",
+    "D": "Body defence"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-011",
+   "source": "JAMB 2019",
+   "question": "One of the major ways in which the blood is able to defend the body against disease-causing organisms is",
+   "options": {
+    "A": "absorption of fatty acids and glycerol",
+    "B": "clumping",
+    "C": "single circulation",
+    "D": "translocation"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-012",
+   "source": "JAMB 2019",
+   "question": "Which of the following is NOT a transmittable character in plants?",
+   "options": {
+    "A": "Habit of growth",
+    "B": "Resistance to environmental factors",
+    "C": "Life span",
+    "D": "Haemophilia"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-013",
+   "source": "JAMB 2019",
+   "question": "Inheritable characters/features possessed by an organism can be referred to as",
+   "options": {
+    "A": "genes",
+    "B": "locus",
+    "C": "traits",
+    "D": "allelomorphs"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-014",
+   "source": "JAMB 2019",
+   "question": "The attachment of the embryo to the wall of the uterus is called",
+   "options": {
+    "A": "ovulation",
+    "B": "implantation",
+    "C": "gametogenesis",
+    "D": "placentation"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-015",
+   "source": "JAMB 2019",
+   "question": "One important characteristic of green plants is that they",
+   "options": {
+    "A": "possess specialized sense organs",
+    "B": "are usually motile",
+    "C": "are autotrophic",
+    "D": "respond slowly to stimuli"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-016",
+   "source": "JAMB 2019",
+   "question": "A virus can sometimes be regarded as a living organism because it",
+   "options": {
+    "A": "causes diseases in plants and animals",
+    "B": "exists in a variety of shapes",
+    "C": "is easily visible with the aid of an electron microscope",
+    "D": "reproduces in living cells"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-017",
+   "source": "JAMB 2019",
+   "question": "A population is best described as",
+   "options": {
+    "A": "a group of the same species of organisms living together",
+    "B": "a group of animals and plants living together",
+    "C": "a group of insects and grasses",
+    "D": "different species of wild animals"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-018",
+   "source": "JAMB 2019",
+   "question": "Which of the following structures controls the activities of the living cell?",
+   "options": {
+    "A": "Nucleus",
+    "B": "Centrosome",
+    "C": "Mitochondrion",
+    "D": "Golgi body"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-019",
+   "source": "JAMB 2019",
+   "question": "Which of the following are components of glomerular filtrate?",
+   "options": {
+    "A": "All the components of blood except mineral salts",
+    "B": "Water and salt only",
+    "C": "All the components of blood except plasma proteins and cells",
+    "D": "Blood cells, amino acids, salts and nitrogenous wastes"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-020",
+   "source": "JAMB 2019",
+   "question": "The cumulative adaptive changes from a pre-existing form over a long period of time, resulting in diversity of forms, structures and functions among organisms, is called",
+   "options": {
+    "A": "speciation",
+    "B": "inorganic evolution",
+    "C": "evolution",
+    "D": "organic evolution"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-021",
+   "source": "JAMB 2019",
+   "question": "The specific portion of a habitat which is occupied by a particular species is referred to as",
+   "options": {
+    "A": "ecological population",
+    "B": "ecological niche",
+    "C": "biotic community",
+    "D": "ecosystem"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-022",
+   "source": "JAMB 2019",
+   "question": "In plants, respiration occurs in",
+   "options": {
+    "A": "the stomata and lenticels only",
+    "B": "mesophyll cells only",
+    "C": "all living cells",
+    "D": "the root only"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-023",
+   "source": "JAMB 2019",
+   "question": "Which of the following types of soil has the highest water-retaining capacity?",
+   "options": {
+    "A": "Loam",
+    "B": "Laterite",
+    "C": "Clay",
+    "D": "Sand"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-024",
+   "source": "JAMB 2019",
+   "question": "Rabbits cannot survive in an aquatic habitat because they have",
+   "options": {
+    "A": "fore and hind limbs",
+    "B": "no gills",
+    "C": "no fins",
+    "D": "no scales"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-025",
+   "source": "JAMB 2019",
+   "question": "Which of the following substances passes through the root cell membrane by osmosis?",
+   "options": {
+    "A": "Cell sap",
+    "B": "Carbon dioxide",
+    "C": "Oxygen",
+    "D": "Water"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-026",
+   "source": "JAMB 2019",
+   "question": "Trees in savanna habitats usually have thick bark which mainly",
+   "options": {
+    "A": "reduces the rate of transpiration",
+    "B": "protects them from scorching sun",
+    "C": "protects them from heavy winds",
+    "D": "resists bush fires"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-027",
+   "source": "JAMB 2019",
+   "question": "Competition among individuals of a population increases the",
+   "options": {
+    "A": "number of organisms",
+    "B": "availability of nutrients supplied",
+    "C": "survival of the fittest",
+    "D": "enlargement of the territory"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-028",
+   "source": "JAMB 2019",
+   "question": "In natural selection, Darwin proposed that evolution occurred because of the following conditions EXCEPT",
+   "options": {
+    "A": "nature selects those that will survive to reproduce their kind",
+    "B": "there is fierce competition among the offspring",
+    "C": "the weaker offspring are eliminated",
+    "D": "food and other needs are abundant"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-029",
+   "source": "JAMB 2019",
+   "question": "Which of the following substances has the highest amount of energy per unit weight?",
+   "options": {
+    "A": "Carbohydrates",
+    "B": "Fats",
+    "C": "Proteins",
+    "D": "Vitamins"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-030",
+   "source": "JAMB 2019",
+   "question": "Which of the following pairs of scientists is associated with the discovery of the Rhesus factor in human blood?",
+   "options": {
+    "A": "Hooke and Levine",
+    "B": "Darwin and Landsteiner",
+    "C": "Landsteiner and Levine",
+    "D": "Hooke and Darwin"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-031",
+   "source": "JAMB 2019",
+   "question": "The study of an individual organism or a single species of organism and its environment is",
+   "options": {
+    "A": "autecology",
+    "B": "ecological concepts",
+    "C": "synecology",
+    "D": "biotic composition"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-032",
+   "source": "JAMB 2019",
+   "question": "Which of the following is a nitrifying bacterium?",
+   "options": {
+    "A": "Rhizobium",
+    "B": "Nitrobacter",
+    "C": "Azotobacter",
+    "D": "Pseudomonas"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-033",
+   "source": "JAMB 2019",
+   "question": "Which of the following is the effect of using artificial pollination in plant breeding?",
+   "options": {
+    "A": "Production of healthy crops",
+    "B": "Lengthening the maturity time of crops",
+    "C": "Making crops susceptible to disease",
+    "D": "Improvement of the variety of crops"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-034",
+   "source": "JAMB 2019",
+   "question": "Plants which can survive in extremely dry places are called",
+   "options": {
+    "A": "mesophytes",
+    "B": "xerophytes",
+    "C": "hydrophytes",
+    "D": "angiosperms"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-035",
+   "source": "JAMB 2019",
+   "question": "The presence of a ______ for swimming in a tadpole enables it to adapt to an aquatic habitat.",
+   "options": {
+    "A": "gills",
+    "B": "swim bladder",
+    "C": "tail",
+    "D": "fins"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-036",
+   "source": "JAMB 2019",
+   "question": "Possession of a thin body covering enables a tapeworm to",
+   "options": {
+    "A": "fasten itself to the wall of the host's intestine",
+    "B": "lay numerous eggs",
+    "C": "absorb digested food from the host's intestine",
+    "D": "shield itself with anti-enzymes to avoid being digested"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-037",
+   "source": "JAMB 2019",
+   "question": "Which of the following juices contains the enzyme ptyalin?",
+   "options": {
+    "A": "Gastric juice",
+    "B": "Succus entericus",
+    "C": "Pancreatic juice",
+    "D": "Saliva"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-038",
+   "source": "JAMB 2016",
+   "question": "Which of the following conditions is NOT necessary for photosynthesis to take place?",
+   "options": {
+    "A": "Chlorophyll",
+    "B": "Light",
+    "C": "Carbon(II) oxide",
+    "D": "Carbon(IV) oxide"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-039",
+   "source": "JAMB 2016",
+   "question": "The insect in which the maxillae are modified into a long coiled proboscis is the",
+   "options": {
+    "A": "housefly",
+    "B": "butterfly",
+    "C": "mosquito",
+    "D": "grasshopper"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-040",
+   "source": "JAMB 2016",
+   "question": "When a cell is placed in a solution and the size of the cell increases, the solution is said to be",
+   "options": {
+    "A": "isotonic",
+    "B": "dilute",
+    "C": "hypotonic",
+    "D": "hypertonic"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-041",
+   "source": "JAMB 2016",
+   "question": "Which of the following plant hormones is responsible for the ripening of fruits?",
+   "options": {
+    "A": "Gibberellins",
+    "B": "Abscisic acid",
+    "C": "Ethylene",
+    "D": "Cytokinins"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-042",
+   "source": "JAMB 2016",
+   "question": "The ability of a living organism to detect and respond to changes in the environment is referred to as",
+   "options": {
+    "A": "locomotion",
+    "B": "taxis",
+    "C": "irritability",
+    "D": "growth"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-043",
+   "source": "JAMB 2016",
+   "question": "An example of an endospermous seed is",
+   "options": {
+    "A": "bean seed",
+    "B": "cashew nut",
+    "C": "cotton seed",
+    "D": "maize grain"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-044",
+   "source": "JAMB 2016",
+   "question": "Which of the following was NOT considered by Darwin in his evolutionary theory?",
+   "options": {
+    "A": "variation",
+    "B": "survival of the fittest",
+    "C": "use and disuse",
+    "D": "competition"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-045",
+   "source": "JAMB 2016",
+   "question": "Which of the following protects the essential parts of the flower at the bud stage?",
+   "options": {
+    "A": "Stamens",
+    "B": "Sepals",
+    "C": "Petals",
+    "D": "Carpels"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-046",
+   "source": "JAMB 2016",
+   "question": "Which of the following is an agent of a sexually transmitted disease?",
+   "options": {
+    "A": "Entamoeba histolytica",
+    "B": "Salmonella typhi",
+    "C": "Treponema pallidum",
+    "D": "Clostridium tetani"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-047",
+   "source": "JAMB 2016",
+   "question": "Which of the following animals has homodont dentition?",
+   "options": {
+    "A": "Rat",
+    "B": "Man",
+    "C": "Lizard",
+    "D": "Pigeon"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-048",
+   "source": "JAMB 2016",
+   "question": "The movement of blood between the heart and all other parts of the body besides the lungs is known as",
+   "options": {
+    "A": "systemic circulation",
+    "B": "closed circulatory system",
+    "C": "pulmonary circulation",
+    "D": "single circulation system"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-049",
+   "source": "JAMB 2016",
+   "question": "Fibrinogen and prothrombin play important roles in the",
+   "options": {
+    "A": "deamination of proteins",
+    "B": "clotting of blood",
+    "C": "detoxication of substances",
+    "D": "storage of vitamins"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-050",
+   "source": "JAMB 2016",
+   "question": "The pathogen that causes smallpox is",
+   "options": {
+    "A": "picornavirus",
+    "B": "paramyxovirus",
+    "C": "herpesvirus",
+    "D": "poxvirus"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-051",
+   "source": "JAMB 2016",
+   "question": "Which of the following pairs are social insects?",
+   "options": {
+    "A": "Termite and locust",
+    "B": "Ants and cockroach",
+    "C": "Cockroach and bee",
+    "D": "Termite and bee"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-052",
+   "source": "JAMB 2016",
+   "question": "Which of the following is NOT a method of conserving wildlife?",
+   "options": {
+    "A": "Indiscriminate poaching",
+    "B": "Establishment of zoological gardens",
+    "C": "Enacting wildlife conservation laws",
+    "D": "Establishment of game reserves"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-053",
+   "source": "JAMB 2016",
+   "question": "The importance of the mouth-brooding behaviour in Tilapia is that it",
+   "options": {
+    "A": "helps in keeping the young fish warm",
+    "B": "affords protection from predation for the young fish",
+    "C": "helps the fish to live in a social group",
+    "D": "provides regurgitated nourishment to the young fish"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-054",
+   "source": "JAMB 2021",
+   "question": "Some of the features of an animal are scales, teeth, nares and backbone. The animal is likely to be a",
+   "options": {
+    "A": "toad",
+    "B": "bird",
+    "C": "lizard",
+    "D": "rat"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-055",
+   "source": "JAMB 2021",
+   "question": "Choose the sequence which represents the correct order of organisms in a food chain.",
+   "options": {
+    "A": "Grass, snake, toad, grasshopper, hawk",
+    "B": "Grass, grasshopper, toad, snake, hawk",
+    "C": "Grass, grasshopper, snake, toad, hawk",
+    "D": "Grass, snake, grasshopper, toad, hawk"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-056",
+   "source": "JAMB 2021",
+   "question": "Flatworms and roundworms are said to be invertebrates because",
+   "options": {
+    "A": "they are small animals",
+    "B": "they can live inside the vertebrates",
+    "C": "some of them are unicellular",
+    "D": "they have no backbones"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-057",
+   "source": "JAMB 2021",
+   "question": "When a Spirogyra cell is immersed in a salt solution more concentrated than its cell sap, it",
+   "options": {
+    "A": "remains unchanged",
+    "B": "takes up water and bursts",
+    "C": "absorbs a little water",
+    "D": "loses water and shrivels"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-058",
+   "source": "JAMB 2013",
+   "question": "The process in which complex substances are broken down into simpler ones is referred to as",
+   "options": {
+    "A": "anabolism",
+    "B": "catabolism",
+    "C": "metabolism",
+    "D": "tropism"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-059",
+   "source": "JAMB 2013",
+   "question": "The organ which is sensitive to light in Euglena is the",
+   "options": {
+    "A": "gullet",
+    "B": "flagellum",
+    "C": "chloroplast",
+    "D": "eyespot"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-060",
+   "source": "JAMB 2013",
+   "question": "The organelles present in cells that are actively respiring and photosynthesizing are",
+   "options": {
+    "A": "lysosomes and ribosomes",
+    "B": "Golgi apparatus and endoplasmic reticulum",
+    "C": "nucleus and centrioles",
+    "D": "mitochondria and chloroplasts"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-061",
+   "source": "WAEC 2018",
+   "question": "The scientist who introduced binomial nomenclature in the classification of organisms was",
+   "options": {
+    "A": "Charles Darwin",
+    "B": "Carolus Linnaeus",
+    "C": "John Ray",
+    "D": "Louis Pasteur"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-062",
+   "source": "WAEC 2018",
+   "question": "Which of the following statements is true about insects?",
+   "options": {
+    "A": "Prothorax bears only legs",
+    "B": "Mesothorax bears only legs",
+    "C": "Metathorax bears only wings",
+    "D": "Prothorax bears only wings"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-063",
+   "source": "WAEC 2018",
+   "question": "The streaming movement of cytoplasm within Paramecium is known as",
+   "options": {
+    "A": "transpiration",
+    "B": "digestion",
+    "C": "cyclosis",
+    "D": "osmosis"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-064",
+   "source": "WAEC 2018",
+   "question": "Which of the following organelles is found only in plant cells?",
+   "options": {
+    "A": "Mitochondria",
+    "B": "Ribosomes",
+    "C": "Lysosomes",
+    "D": "Plastids"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-065",
+   "source": "WAEC 2016",
+   "question": "Flaccidity in plants is associated with",
+   "options": {
+    "A": "cessation of photosynthesis",
+    "B": "wilting",
+    "C": "turgidity",
+    "D": "discolouration of leaves"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-066",
+   "source": "WAEC 2016",
+   "question": "Which of the following substances is not usually present in the urine of a healthy person?",
+   "options": {
+    "A": "Urea",
+    "B": "Mineral salts",
+    "C": "Glucose",
+    "D": "Water"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-067",
+   "source": "WAEC 2016",
+   "question": "Lateral meristem in flowering plants is found in the",
+   "options": {
+    "A": "cortex",
+    "B": "pericycle",
+    "C": "cambium",
+    "D": "pith"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-068",
+   "source": "WAEC 2016",
+   "question": "The cells and tissues of the nose, throat, chest, diaphragm and lungs form the",
+   "options": {
+    "A": "circulatory system",
+    "B": "respiratory system",
+    "C": "transport system",
+    "D": "digestive system"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-069",
+   "source": "WAEC 2016",
+   "question": "The maintenance of a constant internal environment in an organism is known as",
+   "options": {
+    "A": "homeostasis",
+    "B": "homoiothermy",
+    "C": "diuresis",
+    "D": "dialysis"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-070",
+   "source": "WAEC 2016",
+   "question": "Which of the following organs is responsible for the production of insulin?",
+   "options": {
+    "A": "Spleen",
+    "B": "Adrenal gland",
+    "C": "Thyroid gland",
+    "D": "Pancreas"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-071",
+   "source": "WAEC 2016",
+   "question": "Which of the following actions is NOT a voluntary action?",
+   "options": {
+    "A": "Stealing",
+    "B": "Sneezing",
+    "C": "Fighting",
+    "D": "Cheating"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-072",
+   "source": "WAEC 2016",
+   "question": "Which of the following parts of the ear does NOT contain endolymph?",
+   "options": {
+    "A": "Semicircular canals",
+    "B": "Utriculus",
+    "C": "Tympanum",
+    "D": "Sacculus"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-073",
+   "source": "WAEC 2020",
+   "question": "The cell as the basic unit of life consists of",
+   "options": {
+    "A": "cell wall and vacuole",
+    "B": "nucleus and cell wall",
+    "C": "cytoplasm and nucleus",
+    "D": "cytoplasm and vacuole"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-074",
+   "source": "WAEC 2015",
+   "question": "Which of the following organisms is not a protozoan?",
+   "options": {
+    "A": "Amoeba",
+    "B": "Ascaris",
+    "C": "Plasmodium",
+    "D": "Paramecium"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-075",
+   "source": "WAEC 2015",
+   "question": "The structure of the cell membrane is a",
+   "options": {
+    "A": "double lipid layer and a double protein layer",
+    "B": "middle bilayer of protein with a lipid layer on either surface",
+    "C": "middle bilayer of lipid with a protein layer on either surface",
+    "D": "protein layer with two inner lipid layers"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-076",
+   "source": "WAEC 2015",
+   "question": "Which of the following cells is a specialized cell?",
+   "options": {
+    "A": "Amoeba",
+    "B": "Plasmodium",
+    "C": "Guard cell",
+    "D": "Meristematic cell"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-077",
+   "source": "WAEC 2015",
+   "question": "Water and salts are both lost from the human body in",
+   "options": {
+    "A": "breath and sweat",
+    "B": "breath and urine",
+    "C": "breath, urine and sweat",
+    "D": "sweat and urine"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-078",
+   "source": "WAEC 2015",
+   "question": "A plant that commonly undergoes vegetative propagation by means of leaves is",
+   "options": {
+    "A": "Hibiscus",
+    "B": "Bryophyllum",
+    "C": "Crotalaria",
+    "D": "Spirogyra"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-079",
+   "source": "WAEC 2015",
+   "question": "A farmer who wants to keep seeds for three years before planting and wants to prevent them from sprouting uses",
+   "options": {
+    "A": "auxin",
+    "B": "gibberellins",
+    "C": "abscisin",
+    "D": "cytokinins"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-080",
+   "source": "WAEC 2015",
+   "question": "The ability of the human eye to focus images accurately on the retina is called",
+   "options": {
+    "A": "astigmatism",
+    "B": "myopia",
+    "C": "adjustment",
+    "D": "accommodation"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-081",
+   "source": "WAEC 2015",
+   "question": "Which of the following processes removes carbon(IV) oxide from the atmosphere?",
+   "options": {
+    "A": "Burning fuels",
+    "B": "Putrefaction",
+    "C": "Photosynthesis",
+    "D": "Respiration in plants"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-082",
+   "source": "WAEC 2015",
+   "question": "A person suffering from obstruction of the bile duct is advised not to eat fats and oil because",
+   "options": {
+    "A": "bile digests fats and oil",
+    "B": "fats and oil can only be absorbed when bile is absent",
+    "C": "bile emulsifies fats and oil",
+    "D": "bile adds water to digesting food"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-083",
+   "source": "WAEC 2015",
+   "question": "A community reaches a climax when",
+   "options": {
+    "A": "only pioneer organisms are present",
+    "B": "new habitats are constantly being formed",
+    "C": "there is an introduction of new plant and animal species within the community",
+    "D": "the composition and size of the community remain constant over a long period"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-084",
+   "source": "NECO 2000",
+   "question": "A common characteristic of ALL living things is",
+   "options": {
+    "A": "gametogenesis",
+    "B": "hibernation",
+    "C": "photosynthesis",
+    "D": "respiration"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-085",
+   "source": "NECO 2000",
+   "question": "When a student suddenly runs into a snake on a pathway, which of these chemical messengers is released?",
+   "options": {
+    "A": "Adrenaline",
+    "B": "Insulin",
+    "C": "Oestrogen",
+    "D": "Thyroxine"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-086",
+   "source": "NECO 2000",
+   "question": "Which of the following agricultural activities has the least harmful effect on the environment?",
+   "options": {
+    "A": "Application of fertilizers",
+    "B": "Practising crop rotation",
+    "C": "Practising monocropping",
+    "D": "Spraying herbicides"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-087",
+   "source": "NECO 2000",
+   "question": "Which material is NOT necessary for the manufacture of plant food?",
+   "options": {
+    "A": "Carbon(IV) oxide",
+    "B": "Chlorophyll",
+    "C": "Oxygen",
+    "D": "Water"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-088",
+   "source": "NECO 2002",
+   "question": "The result of placing a plant cell in a hypertonic solution for a long time is ____ of the cell.",
+   "options": {
+    "A": "crenation",
+    "B": "flaccidity",
+    "C": "haemolysis",
+    "D": "turgidity"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-089",
+   "source": "NECO 2002",
+   "question": "Which statement about how all life started is NOT true according to current thinking on evolutionary trends?",
+   "options": {
+    "A": "Animals to plant life",
+    "B": "Aquatic to terrestrial forms",
+    "C": "Simple to complex forms",
+    "D": "Unicellularity to multicellularity"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-090",
+   "source": "NECO 2002",
+   "question": "What is NOT a supporting tissue in plants?",
+   "options": {
+    "A": "Collenchyma",
+    "B": "Coracoid",
+    "C": "Sclerenchyma",
+    "D": "Xylem"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-091",
+   "source": "NECO 2002",
+   "question": "Mammals are said to be homoiothermic because their body temperature is",
+   "options": {
+    "A": "always higher than that of their environment",
+    "B": "always lower than that of their environment",
+    "C": "always the same as that of their environment",
+    "D": "relatively constant irrespective of that of their environment"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-092",
+   "source": "NECO 2002",
+   "question": "Which statement is NOT true of both meiosis and mitosis?",
+   "options": {
+    "A": "Aligning of chromosomes at the equator",
+    "B": "Formation of spindle apparatus",
+    "C": "Halving the number of chromosomes",
+    "D": "Thickening and shortening of chromosomes"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-093",
+   "source": "NECO 2002",
+   "question": "The hormones produced in the hypothalamus are",
+   "options": {
+    "A": "auxin and somatotropin",
+    "B": "oxytocin and vasopressin",
+    "C": "parathormone and progesterone",
+    "D": "testosterone and insulin"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-094",
+   "source": "NECO 2002",
+   "question": "Which is NOT a viral disease?",
+   "options": {
+    "A": "Chicken pox",
+    "B": "Common cold",
+    "C": "Measles",
+    "D": "Tuberculosis"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "bio-095",
+   "source": "NECO 2002",
+   "question": "A pair of genes which controls a trait is described as",
+   "options": {
+    "A": "allele",
+    "B": "dominant",
+    "C": "hybrid",
+    "D": "recessive"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-096",
+   "source": "NECO 2002",
+   "question": "In genetics, a test cross is used to",
+   "options": {
+    "A": "confirm the number of offspring in F1",
+    "B": "confirm the number of gametes present in parents",
+    "C": "test for heterozygosity",
+    "D": "test for X and Y chromosomes"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "bio-097",
+   "source": "NECO 2001",
+   "question": "Which disease is caused by a virus?",
+   "options": {
+    "A": "Cholera",
+    "B": "Measles",
+    "C": "Tetanus",
+    "D": "Typhoid"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "bio-098",
+   "source": "NECO 2001",
+   "question": "The vector of the malaria parasite is the",
+   "options": {
+    "A": "female Anopheles mosquito",
+    "B": "female Culex mosquito",
+    "C": "male Anopheles mosquito",
+    "D": "male Culex mosquito"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-099",
+   "source": "NECO 2001",
+   "question": "Which scientist did NOT contribute to the formulation of the cell theory?",
+   "options": {
+    "A": "Isaac Newton",
+    "B": "Matthias Schleiden",
+    "C": "Rudolf Virchow",
+    "D": "Theodor Schwann"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "bio-100",
+   "source": "NECO 2001",
+   "question": "Which plant stores food in its roots?",
+   "options": {
+    "A": "Cassava",
+    "B": "Cocoyam",
+    "C": "Irish potato",
+    "D": "Onion"
+   },
+   "answer": "A"
+  }
+ ],
+ "physics": [
+  {
+   "id": "phy-001",
+   "source": "JAMB 2010",
+   "question": "Two cars are moving in the same direction at 100 km/h and 130 km/h respectively. What is the velocity of the faster car as measured by an observer in the slower car?",
+   "options": {
+    "A": "30 km/h",
+    "B": "130 km/h",
+    "C": "200 km/h",
+    "D": "230 km/h"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-002",
+   "source": "JAMB 2010",
+   "question": "A stone and a feather are dropped from the same height above the earth's surface. If air resistance is neglected, which of the following statements is correct?",
+   "options": {
+    "A": "The feather will be blown away by the wind while the stone drops steadily",
+    "B": "The stone and the feather will both reach the ground at the same time",
+    "C": "The feather will reach the ground first",
+    "D": "The stone will reach the ground first"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-003",
+   "source": "JAMB 2010",
+   "question": "A car moving with an initial velocity of 25 m/s attains a velocity of 45 m/s in 10 s. What is its acceleration?",
+   "options": {
+    "A": "2 m/s²",
+    "B": "5 m/s²",
+    "C": "20 m/s²",
+    "D": "25 m/s²"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-004",
+   "source": "JAMB 2010",
+   "question": "A machine with a velocity ratio of 6 requires an effort of 400 N to raise a load of 800 N through 1 m. What is the efficiency of the machine?",
+   "options": {
+    "A": "55.6%",
+    "B": "50.0%",
+    "C": "33.3%",
+    "D": "22.2%"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-005",
+   "source": "JAMB 2010",
+   "question": "A wire of length 30 cm is extended to 30.5 cm by a force of 300 N. What is the strain energy stored in the wire?",
+   "options": {
+    "A": "0.75 J",
+    "B": "7.50 J",
+    "C": "75.00 J",
+    "D": "750.00 J"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-006",
+   "source": "JAMB 2010",
+   "question": "In a hydraulic press, the pump piston exerts a pressure of 100 Pa on the liquid. What force is exerted on the second piston if its cross-sectional area is 3 m²?",
+   "options": {
+    "A": "300 N",
+    "B": "200 N",
+    "C": "150 N",
+    "D": "100 N"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-007",
+   "source": "JAMB 2010",
+   "question": "The accurate measurement of the relative density of a powdered substance is done with a beam balance and",
+   "options": {
+    "A": "a density bottle",
+    "B": "a eureka can",
+    "C": "a pipette",
+    "D": "a burette"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-008",
+   "source": "JAMB 2010",
+   "question": "One special advantage of alcohol over mercury as a thermometric liquid is its",
+   "options": {
+    "A": "low density",
+    "B": "low freezing point",
+    "C": "high specific heat capacity",
+    "D": "low boiling point"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-009",
+   "source": "JAMB 2012",
+   "question": "An object moves in a circular path of radius 0.5 m with a speed of 1 m/s. What is its angular velocity?",
+   "options": {
+    "A": "8 rad/s",
+    "B": "4 rad/s",
+    "C": "2 rad/s",
+    "D": "1 rad/s"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-010",
+   "source": "JAMB 2012",
+   "question": "If a load of 1 kg stretches a cord by 1.2 cm, what is the force constant of the cord? (g = 10 m/s²)",
+   "options": {
+    "A": "866 N/m",
+    "B": "833 N/m",
+    "C": "769 N/m",
+    "D": "667 N/m"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-011",
+   "source": "JAMB 2012",
+   "question": "An object of volume 1 m³ and mass 2 kg is totally immersed in a liquid of density 1 kg/m³. Calculate its apparent weight. (g = 10 m/s²)",
+   "options": {
+    "A": "20 N",
+    "B": "10 N",
+    "C": "2 N",
+    "D": "1 N"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-012",
+   "source": "JAMB 2014",
+   "question": "What is the least possible error encountered when taking a measurement with a metre rule?",
+   "options": {
+    "A": "0.1 mm",
+    "B": "1.0 mm",
+    "C": "0.5 mm",
+    "D": "0.2 mm"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-013",
+   "source": "JAMB 2014",
+   "question": "A quantity which requires both magnitude and direction to be specified is",
+   "options": {
+    "A": "temperature",
+    "B": "distance",
+    "C": "displacement",
+    "D": "mass"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-014",
+   "source": "JAMB 2014",
+   "question": "I. Electrical potential  II. Torque  III. Kinetic energy  IV. Momentum. Which of the quantities listed are vectors?",
+   "options": {
+    "A": "II and IV",
+    "B": "I and II",
+    "C": "I and III",
+    "D": "II and III"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-015",
+   "source": "JAMB 2014",
+   "question": "Which type of motion do the wheels of a moving car undergo?",
+   "options": {
+    "A": "Vibratory and translational motion",
+    "B": "Random and translational motion",
+    "C": "Rotational and oscillatory motion",
+    "D": "Translational and rotational motion"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-016",
+   "source": "JAMB 2014",
+   "question": "A car accelerates uniformly from rest at 3 m/s². Its velocity after travelling a distance of 24 m is",
+   "options": {
+    "A": "12 m/s",
+    "B": "144 m/s",
+    "C": "72 m/s",
+    "D": "36 m/s"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-017",
+   "source": "JAMB 2014",
+   "question": "Calculate the escape velocity of a satellite launched from the earth's surface if the radius of the earth is 6.4 × 10⁶ m. (g = 10 m/s²)",
+   "options": {
+    "A": "25.3 km/s",
+    "B": "4.2 km/s",
+    "C": "4.0 km/s",
+    "D": "11.3 km/s"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-018",
+   "source": "JAMB 2014",
+   "question": "What happens when three coplanar non-parallel forces are in equilibrium?",
+   "options": {
+    "A": "Their lines of action are parallel",
+    "B": "They are represented in magnitude only",
+    "C": "They are represented in direction only",
+    "D": "Their lines of action meet at a point"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-019",
+   "source": "JAMB 2014",
+   "question": "An object of mass 20 kg is released from a height of 10 m above the ground. The kinetic energy of the object just before it hits the ground is (g = 10 m/s²)",
+   "options": {
+    "A": "200 J",
+    "B": "4000 J",
+    "C": "2000 J",
+    "D": "500 J"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-020",
+   "source": "JAMB 2016",
+   "question": "Short-sightedness (myopia) can be corrected by using a",
+   "options": {
+    "A": "concave mirror",
+    "B": "concave lens",
+    "C": "prism",
+    "D": "convex lens"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-021",
+   "source": "JAMB 2016",
+   "question": "A charged particle moves in a uniform magnetic field in a direction parallel to the field. Its path will be",
+   "options": {
+    "A": "a straight line",
+    "B": "curved inwards",
+    "C": "a parabola",
+    "D": "curved outwards"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-022",
+   "source": "JAMB 2016",
+   "question": "What happens to a pool of water on a day when the humidity of the air is very low?",
+   "options": {
+    "A": "Its temperature decreases",
+    "B": "Slow evaporation",
+    "C": "Its temperature increases",
+    "D": "Rapid evaporation"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-023",
+   "source": "JAMB 2016",
+   "question": "A satellite moves in a circular orbit of radius 4R around the earth, where R is the radius of the earth. Its acceleration in terms of g, the acceleration due to gravity at the earth's surface, is",
+   "options": {
+    "A": "g/16",
+    "B": "g/4",
+    "C": "4/g",
+    "D": "16/g"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-024",
+   "source": "JAMB 2016",
+   "question": "Which of the following forms of energy can be directly converted to light energy? I. Chemical  II. Sound  III. Electrical",
+   "options": {
+    "A": "I and II only",
+    "B": "II and III only",
+    "C": "I, II and III",
+    "D": "I and III only"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-025",
+   "source": "JAMB 2016",
+   "question": "Which of the following statements about a machine is correct?",
+   "options": {
+    "A": "Its efficiency is always greater than 1",
+    "B": "Its efficiency decreases with an increase in friction",
+    "C": "Its velocity ratio depends on friction",
+    "D": "Its mechanical advantage increases with an increase in friction"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-026",
+   "source": "JAMB 2016",
+   "question": "The instrument used for viewing stars is the",
+   "options": {
+    "A": "prism binoculars",
+    "B": "telescope",
+    "C": "film projector",
+    "D": "microscope"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-027",
+   "source": "JAMB 2016",
+   "question": "Calculate the angular magnification of a telescope whose objective and eyepiece have focal lengths of 30 cm and 3 cm respectively.",
+   "options": {
+    "A": "60",
+    "B": "10",
+    "C": "30",
+    "D": "90"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-028",
+   "source": "JAMB 2018",
+   "question": "A man walks 1 km due east and then 1 km due north. Find his displacement.",
+   "options": {
+    "A": "√2 km, N 45° E",
+    "B": "1 km, N 30° E",
+    "C": "1 km, N 15° E",
+    "D": "√2 km, N 60° E"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-029",
+   "source": "JAMB 2018",
+   "question": "400 cm³ of palm oil of density 0.9 g/cm³ is fried until its density becomes 0.6 g/cm³. If there is no spillage, what is the new volume of the oil?",
+   "options": {
+    "A": "1360 cm³",
+    "B": "600 cm³",
+    "C": "240 cm³",
+    "D": "8000 cm³"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-030",
+   "source": "JAMB 2018",
+   "question": "The components of natural radioactivity are",
+   "options": {
+    "A": "α and β particles",
+    "B": "α particles and X-rays",
+    "C": "α, β and γ radiations",
+    "D": "γ rays and X-rays"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-031",
+   "source": "JAMB 2018",
+   "question": "Which of the following is NOT a characteristic of the image formed by a plane mirror?",
+   "options": {
+    "A": "It is erect",
+    "B": "It is laterally inverted",
+    "C": "It is as far behind the mirror as the object is in front",
+    "D": "It is magnified"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-032",
+   "source": "JAMB 2018",
+   "question": "When a steam engine drives an electric generator which lights a lamp, the sequence of energy changes is",
+   "options": {
+    "A": "heat → electrical → kinetic → light",
+    "B": "kinetic → heat → electrical → light",
+    "C": "heat → kinetic → electrical → heat and light",
+    "D": "electrical → kinetic → heat → light"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-033",
+   "source": "JAMB 2018",
+   "question": "A glass prism separates white light into its component colours because",
+   "options": {
+    "A": "white light is an electromagnetic wave",
+    "B": "the prism contains all the colours",
+    "C": "the different colours travel with different speeds in glass",
+    "D": "of total internal reflection"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-034",
+   "source": "JAMB 2018",
+   "question": "The process in which two light nuclei combine to form a heavier nucleus with the release of energy is called",
+   "options": {
+    "A": "nuclear fusion",
+    "B": "nuclear fission",
+    "C": "chain reaction",
+    "D": "radioactive decay"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-035",
+   "source": "JAMB 2018",
+   "question": "The formation of shadows and eclipses is explained by the",
+   "options": {
+    "A": "refraction of light",
+    "B": "reflection of light",
+    "C": "diffraction of light",
+    "D": "rectilinear propagation of light"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-036",
+   "source": "JAMB 2018",
+   "question": "Which of the following cells has the lowest internal resistance when new?",
+   "options": {
+    "A": "Leclanché cell",
+    "B": "Daniell cell",
+    "C": "Torch battery",
+    "D": "Accumulator"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-037",
+   "source": "JAMB 2019",
+   "question": "If a body moves with a constant speed and at the same time undergoes an acceleration, its motion is said to be",
+   "options": {
+    "A": "oscillatory",
+    "B": "circular",
+    "C": "rotational",
+    "D": "rectilinear"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-038",
+   "source": "JAMB 2020",
+   "question": "The force required to keep an object of mass m moving with speed v in a circle of radius r is",
+   "options": {
+    "A": "mv²/r",
+    "B": "mr²/v",
+    "C": "mr/v",
+    "D": "mv/r²"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-039",
+   "source": "JAMB 2020",
+   "question": "A machine gun of mass 5 kg fires a 50 g bullet with a velocity of 100 m/s. What is the recoil velocity of the gun?",
+   "options": {
+    "A": "0.5 m/s",
+    "B": "1.5 m/s",
+    "C": "1 m/s",
+    "D": "2 m/s"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-040",
+   "source": "JAMB 2020",
+   "question": "If the length of the string of a simple pendulum is increased by a factor of four, its period increases by a factor of",
+   "options": {
+    "A": "4",
+    "B": "π/2",
+    "C": "1/4",
+    "D": "2"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-041",
+   "source": "JAMB 2020",
+   "question": "Over which temperature range does water show anomalous expansion?",
+   "options": {
+    "A": "208 °C to 212 °C",
+    "B": "−80 °C to −76 °C",
+    "C": "0 °C to 4 °C",
+    "D": "−4 °C to 0 °C"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-042",
+   "source": "JAMB 2020",
+   "question": "Which of the following statements are true? (i) An alpha particle is positively charged. (ii) A beta particle is negatively charged. (iii) A gamma ray is neutral. (iv) A beta particle has the same mass as a helium atom. (v) A gamma ray is charged.",
+   "options": {
+    "A": "i, ii, iii and iv only",
+    "B": "i, ii and iii only",
+    "C": "iv and v only",
+    "D": "i, ii and v only"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-043",
+   "source": "JAMB 2020",
+   "question": "Which of the following correctly distinguishes temperature from heat?",
+   "options": {
+    "A": "Temperature is a measure of the average kinetic energy of the molecules",
+    "B": "Heat is a measure of the total kinetic energy of the molecules",
+    "C": "Different materials need different quantities of heat for the same change in temperature",
+    "D": "All of the above"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-044",
+   "source": "JAMB 2020",
+   "question": "Which of the following is NOT a use of X-rays?",
+   "options": {
+    "A": "Photographing tissues and bones in hospitals",
+    "B": "Treating malignant growths such as cancer",
+    "C": "Detecting fingerprints",
+    "D": "Revealing hidden flaws in metal castings and welded joints"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-045",
+   "source": "JAMB 2022",
+   "question": "Which of the following is a derived unit?",
+   "options": {
+    "A": "Kilogram",
+    "B": "Metre",
+    "C": "Newton",
+    "D": "Second"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-046",
+   "source": "JAMB 2022",
+   "question": "When a bar magnet is broken into two pieces,",
+   "options": {
+    "A": "two new magnets are formed",
+    "B": "the magnetic field of each piece becomes stronger",
+    "C": "an electric field is created",
+    "D": "the magnet is demagnetized"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-047",
+   "source": "JAMB 2022",
+   "question": "For the wave y = 5 sin(1x − 60t), where y is in mm, x in cm and t in s, the wave number is",
+   "options": {
+    "A": "0.1 cm⁻¹",
+    "B": "10 cm⁻¹",
+    "C": "1.0 cm⁻¹",
+    "D": "2 cm⁻¹"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-048",
+   "source": "JAMB 2022",
+   "question": "An object 40 cm high is placed 30 cm from a pinhole camera. If the image formed is 20 cm high, what is the distance of the image from the pinhole?",
+   "options": {
+    "A": "15 cm",
+    "B": "70 cm",
+    "C": "40 cm",
+    "D": "50 cm"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-049",
+   "source": "JAMB 2022",
+   "question": "A bar magnet lies near and along the axis of a solenoid connected to a galvanometer. The galvanometer pointer shows no deflection when",
+   "options": {
+    "A": "the magnet is moved towards the stationary solenoid",
+    "B": "there is no relative motion between the magnet and the solenoid",
+    "C": "the magnet is moved away from the stationary solenoid",
+    "D": "the solenoid is moved away from the stationary magnet"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-050",
+   "source": "JAMB 2022",
+   "question": "A car starts from rest and covers 40 m in 10 s with uniform acceleration. What is the magnitude of its acceleration?",
+   "options": {
+    "A": "3.20 m/s²",
+    "B": "0.25 m/s²",
+    "C": "0.80 m/s²",
+    "D": "4.00 m/s²"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-051",
+   "source": "JAMB 2022",
+   "question": "The relationship between the linear expansivity α and the cubic (volume) expansivity γ of a solid is",
+   "options": {
+    "A": "γ = α⁻³",
+    "B": "γ = α",
+    "C": "γ = 3α",
+    "D": "γ = α³"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-052",
+   "source": "JAMB 2022",
+   "question": "A cell of internal resistance 0.55 Ω delivers a current of 4 A to an external resistor. What is the lost voltage of the cell?",
+   "options": {
+    "A": "4.00 V",
+    "B": "2.20 V",
+    "C": "0.15 V",
+    "D": "8.00 V"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-053",
+   "source": "JAMB 2023",
+   "question": "How much net work is required to accelerate a 1200 kg car from 10 m/s to 15 m/s?",
+   "options": {
+    "A": "1.95 × 10⁵ J",
+    "B": "1.35 × 10⁴ J",
+    "C": "7.5 × 10⁴ J",
+    "D": "6.0 × 10⁴ J"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-054",
+   "source": "JAMB 2023",
+   "question": "A manufacturer intending to make a d.c. generator mistakenly made an a.c. generator. The error can be corrected by",
+   "options": {
+    "A": "making the magnetic field stronger",
+    "B": "replacing the split rings with slip rings",
+    "C": "decreasing the number of turns of the armature coil",
+    "D": "replacing the slip rings with split rings"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-055",
+   "source": "JAMB 2023",
+   "question": "A radioactive material has a half-life of 12 days. Calculate its decay constant.",
+   "options": {
+    "A": "0.8663 day⁻¹",
+    "B": "0.04331 day⁻¹",
+    "C": "0.17325 day⁻¹",
+    "D": "0.05775 day⁻¹"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-056",
+   "source": "JAMB 2023",
+   "question": "Which thermometer measures temperature from the thermal radiation emitted by a body?",
+   "options": {
+    "A": "Thermocouple thermometer",
+    "B": "Platinum resistance thermometer",
+    "C": "Pyrometer",
+    "D": "Constant-pressure gas thermometer"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-057",
+   "source": "JAMB 2023",
+   "question": "In an intrinsic semiconductor, the number of holes",
+   "options": {
+    "A": "is not equal to the number of free electrons",
+    "B": "is greater than the number of free electrons",
+    "C": "is equal to the number of free electrons",
+    "D": "is less than the number of free electrons"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-058",
+   "source": "JAMB 2023",
+   "question": "A lorry accelerates uniformly in a straight line at 4 m/s² and covers 250 m in 10 s. How far does it travel in the next 10 s?",
+   "options": {
+    "A": "650 m",
+    "B": "900 m",
+    "C": "800 m",
+    "D": "250 m"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-059",
+   "source": "JAMB 2023",
+   "question": "A battery of e.m.f. 24.0 V and internal resistance 1.0 Ω is connected to an external resistor of 5.0 Ω. Calculate the terminal p.d.",
+   "options": {
+    "A": "18.0 V",
+    "B": "12.0 V",
+    "C": "16.0 V",
+    "D": "20.0 V"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-060",
+   "source": "JAMB 2023",
+   "question": "An explosion occurs 312 m above the ground where the air temperature is −10 °C. If the speed of sound at 0 °C is 331 m/s, how long does the sound take to reach the ground?",
+   "options": {
+    "A": "0.94 s",
+    "B": "0.96 s",
+    "C": "0.93 s",
+    "D": "0.95 s"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-061",
+   "source": "WAEC 2012",
+   "question": "The derived unit of pressure can be expressed as",
+   "options": {
+    "A": "kg m s⁻²",
+    "B": "kg m⁻¹ s⁻²",
+    "C": "kg m⁻² s⁻²",
+    "D": "kg m⁻¹ s²"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-062",
+   "source": "WAEC 2012",
+   "question": "A block of wood of density 0.6 g/cm³ weighs 3.06 N in air. It floats freely in a liquid of density 0.9 g/cm³. Calculate the volume of the immersed portion. (g = 10 m/s²)",
+   "options": {
+    "A": "510 cm³",
+    "B": "340 cm³",
+    "C": "254 cm³",
+    "D": "170 cm³"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-063",
+   "source": "WAEC 2012",
+   "question": "A bird flies at 10 m/s for 3 s, at 15 m/s for 3 s and at 20 m/s for 4 s. Calculate its average speed.",
+   "options": {
+    "A": "4.5 m/s",
+    "B": "15.0 m/s",
+    "C": "15.5 m/s",
+    "D": "51.7 m/s"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-064",
+   "source": "WAEC 2012",
+   "question": "An object dropped from the top of a tower takes 4 s to reach the ground. Calculate the height of the tower. (g = 10 m/s², neglect air resistance)",
+   "options": {
+    "A": "20 m",
+    "B": "40 m",
+    "C": "80 m",
+    "D": "160 m"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-065",
+   "source": "WAEC 2015",
+   "question": "Which of the following units is a derived unit?",
+   "options": {
+    "A": "kg",
+    "B": "m",
+    "C": "K",
+    "D": "N"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-066",
+   "source": "WAEC 2015",
+   "question": "An object floating in a fluid displaces its own",
+   "options": {
+    "A": "volume of the fluid",
+    "B": "mass of the fluid",
+    "C": "weight of the fluid",
+    "D": "density of the fluid"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-067",
+   "source": "WAEC 2015",
+   "question": "The resultant force of a couple is",
+   "options": {
+    "A": "zero",
+    "B": "infinite",
+    "C": "the sum of the two forces",
+    "D": "the product of the two forces"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-068",
+   "source": "WAEC 2015",
+   "question": "The slope of a straight-line velocity-time graph represents",
+   "options": {
+    "A": "uniform acceleration",
+    "B": "uniform speed",
+    "C": "total distance covered",
+    "D": "work done"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-069",
+   "source": "WAEC 2015",
+   "question": "Which of the following is an example of a body in stable equilibrium?",
+   "options": {
+    "A": "A person walking on a tightrope",
+    "B": "A ball on a smooth horizontal table",
+    "C": "A ball on top of an inverted hemisphere",
+    "D": "A ball inside a hemispherical bowl"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-070",
+   "source": "WAEC 2016",
+   "question": "The dimensions of momentum are",
+   "options": {
+    "A": "MLT",
+    "B": "ML⁻¹T⁻¹",
+    "C": "MLT⁻¹",
+    "D": "ML⁻¹T"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-071",
+   "source": "WAEC 2016",
+   "question": "To determine the density of a liquid using a measuring cylinder, the volume of the liquid and which other quantity must be measured?",
+   "options": {
+    "A": "The depth of the liquid in the cylinder",
+    "B": "The mass of the cylinder",
+    "C": "The mass of the liquid",
+    "D": "The temperature of the liquid"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-072",
+   "source": "WAEC 2016",
+   "question": "An object of volume 400 cm³ and density 2.5 g/cm³ is suspended from a spring balance with half its volume immersed in water of density 1 g/cm³. What is the reading on the spring balance?",
+   "options": {
+    "A": "1200 g",
+    "B": "1000 g",
+    "C": "800 g",
+    "D": "400 g"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-073",
+   "source": "WAEC 2016",
+   "question": "A uniform metre rule balances horizontally on a knife-edge at the 35 cm mark when a mass of 120 g is hung at the 10 cm mark. Calculate the mass of the metre rule.",
+   "options": {
+    "A": "60 g",
+    "B": "80 g",
+    "C": "120 g",
+    "D": "200 g"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-074",
+   "source": "WAEC 2018",
+   "question": "The S.I. unit of sound energy is the",
+   "options": {
+    "A": "hertz (Hz)",
+    "B": "candela (cd)",
+    "C": "decibel (dB)",
+    "D": "joule (J)"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-075",
+   "source": "WAEC 2018",
+   "question": "The general definition of the modulus of elasticity is",
+   "options": {
+    "A": "stress/strain",
+    "B": "strain/stress",
+    "C": "stress × strain",
+    "D": "√(stress/strain)"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-076",
+   "source": "WAEC 2018",
+   "question": "The property of a body to remain at rest or to continue in uniform motion in a straight line is called",
+   "options": {
+    "A": "momentum",
+    "B": "inertia",
+    "C": "impulse",
+    "D": "energy"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-077",
+   "source": "WAEC 2018",
+   "question": "The wall of a dam that holds a large quantity of water is made",
+   "options": {
+    "A": "thickest at the top",
+    "B": "thickest at the middle",
+    "C": "thickest at the bottom",
+    "D": "of the same thickness throughout"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-078",
+   "source": "WAEC 2018",
+   "question": "A body of mass m moves round a circle of radius r with uniform speed v under a centripetal force F. The work done by the centripetal force in one revolution is",
+   "options": {
+    "A": "Fv",
+    "B": "zero",
+    "C": "Fmr",
+    "D": "Fr/m"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-079",
+   "source": "WAEC 2018",
+   "question": "A body is projected with initial velocity u at an angle θ to the horizontal. If R_max is its maximum horizontal range, the quantity u²/R_max represents",
+   "options": {
+    "A": "the vertical distance covered",
+    "B": "the acceleration due to gravity",
+    "C": "the horizontal distance covered",
+    "D": "the acceleration of the body"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-080",
+   "source": "WAEC 2018",
+   "question": "A football is kicked at an angle of 45° to the horizontal with a velocity of 15 m/s. Calculate its horizontal velocity at the highest point of its path. (Neglect air resistance, g = 10 m/s²)",
+   "options": {
+    "A": "0.0 m/s",
+    "B": "5.6 m/s",
+    "C": "10.6 m/s",
+    "D": "15.0 m/s"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-081",
+   "source": "WAEC 2018",
+   "question": "Which of the following factors does NOT increase the rate of evaporation of water in a lake?",
+   "options": {
+    "A": "Increase in atmospheric pressure",
+    "B": "Rise in temperature",
+    "C": "Increase in the surface area of the lake",
+    "D": "Increase in wind speed"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-082",
+   "source": "WAEC 2018",
+   "question": "The bob of a simple pendulum takes 8.0 s to make 10 complete oscillations. Calculate its frequency.",
+   "options": {
+    "A": "0.125 Hz",
+    "B": "1.25 Hz",
+    "C": "7.50 Hz",
+    "D": "8.00 Hz"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-083",
+   "source": "WAEC 2018",
+   "question": "Frequency is measured in",
+   "options": {
+    "A": "metres per second",
+    "B": "seconds",
+    "C": "hertz",
+    "D": "farads"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-084",
+   "source": "WAEC 2018",
+   "question": "Which of the following electromagnetic waves is the most energetic?",
+   "options": {
+    "A": "Radio waves",
+    "B": "X-rays",
+    "C": "Gamma rays",
+    "D": "Ultraviolet rays"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-085",
+   "source": "NECO 2000",
+   "question": "An electric bell operated inside an evacuated bell jar enables us to infer correctly that",
+   "options": {
+    "A": "light waves require a medium for transmission",
+    "B": "sound waves do not require a medium for transmission",
+    "C": "light waves do not require a medium for transmission but sound waves do",
+    "D": "light waves travel much faster than sound waves"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-086",
+   "source": "NECO 2000",
+   "question": "A boy ran a distance of 200 m in 24 s. His average speed was 8.3 m/s. Which of the following is correct about the units in which these statements are expressed?",
+   "options": {
+    "A": "All the units are fundamental",
+    "B": "All the units are derived",
+    "C": "All the units except one are S.I. units",
+    "D": "Two of the units are fundamental and one is derived"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-087",
+   "source": "NECO 2000",
+   "question": "The helium isotope ³₂He",
+   "options": {
+    "A": "has three protons and two neutrons",
+    "B": "has two protons and one neutron",
+    "C": "has two protons and three neutrons",
+    "D": "has one proton and two neutrons"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-088",
+   "source": "NECO 2000",
+   "question": "When a metal is heated to a high temperature, electrons are emitted from its surface. This process is known as",
+   "options": {
+    "A": "photoelectric effect",
+    "B": "thermionic emission",
+    "C": "field emission",
+    "D": "secondary emission"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-089",
+   "source": "NECO 2002",
+   "question": "The use of electrical fuses in domestic wiring is",
+   "options": {
+    "A": "to prevent electric shock",
+    "B": "to supply electricity to all the electrical appliances",
+    "C": "to allow electricity to flow easily through the mains to all the circuits",
+    "D": "to cut off the mains supply if too high a current flows"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-090",
+   "source": "NECO 2002",
+   "question": "Which radiation is emitted when a beam of fast-moving cathode rays is stopped by a heavy metal target?",
+   "options": {
+    "A": "Alpha rays",
+    "B": "Gamma rays",
+    "C": "Ultraviolet rays",
+    "D": "X-rays"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-091",
+   "source": "NECO 2002",
+   "question": "What is stored in a dry Leclanché cell?",
+   "options": {
+    "A": "Chemical energy",
+    "B": "Heat energy",
+    "C": "Mechanical energy",
+    "D": "Nuclear energy"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "phy-092",
+   "source": "NECO 2002",
+   "question": "Lenz's law of electromagnetic induction states that",
+   "options": {
+    "A": "an e.m.f. is induced in a circuit whenever there is a change in the magnetic flux linked with the circuit",
+    "B": "the induced e.m.f. in a circuit is proportional to the rate of change of the magnetic flux linking the circuit",
+    "C": "the induced current in a conductor flows in such a direction as to oppose the change producing it",
+    "D": "a force is exerted on a current-carrying conductor in a magnetic field"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-093",
+   "source": "NECO 2003",
+   "question": "Which of the following statements are correct? I. The density of a liquid decreases when it expands. II. When a mercury-in-glass thermometer is placed in a hot liquid, the mercury level first drops slightly and then rises. III. The apparent expansion of a liquid is greater than its real expansion.",
+   "options": {
+    "A": "I only",
+    "B": "II only",
+    "C": "III only",
+    "D": "I and II only"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-094",
+   "source": "NECO 2003",
+   "question": "Isotopes of an element have the same I. chemical properties  II. nucleon number  III. proton number",
+   "options": {
+    "A": "I only",
+    "B": "I and II only",
+    "C": "I and III only",
+    "D": "I, II and III"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-095",
+   "source": "NECO 2003",
+   "question": "An object is placed 30 cm in front of a concave mirror of focal length 20 cm. Calculate the distance between the object and its image.",
+   "options": {
+    "A": "90 cm",
+    "B": "40 cm",
+    "C": "30 cm",
+    "D": "20 cm"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-096",
+   "source": "NECO 2003",
+   "question": "Which of the following properties is NOT exhibited by sound waves?",
+   "options": {
+    "A": "Diffraction",
+    "B": "Polarisation",
+    "C": "Reflection",
+    "D": "Refraction"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "phy-097",
+   "source": "NECO 2009",
+   "question": "Which phenomenon is responsible for the spherical shape of soap bubbles?",
+   "options": {
+    "A": "Adhesion",
+    "B": "Capillarity",
+    "C": "Cohesion",
+    "D": "Surface tension"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "phy-098",
+   "source": "NECO 2009",
+   "question": "A plane progressive wave is represented by y = 0.2 sin(200πt − 0.5x), where x and y are in cm and t is in seconds. What is the frequency of the wave?",
+   "options": {
+    "A": "4.0 Hz",
+    "B": "10.0 Hz",
+    "C": "100.0 Hz",
+    "D": "200.0 Hz"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-099",
+   "source": "NECO 2009",
+   "question": "A transformer of efficiency 92.5% has a primary-to-secondary turns ratio of 128:45. If the secondary current is 9.0 A, what is the primary current?",
+   "options": {
+    "A": "2.93 A",
+    "B": "3.16 A",
+    "C": "3.42 A",
+    "D": "25.60 A"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "phy-100",
+   "source": "NECO 2009",
+   "question": "An immersion heater rated 1500 W is used to raise the temperature of 1 kg of water by 30 °C. Neglecting heat losses, how long does it take? (Specific heat capacity of water = 4200 J/(kg·K))",
+   "options": {
+    "A": "84 s",
+    "B": "112 s",
+    "C": "130 s",
+    "D": "168 s"
+   },
+   "answer": "A"
+  }
+ ],
+ "chemistry": [
+  {
+   "id": "chem-001",
+   "source": "JAMB 2014",
+   "question": "Which of the following statements explains how a mixture differs from a compound?",
+   "options": {
+    "A": "The properties of a compound are the same as those of its constituents, while those of a mixture differ",
+    "B": "A mixture is always homogeneous while a compound is not",
+    "C": "The constituents of a compound are chemically bonded together, while those of a mixture are not",
+    "D": "A mixture can be represented by a chemical formula while a compound cannot"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-002",
+   "source": "JAMB 2014",
+   "question": "What is the percentage of sulphur in sulphur(IV) oxide, SO₂? [S = 32, O = 16]",
+   "options": {
+    "A": "66%",
+    "B": "25%",
+    "C": "40%",
+    "D": "50%"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-003",
+   "source": "JAMB 2014",
+   "question": "Gas X diffuses twice as fast as gas Y. If the relative molecular mass of X is 32, what is the relative molecular mass of Y?",
+   "options": {
+    "A": "128",
+    "B": "8",
+    "C": "16",
+    "D": "64"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-004",
+   "source": "JAMB 2014",
+   "question": "200 cm³ of a gas at 25 °C exerts a pressure of 700 mmHg. Calculate its pressure if its volume increases to 350 cm³ at 75 °C.",
+   "options": {
+    "A": "342.53 mmHg",
+    "B": "1430.54 mmHg",
+    "C": "467.11 mmHg",
+    "D": "400.00 mmHg"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-005",
+   "source": "JAMB 2014",
+   "question": "An element X has the electronic configuration 1s² 2s² 2p⁶ 3s² 3p⁵. Which of the following statements is correct about X?",
+   "options": {
+    "A": "It has a completely filled p-orbital",
+    "B": "It has 5 electrons in its outermost shell",
+    "C": "It belongs to Group II",
+    "D": "It is a halogen"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-006",
+   "source": "JAMB 2014",
+   "question": "Beryllium and aluminium have similar properties because they",
+   "options": {
+    "A": "are both metals",
+    "B": "belong to the same group",
+    "C": "belong to the same period",
+    "D": "are diagonally related"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-007",
+   "source": "JAMB 2014",
+   "question": "The electronegativity difference between elements P and Q is 3.0. The type of bond formed between them is",
+   "options": {
+    "A": "metallic",
+    "B": "covalent",
+    "C": "co-ordinate",
+    "D": "ionic"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-008",
+   "source": "JAMB 2014",
+   "question": "The numbers of protons, neutrons and electrons in ⁶⁰₂₇Co are respectively",
+   "options": {
+    "A": "27, 33 and 33",
+    "B": "33, 27 and 27",
+    "C": "27, 33 and 27",
+    "D": "60, 33 and 60"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-009",
+   "source": "JAMB 2014",
+   "question": "A sample of silicon contains 92% ²⁸Si, 5% ²⁹Si and 3% ³⁰Si. The relative atomic mass of silicon is",
+   "options": {
+    "A": "14.00",
+    "B": "29.00",
+    "C": "28.11",
+    "D": "28.00"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-010",
+   "source": "JAMB 2010",
+   "question": "Which of the following is an example of a mixture?",
+   "options": {
+    "A": "Common salt",
+    "B": "Blood",
+    "C": "Sand",
+    "D": "Washing soda"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-011",
+   "source": "JAMB 2010",
+   "question": "Calculate the percentage by mass of nitrogen in calcium trioxonitrate(V), Ca(NO₃)₂. [Ca = 40, N = 14, O = 16]",
+   "options": {
+    "A": "8.5%",
+    "B": "13.1%",
+    "C": "17.1%",
+    "D": "27.6%"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-012",
+   "source": "JAMB 2010",
+   "question": "The droplets of water observed around a bottle of milk taken out of the refrigerator are due to the fact that the",
+   "options": {
+    "A": "water vapour in the air around the bottle gains some energy from the bottle",
+    "B": "temperature of the milk drops as it loses heat to the surroundings",
+    "C": "saturated vapour pressure of the milk is equal to the atmospheric pressure",
+    "D": "water vapour in the air around the bottle loses some of its energy to the bottle"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-013",
+   "source": "JAMB 2010",
+   "question": "The volume of a given gas is V cm³ at P mmHg. What is the new volume of the gas if the pressure is reduced to half at constant temperature?",
+   "options": {
+    "A": "4V cm³",
+    "B": "2V cm³",
+    "C": "V/2 cm³",
+    "D": "V cm³"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-014",
+   "source": "JAMB 2010",
+   "question": "Moving from left to right across a period, the general rise in the first ionization energy can be attributed to the",
+   "options": {
+    "A": "decrease in nuclear charge",
+    "B": "increase in nuclear charge",
+    "C": "decrease in screening effect",
+    "D": "increase in screening effect"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-015",
+   "source": "JAMB 2010",
+   "question": "How many unpaired electrons are there in the sub-levels of a nitrogen atom?",
+   "options": {
+    "A": "3",
+    "B": "2",
+    "C": "1",
+    "D": "none"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-016",
+   "source": "JAMB 2010",
+   "question": "The stability of the noble gases is due to the fact that they",
+   "options": {
+    "A": "have no electrons in their outermost shells",
+    "B": "have duplet or octet electronic configurations",
+    "C": "belong to group zero of the periodic table",
+    "D": "are volatile in nature"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-017",
+   "source": "JAMB 2010",
+   "question": "The maximum number of electrons in the L shell of an atom is",
+   "options": {
+    "A": "2",
+    "B": "8",
+    "C": "18",
+    "D": "32"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-018",
+   "source": "JAMB 2010",
+   "question": "Elements in the same period of the periodic table have the same",
+   "options": {
+    "A": "number of shells",
+    "B": "atomic number",
+    "C": "chemical properties",
+    "D": "physical properties"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-019",
+   "source": "JAMB 2010",
+   "question": "²₁H + ³₁H → ⁴₂He + ¹₀n + energy. The reaction above illustrates",
+   "options": {
+    "A": "alpha decay",
+    "B": "artificial transmutation",
+    "C": "nuclear fusion",
+    "D": "nuclear fission"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-020",
+   "source": "JAMB 2016",
+   "question": "The principle of column chromatography is based on the ability of the constituents to",
+   "options": {
+    "A": "react with the solvent in the column",
+    "B": "react with each other in the solvent in the column",
+    "C": "dissolve in each other in the column",
+    "D": "move at different speeds in the column"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-021",
+   "source": "JAMB 2016",
+   "question": "Ammonium chloride can be separated from its mixture with common salt by",
+   "options": {
+    "A": "distillation",
+    "B": "evaporation",
+    "C": "decantation",
+    "D": "sublimation"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-022",
+   "source": "JAMB 2016",
+   "question": "The ability of carbon to form long chains is referred to as",
+   "options": {
+    "A": "alkylation",
+    "B": "acylation",
+    "C": "carbonation",
+    "D": "catenation"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-023",
+   "source": "JAMB 2016",
+   "question": "The industrial preparation of hydrogen gas from water gas is referred to as the",
+   "options": {
+    "A": "Bosch process",
+    "B": "Contact process",
+    "C": "Haber process",
+    "D": "Bayer process"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-024",
+   "source": "JAMB 2016",
+   "question": "The relative atomic mass of naturally occurring lithium consisting of 90% ⁷Li and 10% ⁶Li is",
+   "options": {
+    "A": "6.2",
+    "B": "6.8",
+    "C": "7.1",
+    "D": "6.9"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-025",
+   "source": "JAMB 2016",
+   "question": "The colour of litmus in an alkaline medium is",
+   "options": {
+    "A": "red",
+    "B": "yellow",
+    "C": "pink",
+    "D": "blue"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-026",
+   "source": "JAMB 2016",
+   "question": "What is the concentration of a solution containing 2 g of NaOH in 100 cm³ of solution? [Na = 23, O = 16, H = 1]",
+   "options": {
+    "A": "0.05 mol dm⁻³",
+    "B": "0.30 mol dm⁻³",
+    "C": "0.50 mol dm⁻³",
+    "D": "0.40 mol dm⁻³"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-027",
+   "source": "JAMB 2019",
+   "question": "Oxidation of a secondary alkanol gives",
+   "options": {
+    "A": "an alkanone",
+    "B": "an alkyne",
+    "C": "an alkanoic acid",
+    "D": "an alkanal"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-028",
+   "source": "JAMB 2019",
+   "question": "Which of the following gives a precipitate with ammoniacal copper(I) chloride?",
+   "options": {
+    "A": "But-2-ene",
+    "B": "But-1-ene",
+    "C": "But-2-yne",
+    "D": "But-1-yne"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-029",
+   "source": "JAMB 2019",
+   "question": "The IUPAC name of CH₃CH₂COOCH₂CH₃ is",
+   "options": {
+    "A": "methyl propanoate",
+    "B": "ethyl ethanoate",
+    "C": "ethyl propanoate",
+    "D": "methyl ethanoate"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-030",
+   "source": "JAMB 2019",
+   "question": "Complete combustion of a hydrocarbon at s.t.p. gave 89.6 dm³ of CO₂ and 54 g of water. The hydrocarbon is [H = 1, O = 16; molar volume at s.t.p. = 22.4 dm³]",
+   "options": {
+    "A": "C₆H₆",
+    "B": "C₄H₁₀",
+    "C": "C₅H₁₀",
+    "D": "C₄H₆"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-031",
+   "source": "JAMB 2019",
+   "question": "2-methylprop-1-ene is an isomer of",
+   "options": {
+    "A": "3-methylbut-1-ene",
+    "B": "2-methylbut-1-ene",
+    "C": "but-2-ene",
+    "D": "pent-2-ene"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-032",
+   "source": "JAMB 2019",
+   "question": "Hydrocarbons which react with ammoniacal silver nitrate (Tollens' reagent) have the general formula",
+   "options": {
+    "A": "CₙH₂ₙ",
+    "B": "CₙH₂ₙ₊₂",
+    "C": "CₙH₂ₙ₋₂",
+    "D": "CₙH₂ₙ₊₁OH"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-033",
+   "source": "JAMB 2019",
+   "question": "The IUPAC name of CF₃CHBrCl is",
+   "options": {
+    "A": "2-chloro-2-bromo-1,1,1-trifluoroethane",
+    "B": "2-bromo-2-chloro-1,1,1-trifluoroethane",
+    "C": "1-bromo-1-chloro-2,2,2-trifluoroethane",
+    "D": "1,1,1-trifluoro-2-bromo-2-chloroethane"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-034",
+   "source": "JAMB 2012",
+   "question": "Which of the following is used to study the arrangement of particles in crystal lattices?",
+   "options": {
+    "A": "Alpha particles",
+    "B": "Beta particles",
+    "C": "Gamma rays",
+    "D": "X-rays"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-035",
+   "source": "JAMB 2012",
+   "question": "Which of the following show that air is a mixture? I. Its composition varies from place to place. II. Its constituents can be separated by physical means. III. It contains unreactive noble gases.",
+   "options": {
+    "A": "I and II only",
+    "B": "II and III only",
+    "C": "I and III only",
+    "D": "I, II and III"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-036",
+   "source": "JAMB 2012",
+   "question": "The chemicals used to soften hard water involve the addition of",
+   "options": {
+    "A": "insoluble sodium compounds that form soluble solutions of calcium and magnesium ions",
+    "B": "soluble sodium compounds that form soluble solutions of calcium and magnesium ions",
+    "C": "soluble sodium compounds that form insoluble precipitates of calcium and magnesium ions",
+    "D": "insoluble precipitates of calcium and magnesium ions"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-037",
+   "source": "JAMB 2012",
+   "question": "Chlorination of town water supply is carried out to",
+   "options": {
+    "A": "make the water colourless",
+    "B": "remove germs",
+    "C": "make the water tasty",
+    "D": "remove odour"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-038",
+   "source": "JAMB 2012",
+   "question": "Which of the following mixtures gives a solution of pH less than 7 at the equivalence point?",
+   "options": {
+    "A": "HNO₃ + NaOH",
+    "B": "H₂SO₄ + KOH",
+    "C": "HCl + Mg(OH)₂",
+    "D": "HNO₃ + KOH"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-039",
+   "source": "JAMB 2012",
+   "question": "During a titration, 0.05 mol of carbon(IV) oxide is liberated. What volume of gas is this at s.t.p.? [Molar volume at s.t.p. = 22.4 dm³]",
+   "options": {
+    "A": "22.40 dm³",
+    "B": "11.20 dm³",
+    "C": "2.24 dm³",
+    "D": "1.12 dm³"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-040",
+   "source": "JAMB 2018",
+   "question": "Elements P, Q, R and S have 6, 11, 15 and 17 electrons respectively. Therefore",
+   "options": {
+    "A": "P will form an electrovalent bond with R",
+    "B": "Q will form a covalent bond with S",
+    "C": "R will form an electrovalent bond with S",
+    "D": "Q will form an electrovalent bond with S"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-041",
+   "source": "JAMB 2018",
+   "question": "Calculate the percentage by mass of oxygen in calcium trioxocarbonate(IV), CaCO₃. [Ca = 40, C = 12, O = 16]",
+   "options": {
+    "A": "16%",
+    "B": "48%",
+    "C": "40%",
+    "D": "12%"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-042",
+   "source": "JAMB 2018",
+   "question": "Which of the following alloys contains copper?",
+   "options": {
+    "A": "Solder",
+    "B": "Steel",
+    "C": "Permalloy",
+    "D": "Bronze"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-043",
+   "source": "JAMB 2018",
+   "question": "If the relative molecular mass of tetraoxosulphate(VI) acid is 98, calculate its vapour density.",
+   "options": {
+    "A": "196",
+    "B": "49",
+    "C": "106",
+    "D": "82"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-044",
+   "source": "JAMB 2021",
+   "question": "What is the common name of (CH₃)₂CHCH₂Br?",
+   "options": {
+    "A": "Isobutyl bromide",
+    "B": "Methyl bromide",
+    "C": "Propyl bromide",
+    "D": "Butyl bromide"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-045",
+   "source": "JAMB 2021",
+   "question": "The enzyme that converts glucose to ethanol is",
+   "options": {
+    "A": "maltase",
+    "B": "zymase",
+    "C": "diastase",
+    "D": "invertase"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-046",
+   "source": "JAMB 2021",
+   "question": "The scientist who stated that matter can be converted into energy is",
+   "options": {
+    "A": "Boyle",
+    "B": "Lavoisier",
+    "C": "Avogadro",
+    "D": "Einstein"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-047",
+   "source": "JAMB 2021",
+   "question": "The chemical name of the compound CuCO₃ is",
+   "options": {
+    "A": "copper(III) trioxocarbonate(IV)",
+    "B": "copper(II) trioxocarbonate(IV)",
+    "C": "copper(I) trioxocarbonate(IV)",
+    "D": "copper"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-048",
+   "source": "JAMB 2021",
+   "question": "The 'breath test' used by traffic police to check drunk driving uses",
+   "options": {
+    "A": "turmeric on filter paper",
+    "B": "silica gel coated with silver nitrate",
+    "C": "acidified potassium permanganate",
+    "D": "acidified potassium dichromate"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-049",
+   "source": "JAMB 2021",
+   "question": "Which of the following is not a mixture?",
+   "options": {
+    "A": "Air",
+    "B": "Mercury",
+    "C": "Milk",
+    "D": "Cement"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-050",
+   "source": "JAMB 2021",
+   "question": "Which of the following is a non-metal that is a liquid at room temperature?",
+   "options": {
+    "A": "Chlorine",
+    "B": "Phosphorus",
+    "C": "Bromine",
+    "D": "Helium"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-051",
+   "source": "JAMB 2021",
+   "question": "Which of the following are chemical changes? I. Cooking of food II. Digestion of food III. Freezing of water IV. Heating of water",
+   "options": {
+    "A": "I and II",
+    "B": "I, II and III",
+    "C": "III and IV",
+    "D": "I, II, III and IV"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-052",
+   "source": "JAMB 2013",
+   "question": "The presence of an impurity in a substance will cause its melting point to",
+   "options": {
+    "A": "be zero",
+    "B": "reduce",
+    "C": "increase",
+    "D": "be stable"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-053",
+   "source": "JAMB 2013",
+   "question": "What volume of carbon(II) oxide is produced by reacting excess carbon with 10 dm³ of oxygen?",
+   "options": {
+    "A": "5 dm³",
+    "B": "20 dm³",
+    "C": "15 dm³",
+    "D": "10 dm³"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-054",
+   "source": "JAMB 2013",
+   "question": "The radioisotope used in industrial radiography for the rapid checking of faults in welds and castings is",
+   "options": {
+    "A": "carbon-14",
+    "B": "phosphorus-32",
+    "C": "cobalt-60",
+    "D": "iodine-131"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-055",
+   "source": "JAMB 2013",
+   "question": "The shape of the carbon(IV) oxide molecule is",
+   "options": {
+    "A": "pyramidal",
+    "B": "linear",
+    "C": "angular",
+    "D": "tetrahedral"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-056",
+   "source": "JAMB 2013",
+   "question": "Which of the following molecules is held together by hydrogen bonds?",
+   "options": {
+    "A": "CH₄",
+    "B": "HBr",
+    "C": "H₂SO₄",
+    "D": "HF"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-057",
+   "source": "JAMB 2013",
+   "question": "The bond formed between two elements with electronic configurations 1s² 2s² 2p⁶ 3s² and 1s² 2s² 2p⁴ is",
+   "options": {
+    "A": "metallic",
+    "B": "covalent",
+    "C": "dative",
+    "D": "ionic"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-058",
+   "source": "JAMB 2013",
+   "question": "The constituent of air that acts as a diluent is",
+   "options": {
+    "A": "nitrogen",
+    "B": "carbon(IV) oxide",
+    "C": "noble gases",
+    "D": "oxygen"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-059",
+   "source": "JAMB 2013",
+   "question": "Steam changes the colour of anhydrous cobalt(II) chloride from",
+   "options": {
+    "A": "white to red",
+    "B": "blue to white",
+    "C": "blue to pink",
+    "D": "white to blue"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-060",
+   "source": "WAEC 2000",
+   "question": "Which of the following increases as boiling water changes to steam?",
+   "options": {
+    "A": "Temperature of the system",
+    "B": "Degree of disorder of the system",
+    "C": "Number of molecules",
+    "D": "Activation energy"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-061",
+   "source": "WAEC 2000",
+   "question": "The gas evolved when dilute tetraoxosulphate(VI) acid reacts with sodium hydrogen trioxocarbonate(IV) is",
+   "options": {
+    "A": "hydrogen",
+    "B": "oxygen",
+    "C": "carbon(IV) oxide",
+    "D": "sulphur(VI) oxide"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-062",
+   "source": "WAEC 2000",
+   "question": "If a solution has a pH of 2, it can be concluded that it",
+   "options": {
+    "A": "is a weak electrolyte",
+    "B": "has a hydrogen ion concentration of 0.2 mol dm⁻³",
+    "C": "is twice as acidic as a solution of pH 1",
+    "D": "will produce effervescence with magnesium ribbon"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-063",
+   "source": "WAEC 2000",
+   "question": "Which of the following salts is stable to heat?",
+   "options": {
+    "A": "K₂CO₃",
+    "B": "(NH₄)₂SO₄",
+    "C": "NaHCO₃",
+    "D": "AgNO₃"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-064",
+   "source": "WAEC 2000",
+   "question": "Which of the following compounds dissolves in water to give an alkaline solution?",
+   "options": {
+    "A": "Ammonium chloride",
+    "B": "Sodium chloride",
+    "C": "Sulphur(IV) oxide",
+    "D": "Potassium oxide"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-065",
+   "source": "WAEC 2000",
+   "question": "Electrovalent compounds are characterized by",
+   "options": {
+    "A": "solubility in ethanol",
+    "B": "high molar mass",
+    "C": "high melting point",
+    "D": "strong oxidizing ability"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-066",
+   "source": "WAEC 2000",
+   "question": "The type of chemical bond that exists between potassium and oxygen in potassium oxide is",
+   "options": {
+    "A": "ionic",
+    "B": "metallic",
+    "C": "covalent",
+    "D": "dative"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-067",
+   "source": "WAEC 2000",
+   "question": "Which of the following contains a co-ordinate covalent bond?",
+   "options": {
+    "A": "HCl",
+    "B": "CH₄",
+    "C": "NH₄⁺",
+    "D": "Na⁺Cl⁻"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-068",
+   "source": "WAEC 2000",
+   "question": "The electrostatic force of attraction between the sodium ion and the halide ion is greatest in",
+   "options": {
+    "A": "NaCl",
+    "B": "NaBr",
+    "C": "NaF",
+    "D": "NaI"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-069",
+   "source": "WAEC 2000",
+   "question": "Which of the following non-metals reacts most readily with metals?",
+   "options": {
+    "A": "Nitrogen",
+    "B": "Chlorine",
+    "C": "Sulphur",
+    "D": "Carbon"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-070",
+   "source": "WAEC 2000",
+   "question": "A radioactive solid is best stored",
+   "options": {
+    "A": "under paraffin oil",
+    "B": "under ultraviolet light",
+    "C": "in a cool, dark cupboard",
+    "D": "in a box lined with lead"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-071",
+   "source": "WAEC 2000",
+   "question": "What is the shape of a molecule of CCl₄?",
+   "options": {
+    "A": "Pyramidal",
+    "B": "Tetrahedral",
+    "C": "Trigonal planar",
+    "D": "Linear"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-072",
+   "source": "WAEC 2000",
+   "question": "The atoms of four elements are represented as ₂₀Q, ₁₆R, ₁₀S and ₈T. Which of the elements would be unreactive?",
+   "options": {
+    "A": "Q",
+    "B": "R",
+    "C": "S",
+    "D": "T"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-073",
+   "source": "WAEC 2000",
+   "question": "A chlorine atom forms Cl⁻ by",
+   "options": {
+    "A": "losing one electron",
+    "B": "sharing one electron",
+    "C": "donating a lone pair of electrons",
+    "D": "gaining one electron"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-074",
+   "source": "WAEC 1999",
+   "question": "Which of the following atoms has the highest number of electrons in its outermost shell?",
+   "options": {
+    "A": "₈O",
+    "B": "₁₀Ne",
+    "C": "₁₅P",
+    "D": "₁₉K"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-075",
+   "source": "WAEC 1999",
+   "question": "The electronic configuration of the element ¹⁹₉X is",
+   "options": {
+    "A": "1s² 2s² 2p⁵",
+    "B": "1s² 2s² 3s² 3p³",
+    "C": "1s² 2s² 2p³ 3s²",
+    "D": "1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-076",
+   "source": "WAEC 1999",
+   "question": "The Pauli Exclusion Principle is related to",
+   "options": {
+    "A": "the quantum numbers of electrons",
+    "B": "the reversibility of equilibrium reactions",
+    "C": "the electronegativity values of elements",
+    "D": "the collision theory of reaction rates"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-077",
+   "source": "WAEC 1999",
+   "question": "Which of the following orbitals has the lowest energy?",
+   "options": {
+    "A": "4f",
+    "B": "4p",
+    "C": "4d",
+    "D": "4s"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-078",
+   "source": "WAEC 1999",
+   "question": "Radioactive elements Q and S have half-lives of 10 hours and 20 hours respectively. Therefore",
+   "options": {
+    "A": "S decays faster than Q",
+    "B": "Q is twice as stable as S",
+    "C": "Q emits fewer particles than S",
+    "D": "S is more stable than Q"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-079",
+   "source": "WAEC 1999",
+   "question": "A calcium atom ionizes by",
+   "options": {
+    "A": "gaining two electrons",
+    "B": "losing two electrons",
+    "C": "sharing two electrons",
+    "D": "gaining two protons"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-080",
+   "source": "WAEC 1999",
+   "question": "Which of the following properties increases down a group in the Periodic Table?",
+   "options": {
+    "A": "Atomic radius",
+    "B": "Electronegativity",
+    "C": "Electron affinity",
+    "D": "Ionization energy"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-081",
+   "source": "WAEC 1999",
+   "question": "Elements that lose electrons most readily belong to",
+   "options": {
+    "A": "Group IA",
+    "B": "Group IIA",
+    "C": "Group IIIA",
+    "D": "Group VIIA"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-082",
+   "source": "WAEC 1999",
+   "question": "Which of the following reactions is not feasible?",
+   "options": {
+    "A": "Cl₂ + 2KI → 2KCl + I₂",
+    "B": "Cl₂ + 2NaF → 2NaCl + F₂",
+    "C": "Zn + CuCl₂ → ZnCl₂ + Cu",
+    "D": "Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-083",
+   "source": "WAEC 1995",
+   "question": "A solid with a low melting point that dissolves readily in benzene would probably",
+   "options": {
+    "A": "have strong electrostatic forces of attraction",
+    "B": "conduct electricity when molten",
+    "C": "dissolve in water",
+    "D": "have covalent bonding"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-084",
+   "source": "WAEC 1995",
+   "question": "What is the percentage by mass of copper in copper(I) oxide, Cu₂O? [O = 16, Cu = 64]",
+   "options": {
+    "A": "88.9%",
+    "B": "80.0%",
+    "C": "66.7%",
+    "D": "20.0%"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-085",
+   "source": "WAEC 1995",
+   "question": "A weak acid is one that",
+   "options": {
+    "A": "is not corrosive",
+    "B": "is slightly ionized in water",
+    "C": "does not produce salts with alkalis",
+    "D": "does not conduct electric current in aqueous solution"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-086",
+   "source": "WAEC 1995",
+   "question": "Which of the following species is always present in acidified water?",
+   "options": {
+    "A": "NH₄⁺",
+    "B": "O²⁻",
+    "C": "HCl",
+    "D": "H₃O⁺"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-087",
+   "source": "WAEC 1995",
+   "question": "A positive brown ring test indicates the presence of",
+   "options": {
+    "A": "NO₃⁻",
+    "B": "Fe³⁺",
+    "C": "SO₃²⁻",
+    "D": "Cu⁺"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-088",
+   "source": "WAEC 1995",
+   "question": "In the reaction XO + YO → X + YO₂, YO acts as",
+   "options": {
+    "A": "an acidic oxide",
+    "B": "a basic oxide",
+    "C": "a reducing agent",
+    "D": "a weak base"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-089",
+   "source": "WAEC 1995",
+   "question": "Alums are classified as",
+   "options": {
+    "A": "simple salts",
+    "B": "acid salts",
+    "C": "anhydrous salts",
+    "D": "double salts"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-090",
+   "source": "JAMB 2017",
+   "question": "The general formula of alkanones is",
+   "options": {
+    "A": "RCHO",
+    "B": "R₂CO",
+    "C": "RCOOH",
+    "D": "RCOOR"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-091",
+   "source": "WAEC 1992",
+   "question": "The maximum number of electrons that can be accommodated in the shell with principal quantum number n = 3 is",
+   "options": {
+    "A": "3",
+    "B": "9",
+    "C": "10",
+    "D": "18"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-092",
+   "source": "WAEC 1992",
+   "question": "In the reaction 2H₂O₂(l) → O₂(g) + 2H₂O(l), which of the following will NOT increase the rate of the reaction?",
+   "options": {
+    "A": "Heating",
+    "B": "Adding a pinch of MnO₂",
+    "C": "Increasing the concentration of H₂O₂",
+    "D": "Adding water"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-093",
+   "source": "WAEC 1992",
+   "question": "A gas at 298 K and 205.2 × 10³ N m⁻² occupies 2.12 dm³. What is its volume at s.t.p. (101.3 × 10³ N m⁻², 273 K)?",
+   "options": {
+    "A": "39.3 dm³",
+    "B": "22.4 dm³",
+    "C": "4.93 dm³",
+    "D": "3.93 dm³"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "chem-094",
+   "source": "WAEC 1992",
+   "question": "Which of the following acids is NOT monobasic?",
+   "options": {
+    "A": "Methanoic acid",
+    "B": "Trioxonitrate(III) acid",
+    "C": "Ethanedioic acid",
+    "D": "Oxochlorate(I) acid"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-095",
+   "source": "WAEC 1992",
+   "question": "The main reactions of ethyne are",
+   "options": {
+    "A": "substitution reactions",
+    "B": "addition reactions",
+    "C": "addition polymerization reactions",
+    "D": "catalytic hydrogenation reactions"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-096",
+   "source": "WAEC 1992",
+   "question": "The halide widely used in photography is",
+   "options": {
+    "A": "ammonium chloride",
+    "B": "calcium chloride",
+    "C": "silver bromide",
+    "D": "sodium bromide"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-097",
+   "source": "WAEC 1994",
+   "question": "The molecules of which of the following substances illustrate polyatomicity?",
+   "options": {
+    "A": "Sulphur",
+    "B": "Carbon(IV) oxide",
+    "C": "Noble gases",
+    "D": "Liquefied oxygen"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "chem-098",
+   "source": "WAEC 1994",
+   "question": "When aqueous sodium hydroxide is electrolysed using graphite electrodes,",
+   "options": {
+    "A": "sodium metal forms at the anode",
+    "B": "sodium amalgam forms at the cathode",
+    "C": "oxygen gas forms at the anode",
+    "D": "the graphite anode dissolves"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "chem-099",
+   "source": "WAEC 1994",
+   "question": "A gas at 0 °C occupies 27.3 cm³. What is its volume at 10 °C if the pressure remains constant?",
+   "options": {
+    "A": "2.73 cm³",
+    "B": "28.3 cm³",
+    "C": "37.3 cm³",
+    "D": "273 cm³"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "chem-100",
+   "source": "WAEC 1994",
+   "question": "How many faradays are required to liberate 9 g of aluminium? [Al = 27]",
+   "options": {
+    "A": "0.1",
+    "B": "0.3",
+    "C": "1.0",
+    "D": "2.7"
+   },
+   "answer": "C"
+  }
+ ],
+ "english": [
+  {
+   "id": "eng-001",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: He did not attend the final burial ____.",
+   "options": {
+    "A": "rite",
+    "B": "rights",
+    "C": "rites",
+    "D": "right"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-002",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: Each of the contestants ____ a chance now.",
+   "options": {
+    "A": "has",
+    "B": "have",
+    "C": "get",
+    "D": "gets"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-003",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: Toyosi arrived late; she ____ the right route.",
+   "options": {
+    "A": "cannot have taken",
+    "B": "could not have take",
+    "C": "could not had taken",
+    "D": "could not have taken"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-004",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: It was a funny episode; I ____.",
+   "options": {
+    "A": "can't help to laugh",
+    "B": "couldn't help laugh",
+    "C": "couldn't help laughing",
+    "D": "couldn't help to laugh"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-005",
+   "source": "JAMB 2015",
+   "question": "Choose the option that rhymes with the given word: PALE",
+   "options": {
+    "A": "pail",
+    "B": "palm",
+    "C": "mall",
+    "D": "haul"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-006",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: They ____ our donation with thanks.",
+   "options": {
+    "A": "recieved",
+    "B": "receipt",
+    "C": "received",
+    "D": "recceived"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-007",
+   "source": "JAMB 2015",
+   "question": "Choose the option that rhymes with the given word: TENDERLY",
+   "options": {
+    "A": "actually",
+    "B": "slenderly",
+    "C": "faithfully",
+    "D": "constantly"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-008",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: I have the ____ of meeting him.",
+   "options": {
+    "A": "previlege",
+    "B": "privilege",
+    "C": "previledge",
+    "D": "priviledge"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-009",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: The choice to go is ____.",
+   "options": {
+    "A": "yours'",
+    "B": "your",
+    "C": "yours",
+    "D": "your's"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-010",
+   "source": "JAMB 2015",
+   "question": "Choose the option that best completes the gap: Mrs Godwin ____ in this school since 2001.",
+   "options": {
+    "A": "taught",
+    "B": "was teaching",
+    "C": "teaches",
+    "D": "has been teaching"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-011",
+   "source": "JAMB 2015",
+   "question": "Choose the option that rhymes with the given word: FRET",
+   "options": {
+    "A": "freight",
+    "B": "height",
+    "C": "threat",
+    "D": "thread"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-012",
+   "source": "JAMB 2015",
+   "question": "Choose the option that has the same vowel sound as the letter(s) in capitals: sEAt",
+   "options": {
+    "A": "hide",
+    "B": "peasant",
+    "C": "head",
+    "D": "people"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-013",
+   "source": "JAMB 2015",
+   "question": "Choose the option that has the same vowel sound as the letter(s) in capitals: pOWer",
+   "options": {
+    "A": "flour",
+    "B": "higher",
+    "C": "liar",
+    "D": "flier"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-014",
+   "source": "WAEC 2016",
+   "question": "Choose the option that best explains the information conveyed in the sentence: After several attempts to claim the child, he threw in the towel. This means that he",
+   "options": {
+    "A": "succeeded finally",
+    "B": "accepted defeat",
+    "C": "gained confidence",
+    "D": "became indifferent"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-015",
+   "source": "WAEC 2016",
+   "question": "Choose the option that best explains the information conveyed in the sentence: This is their third defeat in a row. This means that they have",
+   "options": {
+    "A": "been defeated three times",
+    "B": "defeated three teams consecutively",
+    "C": "been defeated by three teams",
+    "D": "suffered three consecutive defeats"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-016",
+   "source": "WAEC 2016",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: Most people ABHOR nagging.",
+   "options": {
+    "A": "scorn",
+    "B": "despise",
+    "C": "reject",
+    "D": "slight"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-017",
+   "source": "WAEC 2016",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: This is one decision you cannot DEFEND.",
+   "options": {
+    "A": "justify",
+    "B": "explain",
+    "C": "support",
+    "D": "express"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-018",
+   "source": "WAEC 2016",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: He simply dislikes his wife's INORDINATE demands for money.",
+   "options": {
+    "A": "frequent",
+    "B": "excessive",
+    "C": "repeated",
+    "D": "indecent"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-019",
+   "source": "WAEC 2016",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: It's always better to buy DURABLE products.",
+   "options": {
+    "A": "authentic",
+    "B": "expensive",
+    "C": "permanent",
+    "D": "lasting"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-020",
+   "source": "WAEC 2016",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: Where did this document EMANATE from?",
+   "options": {
+    "A": "originate",
+    "B": "emerge",
+    "C": "appear",
+    "D": "arise"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-021",
+   "source": "WAEC 2016",
+   "question": "Choose the option that best completes the gap: Even after his explanations, I was none the ____.",
+   "options": {
+    "A": "wiser",
+    "B": "wise",
+    "C": "wisest",
+    "D": "worse"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-022",
+   "source": "WAEC 2016",
+   "question": "Choose the option that best completes the gap: I spoke to Mary and Peter on the issue but ____ of them took my advice.",
+   "options": {
+    "A": "all",
+    "B": "neither",
+    "C": "either",
+    "D": "each"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-023",
+   "source": "WAEC 2016",
+   "question": "Choose the option that best completes the gap: You like ice cream, ____?",
+   "options": {
+    "A": "didn't you",
+    "B": "did you",
+    "C": "isn't it",
+    "D": "don't you"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-024",
+   "source": "WAEC 2016",
+   "question": "Choose the option that best completes the gap: We need to ____ for lost time.",
+   "options": {
+    "A": "make in",
+    "B": "make by",
+    "C": "make up",
+    "D": "make through"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-025",
+   "source": "WAEC 2016",
+   "question": "Choose the option that best completes the gap: Everyone wants to be the ____ favourite.",
+   "options": {
+    "A": "school principal",
+    "B": "school's principal's",
+    "C": "school principal's",
+    "D": "school's principal"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-026",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: Long after everyone ____ the hall, Obi still sat inside.",
+   "options": {
+    "A": "left",
+    "B": "is leaving",
+    "C": "has left",
+    "D": "had left"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-027",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: When we looked up, we ____ the plane some miles away.",
+   "options": {
+    "A": "site",
+    "B": "cited",
+    "C": "sited",
+    "D": "sighted"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-028",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: Western education is one of the ____ of colonial rule.",
+   "options": {
+    "A": "legacies",
+    "B": "evidence",
+    "C": "remnants",
+    "D": "inheritance"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-029",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: The man was happy that his son confessed his guilt and so the others were ____.",
+   "options": {
+    "A": "implicated",
+    "B": "accused",
+    "C": "punished",
+    "D": "exonerated"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-030",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: The Federal Government has ____ child trafficking.",
+   "options": {
+    "A": "postulated",
+    "B": "projected",
+    "C": "prescribed",
+    "D": "proscribed"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-031",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: I have no alternative ____ to hold you responsible.",
+   "options": {
+    "A": "only",
+    "B": "as",
+    "C": "than",
+    "D": "but"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-032",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: Many people would always find reasons to ____ the law.",
+   "options": {
+    "A": "arrogate",
+    "B": "debase",
+    "C": "circumvent",
+    "D": "circumspect"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-033",
+   "source": "JAMB 2010",
+   "question": "Choose the option that has the same vowel sound as the letter(s) in capitals: cOUp",
+   "options": {
+    "A": "whup",
+    "B": "hoot",
+    "C": "couple",
+    "D": "scout"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-034",
+   "source": "JAMB 2010",
+   "question": "Choose the option that has the same vowel sound as the letter(s) in capitals: rOAred",
+   "options": {
+    "A": "towered",
+    "B": "coast",
+    "C": "brought",
+    "D": "rod"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-035",
+   "source": "JAMB 2010",
+   "question": "Choose the option that has the same consonant sound as the letter(s) in capitals: oF course",
+   "options": {
+    "A": "plough",
+    "B": "dough",
+    "C": "over",
+    "D": "orphan"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-036",
+   "source": "JAMB 2010",
+   "question": "Choose the option that has the same consonant sound as the letter(s) in capitals: High",
+   "options": {
+    "A": "what",
+    "B": "honest",
+    "C": "who",
+    "D": "vehicle"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-037",
+   "source": "JAMB 2010",
+   "question": "Choose the option that rhymes with the given word: BOYS",
+   "options": {
+    "A": "stays",
+    "B": "moist",
+    "C": "noise",
+    "D": "elbows"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-038",
+   "source": "JAMB 2010",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: The PANACEA for a country's economic mess lies in good leadership.",
+   "options": {
+    "A": "cure",
+    "B": "hope",
+    "C": "foresight",
+    "D": "trouble"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-039",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: The principal said that he was pleased ____ my effort.",
+   "options": {
+    "A": "on",
+    "B": "of",
+    "C": "with",
+    "D": "about"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-040",
+   "source": "JAMB 2010",
+   "question": "Choose the option that best completes the gap: The new trade agreement should facilitate ____.",
+   "options": {
+    "A": "more economic rapid growth",
+    "B": "economic more rapid growth",
+    "C": "rapid economic more growth",
+    "D": "more rapid economic growth"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-041",
+   "source": "JAMB 2013",
+   "question": "Choose the option opposite in meaning to the word in capitals: The soldiers tried in their DOGGED defence of the city.",
+   "options": {
+    "A": "strong",
+    "B": "indestructible",
+    "C": "classical",
+    "D": "indifferent"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-042",
+   "source": "JAMB 2013",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: Ayodeji is an ARDENT supporter of education for the girl child.",
+   "options": {
+    "A": "a cogent",
+    "B": "a passionate",
+    "C": "an ignorant",
+    "D": "an optimistic"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-043",
+   "source": "JAMB 2013",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: Mohammed does his work with so much ARDOUR.",
+   "options": {
+    "A": "discouragement",
+    "B": "knowledge",
+    "C": "indifference",
+    "D": "enthusiasm"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-044",
+   "source": "JAMB 2013",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: The athlete is proud to be in the VANGUARD of sports development.",
+   "options": {
+    "A": "leading position",
+    "B": "destructive position",
+    "C": "emerging position",
+    "D": "unforgettable position"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-045",
+   "source": "JAMB 2013",
+   "question": "Choose the option that best completes the gap: The students had a ____ on Independence Day.",
+   "options": {
+    "A": "march pass",
+    "B": "match past",
+    "C": "march past",
+    "D": "match pass"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-046",
+   "source": "JAMB 2013",
+   "question": "Choose the option that best completes the gap: Do you mind ____ another hour or two?",
+   "options": {
+    "A": "wait",
+    "B": "waiting",
+    "C": "to wait",
+    "D": "to have waited"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-047",
+   "source": "JAMB 2013",
+   "question": "Choose the option that best completes the gap: The continuous rain has really ____ the soil.",
+   "options": {
+    "A": "satiated",
+    "B": "saturated",
+    "C": "melted up",
+    "D": "mopped up"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-048",
+   "source": "JAMB 2013",
+   "question": "Choose the option that best completes the gap: The police described the boy as being ____ hand.",
+   "options": {
+    "A": "over at",
+    "B": "out of",
+    "C": "on by",
+    "D": "up to"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-049",
+   "source": "JAMB 2013",
+   "question": "Choose the option that best completes the gap: It was very easy for the two political parties to form a ____ government.",
+   "options": {
+    "A": "collusion",
+    "B": "coalition",
+    "C": "co-operative",
+    "D": "colonial"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-050",
+   "source": "JAMB 2018",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: The Governor told the chief that he was only on a ROUTINE tour.",
+   "options": {
+    "A": "normal and regular visit",
+    "B": "unplanned encounter",
+    "C": "surprise and impromptu check",
+    "D": "working visit and homage"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-051",
+   "source": "JAMB 2018",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: The new ruler is BIG-HEARTED in his dealing with the people.",
+   "options": {
+    "A": "proud",
+    "B": "cruel",
+    "C": "soft",
+    "D": "generous"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-052",
+   "source": "JAMB 2018",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: The essay topic is NEBULOUS.",
+   "options": {
+    "A": "distinct",
+    "B": "incorrect",
+    "C": "vague",
+    "D": "clear"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-053",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best explains the information conveyed in the sentence: The events of last Friday show that there is NO LOVE LOST between them.",
+   "options": {
+    "A": "They like each other",
+    "B": "They work independently",
+    "C": "They couldn't part company",
+    "D": "They dislike each other"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-054",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best explains the information conveyed in the sentence: If he were here, it could be more fun.",
+   "options": {
+    "A": "He did not show up and so the occasion lacked much fun",
+    "B": "He was being expected to supply more fun",
+    "C": "There was no fun because he was not present",
+    "D": "He was expected but did not show up to liven up the occasion"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-055",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best explains the information conveyed in the sentence: The man reasoned that there ought to be a limit to sycophancy.",
+   "options": {
+    "A": "There can be no favour beyond a reasonable point",
+    "B": "Sycophants need not talk all the time",
+    "C": "People should know when not to use flattery",
+    "D": "Sycophants should know when to grant people's requests"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-056",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best explains the information conveyed in the sentence: The organization is constantly in a state of flux.",
+   "options": {
+    "A": "There are periodic changes in the organization",
+    "B": "The organization is facing a difficult period",
+    "C": "The organization is experiencing good times",
+    "D": "The organization is moribund"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-057",
+   "source": "JAMB 2018",
+   "question": "Choose the option opposite in meaning to the word in capitals: The witness AVERRED that she had seen Dosun at the scene of the crime.",
+   "options": {
+    "A": "argued",
+    "B": "confirmed",
+    "C": "denied",
+    "D": "affirmed"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-058",
+   "source": "JAMB 2018",
+   "question": "Choose the option opposite in meaning to the word in capitals: Our principal took exception to the IGNOBLE conduct of some students.",
+   "options": {
+    "A": "embarrassing",
+    "B": "honourable",
+    "C": "extraordinary",
+    "D": "dishonourable"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-059",
+   "source": "JAMB 2018",
+   "question": "Choose the option opposite in meaning to the word in capitals: This card ENTITLES you to attend the film show.",
+   "options": {
+    "A": "disqualifies",
+    "B": "discourages",
+    "C": "disenchants",
+    "D": "satisfies"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-060",
+   "source": "JAMB 2018",
+   "question": "Choose the option opposite in meaning to the word in capitals: He is loved for his ALTRUISM.",
+   "options": {
+    "A": "benevolence",
+    "B": "sincerity",
+    "C": "selfishness",
+    "D": "selflessness"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-061",
+   "source": "JAMB 2018",
+   "question": "Choose the option opposite in meaning to the word in capitals: The journalist said he was working FREELANCE.",
+   "options": {
+    "A": "tireless",
+    "B": "without pay",
+    "C": "satisfactory",
+    "D": "dependently"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-062",
+   "source": "JAMB 2018",
+   "question": "Choose the option opposite in meaning to the word in capitals: The Flying Eagles put up a PLUCKY defence against their opponents.",
+   "options": {
+    "A": "strong",
+    "B": "weak",
+    "C": "careless",
+    "D": "tactful"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-063",
+   "source": "JAMB 2018",
+   "question": "Choose the option opposite in meaning to the word in capitals: We found a SHADY place for the display.",
+   "options": {
+    "A": "an open",
+    "B": "an unsafe",
+    "C": "a stuffy",
+    "D": "an enclosure"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-064",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best completes the gap: The sea waves continue to ____ the cliff on the west coast constantly.",
+   "options": {
+    "A": "impair",
+    "B": "rub",
+    "C": "knock",
+    "D": "erode"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-065",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best completes the gap: I would have been surprised if you ____ the orange.",
+   "options": {
+    "A": "plucked",
+    "B": "have plucked",
+    "C": "had plucked",
+    "D": "did pluck"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-066",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best completes the gap: The patient is suffering from ____.",
+   "options": {
+    "A": "reumatism",
+    "B": "rheumantism",
+    "C": "rhuematism",
+    "D": "rheumatism"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-067",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best completes the gap: Knowledge of figures of speech as well as of idiom and lexical items ____ in this section.",
+   "options": {
+    "A": "is tested",
+    "B": "have been tested",
+    "C": "are tested",
+    "D": "were tested"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-068",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best completes the gap: The answers to the questions were discussed ____ the students.",
+   "options": {
+    "A": "between",
+    "B": "by",
+    "C": "for",
+    "D": "to"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-069",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best completes the gap: The shipping company advertised for ____ accountants.",
+   "options": {
+    "A": "two young but highly competent Nigerian",
+    "B": "young but highly competent two Nigerian",
+    "C": "two Nigerian, young, but highly competent",
+    "D": "highly competent, but young, two Nigerian"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-070",
+   "source": "JAMB 2018",
+   "question": "Choose the option that best completes the gap: Now, I am used ____ bread without butter.",
+   "options": {
+    "A": "to eat",
+    "B": "in eating",
+    "C": "of eating",
+    "D": "to eating"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-071",
+   "source": "JAMB 2013",
+   "question": "Choose the option that has the same consonant sound as the letter(s) in capitals: Guitar (the letter G)",
+   "options": {
+    "A": "judge",
+    "B": "rogue",
+    "C": "jam",
+    "D": "strange"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-072",
+   "source": "JAMB 2013",
+   "question": "Choose the option that has the same consonant sound as the letter(s) in capitals: loSE (the letters SE)",
+   "options": {
+    "A": "noise",
+    "B": "horse",
+    "C": "mouse",
+    "D": "nurse"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-073",
+   "source": "WAEC 2014",
+   "question": "In the sentence below, the word in capitals carries the emphatic stress. Choose the question to which the sentence is the appropriate answer: The Nigerian FOOTBALL team has many foreign players.",
+   "options": {
+    "A": "Does the South African football team have many foreign players?",
+    "B": "Does the Nigerian volleyball team have many foreign players?",
+    "C": "Does the Nigerian football team have foreign players?",
+    "D": "Does the Nigerian football team have many foreign coaches?"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-074",
+   "source": "WAEC 2014",
+   "question": "In the sentence below, the word in capitals carries the emphatic stress. Choose the question to which the sentence is the appropriate answer: John must PAY for the broken glass immediately.",
+   "options": {
+    "A": "Must Jane pay for the broken glass immediately?",
+    "B": "Must John repair the broken glass immediately?",
+    "C": "Must John pay for the broken glass immediately?",
+    "D": "Must John pay for broken glass immediately?"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-075",
+   "source": "WAEC 2014",
+   "question": "In the sentence below, the word in capitals carries the emphatic stress. Choose the question to which the sentence is the appropriate answer: The workers agreed to forgo their DECEMBER salaries.",
+   "options": {
+    "A": "Did the workers agree to forgo their December salaries?",
+    "B": "Did the workers refuse to forgo their December salaries?",
+    "C": "Did the workers agree to claim their December salaries?",
+    "D": "Did the workers agree to forgo their March salaries?"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-076",
+   "source": "WAEC 2014",
+   "question": "In the sentence below, the word in capitals carries the emphatic stress. Choose the question to which the sentence is the appropriate answer: The landlord refused to eject the TENANT.",
+   "options": {
+    "A": "Did the caretaker agree to eject the tenant?",
+    "B": "Did the landlord refuse to eject the tenant?",
+    "C": "Did the landlord refuse to accept the tenant?",
+    "D": "Did the landlord refuse to eject the guest?"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-077",
+   "source": "WAEC 2014",
+   "question": "In the sentence below, the word in capitals carries the emphatic stress. Choose the question to which the sentence is the appropriate answer: The principal REBUKED the teachers for lateness.",
+   "options": {
+    "A": "Did the governor rebuke the teachers for lateness?",
+    "B": "Did the principal commend the teachers for lateness?",
+    "C": "Did the principal rebuke the students for lateness?",
+    "D": "Did the principal rebuke the teachers for negligence?"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-078",
+   "source": "WAEC 2014",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /ʌ/.",
+   "options": {
+    "A": "bush",
+    "B": "tough",
+    "C": "cop",
+    "D": "loot"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-079",
+   "source": "WAEC 2014",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /u:/.",
+   "options": {
+    "A": "plumber",
+    "B": "pull",
+    "C": "suit",
+    "D": "hunger"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-080",
+   "source": "WAEC 2014",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /i:/.",
+   "options": {
+    "A": "fit",
+    "B": "seal",
+    "C": "sailing",
+    "D": "career"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-081",
+   "source": "WAEC 2014",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /k/.",
+   "options": {
+    "A": "axe",
+    "B": "cease",
+    "C": "knew",
+    "D": "knob"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-082",
+   "source": "WAEC 2014",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /s/.",
+   "options": {
+    "A": "cash",
+    "B": "church",
+    "C": "slash",
+    "D": "bees"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-083",
+   "source": "WAEC 2014",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /z/.",
+   "options": {
+    "A": "lice",
+    "B": "exist",
+    "C": "leave",
+    "D": "measure"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-084",
+   "source": "WAEC 2014",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /tʃ/.",
+   "options": {
+    "A": "leaf",
+    "B": "peach",
+    "C": "chic",
+    "D": "cede"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-085",
+   "source": "NECO 2001",
+   "question": "Choose the option that most appropriately completes the sentence: He denied that he ____ the man.",
+   "options": {
+    "A": "didn't see",
+    "B": "doesn't see",
+    "C": "had seen",
+    "D": "hadn't seen"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-086",
+   "source": "NECO 2001",
+   "question": "Choose the option that most appropriately completes the sentence: Wole Soyinka gave his ____ country a great award.",
+   "options": {
+    "A": "ethnic",
+    "B": "foreign",
+    "C": "home",
+    "D": "indigenous"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-087",
+   "source": "NECO 2001",
+   "question": "Choose the option that most appropriately completes the sentence: In computing, data is processed to give ____.",
+   "options": {
+    "A": "an information",
+    "B": "complete informations",
+    "C": "information",
+    "D": "informations"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-088",
+   "source": "NECO 2001",
+   "question": "Choose the most appropriate interpretation: The impertinent woman has just left here with her bag and baggage. This means she left with all her ____.",
+   "options": {
+    "A": "bags and boxes",
+    "B": "clothes and shoes",
+    "C": "jewellery",
+    "D": "possessions"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-089",
+   "source": "NECO 2001",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: No sensible government will welcome SUBVERSIVE criticisms from the public.",
+   "options": {
+    "A": "destructive",
+    "B": "retrogressive",
+    "C": "substantive",
+    "D": "uncontrolled"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-090",
+   "source": "NECO 2001",
+   "question": "Choose the option that most appropriately completes the sentence: If I ____ you, I would forgive the boy.",
+   "options": {
+    "A": "am",
+    "B": "am being",
+    "C": "have been",
+    "D": "were"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-091",
+   "source": "NECO 2002",
+   "question": "Choose the word that contains the sound represented by the phonetic symbol /b/.",
+   "options": {
+    "A": "bag",
+    "B": "comb",
+    "C": "debt",
+    "D": "lamb"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-092",
+   "source": "NECO 2002",
+   "question": "In the sentence below, the word in capitals carries the emphatic stress. Choose the question to which the sentence is the appropriate answer: Farmers PLANT crops during the rainy season.",
+   "options": {
+    "A": "Do farmers harvest crops during the rainy season?",
+    "B": "Do farmers plant crops before the rainy season?",
+    "C": "Do farmers plant crops during the dry season?",
+    "D": "Do labourers plant crops during the rainy season?"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-093",
+   "source": "NECO 2002",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: The lady ignores STRICTURES on her mannerisms.",
+   "options": {
+    "A": "general complaints",
+    "B": "public outrage",
+    "C": "severe criticisms",
+    "D": "unreasonable comments"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-094",
+   "source": "NECO 2002",
+   "question": "Choose the option that most appropriately completes the sentence: The President promised to give his countrymen and women a new ____ of life if given the necessary support.",
+   "options": {
+    "A": "brand",
+    "B": "leaf",
+    "C": "lease",
+    "D": "model"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "eng-095",
+   "source": "NECO 2002",
+   "question": "All the words except one have the same stress pattern. Choose the one with the different stress pattern.",
+   "options": {
+    "A": "uncertain",
+    "B": "longevity",
+    "C": "felicity",
+    "D": "guarantee"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-096",
+   "source": "NECO 2002",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: It was surprising that even preachers could be so BELLICOSE over a trivial issue.",
+   "options": {
+    "A": "belligerent",
+    "B": "disenchanted",
+    "C": "enthusiastic",
+    "D": "insistent"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-097",
+   "source": "NECO 2002",
+   "question": "Choose the option that most appropriately completes the sentence: Say what you ____, I am determined to leave.",
+   "options": {
+    "A": "can",
+    "B": "may",
+    "C": "must",
+    "D": "will"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "eng-098",
+   "source": "NECO 2002",
+   "question": "Choose the option nearest in meaning to the word in capitals as used in the sentence: The man who PURPORTEDLY stole the missing goats disappeared miraculously.",
+   "options": {
+    "A": "allegedly",
+    "B": "cleverly",
+    "C": "deliberately",
+    "D": "habitually"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "eng-099",
+   "source": "NECO 2002",
+   "question": "In the sentence below, the word in capitals carries the emphatic stress. Choose the question to which the sentence is the appropriate answer: School children visit PARKS during the Easter holidays.",
+   "options": {
+    "A": "Do school children visit parks during the Christmas holidays?",
+    "B": "Do school children visit stadia during the Easter holidays?",
+    "C": "Do school children visit parks during weekends?",
+    "D": "Do school teachers visit parks during the Easter holidays?"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "eng-100",
+   "source": "NECO 2002",
+   "question": "Choose the option that most appropriately completes the sentence: Although the boy was given ____, he went ahead and did as he pleased.",
+   "options": {
+    "A": "a valuable advice",
+    "B": "some valuable advices",
+    "C": "valuable advice",
+    "D": "valuable advise"
+   },
+   "answer": "C"
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+'use client'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useRouter } from 'next/navigation'
+import Link from 'next/link'
+import { Button } from '@/components/ui/Button'
+import { CountdownTimer } from '@/components/ui/CountdownTimer'
+import { Icon } from '@/components/ui/Icon'
+import { Wordmark } from '@/components/ui/Logo'
+import { OptionTile } from '@/components/ui/OptionTile'
+import { SourceTag } from '@/components/ui/SourceTag'
+import type { CellState } from '@/components/ui/GridCell'
+import { QuestionGrid } from './QuestionGrid'
+import { clearTest, loadTest, saveTest, secondsLeft as calcLeft, type StoredTest } from '@/lib/test-storage'
+import { CHOICES, SUBJECT_LABEL, type Choice } from '@/lib/types'
+
+type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
+
+export function TestRunner({ name }: { name: string }) {
+  const router = useRouter()
+  const [test, setTest] = useState<StoredTest | null>(null)
+  const [phase, setPhase] = useState<Phase>('loading')
+  const [left, setLeft] = useState(0)
+  const [announce, setAnnounce] = useState('')
+  const [errorMsg, setErrorMsg] = useState('')
+  const dialogRef = useRef<HTMLDialogElement>(null)
+  const headingRef = useRef<HTMLHeadingElement>(null)
+  const submittingRef = useRef(false)
+  const testRef = useRef<StoredTest | null>(null)
+  testRef.current = test
+
+  const update = useCallback((fn: (t: StoredTest) => StoredTest) => {
+    setTest((prev) => {
+      if (!prev) return prev
+      const next = fn(prev)
+      saveTest(next)
+      return next
+    })
+  }, [])
+
+  const submit = useCallback(async () => {
+    const t = testRef.current
+    if (!t || submittingRef.current) return
+    submittingRef.current = true
+    dialogRef.current?.close()
+    setPhase('submitting')
+    try {
+      const res = await fetch('/api/test/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: t.token, answers: t.answers, durationS: Math.round((Date.now() - t.clientStartedAt) / 1000) }),
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) {
+        if (res.status === 401) throw Object.assign(new Error('Your session expired. Sign in again — your answers are saved on this device.'), { keep: true })
+        throw new Error(data.error ?? 'Something went wrong while submitting.')
+      }
+      clearTest()
+      router.replace(`/results/${data.attemptId}`)
+    } catch (e) {
+      submittingRef.current = false
+      if (!navigator.onLine || e instanceof TypeError) {
+        // Network dropped: keep everything on the device and retry when the connection returns.
+        const queued = { ...t, pendingSubmit: true }
+        saveTest(queued)
+        setTest(queued)
+        setPhase('offline')
+      } else {
+        setErrorMsg((e as Error).message)
+        setPhase('error')
+      }
+    }
+  }, [router])
+
+  // Load from localStorage (survives refresh / dropped connection).
+  useEffect(() => {
+    const t = loadTest()
+    if (!t) {
+      router.replace('/practice')
+      return
+    }
+    testRef.current = t
+    setTest(t)
+    setLeft(calcLeft(t))
+    setPhase('running')
+    if (t.pendingSubmit || calcLeft(t) === 0) queueMicrotask(submit)
+  }, [router, submit])
+
+  // Countdown from an absolute deadline; auto-submits at 0.
+  useEffect(() => {
+    if (phase !== 'running' || !test) return
+    const tick = () => {
+      const s = calcLeft(test)
+      setLeft(s)
+      if (s === 0) {
+        setAnnounce('Time is up. Submitting your answers.')
+        submit()
+      } else if (s % 60 === 0) {
+        const m = s / 60
+        setAnnounce(m === 5 ? '5 minutes left.' : m <= 10 || m % 5 === 0 ? `${m} minutes left.` : '')
+      }
+    }
+    tick()
+    const id = setInterval(tick, 1000)
+    return () => clearInterval(id)
+  }, [phase, test?.clientStartedAt, test?.limitS]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Retry a queued submission as soon as she's back online.
+  useEffect(() => {
+    const retry = () => testRef.current?.pendingSubmit && submit()
+    window.addEventListener('online', retry)
+    return () => window.removeEventListener('online', retry)
+  }, [submit])
+
+  const goTo = useCallback(
+    (i: number) => {
+      update((t) => ({ ...t, current: Math.max(0, Math.min(t.questions.length - 1, i)) }))
+      requestAnimationFrame(() => headingRef.current?.focus())
+    },
+    [update],
+  )
+  const choose = useCallback(
+    (c: Choice) => update((t) => ({ ...t, answers: { ...t.answers, [t.questions[t.current].id]: c } })),
+    [update],
+  )
+  const openSubmit = useCallback(() => dialogRef.current?.showModal(), [])
+
+  // Keyboard shortcuts: A–D choose, N/P next/previous, S submit.
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (phase !== 'running' || e.metaKey || e.ctrlKey || e.altKey || dialogRef.current?.open) return
+      const el = e.target as HTMLElement
+      if (el.closest('input, textarea, select, [contenteditable="true"]')) return
+      const k = e.key.toUpperCase()
+      if ((CHOICES as readonly string[]).includes(k)) {
+        e.preventDefault()
+        choose(k as Choice)
+      } else if (k === 'N' || e.key === 'ArrowRight') {
+        e.preventDefault()
+        goTo((testRef.current?.current ?? 0) + 1)
+      } else if (k === 'P' || e.key === 'ArrowLeft') {
+        e.preventDefault()
+        goTo((testRef.current?.current ?? 0) - 1)
+      } else if (k === 'S') {
+        e.preventDefault()
+        openSubmit()
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [phase, choose, goTo, openSubmit])
+
+  const states = useMemo<CellState[]>(
+    () => test?.questions.map((q, i) => (i === test.current ? 'current' : test.answers[q.id] ? 'answered' : 'unanswered')) ?? [],
+    [test],
+  )
+
+  if (!test || phase === 'loading') {
+    return (
+      <main id="main" className="grid min-h-dvh place-items-center p-6 text-muted">
+        Loading your test…
+      </main>
+    )
+  }
+
+  const q = test.questions[test.current]
+  const total = test.questions.length
+  const answered = Object.keys(test.answers).length
+  const blank = total - answered
+  const chosen = test.answers[q.id]
+  const isLast = test.current === total - 1
+
+  return (
+    <div className="min-h-dvh">
+      <header className="sticky top-0 z-20 border-b border-border bg-surface pt-[env(safe-area-inset-top)]">
+        <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-3 px-4 lg:px-10">
+          <div className="hidden lg:block">
+            <Wordmark />
+          </div>
+          <div className="flex min-w-0 flex-col lg:items-center">
+            <span className="truncate text-body font-semibold">{SUBJECT_LABEL[test.subject]}</span>
+            <span className="text-caption text-muted">{test.subject === 'mix' ? `${SUBJECT_LABEL[q.subject]} section` : 'Timed practice'}</span>
+          </div>
+          <div className="flex items-center gap-3">
+            <CountdownTimer secondsLeft={left} />
+            <Button variant="primary" onClick={openSubmit} aria-keyshortcuts="S">
+              Submit
+            </Button>
+          </div>
+        </div>
+        <div
+          className="h-1 bg-subtle"
+          role="progressbar"
+          aria-label="Questions answered"
+          aria-valuemin={0}
+          aria-valuemax={total}
+          aria-valuenow={answered}
+        >
+          <div className="h-full bg-primary transition-[width]" style={{ width: `${(answered / total) * 100}%` }} />
+        </div>
+      </header>
+
+      <p className="sr-only" aria-live="polite">
+        {announce}
+      </p>
+
+      {phase === 'offline' && (
+        <div role="status" className="mx-auto mt-4 flex max-w-[1440px] items-start gap-3 px-4 lg:px-10">
+          <div className="flex w-full items-start gap-3 rounded-md border border-border bg-surface p-4">
+            <Icon name="wifi_off" size={22} className="mt-0.5 shrink-0 text-muted" />
+            <div className="flex flex-1 flex-col gap-2">
+              <p className="text-body">
+                <strong>You’re offline, {name}.</strong> Your answers are safe on this phone and will be submitted as soon as you’re back online.
+              </p>
+              <Button variant="secondary" className="self-start" onClick={submit}>
+                Try again now
+              </Button>
+            </div>
+          </div>
+        </div>
+      )}
+      {phase === 'error' && (
+        <div role="alert" className="mx-auto mt-4 max-w-[1440px] px-4 lg:px-10">
+          <div className="flex flex-col gap-2 rounded-md border border-border bg-surface p-4">
+            <p className="text-body">{errorMsg}</p>
+            <div className="flex gap-3">
+              <Button variant="secondary" onClick={() => { setPhase('running'); submit() }}>
+                Try again
+              </Button>
+              <Link href="/login?next=/test" className="self-center text-label text-primary underline">
+                Sign in
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
+
+      <main id="main" className="mx-auto grid max-w-[1440px] gap-6 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
+        <div className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
+          <article className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 lg:p-8" aria-labelledby="q-heading">
+            <div className="flex items-center justify-between gap-2">
+              <SourceTag source={q.source} />
+              <h2 id="q-heading" ref={headingRef} tabIndex={-1} className="text-label text-muted outline-none">
+                Question {test.current + 1} of {total}
+              </h2>
+            </div>
+            <p className="text-body-lg text-ink lg:text-h3 lg:font-normal">{q.question}</p>
+          </article>
+
+          <div role="group" aria-label={`Options for question ${test.current + 1}`} className="flex flex-col gap-3">
+            {CHOICES.map((c) => (
+              <OptionTile key={c} letter={c} text={q.options[c]} state={chosen === c ? 'selected' : 'default'} onSelect={() => choose(c)} />
+            ))}
+          </div>
+
+          <div className="flex gap-3">
+            <Button variant="secondary" className="flex-1" onClick={() => goTo(test.current - 1)} disabled={test.current === 0} aria-keyshortcuts="P">
+              ← Previous
+            </Button>
+            {isLast ? (
+              <Button variant="primary" className="flex-1" onClick={openSubmit}>
+                Finish & submit
+              </Button>
+            ) : (
+              <Button variant="primary" className="flex-1" onClick={() => goTo(test.current + 1)} aria-keyshortcuts="N">
+                Next →
+              </Button>
+            )}
+          </div>
+          <p className="hidden text-small text-muted lg:block">
+            Shortcuts: <Kbd>A</Kbd>–<Kbd>D</Kbd> choose · <Kbd>N</Kbd> next · <Kbd>P</Kbd> previous · <Kbd>S</Kbd> submit
+          </p>
+        </div>
+
+        <aside className="flex flex-col gap-4 lg:sticky lg:top-24 lg:self-start">
+          <QuestionGrid
+            states={states}
+            current={test.current}
+            onJump={goTo}
+            title="All questions"
+            summary={`${answered} answered · ${blank} left`}
+            legend={[
+              { state: 'answered', label: 'Answered' },
+              { state: 'unanswered', label: 'Not answered' },
+              { state: 'current', label: 'Current' },
+            ]}
+          />
+          <Button variant="primary" size="lg" className="hidden w-full lg:flex" onClick={openSubmit}>
+            Submit test
+          </Button>
+        </aside>
+      </main>
+
+      <dialog
+        ref={dialogRef}
+        aria-labelledby="submit-title"
+        aria-describedby="submit-desc"
+        className="m-auto w-[calc(100%-32px)] max-w-[420px] rounded-md border border-border bg-surface p-0 text-ink backdrop:bg-black/50"
+      >
+        <div className="flex flex-col gap-4 p-6">
+          <h2 id="submit-title" className="text-h2">
+            Submit your test, {name}?
+          </h2>
+          <p id="submit-desc" className="text-body text-muted">
+            You’ve answered {answered} of {total}.{' '}
+            {blank > 0 ? `${blank} ${blank === 1 ? 'question is' : 'questions are'} still blank — you can go back and check ${blank === 1 ? 'it' : 'them'}.` : 'Every question has an answer. Nicely done.'}
+          </p>
+          <div className="flex flex-col-reverse gap-3 sm:flex-row">
+            <Button variant="secondary" className="flex-1" onClick={() => dialogRef.current?.close()} autoFocus>
+              Keep going
+            </Button>
+            <Button variant="primary" className="flex-1" onClick={submit}>
+              Submit now
+            </Button>
+          </div>
+        </div>
+      </dialog>
+
+      {phase === 'submitting' && (
+        <div className="fixed inset-0 z-30 grid place-items-center bg-bg/80 p-6" role="status" aria-live="assertive">
+          <p className="rounded-md border border-border bg-surface px-6 py-4 text-body">{left === 0 ? 'Time’s up — marking your answers…' : 'Marking your answers…'}</p>
+        </div>
+      )}
+    </div>
+  )
+}
+
+function Kbd({ children }: { children: React.ReactNode }) {
+  return <kbd className="rounded-[4px] border border-border bg-subtle px-1.5 py-0.5 font-sans text-caption text-ink">{children}</kbd>
+}

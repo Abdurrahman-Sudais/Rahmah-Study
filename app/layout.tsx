@@ -1,0 +1,42 @@
+import type { Metadata, Viewport } from 'next'
+import { Inter } from 'next/font/google'
+import { cookies } from 'next/headers'
+import { ServiceWorker } from '@/components/ServiceWorker'
+import './globals.css'
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
+
+export const metadata: Metadata = {
+  title: { default: 'Rahmah’s Prep Room', template: '%s · Rahmah’s Prep Room' },
+  description: 'Rahmah’s personal JAMB, WAEC and NECO practice room.',
+  applicationName: 'Rahmah’s Prep Room',
+  appleWebApp: { capable: true, title: 'Prep Room', statusBarStyle: 'default' },
+  icons: { icon: '/icons/icon-192.png', apple: '/icons/apple-touch-icon.png' },
+  robots: { index: false, follow: false },
+}
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#0F7A4A' },
+    { media: '(prefers-color-scheme: dark)', color: '#0E1512' },
+  ],
+}
+
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
+  // Theme lives in a cookie (mirrors profile.dark_mode) so the server renders the right theme: no flash.
+  const dark = (await cookies()).get('rpr-theme')?.value === 'dark'
+  return (
+    <html lang="en-NG" className={`${inter.variable}${dark ? ' dark' : ''}`}>
+      <body className="min-h-dvh">
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-surface focus:px-4 focus:py-2">
+          Skip to content
+        </a>
+        {children}
+        <ServiceWorker />
+      </body>
+    </html>
+  )
+}

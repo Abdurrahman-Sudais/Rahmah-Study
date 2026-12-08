@@ -1,0 +1,19 @@
+function need(name: string, value: string | undefined): string {
+  if (!value) throw new Error(`Missing environment variable ${name}. See .env.example.`)
+  return value
+}
+// NEXT_PUBLIC_* must be referenced literally so Next can inline them in the browser bundle.
+export const publicEnv = {
+  supabaseUrl: () => need('NEXT_PUBLIC_SUPABASE_URL', process.env.NEXT_PUBLIC_SUPABASE_URL),
+  supabaseAnonKey: () => need('NEXT_PUBLIC_SUPABASE_ANON_KEY', process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY),
+}
+export const serverEnv = {
+  serviceRoleKey: () => need('SUPABASE_SERVICE_ROLE_KEY', process.env.SUPABASE_SERVICE_ROLE_KEY),
+  testTokenSecret: () => need('TEST_TOKEN_SECRET', process.env.TEST_TOKEN_SECRET),
+  /** Optional comma-separated allow-list, e.g. "rahmah@example.com". Empty = anyone can request a link. */
+  allowedEmails: () =>
+    (process.env.ALLOWED_EMAILS ?? '')
+      .split(',')
+      .map((s) => s.trim().toLowerCase())
+      .filter(Boolean),
+}

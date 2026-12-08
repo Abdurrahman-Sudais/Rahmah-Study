@@ -1,0 +1,74 @@
+// Fixture data mirroring the Figma frames (Tue 8 Dec 2026, evening, 6-day streak, Biology best 78% …).
+// Used only by the dev preview route, never in production.
+import questions from '@/questions.json'
+import type { AttemptRow } from '@/lib/data'
+import type { ReviewItem } from '@/components/test/ReviewRunner'
+import { SUBJECTS, type Choice, type PublicQuestion, type Subject } from '@/lib/types'
+
+type Raw = { id: string; source: string; question: string; options: Record<Choice, string>; answer: Choice }
+const bank = questions as unknown as Record<Subject, Raw[]>
+
+export const TODAY = '2026-12-08'
+
+/** 40-question UTME mix with bio-001 at position 12, as in the Figma CBT frame. */
+export function mixQuestions(): (Raw & { subject: Subject })[] {
+  const picked = SUBJECTS.flatMap((s) => bank[s].slice(s === 'biology' ? 1 : 0, s === 'biology' ? 11 : 10).map((q) => ({ ...q, subject: s })))
+  const order = picked.filter((q) => q.id !== 'bio-001')
+  order.splice(11, 0, { ...bank.biology[0], subject: 'biology' })
+  return order.slice(0, 40)
+}
+
+export function testFixture() {
+  const qs = mixQuestions()
+  const answered = [1, 2, 3, 4, 6, 7, 8, 10, 11, 13, 14, 17, 20, 21]
+  const answers: Record<string, Choice> = {}
+  answered.forEach((n) => (answers[qs[n - 1].id] = qs[n - 1].answer))
+  answers[qs[11].id] = 'C'
+  return {
+    token: 'preview',
+    subject: 'mix' as const,
+    questions: qs.map(({ answer: _a, ...q }) => q as PublicQuestion),
+    limitS: 1800,
+    clientStartedAt: Date.now() - (1800 - (18 * 60 + 42)) * 1000,
+    answers,
+    current: 11,
+  }
+}
+
+export function reviewFixture(): ReviewItem[] {
+  const wrong = new Set([3, 7, 12, 18, 25, 29, 33])
+  const skipped = new Set([36, 39])
+  return mixQuestions().map((q, i) => {
+    const n = i + 1
+    const other = (['A', 'B', 'C', 'D'] as Choice[]).find((c) => c !== q.answer)!
+    const chosen: Choice | null = skipped.has(n) ? null : wrong.has(n) ? (n === 12 ? 'B' : other) : q.answer
+    return { id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen }
+  })
+}
+
+const row = (id: string, subject: AttemptRow['subject'], day: string, time: string, by: AttemptRow['by_subject'], duration = 1458): AttemptRow => {
+  const total = Object.values(by).reduce((a, b) => a + (b?.total ?? 0), 0)
+  const correct = Object.values(by).reduce((a, b) => a + (b?.correct ?? 0), 0)
+  const iso = `${day}T${time}:00+01:00`
+  return { id, subject, total, correct, duration_s: duration, time_limit_s: 1800, by_subject: by, started_at: iso, created_at: iso }
+}
+
+export const resultsFixture = row('r1', 'mix', TODAY, '19:42', {
+  biology: { total: 10, correct: 9 },
+  physics: { total: 10, correct: 7 },
+  chemistry: { total: 10, correct: 6 },
+  english: { total: 10, correct: 9 },
+})
+
+export const attemptsFixture: AttemptRow[] = [
+  resultsFixture,
+  row('r2', 'chemistry', '2026-12-07', '20:10', { chemistry: { total: 20, correct: 9 } }),
+  row('r3', 'english', '2026-12-06', '18:05', { english: { total: 40, correct: 31 } }),
+  row('r4', 'physics', '2026-12-05', '21:30', { physics: { total: 20, correct: 11 } }),
+  row('r5', 'mix', '2026-12-04', '19:00', { biology: { total: 5, correct: 3 }, physics: { total: 5, correct: 3 }, chemistry: { total: 5, correct: 2 }, english: { total: 5, correct: 4 } }),
+  row('r6', 'biology', '2026-12-03', '17:45', { biology: { total: 20, correct: 13 } }),
+  row('r7', 'chemistry', '2026-12-01', '20:20', { chemistry: { total: 20, correct: 10 } }),
+  row('r8', 'biology', '2026-11-28', '16:00', { biology: { total: 40, correct: 30 } }),
+]
+
+export const bestFixture: Record<Subject, number> = { biology: 78, physics: 62, chemistry: 55, english: 81 }

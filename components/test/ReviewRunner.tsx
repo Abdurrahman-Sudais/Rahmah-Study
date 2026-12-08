@@ -1,0 +1,165 @@
+'use client'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import Link from 'next/link'
+import { Button } from '@/components/ui/Button'
+import { ChoiceChip } from '@/components/ui/ChoiceChip'
+import { Icon } from '@/components/ui/Icon'
+import { OptionTile, type OptionState } from '@/components/ui/OptionTile'
+import { SourceTag } from '@/components/ui/SourceTag'
+import type { CellState } from '@/components/ui/GridCell'
+import { QuestionGrid } from './QuestionGrid'
+import { CHOICES, SUBJECT_LABEL, type Choice, type Subject, type TestSubject } from '@/lib/types'
+
+export interface ReviewItem {
+  id: string
+  subject: Subject
+  source: string
+  question: string
+  options: Record<Choice, string>
+  answer: Choice
+  chosen: Choice | null
+}
+
+type Filter = 'all' | 'wrong' | 'skipped'
+
+export function ReviewRunner({ attemptId, subject, items, correct, when }: { attemptId: string; subject: TestSubject; items: ReviewItem[]; correct: number; when: string }) {
+  const [filter, setFilter] = useState<Filter>('all')
+  const [current, setCurrent] = useState(0)
+  const headingRef = useRef<HTMLHeadingElement>(null)
+
+  const wrong = items.filter((i) => i.chosen && i.chosen !== i.answer).length
+  const skipped = items.filter((i) => !i.chosen).length
+  const visible = useMemo(
+    () => items.map((it, idx) => ({ it, idx })).filter(({ it }) => filter === 'all' || (filter === 'wrong' ? it.chosen && it.chosen !== it.answer : !it.chosen)),
+    [items, filter],
+  )
+  const pos = Math.max(0, visible.findIndex((v) => v.idx === current))
+
+  const goTo = useCallback((i: number) => {
+    setCurrent(i)
+    requestAnimationFrame(() => headingRef.current?.focus())
+  }, [])
+  const step = useCallback(
+    (d: number) => {
+      const next = visible[pos + d]
+      if (next) goTo(next.idx)
+    },
+    [visible, pos, goTo],
+  )
+
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.metaKey || e.ctrlKey || e.altKey) return
+      const k = e.key.toUpperCase()
+      if (k === 'N' || e.key === 'ArrowRight') step(1)
+      else if (k === 'P' || e.key === 'ArrowLeft') step(-1)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [step])
+
+  const item = items[current]
+  const states: CellState[] = items.map((it) => (!it.chosen ? 'unanswered' : it.chosen === it.answer ? 'correct' : 'wrong'))
+  const tileState = (c: Choice): OptionState => (c === item.answer ? 'correct' : c === item.chosen ? 'wrong' : 'default')
+
+  function pickFilter(f: Filter) {
+    setFilter(f)
+    const first = items.findIndex((it) => f === 'all' || (f === 'wrong' ? it.chosen && it.chosen !== it.answer : !it.chosen))
+    if (first >= 0) setCurrent(first)
+  }
+
+  return (
+    <div className="min-h-dvh">
+      <header className="sticky top-0 z-20 border-b border-border bg-surface pt-[env(safe-area-inset-top)]">
+        <div className="mx-auto flex h-16 max-w-[1440px] items-center gap-2 px-3 lg:px-10">
+          <Link href={`/results/${attemptId}`} aria-label="Back to results" className="grid size-11 place-items-center rounded-md hover:bg-subtle">
+            <Icon name="chevron-left" size={24} />
+          </Link>
+          <div className="flex flex-1 flex-col">
+            <h1 className="text-h3">Review answers</h1>
+            <span className="text-caption text-muted">
+              {SUBJECT_LABEL[subject]} · {when}
+            </span>
+          </div>
+          <span className="rounded-full bg-mint px-3 py-1 text-label text-primary tabular">
+            {correct}/{items.length}
+          </span>
+        </div>
+      </header>
+
+      <main id="main" className="mx-auto grid max-w-[1440px] gap-4 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
+        <div className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
+          <div role="radiogroup" aria-label="Show" className="flex gap-2">
+            <ChoiceChip label={`All ${items.length}`} selected={filter === 'all'} onSelect={() => pickFilter('all')} />
+            <ChoiceChip label={`Wrong ${wrong}`} selected={filter === 'wrong'} onSelect={() => pickFilter('wrong')} />
+            <ChoiceChip label={`Skipped ${skipped}`} selected={filter === 'skipped'} onSelect={() => pickFilter('skipped')} />
+          </div>
+
+          {visible.length === 0 ? (
+            <p className="rounded-md border border-border bg-surface p-5 text-body">{filter === 'wrong' ? 'No wrong answers here. 🌹' : 'You answered every question.'}</p>
+          ) : (
+            <>
+              <article className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 lg:p-8" aria-labelledby="rq-heading">
+                <div className="flex items-center justify-between gap-2">
+                  <SourceTag source={item.source} />
+                  <h2 id="rq-heading" ref={headingRef} tabIndex={-1} className="text-label text-muted outline-none">
+                    Question {current + 1} of {items.length}
+                  </h2>
+                </div>
+                <p className="text-body-lg lg:text-h3 lg:font-normal">{item.question}</p>
+              </article>
+              <div className="flex flex-col gap-3" aria-label="Options">
+                {CHOICES.map((c) => (
+                  <OptionTile key={c} letter={c} text={item.options[c]} state={tileState(c)} readOnly />
+                ))}
+              </div>
+              <Feedback item={item} />
+              <div className="flex gap-3">
+                <Button variant="secondary" className="flex-1" onClick={() => step(-1)} disabled={pos === 0}>
+                  ← Previous
+                </Button>
+                <Button variant="primary" className="flex-1" onClick={() => step(1)} disabled={pos >= visible.length - 1}>
+                  Next →
+                </Button>
+              </div>
+            </>
+          )}
+        </div>
+        <aside className="lg:sticky lg:top-24 lg:self-start">
+          <QuestionGrid
+            states={states}
+            current={current}
+            onJump={(i) => {
+              setFilter('all')
+              goTo(i)
+            }}
+            title="Answer sheet"
+            summary={`${correct} right · ${wrong} wrong · ${skipped} skipped`}
+            legend={[
+              { state: 'correct', label: 'Correct' },
+              { state: 'wrong', label: 'Wrong' },
+              { state: 'unanswered', label: 'Skipped' },
+            ]}
+          />
+        </aside>
+      </main>
+    </div>
+  )
+}
+
+function Feedback({ item }: { item: ReviewItem }) {
+  if (item.chosen === item.answer)
+    return (
+      <p className="flex items-center gap-3 rounded-md bg-mint px-4 py-3 text-body font-semibold text-primary" role="status">
+        <Icon name="check" size={20} /> You got this one right.
+      </p>
+    )
+  return (
+    <div className={`flex items-center gap-3 rounded-md px-4 py-3 ${item.chosen ? 'bg-wrong-tint' : 'bg-subtle'}`} role="status">
+      <Icon name="x" size={20} className={item.chosen ? 'text-wrong' : 'text-muted'} />
+      <p className="text-body font-semibold">
+        {item.chosen ? `You chose ${item.chosen} — the answer is ${item.answer}` : `Skipped — the answer is ${item.answer}`}
+      </p>
+    </div>
+  )
+}

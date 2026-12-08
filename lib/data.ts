@@ -1,0 +1,85 @@
+import 'server-only'
+import { cache } from 'react'
+import { redirect } from 'next/navigation'
+import { createClient } from '@/lib/supabase/server'
+import { dateKey } from '@/lib/streak'
+import { percent } from '@/lib/scoring'
+import { SUBJECTS, type Subject, type TestSubject } from '@/lib/types'
+
+export interface Profile {
+  user_id: string
+  display_name: string
+  jamb_date: string | null
+  dark_mode: boolean
+  streak_current: number
+  streak_best: number
+  last_practice_date: string | null
+}
+
+export interface AttemptRow {
+  id: string
+  subject: TestSubject
+  total: number
+  correct: number
+  duration_s: number
+  time_limit_s: number | null
+  by_subject: Partial<Record<Subject, { total: number; correct: number }>>
+  started_at: string
+  created_at: string
+}
+
+export const requireUser = cache(async function requireUser() {
+  const supabase = await createClient()
+  const { data } = await supabase.auth.getClaims()
+  const uid = data?.claims?.sub
+  if (!uid) redirect('/login')
+  return { supabase, uid, email: (data.claims.email as string | undefined) ?? null }
+})
+
+const DEFAULT_PROFILE = (uid: string): Profile => ({
+  user_id: uid,
+  display_name: 'Rahmah',
+  jamb_date: null,
+  dark_mode: false,
+  streak_current: 0,
+  streak_best: 0,
+  last_practice_date: null,
+})
+
+export const getProfile = cache(async function getProfile(): Promise<Profile> {
+  const { supabase, uid } = await requireUser()
+  const { data } = await supabase.from('profile').select('*').eq('user_id', uid).maybeSingle()
+  return (data as Profile | null) ?? DEFAULT_PROFILE(uid)
+})
+
+export async function getAttempts(supabase: Awaited<ReturnType<typeof createClient>>, limit = 500): Promise<AttemptRow[]> {
+  const { data, error } = await supabase
+    .from('attempts')
+    .select('id, subject, total, correct, duration_s, time_limit_s, by_subject, started_at, created_at')
+    .order('created_at', { ascending: false })
+    .limit(limit)
+  if (error) throw error
+  return (data ?? []) as AttemptRow[]
+}
+
+/** Best % per subject, counting each subject's section of a UTME mix too. */
+export function bestBySubject(attempts: AttemptRow[]): Record<Subject, number | null> {
+  const best = Object.fromEntries(SUBJECTS.map((s) => [s, null])) as Record<Subject, number | null>
+  for (const a of attempts) {
+    for (const s of SUBJECTS) {
+      const r = a.by_subject?.[s]
+      if (!r || r.total === 0) continue
+      const p = percent(r.correct, r.total)
+      if (best[s] === null || p > best[s]!) best[s] = p
+    }
+  }
+  return best
+}
+
+export function practiceDays(attempts: AttemptRow[]): string[] {
+  return [...new Set(attempts.map((a) => dateKey(new Date(a.started_at ?? a.created_at))))]
+}
+
+export function subjectRows(attempts: AttemptRow[]) {
+  return attempts.flatMap((a) => SUBJECTS.filter((s) => a.by_subject?.[s]).map((s) => ({ subject: s, ...a.by_subject[s]! })))
+}

@@ -37,8 +37,7 @@ rahmahs-prep-room/
 │  ├─ globals.css             Figma tokens → Tailwind @theme (+ .dark)
 │  ├─ manifest.ts             PWA manifest "Rahmah's Prep Room"
 │  ├─ page.tsx                01 Home
-│  ├─ login/page.tsx          magic-link sign-in
-│  ├─ auth/callback/route.ts  exchanges the magic-link code for a session
+│  ├─ login/page.tsx          email + password sign-in and account creation
 │  ├─ practice/page.tsx       02 Test setup
 │  ├─ test/page.tsx           03 CBT screen (client)
 │  ├─ results/[id]/page.tsx   04 Results

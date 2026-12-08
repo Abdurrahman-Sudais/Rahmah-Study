@@ -8,10 +8,21 @@ A personal JAMB / WAEC / NECO CBT practice app for Rahmah. Built with Next.js, T
    This creates the tables and the security rules.
 2. Open a new SQL query, paste the whole of `supabase/seed.sql` and click **Run**. This loads the 400 questions.
    (`npm run seed:sql` rebuilds that file from `questions.json` if you add questions.)
-3. **Authentication → URL Configuration**:
-   - Site URL: `https://rahmahs-prep-room.vercel.app` (or whatever address Vercel gives you)
-   - Redirect URLs: add `https://rahmahs-prep-room.vercel.app/auth/callback` and `http://localhost:3000/auth/callback`
-4. **Authentication → Sign In / Providers → Email**: leave email turned on. Magic links are the only sign-in.
+3. Open a new SQL query, paste the whole of `supabase/migrations/0002_grants.sql` and click **Run**. This lets the signed-in app read its own data.
+4. **Authentication → Sign In / Providers → Email**: leave email turned on. Sign-in is email + password. Accounts made on the
+   app's **Create an account** screen are confirmed straight away, so no verification email is sent.
+
+### An account that was made with the old email links
+
+It has no password yet. Set one in **SQL Editor** (put in the real email and a password of at least 8 characters):
+
+```sql
+update auth.users
+set encrypted_password = extensions.crypt('her-new-password', extensions.gen_salt('bf'))
+where email = 'rahmah@example.com';
+```
+
+All her tests, scores and streak stay as they are.
 
 ## Environment variables
 
@@ -23,8 +34,7 @@ Set these in Vercel (**Project → Settings → Environment Variables**) and in 
 | `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase → Project Settings → API Keys → **publishable** key (`sb_publishable_…`) |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API Keys → **secret** key (`sb_secret_…`). Keep this private: never commit it or put it in a `NEXT_PUBLIC_` variable. |
 | `TEST_TOKEN_SECRET` | Any long random string, e.g. the output of `openssl rand -hex 32` |
-| `NEXT_PUBLIC_SITE_URL` | The site's address, e.g. `https://rahmahs-prep-room.vercel.app` |
-| `ALLOWED_EMAILS` | Optional. Comma-separated emails that may sign in (e.g. Rahmah's). Empty = anyone. |
+| `ALLOWED_EMAILS` | Optional but recommended. Comma-separated emails that may create an account and sign in (e.g. Rahmah's). Empty = anyone with the link can make an account. |
 
 ## Deploy to Vercel
 

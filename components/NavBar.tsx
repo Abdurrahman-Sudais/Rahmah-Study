@@ -43,9 +43,12 @@ export function NavBar({ name }: { name: string }) {
           <Link
             href="/settings"
             aria-label={`${name}’s settings`}
-            className="grid size-9 place-items-center rounded-full border-[1.5px] border-rose bg-rose-tint text-label text-ink"
+            className="grid size-11 place-items-center rounded-full"
           >
-            {name.slice(0, 1).toUpperCase()}
+            {/* 36px avatar inside a 44px tap area. */}
+            <span className="grid size-9 place-items-center rounded-full border-[1.5px] border-rose bg-rose-tint text-label text-ink">
+              {name.slice(0, 1).toUpperCase()}
+            </span>
           </Link>
         </div>
       </div>

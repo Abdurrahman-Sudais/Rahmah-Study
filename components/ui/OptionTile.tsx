@@ -43,10 +43,10 @@ export function OptionTile({ letter, text, state = 'default', onSelect, readOnly
       {state === 'wrong' && <Icon name="x" size={22} className="shrink-0 text-wrong" />}
     </>
   )
-  const cls = cx('group flex min-h-16 w-full items-center gap-3 rounded-md px-4 py-3 text-ink transition-colors', tile[state])
+  const cls = cx('group flex min-h-16 w-full items-center gap-3 rounded-md px-4 py-3 text-ink transition', tile[state])
   if (readOnly) return <div className={cls}>{content}</div>
   return (
-    <button type="button" className={cls} aria-pressed={state === 'selected'} onClick={onSelect} aria-keyshortcuts={letter}>
+    <button type="button" className={cx(cls, 'active:scale-[0.99]')}aria-pressed={state === 'selected'} onClick={onSelect} aria-keyshortcuts={letter}>
       {content}
     </button>
   )

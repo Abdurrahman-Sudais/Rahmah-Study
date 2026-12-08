@@ -10,7 +10,7 @@ export function ChoiceChip({ label, selected, onSelect, name }: { label: string;
       aria-label={name}
       onClick={onSelect}
       className={cx(
-        'h-11 flex-1 whitespace-nowrap rounded-md px-2 text-label transition-colors',
+        'h-11 flex-1 whitespace-nowrap rounded-md px-2 text-label transition active:scale-[0.97]',
         selected ? 'border-2 border-primary bg-mint text-primary' : 'border border-border bg-surface text-ink hover:border-border-strong',
       )}
     >

@@ -6,7 +6,7 @@ export function SubjectCard({ subject, best }: { subject: Subject; best: number 
   return (
     <Link
       href={`/practice?subject=${subject}`}
-      className="flex flex-col gap-2 rounded-md border border-border bg-surface p-4 transition-colors hover:border-border-strong"
+      className="flex flex-col gap-2 rounded-md border border-border bg-surface p-4 transition hover:border-border-strong active:scale-[0.98]"
       aria-label={`${SUBJECT_LABEL[subject]}, best score ${best === null ? 'none yet' : best + ' percent'}. Practise ${SUBJECT_LABEL[subject]}`}
     >
       <span className="grid size-10 place-items-center rounded-[10px] bg-mint text-label text-primary" aria-hidden="true">

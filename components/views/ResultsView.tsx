@@ -72,9 +72,9 @@ export function ResultsView({ a, name, personalBest }: { a: AttemptRow; name: st
 
 function Stat({ label, value }: { label: string; value: string }) {
   return (
-    <div className="flex flex-col gap-1 rounded-md border border-border bg-surface p-4">
+    <div className="flex min-w-0 flex-col gap-1 rounded-md border border-border bg-surface p-3 sm:p-4">
       <dt className="text-caption text-muted">{label}</dt>
-      <dd className="text-h3 tabular whitespace-nowrap">{value}</dd>
+      <dd className="text-body font-semibold tabular sm:text-h3">{value}</dd>
     </div>
   )
 }

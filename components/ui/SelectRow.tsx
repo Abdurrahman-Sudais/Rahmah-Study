@@ -9,7 +9,7 @@ export function SelectRow({ title, subtitle, selected, onSelect }: { title: stri
       aria-checked={selected}
       onClick={onSelect}
       className={cx(
-        'flex min-h-16 w-full items-center gap-3 rounded-md px-4 py-3 text-left transition-colors',
+        'flex min-h-16 w-full items-center gap-3 rounded-md px-4 py-3 text-left transition active:scale-[0.99]',
         selected ? 'border-2 border-primary bg-mint' : 'border border-border bg-surface hover:border-border-strong',
       )}
     >

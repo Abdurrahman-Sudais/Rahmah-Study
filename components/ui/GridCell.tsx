@@ -26,7 +26,7 @@ export function GridCell({ n, state, isCurrent, onClick, extra }: { n: number; s
       aria-current={isCurrent ? 'step' : undefined}
       aria-label={`Question ${n}, ${words[state]}${isCurrent && state !== 'current' ? ', current' : ''}${extra ? ', ' + extra : ''}`}
       className={cx(
-        'grid size-11 place-items-center rounded-sm text-label tabular transition-colors',
+        'grid size-11 place-items-center rounded-sm text-label tabular transition active:scale-95',
         styles[state],
         isCurrent && state !== 'current' && 'outline-[2.5px] outline-offset-2 outline-ink',
       )}

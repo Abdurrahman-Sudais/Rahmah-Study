@@ -99,13 +99,20 @@ export function ProgressView({ name, attempts, streakState, today, month }: Prog
                 return (
                   <li key={a.id}>
                     <Link href={`/results/${a.id}`} className="flex items-center gap-3 py-3 hover:bg-subtle">
-                      <div className="flex flex-1 flex-col">
+                      <div className="flex min-w-0 flex-1 flex-col">
                         <span className="text-body font-semibold">
                           {SUBJECT_LABEL[a.subject]} · {a.total} Qs
                         </span>
-                        <span className="text-small text-muted">{fmt.format(new Date(a.created_at))}</span>
+                        <span className="text-small text-muted">
+                          {fmt.format(new Date(a.created_at))}
+                          {/* On phones the score joins this line so the title has room. */}
+                          <span className="tabular sm:hidden">
+                            {' · '}
+                            {a.correct}/{a.total}
+                          </span>
+                        </span>
                       </div>
-                      <span className="text-body tabular">
+                      <span className="hidden text-body tabular sm:inline">
                         {a.correct}/{a.total}
                       </span>
                       <span className={cx('w-14 rounded-full px-2 py-1 text-center text-label tabular', p >= 70 ? 'bg-mint text-primary' : 'bg-subtle text-ink')}>{p}%</span>

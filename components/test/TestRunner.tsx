@@ -178,7 +178,7 @@ export function TestRunner({ name }: { name: string }) {
           </div>
           <div className="flex min-w-0 flex-col lg:items-center">
             <span className="truncate text-body font-semibold">{SUBJECT_LABEL[test.subject]}</span>
-            <span className="text-caption text-muted">{test.subject === 'mix' ? `${SUBJECT_LABEL[q.subject]} section` : 'Timed practice'}</span>
+            <span className="truncate text-caption text-muted">{test.subject === 'mix' ? `${SUBJECT_LABEL[q.subject]} section` : 'Timed practice'}</span>
           </div>
           <div className="flex items-center gap-3">
             <CountdownTimer secondsLeft={left} />

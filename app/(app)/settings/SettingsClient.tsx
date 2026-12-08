@@ -19,7 +19,7 @@ export function JambDateForm({ initial }: { initial: string | null }) {
           name="jamb_date"
           type="date"
           defaultValue={initial ?? ''}
-          className="h-11 flex-1 rounded-md border border-border-strong bg-surface px-3 text-body text-ink"
+          className="h-11 min-w-0 flex-1 rounded-md border border-border-strong bg-surface px-3 text-body text-ink"
         />
         <Button type="submit" variant="primary" disabled={pending}>
           {pending ? 'Saving…' : 'Save'}

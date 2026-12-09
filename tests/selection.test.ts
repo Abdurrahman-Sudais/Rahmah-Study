@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { mulberry32, selectQuestions, shuffle, splitEvenly, type BankItem } from '@/lib/selection'
-import { SUBJECTS, type Subject } from '@/lib/types'
+import { MIX_SUBJECTS, SUBJECTS, type Subject } from '@/lib/types'
 import questions from '../questions.json'
 
 const bank: BankItem[] = SUBJECTS.flatMap((s) => (questions as Record<Subject, { id: string }[]>)[s].map((q) => ({ id: q.id, subject: s })))
@@ -15,8 +15,8 @@ describe('splitEvenly', () => {
     [10, [3, 3, 2, 2]],
   ])('splits %i across the four subjects', (n, expected) => {
     const s = splitEvenly(n)
-    expect(SUBJECTS.map((x) => s[x])).toEqual(expected)
-    expect(Object.values(s).reduce((a, b) => a + b, 0)).toBe(n)
+    expect(MIX_SUBJECTS.map((x) => s[x])).toEqual(expected)
+    expect(Object.values(s).reduce((a, b) => a + (b ?? 0), 0)).toBe(n)
   })
 })
 
@@ -45,7 +45,18 @@ describe('selectQuestions', () => {
     const ids = selectQuestions(bank, { subject: 'mix', count, shuffle: true, rng: mulberry32(3) })
     expect(ids).toHaveLength(count)
     expect(new Set(ids).size).toBe(count)
-    expect(countBy(ids)).toEqual(Object.fromEntries(SUBJECTS.map((s) => [s, count / 4])))
+    expect(countBy(ids)).toEqual(Object.fromEntries(MIX_SUBJECTS.map((s) => [s, count / 4])))
+  })
+
+  it('UTME mix never includes Computer Studies, even though the bank has it', () => {
+    expect(bank.some((b) => b.subject === 'computer_studies')).toBe(true)
+    const ids = selectQuestions(bank, { subject: 'mix', count: 100, shuffle: true, rng: mulberry32(8) })
+    expect(countBy(ids).computer_studies).toBeUndefined()
+  })
+
+  it('Computer Studies can be practised on its own', () => {
+    const ids = selectQuestions(bank, { subject: 'computer_studies', count: 40, shuffle: true, rng: mulberry32(6) })
+    expect(countBy(ids)).toEqual({ computer_studies: 40 })
   })
 
   it('single subject only returns that subject', () => {

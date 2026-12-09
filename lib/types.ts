@@ -1,5 +1,7 @@
-export const SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as const
+export const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
 export type Subject = (typeof SUBJECTS)[number]
+/** Her four UTME subjects: what "UTME mix" splits across. Computer Studies is practised on its own. */
+export const MIX_SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as const satisfies readonly Subject[]
 export type TestSubject = Subject | 'mix'
 export const CHOICES = ['A', 'B', 'C', 'D'] as const
 export type Choice = (typeof CHOICES)[number]
@@ -9,6 +11,7 @@ export const SUBJECT_LABEL: Record<TestSubject, string> = {
   physics: 'Physics',
   chemistry: 'Chemistry',
   english: 'English',
+  computer_studies: 'Computer Studies',
   mix: 'UTME mix',
 }
 export const SUBJECT_ABBREV: Record<Subject, string> = {
@@ -16,6 +19,7 @@ export const SUBJECT_ABBREV: Record<Subject, string> = {
   physics: 'Ph',
   chemistry: 'Ch',
   english: 'En',
+  computer_studies: 'Cs',
 }
 
 export const QUESTION_COUNTS = [20, 40, 100] as const

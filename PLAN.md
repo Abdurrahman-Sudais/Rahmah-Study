@@ -65,7 +65,7 @@ rahmahs-prep-room/
 ├─ scripts/make-icons.mjs     PWA icons from the logo SVG
 ├─ public/sw.js, public/icons/*
 ├─ tests/*.test.ts            Vitest
-└─ questions.json             400 past questions
+└─ questions.json             500 past questions (5 subjects)
 ```
 
 ## Order

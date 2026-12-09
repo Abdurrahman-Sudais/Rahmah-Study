@@ -5,7 +5,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { parseSource } from '../lib/source.ts'
 
 type Raw = { id: string; source: string; question: string; options: Record<'A' | 'B' | 'C' | 'D', string>; answer: string }
-const SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as const
+const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
 
 const lit = (s: string) => `'${s.replace(/'/g, "''")}'`

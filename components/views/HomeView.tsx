@@ -75,7 +75,7 @@ export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, 
           <h2 id="subjects-title" className="text-h3">Your subjects</h2>
           <span className="text-small text-muted">Best scores</span>
         </div>
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
           {SUBJECTS.map((s) => (
             <SubjectCard key={s} subject={s} best={best[s]} />
           ))}

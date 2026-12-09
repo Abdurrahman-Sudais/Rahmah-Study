@@ -5,8 +5,9 @@ A personal JAMB / WAEC / NECO CBT practice app for Rahmah. Built with Next.js, T
 ## Set up Supabase (once)
 
 1. In the Supabase dashboard, open **SQL Editor**, paste the whole of `supabase/migrations/0001_init.sql` and click **Run**.
-   This creates the tables and the security rules.
-2. Open a new SQL query, paste the whole of `supabase/seed.sql` and click **Run**. This loads the 400 questions.
+   This creates the tables and the security rules. Then do the same with `supabase/migrations/0003_computer_studies.sql`,
+   which adds Computer Studies as a subject.
+2. Open a new SQL query, paste the whole of `supabase/seed.sql` and click **Run**. This loads the 500 questions (Biology, Physics, Chemistry, English and Computer Studies).
    (`npm run seed:sql` rebuilds that file from `questions.json` if you add questions.)
 3. Open a new SQL query, paste the whole of `supabase/migrations/0002_grants.sql` and click **Run**. This lets the signed-in app read its own data.
 4. **Authentication → Sign In / Providers → Email**: leave email turned on. Sign-in is email + password. Accounts made on the

@@ -3,7 +3,7 @@
 import questions from '@/questions.json'
 import type { AttemptRow } from '@/lib/data'
 import type { ReviewItem } from '@/components/test/ReviewRunner'
-import { SUBJECTS, type Choice, type PublicQuestion, type Subject } from '@/lib/types'
+import { MIX_SUBJECTS, type Choice, type PublicQuestion, type Subject } from '@/lib/types'
 
 type Raw = { id: string; source: string; question: string; options: Record<Choice, string>; answer: Choice }
 const bank = questions as unknown as Record<Subject, Raw[]>
@@ -12,7 +12,7 @@ export const TODAY = '2026-12-08'
 
 /** 40-question UTME mix with bio-001 at position 12, as in the Figma CBT frame. */
 export function mixQuestions(): (Raw & { subject: Subject })[] {
-  const picked = SUBJECTS.flatMap((s) => bank[s].slice(s === 'biology' ? 1 : 0, s === 'biology' ? 11 : 10).map((q) => ({ ...q, subject: s })))
+  const picked = MIX_SUBJECTS.flatMap((s) => bank[s].slice(s === 'biology' ? 1 : 0, s === 'biology' ? 11 : 10).map((q) => ({ ...q, subject: s })))
   const order = picked.filter((q) => q.id !== 'bio-001')
   order.splice(11, 0, { ...bank.biology[0], subject: 'biology' })
   return order.slice(0, 40)
@@ -71,4 +71,4 @@ export const attemptsFixture: AttemptRow[] = [
   row('r8', 'biology', '2026-11-28', '16:00', { biology: { total: 40, correct: 30 } }),
 ]
 
-export const bestFixture: Record<Subject, number> = { biology: 78, physics: 62, chemistry: 55, english: 81 }
+export const bestFixture: Record<Subject, number | null> = { biology: 78, physics: 62, chemistry: 55, english: 81, computer_studies: null }

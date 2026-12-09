@@ -4806,5 +4806,1207 @@
    },
    "answer": "C"
   }
+ ],
+ "computer_studies": [
+  {
+   "id": "cs-001",
+   "source": "JAMB 2022",
+   "question": "A word processor can be used to ____",
+   "options": {
+    "A": "write text",
+    "B": "edit text",
+    "C": "print text",
+    "D": "all of these"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-002",
+   "source": "JAMB 2022",
+   "question": "The function of an assembler is to ____",
+   "options": {
+    "A": "convert BASIC language to machine language",
+    "B": "convert high level language to machine language",
+    "C": "convert assembly language to machine language",
+    "D": "convert assembly language into high level language"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-003",
+   "source": "JAMB 2022",
+   "question": "A computer can't boot if it does not have ____",
+   "options": {
+    "A": "a compiler",
+    "B": "a loader",
+    "C": "an operating system",
+    "D": "an assembler"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-004",
+   "source": "JAMB 2022",
+   "question": "The Caps Lock key on a keyboard is used to ____",
+   "options": {
+    "A": "move to the previous page",
+    "B": "delete files",
+    "C": "switch between upper and lower case letters",
+    "D": "space texts"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-005",
+   "source": "JAMB 2022",
+   "question": "Which key deletes text?",
+   "options": {
+    "A": "Arrow keys",
+    "B": "Enter key",
+    "C": "Backspace key",
+    "D": "Esc key"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-006",
+   "source": "JAMB 2022",
+   "question": "What does WAN stand for?",
+   "options": {
+    "A": "World application network",
+    "B": "Wide area network",
+    "C": "Wide acreage network",
+    "D": "Work arrangement network"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-007",
+   "source": "JAMB 2022",
+   "question": "The acronym IP in IP address stands for ____",
+   "options": {
+    "A": "Internet protocol",
+    "B": "Internet password",
+    "C": "International processing",
+    "D": "Internet processing"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-008",
+   "source": "JAMB 2022",
+   "question": "Which of the following does not belong to the group?",
+   "options": {
+    "A": "Primary memory",
+    "B": "Main memory",
+    "C": "External memory",
+    "D": "Internal memory"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-009",
+   "source": "JAMB 2022",
+   "question": "Storage which retains data after power is cut off is called",
+   "options": {
+    "A": "volatile storage",
+    "B": "non-volatile storage",
+    "C": "sequential storage",
+    "D": "direct storage"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-010",
+   "source": "JAMB 2022",
+   "question": "An inventory management program can assist with ____",
+   "options": {
+    "A": "distribution",
+    "B": "purchasing",
+    "C": "planning",
+    "D": "all of the above"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-011",
+   "source": "JAMB 2022",
+   "question": "Encryption helps with what?",
+   "options": {
+    "A": "Spam messages",
+    "B": "Identifying the source of a message",
+    "C": "Safe delivery of messages to the destination without being accessed by a third party",
+    "D": "Interpretation of messages and digital data"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-012",
+   "source": "JAMB 2022",
+   "question": "Cracking comes under ____",
+   "options": {
+    "A": "website service",
+    "B": "transcription",
+    "C": "computer crime",
+    "D": "data security"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-013",
+   "source": "JAMB 2022",
+   "question": "What is a computer file?",
+   "options": {
+    "A": "A computer program",
+    "B": "A document like a bunch of text",
+    "C": "A place on a computer where information is stored in a package",
+    "D": "A physical paper document that explains how a computer works"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-014",
+   "source": "JAMB 2022",
+   "question": "When does the output of a NAND gate equal 1?",
+   "options": {
+    "A": "Whenever a 0 is present at an input",
+    "B": "Only when all inputs are 0",
+    "C": "Whenever a 1 is present at an input",
+    "D": "Only when all inputs are 1"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-015",
+   "source": "JAMB 2022",
+   "question": "A 2-input gate that can be used to pass a digital waveform unchanged at certain times and inverted at other times is the ____",
+   "options": {
+    "A": "AND gate",
+    "B": "OR gate",
+    "C": "NAND gate",
+    "D": "XOR gate"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-016",
+   "source": "JAMB 2022",
+   "question": "End users are able to operate at the ____ tier.",
+   "options": {
+    "A": "model",
+    "B": "application",
+    "C": "data",
+    "D": "presentation"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-017",
+   "source": "JAMB 2022",
+   "question": "A tier in which the database resides along with the query processing language is called the",
+   "options": {
+    "A": "application tier",
+    "B": "data tier",
+    "C": "presentation tier",
+    "D": "model tier"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-018",
+   "source": "JAMB 2022",
+   "question": "Java is a ____ language.",
+   "options": {
+    "A": "high level",
+    "B": "low level",
+    "C": "machine",
+    "D": "algorithm"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-019",
+   "source": "JAMB 2022",
+   "question": "How many different values can a bit have?",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "10",
+    "D": "256"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-020",
+   "source": "JAMB 2022",
+   "question": "The binary system has a radix of ____",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "1/2"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-021",
+   "source": "JAMB 2022",
+   "question": "Which of the following is termed the minimum error code?",
+   "options": {
+    "A": "Binary code",
+    "B": "Gray code",
+    "C": "Excess-3 code",
+    "D": "Octal code"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-022",
+   "source": "JAMB 2022",
+   "question": "The set of rules that defines the combination of symbols that are considered to be correctly structured statements or expressions in a language is called ____",
+   "options": {
+    "A": "syntax",
+    "B": "instruction",
+    "C": "program",
+    "D": "domain"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-023",
+   "source": "JAMB 2022",
+   "question": "What controls the way in which the computer system functions and provides a means by which users can interact with the computer?",
+   "options": {
+    "A": "Application software",
+    "B": "Internet",
+    "C": "Operating system",
+    "D": "Control unit"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-024",
+   "source": "JAMB 2022",
+   "question": "A light-sensitive device that converts drawings, printed text or other images into digital form is a",
+   "options": {
+    "A": "keyboard",
+    "B": "plotter",
+    "C": "scanner",
+    "D": "OMR"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-025",
+   "source": "JAMB 2022",
+   "question": "The device primarily used to provide hardcopy is the",
+   "options": {
+    "A": "printer",
+    "B": "card reader",
+    "C": "computer console",
+    "D": "CRT"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-026",
+   "source": "JAMB 2022",
+   "question": "The combination of the arithmetic and logic unit and the ____ unit makes up the central processing unit.",
+   "options": {
+    "A": "input",
+    "B": "memory",
+    "C": "control",
+    "D": "I/O"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-027",
+   "source": "JAMB 2022",
+   "question": "____ is the conversion of computer data from one format to another.",
+   "options": {
+    "A": "Data conversion",
+    "B": "Data implementation",
+    "C": "Data transmission",
+    "D": "Data transfer"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-028",
+   "source": "JAMB 2022",
+   "question": "The delete permission allows one to ____",
+   "options": {
+    "A": "share music",
+    "B": "delete or remove files and directories",
+    "C": "read files and directories",
+    "D": "modify files and directories"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-029",
+   "source": "JAMB 2022",
+   "question": "What is the major function of system software?",
+   "options": {
+    "A": "Giving utility",
+    "B": "Making navigation easier for the user",
+    "C": "Controlling the computer system",
+    "D": "Maintaining the system"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-030",
+   "source": "JAMB 2022",
+   "question": "Which generation of computers had the most expensive operating cost?",
+   "options": {
+    "A": "First",
+    "B": "Second",
+    "C": "Third",
+    "D": "Fourth"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-031",
+   "source": "JAMB 2022",
+   "question": "What does a linker program do?",
+   "options": {
+    "A": "It places the program in memory for execution",
+    "B": "It relocates the program to execute from the specific memory area allocated to it",
+    "C": "It links the program with other programs needed for its execution",
+    "D": "It interfaces the program with the entities generating its input data"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-032",
+   "source": "JAMB 2022",
+   "question": "In which situation does a running application remain active?",
+   "options": {
+    "A": "When you log off",
+    "B": "When the user is switched",
+    "C": "When you shut down",
+    "D": "When you reboot"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-033",
+   "source": "JAMB 2022",
+   "question": "Internet Explorer is used for ____",
+   "options": {
+    "A": "viewing movies",
+    "B": "listening to music",
+    "C": "drawing",
+    "D": "viewing web pages"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-034",
+   "source": "JAMB 2022",
+   "question": "What does LAN stand for?",
+   "options": {
+    "A": "Land area network",
+    "B": "Local arrangement network",
+    "C": "Legal alternative network",
+    "D": "Local area network"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-035",
+   "source": "JAMB 2022",
+   "question": "The Internet is an example of which computer network?",
+   "options": {
+    "A": "LAN",
+    "B": "MAN",
+    "C": "CAN",
+    "D": "WAN"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-036",
+   "source": "JAMB 2022",
+   "question": "A permanent memory which holds the data and instructions to start up the computer and does not erase data after power off is",
+   "options": {
+    "A": "Network interface card",
+    "B": "CPU",
+    "C": "RAM",
+    "D": "ROM"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-037",
+   "source": "JAMB 2022",
+   "question": "A displayed list of program options from which users can select is called a",
+   "options": {
+    "A": "icon",
+    "B": "option",
+    "C": "selection",
+    "D": "menu"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-038",
+   "source": "JAMB 2022",
+   "question": "Illegal access to a network or computer system is ____",
+   "options": {
+    "A": "security",
+    "B": "cracking",
+    "C": "virus",
+    "D": "piracy"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-039",
+   "source": "JAMB 2023",
+   "question": "Which of the following is used for modulation and demodulation?",
+   "options": {
+    "A": "Gateway",
+    "B": "Protocol",
+    "C": "Modem",
+    "D": "Multiplexer"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-040",
+   "source": "JAMB 2023",
+   "question": "When records are given a new value, it is called",
+   "options": {
+    "A": "updating",
+    "B": "insertion",
+    "C": "deletion",
+    "D": "retrieval"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-041",
+   "source": "JAMB 2023",
+   "question": "Computers that are designed to perform complex calculations extremely rapidly are called",
+   "options": {
+    "A": "supercomputers",
+    "B": "microcomputers",
+    "C": "laptops",
+    "D": "mainframe computers"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-042",
+   "source": "JAMB 2023",
+   "question": "A set of moral principles that regulate the use of computers is called",
+   "options": {
+    "A": "cyber security guidelines",
+    "B": "computer ethics",
+    "C": "computer safety laws",
+    "D": "computer rules"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-043",
+   "source": "JAMB 2023",
+   "question": "A computer code that spreads without user interaction and can cause network performance problems is",
+   "options": {
+    "A": "a trojan",
+    "B": "a computer worm",
+    "C": "spyware",
+    "D": "a computer virus"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-044",
+   "source": "JAMB 2023",
+   "question": "What category of application package does Microsoft Excel belong to?",
+   "options": {
+    "A": "Word processing packages",
+    "B": "Graphics packages",
+    "C": "Database management packages",
+    "D": "Spreadsheet packages"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-045",
+   "source": "JAMB 2023",
+   "question": "The following are input devices except",
+   "options": {
+    "A": "mouse",
+    "B": "monitor",
+    "C": "keyboard",
+    "D": "joystick"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-046",
+   "source": "JAMB 2023",
+   "question": "A type of application software that combines the abilities of several general-purpose applications in one program is",
+   "options": {
+    "A": "graphics packages",
+    "B": "integrated packages",
+    "C": "multipurpose application",
+    "D": "database management packages"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-047",
+   "source": "JAMB 2023",
+   "question": "What is the function of the Escape key?",
+   "options": {
+    "A": "To shut down the computer",
+    "B": "To start an application",
+    "C": "To interrupt or cancel the current process or running program",
+    "D": "To delete a file/folder"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-048",
+   "source": "JAMB 2023",
+   "question": "A set of programs that direct computers to perform specific information processing activities for end users is",
+   "options": {
+    "A": "system software",
+    "B": "operating system",
+    "C": "application software",
+    "D": "translators"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-049",
+   "source": "JAMB 2023",
+   "question": "What protocol is used between email servers?",
+   "options": {
+    "A": "SMTP",
+    "B": "SNMP",
+    "C": "FTP",
+    "D": "POP"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-050",
+   "source": "JAMB 2023",
+   "question": "The following are methods of file security except",
+   "options": {
+    "A": "hacking",
+    "B": "use of password",
+    "C": "use of backup",
+    "D": "use of anti-virus"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-051",
+   "source": "JAMB 2023",
+   "question": "The first step in a CPU instruction cycle is",
+   "options": {
+    "A": "decode",
+    "B": "get",
+    "C": "fetch",
+    "D": "execute"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-052",
+   "source": "JAMB 2023",
+   "question": "Which of the following is not an example of a graphics package?",
+   "options": {
+    "A": "Freelance",
+    "B": "Quattro Pro",
+    "C": "CorelDraw",
+    "D": "Harvard Graphics"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-053",
+   "source": "JAMB 2023",
+   "question": "The process of finding and correcting errors in program code is called",
+   "options": {
+    "A": "testing",
+    "B": "debugging",
+    "C": "editing",
+    "D": "coding"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-054",
+   "source": "JAMB 2023",
+   "question": "Which of the following is not a third generation language?",
+   "options": {
+    "A": "FORTRAN",
+    "B": "COBOL",
+    "C": "Assembly language",
+    "D": "BASIC"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-055",
+   "source": "JAMB 2023",
+   "question": "Which of these commands will reboot the computer?",
+   "options": {
+    "A": "Ctrl + Alt + Del",
+    "B": "Ctrl + Del",
+    "C": "Ctrl + Alt + C",
+    "D": "Ctrl + Alt"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-056",
+   "source": "JAMB 2023",
+   "question": "The type of database in which data in different files are connected by using common data elements or a key field is",
+   "options": {
+    "A": "relational database",
+    "B": "network database",
+    "C": "hierarchical database",
+    "D": "object-oriented database"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-057",
+   "source": "JAMB 2023",
+   "question": "Anti-virus software is an example of",
+   "options": {
+    "A": "utility programs",
+    "B": "operating systems",
+    "C": "application software",
+    "D": "translators"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-058",
+   "source": "JAMB 2023",
+   "question": "What is the shortcut for creating a new document?",
+   "options": {
+    "A": "Ctrl + N",
+    "B": "Ctrl + O",
+    "C": "Ctrl + Q",
+    "D": "Ctrl + M"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-059",
+   "source": "JAMB 2023",
+   "question": "Which of the following is a valid variable name in Python?",
+   "options": {
+    "A": "my_variable$",
+    "B": "my_variable",
+    "C": "my-variable",
+    "D": "1my_variable"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-060",
+   "source": "JAMB 2023",
+   "question": "How many bits are in one nibble?",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "8",
+    "D": "16"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-061",
+   "source": "WAEC 2023",
+   "question": "An advantage of bus topology over star topology is that",
+   "options": {
+    "A": "it is stronger than star topology",
+    "B": "it is more expensive than star topology",
+    "C": "its components are more easily removed than in star topology",
+    "D": "it requires less cable length than star topology"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-062",
+   "source": "WAEC 2023",
+   "question": "The main distinguishing feature of fifth generation computers is",
+   "options": {
+    "A": "artificial intelligence",
+    "B": "versatility",
+    "C": "extremely low cost",
+    "D": "liberal use of microprocessors"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-063",
+   "source": "WAEC 2023",
+   "question": "Machine language instruction codes are expressed in",
+   "options": {
+    "A": "hexadecimal",
+    "B": "EBCDIC",
+    "C": "ASCII",
+    "D": "binary"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-064",
+   "source": "WAEC 2023",
+   "question": "A wait state of zero in hardware means the",
+   "options": {
+    "A": "memory is faster than the processor",
+    "B": "processor speed is higher than that of the memory",
+    "C": "processor speed is lower than that of the memory",
+    "D": "processor and the memory are equally matched in speed"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-065",
+   "source": "WAEC 2023",
+   "question": "The following are effects of file insecurity except",
+   "options": {
+    "A": "file corruption",
+    "B": "data use",
+    "C": "data loss",
+    "D": "data overwriting"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-066",
+   "source": "WAEC 2023",
+   "question": "The command used for adding comments in QBASIC programming is",
+   "options": {
+    "A": "PRINT",
+    "B": "REM",
+    "C": "CLS",
+    "D": "INPUT"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-067",
+   "source": "WAEC 2023",
+   "question": "The BCD equivalent of 135 is",
+   "options": {
+    "A": "100110101",
+    "B": "001011101",
+    "C": "000100110101",
+    "D": "111101"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-068",
+   "source": "WAEC 2023",
+   "question": "A good algorithm must be",
+   "options": {
+    "A": "detailed and verbose",
+    "B": "sequential and lengthy",
+    "C": "consistent and continuous",
+    "D": "concise and finite"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-069",
+   "source": "WAEC 2023",
+   "question": "The central processing unit consists of the",
+   "options": {
+    "A": "control unit, primary storage and secondary storage",
+    "B": "input, output and processing",
+    "C": "control unit, arithmetic logic unit and primary storage",
+    "D": "control unit, processing and primary storage"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-070",
+   "source": "WAEC 2023",
+   "question": "The technology used for first generation computers was",
+   "options": {
+    "A": "integrated circuits",
+    "B": "microprocessors",
+    "C": "transistors",
+    "D": "vacuum tubes"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-071",
+   "source": "WAEC 2023",
+   "question": "The radix of the hexadecimal number system is",
+   "options": {
+    "A": "10",
+    "B": "2",
+    "C": "16",
+    "D": "8"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-072",
+   "source": "WAEC 2023",
+   "question": "The process of converting data into information is known as data",
+   "options": {
+    "A": "collation",
+    "B": "processing",
+    "C": "analysis",
+    "D": "collection"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-073",
+   "source": "WAEC 2023",
+   "question": "A BIOS configuration program that allows a Windows user to configure attributes such as password, time and date is called",
+   "options": {
+    "A": "GRUB",
+    "B": "Bootstrap",
+    "C": "CMOS setup",
+    "D": "BIOS drivers"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-074",
+   "source": "WAEC 2023",
+   "question": "The software responsible for allocating and managing system resources is called",
+   "options": {
+    "A": "utility software",
+    "B": "driver",
+    "C": "translator",
+    "D": "operating system"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-075",
+   "source": "WAEC 2023",
+   "question": "Which of the following commands can be used to switch between open windows?",
+   "options": {
+    "A": "Alt + F4",
+    "B": "Alt + Tab",
+    "C": "Ctrl + F",
+    "D": "Ctrl + D"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-076",
+   "source": "WAEC 2023",
+   "question": "During the booting process in Windows, the Master Boot Record is loaded by the",
+   "options": {
+    "A": "BIOS",
+    "B": "Init",
+    "C": "Kernel",
+    "D": "GRUB"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-077",
+   "source": "WAEC 2023",
+   "question": "Personalized letters which can be sent to many people can be produced using",
+   "options": {
+    "A": "template",
+    "B": "mail merge",
+    "C": "query",
+    "D": "macros"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-078",
+   "source": "WAEC 2023",
+   "question": "An input device that converts an image into text is known as",
+   "options": {
+    "A": "scanner",
+    "B": "optical mark reader",
+    "C": "barcode reader",
+    "D": "optical character reader"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-079",
+   "source": "WAEC 2023",
+   "question": "The command used to seek assistance in Microsoft Disk Operating System is",
+   "options": {
+    "A": "ATTRIB",
+    "B": "/S",
+    "C": "/?",
+    "D": "HELPER"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-080",
+   "source": "WAEC 2023",
+   "question": "Which of the following is an example of information?",
+   "options": {
+    "A": "Recorded observation",
+    "B": "Average score of students in a test",
+    "C": "List of items",
+    "D": "Student's score in a test"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-081",
+   "source": "WAEC 2023",
+   "question": "The keys Ctrl + W in MS Word",
+   "options": {
+    "A": "close the current window",
+    "B": "update the current web page",
+    "C": "open the print dialogue box",
+    "D": "save the current file"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-082",
+   "source": "WAEC 2023",
+   "question": "The speed of data transfer can be affected by the following factors except",
+   "options": {
+    "A": "address bus width",
+    "B": "broadband status",
+    "C": "data bus width",
+    "D": "clock speed"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-083",
+   "source": "WAEC 2023",
+   "question": "The unit of the computer system that directs and supervises other units is called the",
+   "options": {
+    "A": "memory unit",
+    "B": "control unit",
+    "C": "arithmetic logic unit",
+    "D": "accumulator"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-084",
+   "source": "WAEC 2022",
+   "question": "One-millionth of a second is also referred to as a",
+   "options": {
+    "A": "nanosecond",
+    "B": "microsecond",
+    "C": "millisecond",
+    "D": "picosecond"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-085",
+   "source": "WAEC 2022",
+   "question": "Examples of quantitative data types are",
+   "options": {
+    "A": "continuous and discrete",
+    "B": "local and foreign",
+    "C": "nominal and ordinal",
+    "D": "primary and secondary"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-086",
+   "source": "WAEC 2022",
+   "question": "One difference between data and information is that",
+   "options": {
+    "A": "data is meaningful while information is not meaningful",
+    "B": "data are raw facts and figures while information is processed",
+    "C": "information is independent of data while data is dependent on information",
+    "D": "information is the raw material while data is the end product of information"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-087",
+   "source": "WAEC 2022",
+   "question": "The following are examples of information except",
+   "options": {
+    "A": "area of a circle",
+    "B": "circumference of a circle",
+    "C": "perimeter of a rectangle",
+    "D": "plain shape of a rectangle"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-088",
+   "source": "WAEC 2022",
+   "question": "Modern computers, compared to earlier computers, are",
+   "options": {
+    "A": "less reliable",
+    "B": "faster and larger",
+    "C": "larger and stronger",
+    "D": "faster and smaller"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-089",
+   "source": "WAEC 2022",
+   "question": "What type of computer would be most suitable for a student who lives in a remote village without constant electricity?",
+   "options": {
+    "A": "Desktop computer",
+    "B": "Laptop computer",
+    "C": "Mainframe computer",
+    "D": "Minicomputer"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-090",
+   "source": "WAEC 2022",
+   "question": "EDSAC was produced using a concept known as",
+   "options": {
+    "A": "circuit switching",
+    "B": "packet routing",
+    "C": "packet switching",
+    "D": "stored program"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-091",
+   "source": "WAEC 2022",
+   "question": "How many binary digits are contained in 10MB of a memory stick?",
+   "options": {
+    "A": "10 x 1024",
+    "B": "10 x 1024 x 8",
+    "C": "10 x 1024 x 1024",
+    "D": "10 x 1024 x 1024 x 8"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-092",
+   "source": "WAEC 2021",
+   "question": "Data created by the user is called",
+   "options": {
+    "A": "primary data",
+    "B": "qualitative data",
+    "C": "quantitative data",
+    "D": "secondary data"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-093",
+   "source": "WAEC 2021",
+   "question": "The sequence of operation of a computer is",
+   "options": {
+    "A": "accept data, process data and produce output",
+    "B": "accept data, produce data and produce information",
+    "C": "produce data, supply data and produce output",
+    "D": "process data, produce data and display information"
+   },
+   "answer": "A"
+  },
+  {
+   "id": "cs-094",
+   "source": "WAEC 2021",
+   "question": "Which of the following descriptions is not true about data?",
+   "options": {
+    "A": "It can be converted to information",
+    "B": "It is a collection of raw facts and figures",
+    "C": "It is unorganized",
+    "D": "It is used for decision making"
+   },
+   "answer": "D"
+  },
+  {
+   "id": "cs-095",
+   "source": "WAEC 2021",
+   "question": "Which of the following statements is true about supercomputers? They",
+   "options": {
+    "A": "can fit on a single small chip",
+    "B": "are easily affordable",
+    "C": "can process billions of operations in a second",
+    "D": "are found across various homes and offices"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-096",
+   "source": "WAEC 2021",
+   "question": "A collection of wires through which data are transmitted from one part of the computer to another is known as a",
+   "options": {
+    "A": "address",
+    "B": "bus",
+    "C": "driver",
+    "D": "register"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-097",
+   "source": "WAEC 2021",
+   "question": "The total possible combinations of the input variables for a logic gate containing three input variables is",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "8",
+    "D": "12"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-098",
+   "source": "NECO 2014",
+   "question": "In order to find and load a file that has been saved, you need to select the ____ command.",
+   "options": {
+    "A": "close",
+    "B": "new",
+    "C": "open",
+    "D": "save"
+   },
+   "answer": "C"
+  },
+  {
+   "id": "cs-099",
+   "source": "NECO 2014",
+   "question": "Which of the following is not among the features of a presentation package?",
+   "options": {
+    "A": "Animation",
+    "B": "Insertion of range and cell",
+    "C": "Insertion of video and audio",
+    "D": "Slide show"
+   },
+   "answer": "B"
+  },
+  {
+   "id": "cs-100",
+   "source": "NECO 2014",
+   "question": "The central processing unit is connected to the",
+   "options": {
+    "A": "expansion boards",
+    "B": "expansion slots",
+    "C": "memory chip",
+    "D": "motherboard"
+   },
+   "answer": "D"
+  }
  ]
 }

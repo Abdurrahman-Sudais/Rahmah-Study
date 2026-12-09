@@ -1,4 +1,4 @@
-import { SUBJECTS, type Subject, type TestSubject } from './types'
+import { MIX_SUBJECTS, SUBJECTS, type Subject, type TestSubject } from './types'
 
 export type Rng = () => number
 
@@ -25,7 +25,7 @@ export function shuffle<T>(items: readonly T[], rng: Rng = Math.random): T[] {
 }
 
 /** Split `total` as evenly as possible; any remainder goes to the first subjects in order. */
-export function splitEvenly(total: number, subjects: readonly Subject[] = SUBJECTS): Record<Subject, number> {
+export function splitEvenly(total: number, subjects: readonly Subject[] = MIX_SUBJECTS): Partial<Record<Subject, number>> {
   const out = Object.fromEntries(subjects.map((s) => [s, 0])) as Record<Subject, number>
   const base = Math.floor(total / subjects.length)
   const extra = total % subjects.length
@@ -58,8 +58,8 @@ export function selectQuestions(bank: readonly BankItem[], opts: SelectOptions):
   bank.forEach((q) => bySubject.get(q.subject)?.push(q))
   const bankIndex = new Map(bank.map((q, i) => [q.id, i]))
 
-  const subjects: Subject[] = opts.subject === 'mix' ? [...SUBJECTS] : [opts.subject]
-  const want = opts.subject === 'mix' ? splitEvenly(opts.count, subjects) : ({ [opts.subject]: opts.count } as Record<Subject, number>)
+  const subjects: Subject[] = opts.subject === 'mix' ? [...MIX_SUBJECTS] : [opts.subject]
+  const want: Partial<Record<Subject, number>> = opts.subject === 'mix' ? splitEvenly(opts.count, subjects) : { [opts.subject]: opts.count }
 
   const pools = new Map(subjects.map((s) => [s, shuffle(bySubject.get(s) ?? [], rng)]))
   const picked = new Map<Subject, BankItem[]>(subjects.map((s) => [s, []]))

@@ -4,7 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { selectQuestions, type BankItem } from '@/lib/selection'
 import { signTestToken } from '@/lib/test-token'
 import { serverEnv } from '@/lib/env'
-import { isTestSubject, QUESTION_COUNTS, TIME_LIMITS_MIN, type PublicQuestion } from '@/lib/types'
+import { isTestSubject, MIX_SUBJECTS, QUESTION_COUNTS, TIME_LIMITS_MIN, type PublicQuestion } from '@/lib/types'
 
 export const dynamic = 'force-dynamic'
 
@@ -23,7 +23,7 @@ export async function POST(req: Request) {
 
   const admin = createAdminClient()
   const bankQuery = admin.from('questions').select('id, subject')
-  const { data: bank, error } = body.subject === 'mix' ? await bankQuery : await bankQuery.eq('subject', body.subject)
+  const { data: bank, error } = body.subject === 'mix' ? await bankQuery.in('subject', [...MIX_SUBJECTS]) : await bankQuery.eq('subject', body.subject)
   if (error || !bank?.length) return NextResponse.json({ error: 'Could not load questions.' }, { status: 500 })
 
   const ids = selectQuestions(bank as BankItem[], { subject: body.subject, count, shuffle: body.shuffle !== false })

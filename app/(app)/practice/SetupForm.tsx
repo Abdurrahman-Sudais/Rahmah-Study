@@ -8,7 +8,7 @@ import { SelectRow } from '@/components/ui/SelectRow'
 import { Toggle } from '@/components/ui/Toggle'
 import { splitEvenly } from '@/lib/selection'
 import { clearTest, loadTest, saveTest, type StoredTest } from '@/lib/test-storage'
-import { QUESTION_COUNTS, SUBJECT_LABEL, SUBJECTS, TIME_LIMITS_MIN, type TestSubject } from '@/lib/types'
+import { MIX_SUBJECTS, QUESTION_COUNTS, SUBJECT_LABEL, SUBJECTS, TIME_LIMITS_MIN, type TestSubject } from '@/lib/types'
 
 export function SetupForm({ name, initialSubject }: { name: string; initialSubject: TestSubject }) {
   const router = useRouter()
@@ -119,7 +119,7 @@ export function SetupForm({ name, initialSubject }: { name: string; initialSubje
         </p>
         <p className="text-small text-ink">
           {subject === 'mix'
-            ? `${SUBJECTS.map((s) => `${per[s]} ${SUBJECT_LABEL[s]}`).join(', ')} · about ${secsEach} seconds per question`
+            ? `${MIX_SUBJECTS.map((s) => `${per[s]} ${SUBJECT_LABEL[s]}`).join(', ')} · about ${secsEach} seconds per question`
             : `${SUBJECT_LABEL[subject]} · about ${secsEach} seconds per question`}
         </p>
       </div>

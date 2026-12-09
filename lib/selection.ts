@@ -1,4 +1,4 @@
-import { MIX_SUBJECTS, SUBJECTS, type Subject, type TestSubject } from './types'
+import { MIX_SUBJECTS, orderSubjects, SUBJECTS, type Subject } from './types'
 
 export type Rng = () => number
 
@@ -34,7 +34,8 @@ export function splitEvenly(total: number, subjects: readonly Subject[] = MIX_SU
 }
 
 export interface SelectOptions {
-  subject: TestSubject
+  /** One or more subjects; the count is split equally across them. */
+  subjects: readonly Subject[]
   count: number
   /** On: questions come in a random order (mixed across subjects). Off: grouped by subject, bank order. */
   shuffle: boolean
@@ -58,8 +59,9 @@ export function selectQuestions(bank: readonly BankItem[], opts: SelectOptions):
   bank.forEach((q) => bySubject.get(q.subject)?.push(q))
   const bankIndex = new Map(bank.map((q, i) => [q.id, i]))
 
-  const subjects: Subject[] = opts.subject === 'mix' ? [...MIX_SUBJECTS] : [opts.subject]
-  const want: Partial<Record<Subject, number>> = opts.subject === 'mix' ? splitEvenly(opts.count, subjects) : { [opts.subject]: opts.count }
+  const subjects = orderSubjects(opts.subjects)
+  if (subjects.length === 0) return []
+  const want = splitEvenly(opts.count, subjects)
 
   const pools = new Map(subjects.map((s) => [s, shuffle(bySubject.get(s) ?? [], rng)]))
   const picked = new Map<Subject, BankItem[]>(subjects.map((s) => [s, []]))

@@ -2,17 +2,21 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/Button'
+import { CheckRow } from '@/components/ui/CheckRow'
 import { ChoiceChip } from '@/components/ui/ChoiceChip'
 import { Icon } from '@/components/ui/Icon'
-import { SelectRow } from '@/components/ui/SelectRow'
 import { Toggle } from '@/components/ui/Toggle'
+import { cx } from '@/lib/cx'
 import { splitEvenly } from '@/lib/selection'
-import { clearTest, loadTest, saveTest, type StoredTest } from '@/lib/test-storage'
-import { MIX_SUBJECTS, QUESTION_COUNTS, SUBJECT_LABEL, SUBJECTS, TIME_LIMITS_MIN, type TestSubject } from '@/lib/types'
+import { clearTest, loadTest, saveTest, storedTestLabel, type StoredTest } from '@/lib/test-storage'
+import { MIX_SUBJECTS, orderSubjects, QUESTION_COUNTS, SUBJECT_LABEL, SUBJECTS, subjectsLabel, TIME_LIMITS_MIN, type Subject } from '@/lib/types'
 
-export function SetupForm({ name, initialSubject }: { name: string; initialSubject: TestSubject }) {
+const same = (a: readonly Subject[], b: readonly Subject[]) => a.length === b.length && a.every((s) => b.includes(s))
+
+export function SetupForm({ name, initialSubjects, counts }: { name: string; initialSubjects: Subject[]; counts: Record<Subject, number> }) {
   const router = useRouter()
-  const [subject, setSubject] = useState<TestSubject>(initialSubject)
+  const available = SUBJECTS.filter((s) => counts[s] > 0)
+  const [subjects, setSubjects] = useState<Subject[]>(orderSubjects(initialSubjects.filter((s) => counts[s] > 0)))
   const [count, setCount] = useState<number>(40)
   const [minutes, setMinutes] = useState<number>(30)
   const [shuffle, setShuffle] = useState(true)
@@ -22,18 +26,26 @@ export function SetupForm({ name, initialSubject }: { name: string; initialSubje
 
   useEffect(() => setUnfinished(loadTest()), [])
 
+  const toggle = (s: Subject) => setSubjects((cur) => orderSubjects(cur.includes(s) ? cur.filter((x) => x !== s) : [...cur, s]))
+  const utmeReady = MIX_SUBJECTS.every((s) => counts[s] > 0)
+  const presets: { label: string; pick: Subject[] }[] = [
+    ...(utmeReady ? [{ label: 'UTME four', pick: [...MIX_SUBJECTS] }] : []),
+    ...(available.length > 1 ? [{ label: 'All', pick: available }] : []),
+  ]
+
   async function start() {
+    if (subjects.length === 0) return
     setBusy(true)
     setError(null)
     try {
       const res = await fetch('/api/test/start', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ subject, count, minutes, shuffle }),
+        body: JSON.stringify({ subjects, count, minutes, shuffle }),
       })
       const data = await res.json()
       if (!res.ok) throw new Error(data.error ?? 'Could not start the test.')
-      saveTest({ token: data.token, subject: data.subject, questions: data.questions, limitS: data.limitS, clientStartedAt: Date.now(), answers: {}, current: 0 })
+      saveTest({ token: data.token, subject: data.subject, subjects: data.subjects, questions: data.questions, limitS: data.limitS, clientStartedAt: Date.now(), answers: {}, current: 0 })
       router.push('/test')
     } catch (e) {
       setError(navigator.onLine ? (e as Error).message : 'You’re offline. Connect to start a new test — tests you’ve started keep working offline.')
@@ -41,12 +53,8 @@ export function SetupForm({ name, initialSubject }: { name: string; initialSubje
     }
   }
 
-  const per = splitEvenly(count)
+  const per = splitEvenly(count, subjects)
   const secsEach = Math.round((minutes * 60) / count)
-  const options: { value: TestSubject; title: string; subtitle?: string }[] = [
-    { value: 'mix', title: 'All four (UTME mix)', subtitle: 'Biology, Physics, Chemistry, English — split equally' },
-    ...SUBJECTS.map((s) => ({ value: s as TestSubject, title: SUBJECT_LABEL[s] })),
-  ]
 
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-6">
@@ -55,7 +63,7 @@ export function SetupForm({ name, initialSubject }: { name: string; initialSubje
       {unfinished && (
         <div className="flex flex-col gap-3 rounded-md border border-border bg-surface p-4" role="status">
           <p className="text-body">
-            <strong>You have an unfinished {SUBJECT_LABEL[unfinished.subject]} test</strong> ({Object.keys(unfinished.answers).length} of {unfinished.questions.length} answered).
+            <strong>You have an unfinished {storedTestLabel(unfinished)} test</strong> ({Object.keys(unfinished.answers).length} of {unfinished.questions.length} answered).
           </p>
           <div className="flex gap-3">
             <Button variant="primary" onClick={() => router.push('/test')} className="flex-1">
@@ -76,10 +84,46 @@ export function SetupForm({ name, initialSubject }: { name: string; initialSubje
       )}
 
       <fieldset className="flex flex-col gap-3">
-        <legend className="mb-3 text-label">Subject</legend>
-        <div role="radiogroup" aria-label="Subject" className="flex flex-col gap-3">
-          {options.map((o) => (
-            <SelectRow key={o.value} title={o.title} subtitle={o.subtitle} selected={subject === o.value} onSelect={() => setSubject(o.value)} />
+        <legend className="sr-only">Subjects</legend>
+        <div className="flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
+          <div className="flex flex-col gap-0.5">
+            <span className="text-label" aria-hidden="true">
+              Subjects
+            </span>
+            <span className="text-small text-muted">Tick one or more. Questions are shared equally between them.</span>
+          </div>
+          {presets.length > 0 && (
+            <div className="flex gap-2" aria-label="Quick picks">
+              {presets.map((p) => {
+                const on = same(subjects, p.pick)
+                return (
+                  <button
+                    key={p.label}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => setSubjects(on ? [] : p.pick)}
+                    className={cx(
+                      'h-11 rounded-full px-4 text-label transition active:scale-[0.97]',
+                      on ? 'border-2 border-primary bg-mint text-primary' : 'border border-border bg-surface text-ink hover:border-border-strong',
+                    )}
+                  >
+                    {p.label}
+                  </button>
+                )
+              })}
+            </div>
+          )}
+        </div>
+        <div className="flex flex-col gap-3">
+          {SUBJECTS.map((s) => (
+            <CheckRow
+              key={s}
+              title={SUBJECT_LABEL[s]}
+              subtitle={counts[s] > 0 ? `${counts[s]} questions` : 'Coming soon'}
+              checked={subjects.includes(s)}
+              disabled={counts[s] === 0}
+              onToggle={() => toggle(s)}
+            />
           ))}
         </div>
       </fieldset>
@@ -113,15 +157,19 @@ export function SetupForm({ name, initialSubject }: { name: string; initialSubje
         <Toggle id="shuffle" checked={shuffle} onChange={setShuffle} label="Shuffle questions" />
       </div>
 
-      <div className="flex flex-col gap-1 rounded-md bg-mint p-4" aria-live="polite">
-        <p className="text-body font-semibold text-primary">
-          {count} questions · {minutes} minutes
-        </p>
-        <p className="text-small text-ink">
-          {subject === 'mix'
-            ? `${MIX_SUBJECTS.map((s) => `${per[s]} ${SUBJECT_LABEL[s]}`).join(', ')} · about ${secsEach} seconds per question`
-            : `${SUBJECT_LABEL[subject]} · about ${secsEach} seconds per question`}
-        </p>
+      <div className={cx('flex flex-col gap-1 rounded-md p-4', subjects.length ? 'bg-mint' : 'border border-dashed border-border-strong bg-surface')} aria-live="polite">
+        {subjects.length === 0 ? (
+          <p className="text-body font-semibold text-ink">Tick at least one subject to start.</p>
+        ) : (
+          <>
+            <p className="text-body font-semibold text-primary">
+              {subjectsLabel(subjects)} · {count} questions · {minutes} minutes
+            </p>
+            <p className="text-small text-ink">
+              {subjects.length > 1 ? `${subjects.map((s) => `${per[s]} ${SUBJECT_LABEL[s]}`).join(', ')} · ` : ''}about {secsEach} seconds per question
+            </p>
+          </>
+        )}
       </div>
 
       {error && (
@@ -130,7 +178,7 @@ export function SetupForm({ name, initialSubject }: { name: string; initialSubje
         </p>
       )}
 
-      <Button variant="primary" size="lg" className="w-full" onClick={start} disabled={busy} aria-busy={busy}>
+      <Button variant="primary" size="lg" className="w-full" onClick={start} disabled={busy || subjects.length === 0} aria-busy={busy}>
         {busy ? 'Getting your questions…' : 'Start test'}
       </Button>
     </div>

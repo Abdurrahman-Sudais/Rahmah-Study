@@ -1,10 +1,12 @@
-import type { Choice, PublicQuestion, TestSubject } from './types'
+import { SUBJECT_LABEL, subjectsLabel, type Choice, type PublicQuestion, type Subject, type TestSubject } from './types'
 
 const KEY = 'rpr-test-v1'
 
 export interface StoredTest {
   token: string
   subject: TestSubject
+  /** The subjects chosen for this test (missing on tests saved before multi-subject tests existed). */
+  subjects?: Subject[]
   questions: PublicQuestion[]
   limitS: number
   /** Device clock when the test began; the countdown runs from this so refreshes don't reset it. */
@@ -38,6 +40,11 @@ export function clearTest() {
   try {
     localStorage.removeItem(KEY)
   } catch {}
+}
+
+/** "Physics & Chemistry", "UTME mix", "Biology"… for a test in progress. */
+export function storedTestLabel(t: Pick<StoredTest, 'subject' | 'subjects'>): string {
+  return t.subjects?.length ? subjectsLabel(t.subjects) : SUBJECT_LABEL[t.subject]
 }
 
 export function secondsLeft(t: Pick<StoredTest, 'clientStartedAt' | 'limitS'>, now = Date.now()) {

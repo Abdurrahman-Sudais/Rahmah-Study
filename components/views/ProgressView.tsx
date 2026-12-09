@@ -7,7 +7,7 @@ import { SubjectBars } from '@/components/SubjectBars'
 import { practiceDays, subjectRows, type AttemptRow } from '@/lib/data'
 import { percent, subjectAverages, weakestSubject } from '@/lib/scoring'
 import { STUDY_TZ, visibleStreak } from '@/lib/streak'
-import { SUBJECT_LABEL } from '@/lib/types'
+import { attemptLabel, SUBJECT_LABEL } from '@/lib/types'
 import { cx } from '@/lib/cx'
 
 export interface ProgressViewProps {
@@ -101,7 +101,7 @@ export function ProgressView({ name, attempts, streakState, today, month }: Prog
                     <Link href={`/results/${a.id}`} className="flex items-center gap-3 py-3 hover:bg-subtle">
                       <div className="flex min-w-0 flex-1 flex-col">
                         <span className="text-body font-semibold">
-                          {SUBJECT_LABEL[a.subject]} · {a.total} Qs
+                          {attemptLabel(a)} · {a.total} Qs
                         </span>
                         <span className="text-small text-muted">
                           {fmt.format(new Date(a.created_at))}

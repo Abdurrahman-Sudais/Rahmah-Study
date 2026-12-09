@@ -18,10 +18,12 @@ export interface HomeViewProps {
   streak: { current: number; practisedToday: boolean }
   week: { key: string; label: string; practised: boolean; isToday: boolean }[]
   best: Record<Subject, number | null>
+  /** Questions per subject; a subject with none is shown as Coming soon. */
+  counts?: Record<Subject, number>
 }
 
 /** 01 Home (Figma frame "01 Home"). */
-export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, week, best }: HomeViewProps) {
+export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, week, best, counts }: HomeViewProps) {
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <section className="flex flex-col gap-1" aria-label="Greeting">
@@ -77,7 +79,7 @@ export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, 
         </div>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
           {SUBJECTS.map((s) => (
-            <SubjectCard key={s} subject={s} best={best[s]} />
+            <SubjectCard key={s} subject={s} best={best[s]} comingSoon={counts ? !counts[s] : false} />
           ))}
         </div>
       </section>

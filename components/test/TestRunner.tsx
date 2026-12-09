@@ -10,7 +10,7 @@ import { OptionTile } from '@/components/ui/OptionTile'
 import { SourceTag } from '@/components/ui/SourceTag'
 import type { CellState } from '@/components/ui/GridCell'
 import { QuestionGrid } from './QuestionGrid'
-import { clearTest, loadTest, saveTest, secondsLeft as calcLeft, type StoredTest } from '@/lib/test-storage'
+import { clearTest, loadTest, saveTest, secondsLeft as calcLeft, storedTestLabel, type StoredTest } from '@/lib/test-storage'
 import { CHOICES, SUBJECT_LABEL, type Choice } from '@/lib/types'
 
 type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
@@ -177,7 +177,7 @@ export function TestRunner({ name }: { name: string }) {
             <Wordmark />
           </div>
           <div className="flex min-w-0 flex-col lg:items-center">
-            <span className="truncate text-body font-semibold">{SUBJECT_LABEL[test.subject]}</span>
+            <span className="truncate text-body font-semibold">{storedTestLabel(test)}</span>
             <span className="truncate text-caption text-muted">{test.subject === 'mix' ? `${SUBJECT_LABEL[q.subject]} section` : 'Timed practice'}</span>
           </div>
           <div className="flex items-center gap-3">
@@ -243,7 +243,7 @@ export function TestRunner({ name }: { name: string }) {
                 Question {test.current + 1} of {total}
               </h2>
             </div>
-            <p className="text-body-lg text-ink lg:text-h3 lg:font-normal">{q.question}</p>
+            <p className="whitespace-pre-line text-body-lg text-ink lg:text-h3 lg:font-normal">{q.question}</p>
           </article>
 
           <div role="group" aria-label={`Options for question ${test.current + 1}`} className="flex flex-col gap-3">

@@ -7,13 +7,14 @@ import { SubjectBars } from '@/components/SubjectBars'
 import type { AttemptRow } from '@/lib/data'
 import { formatDuration, resultMessage } from '@/lib/messages'
 import { percent } from '@/lib/scoring'
-import { SUBJECT_LABEL, SUBJECTS } from '@/lib/types'
+import { attemptLabel, attemptSubjects, SUBJECTS } from '@/lib/types'
 
 /** 04 Results (no Figma frame yet — designed from the system). */
 export function ResultsView({ a, name, personalBest }: { a: AttemptRow; name: string; personalBest: boolean }) {
   const pct = percent(a.correct, a.total)
   const msg = resultMessage(pct, name)
   const skippedOrWrong = a.total - a.correct
+  const label = attemptLabel(a)
   const rows = SUBJECTS.filter((s) => a.by_subject?.[s]).map((s) => {
     const r = a.by_subject[s]!
     return { subject: s, percent: percent(r.correct, r.total), detail: `${r.correct}/${r.total} · ${percent(r.correct, r.total)}%` }
@@ -32,7 +33,7 @@ export function ResultsView({ a, name, personalBest }: { a: AttemptRow; name: st
           <ScoreRing correct={a.correct} total={a.total} />
           {personalBest && (
             <p className="inline-flex items-center gap-2 rounded-full bg-rose-tint px-3 py-1 text-label text-ink">
-              <Icon name="sparkles" size={16} className="text-rose" /> New personal best in {SUBJECT_LABEL[a.subject]}
+              <Icon name="sparkles" size={16} className="text-rose" /> New personal best in {label}
             </p>
           )}
         </section>
@@ -40,7 +41,7 @@ export function ResultsView({ a, name, personalBest }: { a: AttemptRow; name: st
           <ButtonLink href={`/review/${a.id}`} variant="primary" size="lg" className="w-full">
             <Icon name="eye" size={20} /> Review answers
           </ButtonLink>
-          <ButtonLink href={`/practice?subject=${a.subject}`} variant="secondary" size="lg" className="w-full">
+          <ButtonLink href={`/practice?subjects=${attemptSubjects(a).join(',')}`} variant="secondary" size="lg" className="w-full">
             <Icon name="rotate-ccw" size={20} /> Try again
           </ButtonLink>
         </div>
@@ -55,9 +56,9 @@ export function ResultsView({ a, name, personalBest }: { a: AttemptRow; name: st
         <Card className="flex flex-col gap-4" aria-labelledby="breakdown-title">
           <div className="flex items-baseline justify-between">
             <h2 id="breakdown-title" className="text-h3">
-              {a.subject === 'mix' ? 'By subject' : SUBJECT_LABEL[a.subject]}
+              {a.subject === 'mix' ? 'By subject' : label}
             </h2>
-            <span className="text-small text-muted">{SUBJECT_LABEL[a.subject]}</span>
+            <span className="text-small text-muted">{label}</span>
           </div>
           <SubjectBars rows={rows} />
         </Card>

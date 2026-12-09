@@ -1,10 +1,10 @@
 import { HomeView } from '@/components/views/HomeView'
-import { bestBySubject, getAttempts, getProfile, practiceDays, requireUser } from '@/lib/data'
+import { bestBySubject, getAttempts, getProfile, getQuestionCounts, practiceDays, requireUser } from '@/lib/data'
 import { dateKey, lastSevenDays, STUDY_TZ, visibleStreak } from '@/lib/streak'
 
 export default async function HomePage() {
   const { supabase } = await requireUser()
-  const [profile, attempts] = await Promise.all([getProfile(), getAttempts(supabase)])
+  const [profile, attempts, counts] = await Promise.all([getProfile(), getAttempts(supabase), getQuestionCounts()])
   const now = new Date()
   const today = dateKey(now)
   return (
@@ -17,6 +17,7 @@ export default async function HomePage() {
       streak={visibleStreak({ current: profile.streak_current, best: profile.streak_best, lastDay: profile.last_practice_date }, today)}
       week={lastSevenDays(practiceDays(attempts), today)}
       best={bestBySubject(attempts)}
+      counts={counts}
     />
   )
 }

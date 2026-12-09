@@ -22,7 +22,7 @@ export interface ReviewItem {
 
 type Filter = 'all' | 'wrong' | 'skipped'
 
-export function ReviewRunner({ attemptId, subject, items, correct, when }: { attemptId: string; subject: TestSubject; items: ReviewItem[]; correct: number; when: string }) {
+export function ReviewRunner({ attemptId, label, items, correct, when }: { attemptId: string; label: string; items: ReviewItem[]; correct: number; when: string }) {
   const [filter, setFilter] = useState<Filter>('all')
   const [current, setCurrent] = useState(0)
   const headingRef = useRef<HTMLHeadingElement>(null)
@@ -78,7 +78,7 @@ export function ReviewRunner({ attemptId, subject, items, correct, when }: { att
           <div className="flex flex-1 flex-col">
             <h1 className="text-h3">Review answers</h1>
             <span className="text-caption text-muted">
-              {SUBJECT_LABEL[subject]} · {when}
+              {label} · {when}
             </span>
           </div>
           <span className="rounded-full bg-mint px-3 py-1 text-label text-primary tabular">
@@ -106,7 +106,7 @@ export function ReviewRunner({ attemptId, subject, items, correct, when }: { att
                     Question {current + 1} of {items.length}
                   </h2>
                 </div>
-                <p className="text-body-lg lg:text-h3 lg:font-normal">{item.question}</p>
+                <p className="whitespace-pre-line text-body-lg lg:text-h3 lg:font-normal">{item.question}</p>
               </article>
               <div className="flex flex-col gap-3" aria-label="Options">
                 {CHOICES.map((c) => (

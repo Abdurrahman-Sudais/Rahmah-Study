@@ -2,6 +2,7 @@ import 'server-only'
 import { cache } from 'react'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
+import { createAdminClient } from '@/lib/supabase/admin'
 import { dateKey } from '@/lib/streak'
 import { percent } from '@/lib/scoring'
 import { SUBJECTS, type Subject, type TestSubject } from '@/lib/types'
@@ -62,7 +63,15 @@ export async function getAttempts(supabase: Awaited<ReturnType<typeof createClie
   return (data ?? []) as AttemptRow[]
 }
 
-/** Best % per subject, counting each subject's section of a UTME mix too. */
+/** How many questions each subject has. A subject with none yet is shown as "Coming soon". Server only (answer key table). */
+export const getQuestionCounts = cache(async function getQuestionCounts(): Promise<Record<Subject, number>> {
+  const counts = Object.fromEntries(SUBJECTS.map((s) => [s, 0])) as Record<Subject, number>
+  const { data } = await createAdminClient().from('questions').select('subject').in('subject', [...SUBJECTS])
+  for (const r of data ?? []) if (r.subject in counts) counts[r.subject as Subject]++
+  return counts
+})
+
+/** Best % per subject, counting each subject's section of a mixed test too. */
 export function bestBySubject(attempts: AttemptRow[]): Record<Subject, number | null> {
   const best = Object.fromEntries(SUBJECTS.map((s) => [s, null])) as Record<Subject, number | null>
   for (const a of attempts) {

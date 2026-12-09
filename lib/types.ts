@@ -1,7 +1,8 @@
 export const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
 export type Subject = (typeof SUBJECTS)[number]
-/** Her four UTME subjects: what "UTME mix" splits across. Computer Studies is practised on its own. */
+/** The four UTME subjects: the "UTME four" quick pick on Practise. */
 export const MIX_SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as const satisfies readonly Subject[]
+/** How a test is saved: its one subject, or 'mix' for any test of two or more (by_subject says which). */
 export type TestSubject = Subject | 'mix'
 export const CHOICES = ['A', 'B', 'C', 'D'] as const
 export type Choice = (typeof CHOICES)[number]
@@ -48,4 +49,33 @@ export function isTestSubject(x: unknown): x is TestSubject {
 }
 export function isChoice(x: unknown): x is Choice {
   return typeof x === 'string' && (CHOICES as readonly string[]).includes(x)
+}
+
+/** Known subjects from a list, de-duplicated and in the app's order; anything else is dropped. */
+export function orderSubjects(xs: readonly unknown[]): Subject[] {
+  return SUBJECTS.filter((s) => xs.includes(s))
+}
+
+const isUtmeFour = (s: readonly Subject[]) => s.length === MIX_SUBJECTS.length && MIX_SUBJECTS.every((m) => s.includes(m))
+
+/** A name for a set of subjects: "Physics", "Physics & Chemistry", "UTME mix", "All subjects"… */
+export function subjectsLabel(xs: readonly Subject[]): string {
+  const s = orderSubjects(xs)
+  if (s.length === 0) return 'Practice'
+  if (s.length === 1) return SUBJECT_LABEL[s[0]]
+  if (isUtmeFour(s)) return SUBJECT_LABEL.mix
+  if (s.length === SUBJECTS.length) return 'All subjects'
+  const names = s.map((x) => SUBJECT_LABEL[x])
+  return names.length <= 3 ? `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}` : `${names.length} subjects`
+}
+
+/** The subjects a saved test covered. Older mixed tests without a breakdown were the UTME four. */
+export function attemptSubjects(a: { subject: TestSubject; by_subject?: Partial<Record<Subject, unknown>> | null }): Subject[] {
+  if (a.subject !== 'mix') return [a.subject]
+  const keys = orderSubjects(Object.keys(a.by_subject ?? {}))
+  return keys.length ? keys : [...MIX_SUBJECTS]
+}
+
+export function attemptLabel(a: Parameters<typeof attemptSubjects>[0]): string {
+  return subjectsLabel(attemptSubjects(a))
 }

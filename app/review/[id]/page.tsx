@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 import { ReviewRunner, type ReviewItem } from '@/components/test/ReviewRunner'
 import { requireUser } from '@/lib/data'
 import { createAdminClient } from '@/lib/supabase/admin'
-import type { Choice, Subject, TestSubject } from '@/lib/types'
+import { attemptLabel, type Choice, type Subject, type TestSubject } from '@/lib/types'
 
 export const metadata: Metadata = { title: 'Review answers' }
 
@@ -12,7 +12,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
   const { supabase } = await requireUser()
   // Both reads run as Rahmah, so RLS guarantees this attempt is hers.
   const [{ data: attempt }, { data: answers }] = await Promise.all([
-    supabase.from('attempts').select('id, subject, total, correct, created_at').eq('id', id).maybeSingle(),
+    supabase.from('attempts').select('id, subject, by_subject, total, correct, created_at').eq('id', id).maybeSingle(),
     supabase.from('attempt_answers').select('question_id, position, chosen, is_correct').eq('attempt_id', id).order('position'),
   ])
   if (!attempt || !answers?.length) notFound()
@@ -40,5 +40,5 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
     .filter((x): x is ReviewItem => x !== null)
 
   const when = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', day: 'numeric', month: 'short' }).format(new Date(attempt.created_at))
-  return <ReviewRunner attemptId={attempt.id} subject={attempt.subject as TestSubject} items={items} correct={attempt.correct} when={when} />
+  return <ReviewRunner attemptId={attempt.id} label={attemptLabel({ subject: attempt.subject as TestSubject, by_subject: attempt.by_subject })} items={items} correct={attempt.correct} when={when} />
 }

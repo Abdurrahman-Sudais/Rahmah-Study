@@ -5,7 +5,8 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { parseSource } from '../lib/source.ts'
 
 type Raw = { id: string; source: string; question: string; options: Record<'A' | 'B' | 'C' | 'D', string>; answer: string }
-const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
+// Every subject in the shared question bank (Rahmah's app doesn't show mathematics; Abdurraheem's does).
+const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies', 'mathematics'] as const
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
 
 // A quoted SQL string. `$` and `;` are written as chr(36) / chr(59) so editors that split scripts into statements

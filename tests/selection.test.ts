@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import { mulberry32, selectQuestions, shuffle, splitEvenly, type BankItem } from '@/lib/selection'
-import { MIX_SUBJECTS, SUBJECTS, type Subject } from '@/lib/types'
+import { attemptLabel, attemptSubjects, MIX_SUBJECTS, SUBJECTS, subjectsLabel, type Subject } from '@/lib/types'
 import questions from '../questions.json'
 
-const bank: BankItem[] = SUBJECTS.flatMap((s) => (questions as Record<Subject, { id: string }[]>)[s].map((q) => ({ id: q.id, subject: s })))
+// A subject with no questions yet (e.g. a new one still being written) is just empty here.
+const bank: BankItem[] = SUBJECTS.flatMap((s) => ((questions as unknown as Partial<Record<Subject, { id: string }[]>>)[s] ?? []).map((q) => ({ id: q.id, subject: s })))
 const subjectOf = new Map(bank.map((b) => [b.id, b.subject]))
 const countBy = (ids: string[]) => ids.reduce<Record<string, number>>((a, id) => ((a[subjectOf.get(id)!] = (a[subjectOf.get(id)!] ?? 0) + 1), a), {})
 
@@ -42,7 +43,7 @@ describe('shuffle', () => {
 
 describe('selectQuestions', () => {
   it.each([20, 40, 100])('UTME mix of %i splits equally across subjects', (count) => {
-    const ids = selectQuestions(bank, { subject: 'mix', count, shuffle: true, rng: mulberry32(3) })
+    const ids = selectQuestions(bank, { subjects: MIX_SUBJECTS, count, shuffle: true, rng: mulberry32(3) })
     expect(ids).toHaveLength(count)
     expect(new Set(ids).size).toBe(count)
     expect(countBy(ids)).toEqual(Object.fromEntries(MIX_SUBJECTS.map((s) => [s, count / 4])))
@@ -50,23 +51,23 @@ describe('selectQuestions', () => {
 
   it('UTME mix never includes Computer Studies, even though the bank has it', () => {
     expect(bank.some((b) => b.subject === 'computer_studies')).toBe(true)
-    const ids = selectQuestions(bank, { subject: 'mix', count: 100, shuffle: true, rng: mulberry32(8) })
+    const ids = selectQuestions(bank, { subjects: MIX_SUBJECTS, count: 100, shuffle: true, rng: mulberry32(8) })
     expect(countBy(ids).computer_studies).toBeUndefined()
   })
 
   it('Computer Studies can be practised on its own', () => {
-    const ids = selectQuestions(bank, { subject: 'computer_studies', count: 40, shuffle: true, rng: mulberry32(6) })
+    const ids = selectQuestions(bank, { subjects: ['computer_studies'], count: 40, shuffle: true, rng: mulberry32(6) })
     expect(countBy(ids)).toEqual({ computer_studies: 40 })
   })
 
   it('single subject only returns that subject', () => {
-    const ids = selectQuestions(bank, { subject: 'chemistry', count: 40, shuffle: true, rng: mulberry32(5) })
+    const ids = selectQuestions(bank, { subjects: ['chemistry'], count: 40, shuffle: true, rng: mulberry32(5) })
     expect(ids).toHaveLength(40)
     expect(countBy(ids)).toEqual({ chemistry: 40 })
   })
 
   it('shuffle off: grouped by subject in the UTME order, bank order within a subject', () => {
-    const ids = selectQuestions(bank, { subject: 'mix', count: 20, shuffle: false, rng: mulberry32(9) })
+    const ids = selectQuestions(bank, { subjects: MIX_SUBJECTS, count: 20, shuffle: false, rng: mulberry32(9) })
     const subjects = ids.map((id) => subjectOf.get(id))
     expect(subjects).toEqual([...Array(5).fill('biology'), ...Array(5).fill('physics'), ...Array(5).fill('chemistry'), ...Array(5).fill('english')])
     const bio = ids.slice(0, 5)
@@ -74,14 +75,14 @@ describe('selectQuestions', () => {
   })
 
   it('shuffle on: subjects are interleaved', () => {
-    const ids = selectQuestions(bank, { subject: 'mix', count: 40, shuffle: true, rng: mulberry32(11) })
+    const ids = selectQuestions(bank, { subjects: MIX_SUBJECTS, count: 40, shuffle: true, rng: mulberry32(11) })
     const firstTen = new Set(ids.slice(0, 10).map((id) => subjectOf.get(id)))
     expect(firstTen.size).toBeGreaterThan(1)
   })
 
   it('different tests get different questions', () => {
-    const a = selectQuestions(bank, { subject: 'biology', count: 20, shuffle: false, rng: mulberry32(1) })
-    const b = selectQuestions(bank, { subject: 'biology', count: 20, shuffle: false, rng: mulberry32(2) })
+    const a = selectQuestions(bank, { subjects: ['biology'], count: 20, shuffle: false, rng: mulberry32(1) })
+    const b = selectQuestions(bank, { subjects: ['biology'], count: 20, shuffle: false, rng: mulberry32(2) })
     expect(a).not.toEqual(b)
   })
 
@@ -90,14 +91,50 @@ describe('selectQuestions', () => {
       ...bank.filter((b) => b.subject === 'biology').slice(0, 3),
       ...bank.filter((b) => b.subject !== 'biology'),
     ]
-    const ids = selectQuestions(small, { subject: 'mix', count: 40, shuffle: true, rng: mulberry32(4) })
+    const ids = selectQuestions(small, { subjects: MIX_SUBJECTS, count: 40, shuffle: true, rng: mulberry32(4) })
     expect(ids).toHaveLength(40)
     expect(new Set(ids).size).toBe(40)
     expect(countBy(ids).biology).toBe(3)
   })
 
   it('never returns more than the bank holds', () => {
-    const ids = selectQuestions(bank.slice(0, 7), { subject: 'biology', count: 20, shuffle: true, rng: mulberry32(1) })
+    const ids = selectQuestions(bank.filter((b) => b.subject === 'biology').slice(0, 7), { subjects: ['biology'], count: 20, shuffle: true, rng: mulberry32(1) })
     expect(ids).toHaveLength(7)
+  })
+
+  it('any set of subjects: questions split equally, nothing from unticked subjects', () => {
+    const ids = selectQuestions(bank, { subjects: ['physics', 'chemistry'], count: 40, shuffle: true, rng: mulberry32(12) })
+    expect(countBy(ids)).toEqual({ physics: 20, chemistry: 20 })
+  })
+
+  it('an uneven split gives the extra question to the first subject', () => {
+    const ids = selectQuestions(bank, { subjects: ['english', 'biology', 'computer_studies'], count: 20, shuffle: true, rng: mulberry32(13) })
+    expect(countBy(ids)).toEqual({ biology: 7, english: 7, computer_studies: 6 })
+  })
+
+  it('no subjects means no questions', () => {
+    expect(selectQuestions(bank, { subjects: [], count: 20, shuffle: true })).toEqual([])
+  })
+})
+
+describe('subject set labels', () => {
+  it.each([
+    [['physics'], 'Physics'],
+    [['chemistry', 'physics'], 'Physics & Chemistry'],
+    [['english', 'biology', 'computer_studies'], 'Biology, English & Computer Studies'],
+    [[...MIX_SUBJECTS], 'UTME mix'],
+    [[...SUBJECTS], 'All subjects'],
+  ] as [Subject[], string][])('%j is called %s', (set, label) => {
+    expect(subjectsLabel(set)).toBe(label)
+  })
+
+  it('a saved mixed test is named from its per-subject breakdown', () => {
+    const a = { subject: 'mix' as const, by_subject: { chemistry: { total: 10, correct: 5 }, physics: { total: 10, correct: 6 } } }
+    expect(attemptSubjects(a)).toEqual(['physics', 'chemistry'])
+    expect(attemptLabel(a)).toBe('Physics & Chemistry')
+  })
+
+  it('an old mixed test without a breakdown counts as the UTME four', () => {
+    expect(attemptSubjects({ subject: 'mix', by_subject: {} })).toEqual([...MIX_SUBJECTS])
   })
 })

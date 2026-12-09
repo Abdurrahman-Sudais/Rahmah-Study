@@ -10,7 +10,7 @@ import { SettingsView } from '@/components/views/SettingsView'
 import { ReviewRunner } from '@/components/test/ReviewRunner'
 import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
-import { attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
+import { PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
 import { lastSevenDays } from '@/lib/streak'
 
 export const dynamic = 'force-dynamic'
@@ -44,13 +44,14 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
             streak={{ current: 6, practisedToday: false }}
             week={lastSevenDays(['2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07'], TODAY)}
             best={bestFixture}
+            counts={PREVIEW_COUNTS}
           />
         </Shell>
       )
     case 'setup':
       return (
         <Shell>
-          <SetupForm name="Rahmah" initialSubject="mix" />
+          <SetupForm name="Rahmah" initialSubjects={['physics', 'chemistry']} counts={PREVIEW_COUNTS} />
         </Shell>
       )
     case 'test':
@@ -68,7 +69,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
         </Shell>
       )
     case 'review':
-      return <ReviewRunner attemptId="r1" subject="mix" items={reviewFixture()} correct={31} when="8 Dec" />
+      return <ReviewRunner attemptId="r1" label="UTME mix" items={reviewFixture()} correct={31} when="8 Dec" />
     case 'progress':
       return (
         <Shell>

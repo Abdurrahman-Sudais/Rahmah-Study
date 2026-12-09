@@ -3,7 +3,7 @@
 import questions from '@/questions.json'
 import type { AttemptRow } from '@/lib/data'
 import type { ReviewItem } from '@/components/test/ReviewRunner'
-import { MIX_SUBJECTS, type Choice, type PublicQuestion, type Subject } from '@/lib/types'
+import { MIX_SUBJECTS, SUBJECTS, type Choice, type PublicQuestion, type Subject } from '@/lib/types'
 
 type Raw = { id: string; source: string; question: string; options: Record<Choice, string>; answer: Choice }
 const bank = questions as unknown as Record<Subject, Raw[]>
@@ -64,11 +64,14 @@ export const attemptsFixture: AttemptRow[] = [
   resultsFixture,
   row('r2', 'chemistry', '2026-12-07', '20:10', { chemistry: { total: 20, correct: 9 } }),
   row('r3', 'english', '2026-12-06', '18:05', { english: { total: 40, correct: 31 } }),
-  row('r4', 'physics', '2026-12-05', '21:30', { physics: { total: 20, correct: 11 } }),
+  row('r4', 'mix', '2026-12-05', '21:30', { physics: { total: 10, correct: 6 }, chemistry: { total: 10, correct: 5 } }),
   row('r5', 'mix', '2026-12-04', '19:00', { biology: { total: 5, correct: 3 }, physics: { total: 5, correct: 3 }, chemistry: { total: 5, correct: 2 }, english: { total: 5, correct: 4 } }),
   row('r6', 'biology', '2026-12-03', '17:45', { biology: { total: 20, correct: 13 } }),
   row('r7', 'chemistry', '2026-12-01', '20:20', { chemistry: { total: 20, correct: 10 } }),
   row('r8', 'biology', '2026-11-28', '16:00', { biology: { total: 40, correct: 30 } }),
 ]
+
+/** Questions per subject for the preview pages (the real app counts the database). */
+export const PREVIEW_COUNTS = Object.fromEntries(SUBJECTS.map((s) => [s, bank[s]?.length ?? 0])) as Record<Subject, number>
 
 export const bestFixture: Record<Subject, number | null> = { biology: 78, physics: 62, chemistry: 55, english: 81, computer_studies: null }

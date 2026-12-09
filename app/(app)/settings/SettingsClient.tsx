@@ -73,12 +73,12 @@ export function ResetProgress({ name }: { name: string }) {
           </h2>
           <p className="text-body text-muted">Every test, score and your streak will be deleted. This can’t be undone.</p>
           <div className="flex flex-col-reverse gap-3 sm:flex-row">
-            <Button variant="secondary" className="flex-1" onClick={() => ref.current?.close()} autoFocus>
+            <Button variant="secondary" size="lg" className="sm:flex-1" onClick={() => ref.current?.close()} autoFocus>
               Keep my progress
             </Button>
             <Button
               variant="danger"
-              className="flex-1"
+              size="lg" className="sm:flex-1"
               disabled={pending}
               onClick={() =>
                 start(async () => {

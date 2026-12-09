@@ -305,10 +305,10 @@ export function TestRunner({ name }: { name: string }) {
             {blank > 0 ? `${blank} ${blank === 1 ? 'question is' : 'questions are'} still blank — you can go back and check ${blank === 1 ? 'it' : 'them'}.` : 'Every question has an answer. Nicely done.'}
           </p>
           <div className="flex flex-col-reverse gap-3 sm:flex-row">
-            <Button variant="secondary" className="flex-1" onClick={() => dialogRef.current?.close()} autoFocus>
+            <Button variant="secondary" size="lg" className="sm:flex-1" onClick={() => dialogRef.current?.close()} autoFocus>
               Keep going
             </Button>
-            <Button variant="primary" className="flex-1" onClick={submit}>
+            <Button variant="primary" size="lg" className="sm:flex-1" onClick={submit}>
               Submit now
             </Button>
           </div>

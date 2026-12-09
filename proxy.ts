@@ -1,7 +1,8 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextResponse, type NextRequest } from 'next/server'
 
-const PUBLIC = ['/login', '/offline']
+// /auth/callback is where the password-reset email lands, before she is signed in.
+const PUBLIC = ['/login', '/auth', '/offline']
 
 export async function proxy(request: NextRequest) {
   let response = NextResponse.next({ request })

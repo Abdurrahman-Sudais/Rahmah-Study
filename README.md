@@ -10,7 +10,12 @@ A personal JAMB / WAEC / NECO CBT practice app for Rahmah. Built with Next.js, T
 2. Open a new SQL query, paste the whole of `supabase/seed.sql` and click **Run**. This loads the 500 questions (Biology, Physics, Chemistry, English and Computer Studies).
    (`npm run seed:sql` rebuilds that file from `questions.json` if you add questions.)
 3. Open a new SQL query, paste the whole of `supabase/migrations/0002_grants.sql` and click **Run**. This lets the signed-in app read its own data.
-4. **Authentication → Sign In / Providers → Email**: leave email turned on. Sign-in is email + password. Accounts made on the
+4. **Authentication → URL Configuration** (needed for "Forgot password?" emails):
+   - Site URL: your Vercel address, e.g. `https://rahmahs-prep-room.vercel.app`
+   - Redirect URLs: add `https://rahmahs-prep-room.vercel.app/auth/callback` and `http://localhost:3000/auth/callback`
+   Supabase's built-in email sender only sends a few emails an hour. That's plenty for one person; for more,
+   add your own SMTP under **Authentication → Emails**.
+5. **Authentication → Sign In / Providers → Email**: leave email turned on. Sign-in is email + password. Accounts made on the
    app's **Create an account** screen are confirmed straight away, so no verification email is sent.
 
 ### An account that was made with the old email links

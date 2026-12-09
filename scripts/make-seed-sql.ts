@@ -8,7 +8,12 @@ type Raw = { id: string; source: string; question: string; options: Record<'A' |
 const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
 
-const lit = (s: string) => `'${s.replace(/'/g, "''")}'`
+// A quoted SQL string. `$` and `;` are written as chr(36) / chr(59) so editors that split scripts into statements
+// (or look for dollar quotes) before sending them, like the Supabase SQL editor, can't misread the text.
+const lit = (s: string) => {
+  const parts = s.split(/([$;])/).map((p) => (p === '$' ? 'chr(36)' : p === ';' ? 'chr(59)' : `'${p.replace(/'/g, "''")}'`))
+  return parts.length === 1 ? parts[0] : `(${parts.join(' || ')})`
+}
 const values: string[] = []
 for (const subject of SUBJECTS) {
   for (const q of data[subject] ?? []) {

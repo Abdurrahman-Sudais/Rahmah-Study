@@ -27,7 +27,7 @@ function read(form: FormData) {
 
 function notAllowed(email: string) {
   const allowed = serverEnv.allowedEmails()
-  return allowed.length > 0 && !allowed.includes(email)
+  return allowed.length > 0 && !allowed.includes(email) && !serverEnv.adminEmails().includes(email)
 }
 
 /** Signs in, carries her saved theme to this device, then leaves the login page. */

@@ -16,4 +16,14 @@ export const serverEnv = {
       .split(',')
       .map((s) => s.trim().toLowerCase())
       .filter(Boolean),
+  /** Comma-separated emails that may open /admin (the parent/tutor). They can always sign in. */
+  adminEmails: () =>
+    (process.env.ADMIN_EMAILS ?? '')
+      .split(',')
+      .map((s) => s.trim().toLowerCase())
+      .filter(Boolean),
+}
+
+export function isAdminEmail(email: string | null | undefined): boolean {
+  return Boolean(email) && serverEnv.adminEmails().includes(email!.toLowerCase())
 }

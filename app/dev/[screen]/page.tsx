@@ -12,6 +12,9 @@ import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
 import { PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
 import { lastSevenDays } from '@/lib/streak'
+import { AdminShell } from '@/components/admin/AdminShell'
+import { AdminOverview, AttemptDetail, StudentDetail } from '@/components/admin/AdminViews'
+import { adminAttemptFixture, adminStudents } from '../admin-fixtures'
 
 export const dynamic = 'force-dynamic'
 
@@ -82,6 +85,26 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
           <SettingsView email="rahmah@example.com" profile={{ display_name: 'Rahmah', jamb_date: '2027-04-15', dark_mode: false }} />
         </Shell>
       )
+    case 'admin':
+      return (
+        <AdminShell>
+          <AdminOverview students={adminStudents()} today={TODAY} />
+        </AdminShell>
+      )
+    case 'admin-student':
+      return (
+        <AdminShell>
+          <StudentDetail s={adminStudents(30)[1]} today={TODAY} />
+        </AdminShell>
+      )
+    case 'admin-test': {
+      const f = adminAttemptFixture()
+      return (
+        <AdminShell>
+          <AttemptDetail a={f.a} who={f.who} questions={f.questions.slice(0, 6)} />
+        </AdminShell>
+      )
+    }
     default:
       notFound()
   }

@@ -1,8 +1,12 @@
 import { NavBar } from '@/components/NavBar'
 import { TabBar } from '@/components/TabBar'
-import { getProfile } from '@/lib/data'
+import { redirect } from 'next/navigation'
+import { getProfile, requireUser } from '@/lib/data'
+import { isAdminEmail } from '@/lib/env'
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
+  // The admin's account isn't a student: send them to the dashboard instead of an empty Home.
+  if (isAdminEmail((await requireUser()).email)) redirect('/admin')
   const profile = await getProfile()
   return (
     <>

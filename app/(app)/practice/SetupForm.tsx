@@ -9,6 +9,7 @@ import { Toggle } from '@/components/ui/Toggle'
 import { cx } from '@/lib/cx'
 import { splitEvenly } from '@/lib/selection'
 import { clearTest, loadTest, saveTest, storedTestLabel, type StoredTest } from '@/lib/test-storage'
+import { buildOfflineTest, loadBank, newLocalId, refreshBank } from '@/lib/offline'
 import { MIX_SUBJECTS, orderSubjects, QUESTION_COUNTS, SUBJECT_LABEL, SUBJECTS, subjectsLabel, TIME_LIMITS_MIN, type Subject } from '@/lib/types'
 
 const same = (a: readonly Subject[], b: readonly Subject[]) => a.length === b.length && a.every((s) => b.includes(s))
@@ -24,7 +25,10 @@ export function SetupForm({ name, initialSubjects, counts }: { name: string; ini
   const [error, setError] = useState<string | null>(null)
   const [unfinished, setUnfinished] = useState<StoredTest | null>(null)
 
-  useEffect(() => setUnfinished(loadTest()), [])
+  useEffect(() => {
+    setUnfinished(loadTest())
+    refreshBank() // keep the offline copy of the questions fresh while online
+  }, [])
 
   const toggle = (s: Subject) => setSubjects((cur) => orderSubjects(cur.includes(s) ? cur.filter((x) => x !== s) : [...cur, s]))
   const utmeReady = MIX_SUBJECTS.every((s) => counts[s] > 0)
@@ -33,10 +37,24 @@ export function SetupForm({ name, initialSubjects, counts }: { name: string; ini
     ...(available.length > 1 ? [{ label: 'All', pick: available }] : []),
   ]
 
+  /** No internet: build the test from the bank saved on this phone. Returns false if there's no bank yet. */
+  function startOffline() {
+    const bank = loadBank()
+    const built = bank && buildOfflineTest(bank, { subjects, count, shuffle })
+    if (!built) {
+      setError('You’re offline, and this phone hasn’t saved the questions yet. Connect to the internet once and open Practise, then you can practise offline.')
+      setBusy(false)
+      return
+    }
+    saveTest({ token: '', offline: true, localId: newLocalId(), ...built, limitS: minutes * 60, clientStartedAt: Date.now(), answers: {}, current: 0 })
+    router.push('/test')
+  }
+
   async function start() {
     if (subjects.length === 0) return
     setBusy(true)
     setError(null)
+    if (!navigator.onLine) return startOffline()
     try {
       const res = await fetch('/api/test/start', {
         method: 'POST',
@@ -48,7 +66,9 @@ export function SetupForm({ name, initialSubjects, counts }: { name: string; ini
       saveTest({ token: data.token, subject: data.subject, subjects: data.subjects, questions: data.questions, limitS: data.limitS, clientStartedAt: Date.now(), answers: {}, current: 0 })
       router.push('/test')
     } catch (e) {
-      setError(navigator.onLine ? (e as Error).message : 'You’re offline. Connect to start a new test — tests you’ve started keep working offline.')
+      // Network failure (a TypeError from fetch, or the browser says offline): fall back to the saved bank.
+      if (e instanceof TypeError || !navigator.onLine) return startOffline()
+      setError((e as Error).message)
       setBusy(false)
     }
   }

@@ -10,7 +10,7 @@ import { percent } from '@/lib/scoring'
 import { attemptLabel, attemptSubjects, SUBJECTS } from '@/lib/types'
 
 /** 04 Results (no Figma frame yet — designed from the system). */
-export function ResultsView({ a, name, personalBest }: { a: AttemptRow; name: string; personalBest: boolean }) {
+export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptRow; name: string; personalBest: boolean; reviewHref?: string }) {
   const pct = percent(a.correct, a.total)
   const msg = resultMessage(pct, name)
   const skippedOrWrong = a.total - a.correct
@@ -38,7 +38,7 @@ export function ResultsView({ a, name, personalBest }: { a: AttemptRow; name: st
           )}
         </section>
         <div className="flex flex-col gap-3">
-          <ButtonLink href={`/review/${a.id}`} variant="primary" size="lg" className="w-full">
+          <ButtonLink href={reviewHref ?? `/review/${a.id}`} variant="primary" size="lg" className="w-full">
             <Icon name="eye" size={20} /> Review answers
           </ButtonLink>
           <ButtonLink href={`/practice?subjects=${attemptSubjects(a).join(',')}`} variant="secondary" size="lg" className="w-full">

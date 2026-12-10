@@ -11,7 +11,8 @@ import { SourceTag } from '@/components/ui/SourceTag'
 import type { CellState } from '@/components/ui/GridCell'
 import { QuestionGrid } from './QuestionGrid'
 import { clearTest, loadTest, saveTest, secondsLeft as calcLeft, storedTestLabel, type StoredTest } from '@/lib/test-storage'
-import { CHOICES, SUBJECT_LABEL, type Choice } from '@/lib/types'
+import { CHOICES, orderSubjects, SUBJECT_LABEL, type Choice } from '@/lib/types'
+import { loadBank, markOffline, newLocalId, saveResult, syncResults } from '@/lib/offline'
 
 type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
 
@@ -43,6 +44,38 @@ export function TestRunner({ name }: { name: string }) {
     submittingRef.current = true
     dialogRef.current?.close()
     setPhase('submitting')
+    if (t.offline) {
+      // Taken offline: mark it on the phone now, queue it for the server, show the result straight away.
+      const bank = loadBank()
+      const ids = t.questions.map((q) => q.id)
+      const score = bank ? markOffline(bank, ids, t.answers) : null
+      if (!score || score.total === 0) {
+        submittingRef.current = false
+        setErrorMsg('The questions saved on this phone are missing, so this test can’t be marked yet. Connect to the internet and open Practise, then submit again.')
+        setPhase('error')
+        return
+      }
+      const localId = t.localId ?? newLocalId()
+      saveResult({
+        localId,
+        subject: t.subject,
+        subjects: t.subjects?.length ? t.subjects : orderSubjects(t.questions.map((q) => q.subject)),
+        ids,
+        answers: t.answers,
+        durationS: Math.min(t.limitS, Math.max(0, Math.round((Date.now() - t.clientStartedAt) / 1000))),
+        limitS: t.limitS,
+        startedAt: t.clientStartedAt,
+        createdAt: Date.now(),
+        total: score.total,
+        correct: score.correct,
+        bySubject: score.bySubject,
+        name,
+      })
+      clearTest()
+      syncResults() // saves it right away if the connection is back
+      router.replace(`/offline-result?id=${localId}`)
+      return
+    }
     try {
       const res = await fetch('/api/test/submit', {
         method: 'POST',

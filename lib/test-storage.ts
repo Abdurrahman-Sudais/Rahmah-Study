@@ -15,6 +15,9 @@ export interface StoredTest {
   current: number
   /** Set when a submit couldn't reach the server; retried when she's back online. */
   pendingSubmit?: boolean
+  /** Built on the phone without internet (no token): marked on the phone and synced later. */
+  offline?: boolean
+  localId?: string
 }
 
 export function loadTest(): StoredTest | null {

@@ -22,7 +22,7 @@ export interface ReviewItem {
 
 type Filter = 'all' | 'wrong' | 'skipped'
 
-export function ReviewRunner({ attemptId, label, items, correct, when }: { attemptId: string; label: string; items: ReviewItem[]; correct: number; when: string }) {
+export function ReviewRunner({ attemptId, label, items, correct, when, backHref }: { attemptId: string; label: string; items: ReviewItem[]; correct: number; when: string; backHref?: string }) {
   const [filter, setFilter] = useState<Filter>('all')
   const [current, setCurrent] = useState(0)
   const headingRef = useRef<HTMLHeadingElement>(null)
@@ -72,7 +72,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when }: { attem
     <div className="min-h-dvh">
       <header className="sticky top-0 z-20 border-b border-border bg-surface pt-[env(safe-area-inset-top)]">
         <div className="mx-auto flex h-16 max-w-[1440px] items-center gap-2 px-3 lg:px-10">
-          <Link href={`/results/${attemptId}`} aria-label="Back to results" className="grid size-11 place-items-center rounded-md hover:bg-subtle">
+          <Link href={backHref ?? `/results/${attemptId}`} aria-label="Back to results" className="grid size-11 place-items-center rounded-md hover:bg-subtle">
             <Icon name="chevron-left" size={24} />
           </Link>
           <div className="flex flex-1 flex-col">

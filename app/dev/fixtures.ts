@@ -74,4 +74,4 @@ export const attemptsFixture: AttemptRow[] = [
 /** Questions per subject for the preview pages (the real app counts the database). */
 export const PREVIEW_COUNTS = Object.fromEntries(SUBJECTS.map((s) => [s, bank[s]?.length ?? 0])) as Record<Subject, number>
 
-export const bestFixture: Record<Subject, number | null> = { biology: 78, physics: 62, chemistry: 55, english: 81, computer_studies: null }
+export const bestFixture: Record<Subject, number | null> = { biology: 78, physics: 62, chemistry: 55, english: 81, computer_studies: null, mathematics: null }

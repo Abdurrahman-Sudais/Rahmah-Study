@@ -108,9 +108,88 @@
     outline-offset: 2px;
     border-radius: 6px;
   }
+  /* Dialogs (Submit test, Reset progress) rise in over a fading backdrop. */
+  dialog[open] {
+    animation: rpr-pop 240ms var(--ease-out-soft) both;
+  }
+  dialog[open]::backdrop {
+    animation: rpr-fade 240ms ease-out both;
+  }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { transition: none !important; animation: none !important; }
   }
+}
+
+/* ───────────── Motion ─────────────
+ * Pages appear instantly (each route has a loading.tsx skeleton) and their sections rise in one after another.
+ * Everything here is switched off for people who ask their phone for reduced motion (see the rule above). */
+:root {
+  --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes rpr-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rpr-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes rpr-pop {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rpr-slide-in {
+  from { opacity: 0; transform: translateX(16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rpr-grow-x {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes rpr-shimmer {
+  from { background-position: 150% 0; }
+  to { background-position: -50% 0; }
+}
+
+/* On the wrapper every page renders into (app/(app)/template.tsx): each section of the page rises in, staggered. */
+@utility page-enter {
+  & > * > * {
+    animation: rpr-rise 420ms var(--ease-out-soft) both;
+  }
+  & > * > *:nth-child(2) { animation-delay: 60ms; }
+  & > * > *:nth-child(3) { animation-delay: 120ms; }
+  & > * > *:nth-child(4) { animation-delay: 180ms; }
+  & > * > *:nth-child(5) { animation-delay: 240ms; }
+  & > * > *:nth-child(n + 6) { animation-delay: 300ms; }
+}
+@utility animate-rise {
+  animation: rpr-rise 360ms var(--ease-out-soft) both;
+}
+@utility animate-fade {
+  animation: rpr-fade 240ms ease-out both;
+}
+/* A new question sliding in from the right when you move to the next one. */
+@utility animate-slide-in {
+  animation: rpr-slide-in 300ms var(--ease-out-soft) both;
+}
+/* Progress bars fill from the left the first time they show. */
+@utility animate-grow-x {
+  transform-origin: left;
+  animation: rpr-grow-x 700ms var(--ease-out-soft) 150ms both;
+}
+/* The results ring draws itself round to the score. */
+@keyframes rpr-ring {
+  from { stroke-dasharray: 0 1000; }
+}
+@utility animate-ring {
+  animation: rpr-ring 1s var(--ease-out-soft) 200ms both;
+}
+/* Loading placeholder with a soft moving sheen. */
+@utility skeleton {
+  border-radius: var(--radius-md);
+  background: linear-gradient(90deg, var(--color-subtle) 25%, var(--color-border) 50%, var(--color-subtle) 75%);
+  background-size: 200% 100%;
+  animation: rpr-shimmer 1.4s ease-in-out infinite;
 }
 
 @utility tabular {

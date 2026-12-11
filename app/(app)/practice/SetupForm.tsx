@@ -38,8 +38,8 @@ export function SetupForm({ name, initialSubjects, counts }: { name: string; ini
   ]
 
   /** No internet: build the test from the bank saved on this phone. Returns false if there's no bank yet. */
-  function startOffline() {
-    const bank = loadBank()
+  async function startOffline() {
+    const bank = await loadBank()
     const built = bank && buildOfflineTest(bank, { subjects, count, shuffle })
     if (!built) {
       setError('You’re offline, and this phone hasn’t saved the questions yet. Connect to the internet once and open Practise, then you can practise offline.')

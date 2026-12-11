@@ -1,0 +1,3044 @@
+{
+ "bio-001": {
+  "why": "A behavioural adaptation is something an animal does (an action) to survive. Secreting an irritating fluid when attacked, as millipedes and some beetles do, drives predators away, so it protects the prey.",
+  "A": "Hibernation is a winter sleep to survive cold. It is not aimed at predators.",
+  "B": "Shedding of leaves is done by plants to save water, not by prey animals.",
+  "D": "Dormancy is a resting state to survive bad conditions, not a defence against predators."
+ },
+ "bio-002": {
+  "why": "Aestivation is summer sleep: a period of inactivity some animals enter during hot, dry seasons to save water and energy. The lungfish and some snails do this.",
+  "A": "Migration is moving to another place, not staying inactive.",
+  "C": "Hibernation is inactivity during cold seasons, not heat. Remember: hibernation for winter, aestivation for summer (Latin aestas means summer).",
+  "D": "Adaptation is a general word for any feature that helps survival."
+ },
+ "bio-003": {
+  "why": "The Venus fly trap grows in soil poor in nitrogen. Its leaves snap shut to trap insects, which it digests to get nitrogen. So the movement is for obtaining food.",
+  "A": "The movement does not hold the plant up.",
+  "B": "Trapping insects has nothing to do with surviving weather.",
+  "D": "Dormancy is a resting state, while trapping is an active movement."
+ },
+ "bio-004": {
+  "why": "Gregarious animals live and move together in groups of the same species, like herds of cattle, flocks of birds or shoals of fish. Living in a group helps with defence and finding food.",
+  "A": "Surviving cold describes hibernation.",
+  "B": "Passing information describes communication, which happens in many animals.",
+  "D": "Giving alarms is one benefit of group life, but it does not define gregarious."
+ },
+ "bio-005": {
+  "why": "Spirogyra is a green alga with chloroplasts. It makes its own food by photosynthesis, which is called holophytic (autotrophic) nutrition.",
+  "A": "Symbiosis is two different organisms living together for mutual benefit.",
+  "B": "Holozoic nutrition is eating solid food, as animals do.",
+  "C": "Chemosynthetic organisms use energy from chemicals, not light."
+ },
+ "bio-006": {
+  "why": "Green plants make food (glucose) from carbon dioxide and water, using light energy. Both are simple inorganic substances, and plants also take in inorganic mineral salts.",
+  "A": "Carbon dioxide is a gas, so the raw materials are not mainly fluids.",
+  "C": "Plants do not need living materials to make food.",
+  "D": "Water is a liquid, so the raw materials are not mainly gases."
+ },
+ "bio-007": {
+  "why": "Euglena and Chlamydomonas both have chloroplasts, so both photosynthesise.",
+  "A": "Amoeba and Paramecium are animal-like protozoa with no chloroplasts.",
+  "C": "Volvox photosynthesises, but Rhizopus is a fungus (bread mould) and cannot.",
+  "D": "Nostoc photosynthesises, but Plasmodium is a parasite that causes malaria."
+ },
+ "bio-008": {
+  "why": "Symbiosis means living together. In symbiotic nutrition, two different species live closely and both gain nutrients, like Rhizobium bacteria in legume roots.",
+  "B": "Saprophytes feed on dead and decaying matter.",
+  "C": "Holozoic nutrition is eating solid food.",
+  "D": "Holophytic nutrition is making food by photosynthesis."
+ },
+ "bio-009": {
+  "why": "In both plants and animals, substances are carried dissolved in a fluid. Animals use blood plasma, and plants use water in xylem and sap in phloem.",
+  "B": "Transport media such as blood and sap are fluids, not only tissues.",
+  "C": "Plants use xylem and phloem, and animals use blood vessels. The vessels are different.",
+  "D": "Diffusion is needed in both, for example to move materials in and out of cells."
+ },
+ "bio-010": {
+  "why": "Lymph carries white blood cells (lymphocytes) and passes through lymph nodes that filter out germs. Its main role is defending the body against infection.",
+  "A": "Lymph does not regulate temperature.",
+  "B": "Antibodies are made by lymphocytes, not by the lymph fluid itself.",
+  "C": "Engulfing germs is done by phagocytes, which are cells, not the lymph."
+ },
+ "bio-011": {
+  "why": "Antibodies in the blood can make germs stick together in clumps (agglutination). Clumped germs cannot spread and are easily destroyed by white blood cells.",
+  "A": "Absorbing fatty acids and glycerol is part of digestion.",
+  "C": "Single circulation describes the path of blood in fish, not defence.",
+  "D": "Translocation is the transport of food in plant phloem."
+ },
+ "bio-012": {
+  "why": "Haemophilia is a human blood disorder in which blood does not clot properly. It cannot be passed on in plants, because plants do not have blood.",
+  "A": "Growth habit is inherited in plants.",
+  "B": "Resistance to drought or disease is inherited in plants.",
+  "C": "Life span (annual, biennial, perennial) is inherited in plants."
+ },
+ "bio-013": {
+  "why": "Traits are the characteristics an organism inherits, such as height or flower colour. Genes control them, but the features you can see are traits.",
+  "A": "Genes are the units on chromosomes that control traits, not the traits themselves.",
+  "B": "A locus is the position of a gene on a chromosome.",
+  "D": "Allelomorphs (alleles) are different forms of the same gene."
+ },
+ "bio-014": {
+  "why": "Implantation is when the early embryo sinks into and attaches to the lining of the uterus, about a week after fertilisation.",
+  "A": "Ovulation is the release of an egg from the ovary.",
+  "C": "Gametogenesis is the formation of sex cells.",
+  "D": "Placentation is the formation and arrangement of the placenta, which happens after implantation."
+ },
+ "bio-015": {
+  "why": "Autotrophic means self-feeding. Green plants make their own food from simple substances using light, which is a key feature that separates them from animals.",
+  "A": "Plants do not have specialised sense organs like eyes or ears.",
+  "B": "Most plants are fixed in one place.",
+  "D": "Plants do respond slowly, but making their own food is the defining characteristic."
+ },
+ "bio-016": {
+  "why": "Viruses show only one sign of life: they reproduce, but only inside living host cells. Outside a cell they behave like non-living crystals.",
+  "A": "Causing disease is not a characteristic of life. Chemicals can also harm.",
+  "B": "Having many shapes is true of non-living things too.",
+  "C": "Being visible under a microscope does not make something alive."
+ },
+ "bio-017": {
+  "why": "A population is all the organisms of one species living in the same area at the same time, like all the tilapia in a pond.",
+  "B": "Animals and plants of many species living together form a community.",
+  "C": "Insects and grasses are different species, so they form part of a community.",
+  "D": "Different species together are a community, not a population."
+ },
+ "bio-018": {
+  "why": "The nucleus contains DNA, which carries the instructions for making proteins. It therefore controls all the activities of the cell.",
+  "B": "The centrosome helps in cell division.",
+  "C": "The mitochondrion releases energy by respiration.",
+  "D": "The Golgi body packages and transports substances."
+ },
+ "bio-019": {
+  "why": "In the kidney, blood is filtered under pressure in the glomerulus. Small molecules pass through (water, glucose, salts, urea, amino acids), but blood cells and large plasma proteins are too big.",
+  "A": "Mineral salts do pass into the filtrate.",
+  "B": "Glucose, urea and amino acids also pass through, not only water and salt.",
+  "D": "Blood cells are too large to pass through."
+ },
+ "bio-020": {
+  "why": "Organic evolution is the gradual change of living organisms over very long periods, producing the variety of life we see today.",
+  "A": "Speciation is the formation of a new species, which is one result of evolution.",
+  "B": "Inorganic evolution refers to changes in non-living matter, like the formation of the earth.",
+  "C": "Evolution alone is too general. The question describes living organisms, which is organic evolution."
+ },
+ "bio-021": {
+  "why": "A niche is the specific place and role of a species in its habitat, including where it lives, what it eats and how it interacts.",
+  "A": "A population is a group of one species.",
+  "C": "A biotic community is all the living things in an area.",
+  "D": "An ecosystem includes the community and its non-living environment."
+ },
+ "bio-022": {
+  "why": "Every living cell needs energy, so respiration takes place in all living cells of a plant, including root, stem and leaf cells.",
+  "A": "Stomata and lenticels are openings for gas exchange, not the only places respiration happens.",
+  "B": "Mesophyll cells respire, but so do all other living cells.",
+  "D": "Roots respire, but so does every other living part."
+ },
+ "bio-023": {
+  "why": "Clay has the smallest particles, so it has many tiny pore spaces that hold water tightly. It has the highest water-retaining capacity.",
+  "A": "Loam holds water well, but less than clay.",
+  "B": "Laterite is hard and poor at holding water.",
+  "D": "Sand has large particles and large spaces, so water drains through quickly."
+ },
+ "bio-024": {
+  "why": "To live in water, an animal must get oxygen dissolved in the water, which needs gills. Rabbits breathe with lungs and have no gills, so they drown.",
+  "A": "Having limbs does not stop an animal from living in water.",
+  "C": "Lacking fins is less important than lacking a way to breathe.",
+  "D": "Scales are not needed to live in water."
+ },
+ "bio-025": {
+  "why": "Osmosis is the movement of water molecules through a selectively permeable membrane from a dilute to a more concentrated solution. Only water moves by osmosis.",
+  "A": "Cell sap is the solution inside the cell, not something that crosses by osmosis.",
+  "B": "Carbon dioxide moves by diffusion, not osmosis.",
+  "C": "Oxygen moves by diffusion, not osmosis."
+ },
+ "bio-026": {
+  "why": "Savanna grasslands often have bush fires in the dry season. Thick, corky bark insulates the living tissue inside so the tree survives the fire.",
+  "A": "Bark does reduce water loss a little, but fire resistance is the main role in savanna.",
+  "B": "Leaves, not bark, face the sun.",
+  "C": "Bark thickness does not protect against wind."
+ },
+ "bio-027": {
+  "why": "When individuals compete for limited food and space, those best suited survive and reproduce. This is survival of the fittest, which is the basis of natural selection.",
+  "A": "Competition reduces numbers, it does not increase them.",
+  "B": "Competition happens because nutrients are scarce. It does not create more.",
+  "D": "Competition does not make the territory bigger."
+ },
+ "bio-028": {
+  "why": "Darwin's theory depends on resources being limited, so organisms must compete. If food were abundant there would be no struggle, so this is the exception.",
+  "A": "Nature selecting survivors is part of Darwin's theory.",
+  "B": "Competition among offspring is part of Darwin's theory.",
+  "C": "Weaker offspring being eliminated is part of Darwin's theory."
+ },
+ "bio-029": {
+  "why": "Fats release about 38 kJ per gram when oxidised, more than twice the 17 kJ per gram of carbohydrates and proteins.",
+  "A": "Carbohydrates give about 17 kJ per gram.",
+  "C": "Proteins give about 17 kJ per gram.",
+  "D": "Vitamins are needed in tiny amounts and are not used for energy."
+ },
+ "bio-030": {
+  "why": "The Rhesus factor was discovered through work by Karl Landsteiner and colleagues including Philip Levine around 1940. Landsteiner also discovered the ABO blood groups.",
+  "A": "Robert Hooke discovered cells, not blood groups.",
+  "B": "Charles Darwin worked on evolution.",
+  "D": "Neither Hooke nor Darwin worked on blood groups."
+ },
+ "bio-031": {
+  "why": "Autecology (auto means self) is the study of one species and its environment.",
+  "B": "Ecological concepts is a general term, not a branch of study.",
+  "C": "Synecology is the study of whole communities of many species.",
+  "D": "Biotic composition is a description of the living parts of an ecosystem."
+ },
+ "bio-032": {
+  "why": "Nitrifying bacteria turn ammonium compounds into nitrates. Nitrosomonas changes ammonium to nitrite, and Nitrobacter changes nitrite to nitrate.",
+  "A": "Rhizobium is a nitrogen-fixing bacterium in legume root nodules.",
+  "C": "Azotobacter is a free-living nitrogen-fixing bacterium.",
+  "D": "Pseudomonas is a denitrifying bacterium, which returns nitrogen to the air."
+ },
+ "bio-033": {
+  "why": "In artificial pollination, breeders choose which parents to cross. This combines good traits, such as high yield and disease resistance, and improves crop varieties.",
+  "A": "Healthy crops may result, but the main effect is a better variety.",
+  "B": "Breeding usually aims to shorten maturity time, not lengthen it.",
+  "C": "Breeding aims to make crops resistant to disease, not susceptible."
+ },
+ "bio-034": {
+  "why": "Xerophytes (xero means dry) are plants adapted to very dry places, like cacti. They have thick cuticles, small or no leaves and water-storing tissues.",
+  "A": "Mesophytes live where water supply is moderate.",
+  "C": "Hydrophytes live in water.",
+  "D": "Angiosperms are flowering plants, a classification group, not a habitat type."
+ },
+ "bio-035": {
+  "why": "A tadpole swims by moving its long, flattened muscular tail from side to side. This adapts it to life in water before it turns into a frog.",
+  "A": "Gills are for breathing, not swimming.",
+  "B": "Tadpoles have no swim bladder. That is found in bony fish.",
+  "D": "Tadpoles do not have true fins."
+ },
+ "bio-036": {
+  "why": "A tapeworm has no mouth or gut. It lives in the host's intestine, surrounded by digested food, and absorbs food directly through its thin body surface.",
+  "A": "Hooks and suckers on the head attach it, not the thin covering.",
+  "B": "Numerous eggs are due to the many segments with reproductive organs.",
+  "D": "Anti-enzymes are chemicals it produces, not a result of thin skin."
+ },
+ "bio-037": {
+  "why": "Ptyalin (salivary amylase) is in saliva. It begins starch digestion in the mouth, turning starch into maltose.",
+  "A": "Gastric juice contains pepsin and rennin.",
+  "B": "Succus entericus (intestinal juice) contains maltase, sucrase, lactase and others.",
+  "C": "Pancreatic juice contains amylase, but it is called pancreatic amylase, not ptyalin."
+ },
+ "bio-038": {
+  "why": "Photosynthesis needs carbon(IV) oxide (carbon dioxide, CO2), not carbon(II) oxide (carbon monoxide, CO). Carbon monoxide is a poisonous gas that plants do not use.",
+  "A": "Chlorophyll is needed to absorb light.",
+  "B": "Light provides the energy.",
+  "D": "Carbon(IV) oxide (CO2) is a raw material."
+ },
+ "bio-039": {
+  "why": "In butterflies and moths, the maxillae form a long, coiled tube called a proboscis. It uncoils to suck nectar from flowers.",
+  "A": "The housefly has a sponging mouthpart (labellum).",
+  "C": "The mosquito has piercing and sucking mouthparts formed mainly from the labium and stylets.",
+  "D": "The grasshopper has biting and chewing mouthparts."
+ },
+ "bio-040": {
+  "why": "If a cell gets bigger, water has moved into it by osmosis. Water moves into a cell when the outside solution is more dilute, which is called hypotonic.",
+  "A": "In an isotonic solution the cell stays the same size.",
+  "B": "Dilute is a general word. The correct scientific term is hypotonic.",
+  "D": "In a hypertonic solution the cell loses water and shrinks."
+ },
+ "bio-041": {
+  "why": "Ethylene is a gas hormone that triggers fruit ripening. One ripe fruit can make others ripen faster because it releases ethylene.",
+  "A": "Gibberellins cause stem elongation and seed germination.",
+  "B": "Abscisic acid causes dormancy and leaf fall.",
+  "D": "Cytokinins promote cell division."
+ },
+ "bio-042": {
+  "why": "Irritability (sensitivity) is the ability to detect a change (stimulus) and respond to it. It is one of the characteristics of living things.",
+  "A": "Locomotion is movement from place to place.",
+  "B": "Taxis is one kind of response, the whole organism moving towards or away from a stimulus.",
+  "D": "Growth is a permanent increase in size."
+ },
+ "bio-043": {
+  "why": "An endospermous seed stores food in an endosperm outside the embryo. Maize is a monocot grain with a large endosperm.",
+  "A": "In bean seeds, food is stored in the cotyledons, so they are non-endospermous.",
+  "B": "Cashew nut stores food in its cotyledons.",
+  "C": "Cotton stores food in its cotyledons."
+ },
+ "bio-044": {
+  "why": "Use and disuse was Lamarck's idea, not Darwin's. Lamarck said organs grow with use and shrink without use, and these changes are passed on.",
+  "A": "Variation was central to Darwin's theory.",
+  "B": "Survival of the fittest was central to Darwin's theory.",
+  "D": "Competition (struggle for existence) was central to Darwin's theory."
+ },
+ "bio-045": {
+  "why": "Sepals are the green leaf-like parts on the outside of a flower. They cover and protect the inner parts while the flower is still a bud.",
+  "A": "Stamens are the male parts, which are themselves protected.",
+  "C": "Petals attract pollinators.",
+  "D": "Carpels are the female parts, which are protected inside the bud."
+ },
+ "bio-046": {
+  "why": "Treponema pallidum is the bacterium that causes syphilis, a sexually transmitted disease.",
+  "A": "Entamoeba histolytica causes amoebic dysentery.",
+  "B": "Salmonella typhi causes typhoid fever.",
+  "D": "Clostridium tetani causes tetanus."
+ },
+ "bio-047": {
+  "why": "Homodont means all the teeth are the same shape. Lizards and other reptiles have homodont teeth.",
+  "A": "Rats are mammals with different tooth types (heterodont).",
+  "B": "Humans have incisors, canines, premolars and molars, so they are heterodont.",
+  "D": "Pigeons are birds and have no teeth at all."
+ },
+ "bio-048": {
+  "why": "Systemic circulation carries blood from the left side of the heart to all body parts except the lungs, and returns it to the right side.",
+  "B": "A closed circulatory system means blood stays inside vessels. It does not name a route.",
+  "C": "Pulmonary circulation is between the heart and the lungs only.",
+  "D": "Single circulation is found in fish."
+ },
+ "bio-049": {
+  "why": "Prothrombin is changed to thrombin, which then turns soluble fibrinogen into insoluble fibrin threads. These threads form a clot.",
+  "A": "Deamination is the breakdown of excess amino acids in the liver.",
+  "C": "Detoxication is the removal of poisons by the liver.",
+  "D": "Vitamin storage is done by the liver."
+ },
+ "bio-050": {
+  "why": "Smallpox is caused by the variola virus, which belongs to the poxvirus family.",
+  "A": "Picornaviruses cause polio and the common cold.",
+  "B": "Paramyxoviruses cause measles and mumps.",
+  "C": "Herpesviruses cause chicken pox and cold sores."
+ },
+ "bio-051": {
+  "why": "Social insects live in organised colonies with castes (queen, workers, soldiers) that share work. Termites and bees are classic examples.",
+  "A": "Locusts swarm but do not form organised colonies with castes.",
+  "B": "Cockroaches are not social insects.",
+  "C": "Cockroaches are not social insects."
+ },
+ "bio-052": {
+  "why": "Poaching is illegal hunting. Indiscriminate poaching destroys wildlife, so it is the opposite of conservation.",
+  "B": "Zoos protect and breed animals.",
+  "C": "Laws protect wildlife.",
+  "D": "Game reserves protect animals in their natural habitat."
+ },
+ "bio-053": {
+  "why": "In mouth-brooding, the parent tilapia keeps eggs and young fish in its mouth. When danger comes, the young swim inside for protection from predators.",
+  "A": "Fish are cold-blooded, so warmth is not the purpose.",
+  "C": "Mouth-brooding is parental care, not social life.",
+  "D": "The parent does not feed the young with regurgitated food."
+ },
+ "bio-054": {
+  "why": "Scales, teeth, nostrils (nares) and a backbone together point to a reptile such as a lizard.",
+  "A": "Toads are amphibians with smooth, moist skin and no scales.",
+  "B": "Birds have feathers and no teeth.",
+  "D": "Rats are mammals with hair, not scales."
+ },
+ "bio-055": {
+  "why": "Energy flows from producer to consumers. Grass is eaten by a grasshopper, the grasshopper by a toad, the toad by a snake, and the snake by a hawk.",
+  "A": "Snakes do not eat grass.",
+  "C": "This puts the toad after the snake, which would mean the toad eats the snake. It is the other way round.",
+  "D": "Snakes do not eat grass."
+ },
+ "bio-056": {
+  "why": "Invertebrates are animals without a backbone (vertebral column). Flatworms and roundworms have none.",
+  "A": "Being small does not make an animal an invertebrate.",
+  "B": "Living inside vertebrates as parasites does not define invertebrates.",
+  "C": "Flatworms and roundworms are multicellular."
+ },
+ "bio-057": {
+  "why": "A more concentrated outside solution is hypertonic. Water leaves the cell by osmosis, so the cell contents shrink away from the wall. This is called plasmolysis.",
+  "A": "The cell changes because water moves out.",
+  "B": "Water moves out, not in.",
+  "C": "The cell loses water. It does not absorb any."
+ },
+ "bio-058": {
+  "why": "Catabolism is the breaking down of complex molecules into simpler ones, releasing energy, as in respiration.",
+  "A": "Anabolism is building complex molecules from simpler ones.",
+  "C": "Metabolism is all chemical reactions in the body, both building up and breaking down.",
+  "D": "Tropism is a growth response of a plant to a stimulus."
+ },
+ "bio-059": {
+  "why": "The eyespot (stigma) is a red light-sensitive spot near the base of the flagellum. It helps Euglena swim towards light for photosynthesis.",
+  "A": "The gullet is a reservoir opening at the front of the cell.",
+  "B": "The flagellum is used for movement.",
+  "C": "The chloroplast is used for photosynthesis."
+ },
+ "bio-060": {
+  "why": "Mitochondria carry out respiration and chloroplasts carry out photosynthesis. A cell that does both needs both organelles.",
+  "A": "Lysosomes digest materials and ribosomes make proteins.",
+  "B": "The Golgi apparatus and ER handle packaging and transport.",
+  "C": "The nucleus controls the cell and centrioles help in cell division."
+ },
+ "bio-061": {
+  "why": "Carolus Linnaeus introduced binomial nomenclature, giving each species a two-part Latin name (genus and species), such as Homo sapiens.",
+  "A": "Charles Darwin proposed natural selection.",
+  "C": "John Ray defined the term species but did not create two-part naming.",
+  "D": "Louis Pasteur worked on germs and vaccines."
+ },
+ "bio-062": {
+  "why": "An insect's thorax has three segments, each with a pair of legs. Wings grow only on the mesothorax and metathorax, so the prothorax bears legs only.",
+  "B": "The mesothorax bears both legs and wings.",
+  "C": "The metathorax bears both legs and wings.",
+  "D": "The prothorax has no wings."
+ },
+ "bio-063": {
+  "why": "Cyclosis is the streaming movement of cytoplasm inside a cell. It helps move food vacuoles and materials around Paramecium.",
+  "A": "Transpiration is water loss from plant leaves.",
+  "B": "Digestion is the breakdown of food.",
+  "D": "Osmosis is the movement of water across a membrane."
+ },
+ "bio-064": {
+  "why": "Plastids, such as chloroplasts, are found only in plant cells. Animal cells do not have them.",
+  "A": "Mitochondria are in both plant and animal cells.",
+  "B": "Ribosomes are in all cells.",
+  "C": "Lysosomes are mainly in animal cells."
+ },
+ "bio-065": {
+  "why": "A flaccid plant cell has lost water and is soft. When many cells are flaccid, the plant droops, which is wilting.",
+  "A": "Photosynthesis can slow when wilting, but flaccidity itself is about water loss.",
+  "C": "Turgidity is the opposite, cells full of water.",
+  "D": "Discolouration is caused by disease or lack of minerals."
+ },
+ "bio-066": {
+  "why": "In a healthy person, all glucose filtered in the kidney is reabsorbed into the blood. Glucose in urine is a sign of diabetes.",
+  "A": "Urea is a normal waste in urine.",
+  "B": "Mineral salts are normal in urine.",
+  "D": "Water is the main part of urine."
+ },
+ "bio-067": {
+  "why": "The vascular cambium is a lateral meristem. Its dividing cells make the stem and root grow thicker (secondary growth).",
+  "A": "The cortex is made of storage and packing tissue.",
+  "B": "The pericycle gives rise to lateral roots but is not the main lateral meristem in stems.",
+  "D": "The pith is central storage tissue."
+ },
+ "bio-068": {
+  "why": "The nose, throat, chest, diaphragm and lungs all help in breathing and gas exchange. Together they form the respiratory system.",
+  "A": "The circulatory system is the heart and blood vessels.",
+  "C": "Transport system is another name for the circulatory system.",
+  "D": "The digestive system breaks down food."
+ },
+ "bio-069": {
+  "why": "Homeostasis is keeping the internal conditions of the body, such as temperature, water and glucose levels, steady.",
+  "B": "Homoiothermy is keeping a constant body temperature, which is only one part of homeostasis.",
+  "C": "Diuresis is producing a lot of urine.",
+  "D": "Dialysis is the artificial filtering of blood."
+ },
+ "bio-070": {
+  "why": "Insulin is made by the islets of Langerhans in the pancreas. It lowers blood sugar.",
+  "A": "The spleen removes old red blood cells.",
+  "B": "The adrenal gland makes adrenaline.",
+  "C": "The thyroid gland makes thyroxine."
+ },
+ "bio-071": {
+  "why": "Sneezing is a reflex action. It happens automatically without conscious thought, so it is not voluntary.",
+  "A": "Stealing is a conscious choice.",
+  "C": "Fighting is a conscious choice.",
+  "D": "Cheating is a conscious choice."
+ },
+ "bio-072": {
+  "why": "The tympanum (eardrum) is in the outer and middle ear and contains air. Endolymph is a fluid found only in the inner ear.",
+  "A": "Semicircular canals are in the inner ear and contain endolymph.",
+  "B": "The utriculus is in the inner ear and contains endolymph.",
+  "D": "The sacculus is in the inner ear and contains endolymph."
+ },
+ "bio-073": {
+  "why": "Every living cell has cytoplasm and a nucleus (together called protoplasm). Cell walls and large vacuoles are only found in plant cells.",
+  "A": "Animal cells lack a cell wall and large vacuole.",
+  "B": "Animal cells lack a cell wall.",
+  "D": "Animal cells usually lack a large vacuole."
+ },
+ "bio-074": {
+  "why": "Ascaris is a roundworm (nematode), a multicellular animal. Protozoa are single-celled.",
+  "A": "Amoeba is a protozoan.",
+  "C": "Plasmodium is a protozoan.",
+  "D": "Paramecium is a protozoan."
+ },
+ "bio-075": {
+  "why": "The cell membrane has a double layer of lipid in the middle, with protein on both surfaces. Proteins also pass through the lipid in the modern fluid mosaic model.",
+  "A": "There is not a double protein layer.",
+  "B": "Protein is not in the middle. Lipid is.",
+  "D": "This reverses the positions of protein and lipid."
+ },
+ "bio-076": {
+  "why": "A specialised cell has a particular shape and job. Guard cells are shaped to open and close stomata.",
+  "A": "Amoeba is a whole single-celled organism that does every job.",
+  "B": "Plasmodium is a whole single-celled organism.",
+  "D": "Meristematic cells are unspecialised. They divide to form new cells."
+ },
+ "bio-077": {
+  "why": "Sweat contains water and salts, and urine contains water, salts and urea. Breath loses water vapour but not salts.",
+  "A": "Breath does not lose salts.",
+  "B": "Breath does not lose salts.",
+  "C": "Breath does not lose salts."
+ },
+ "bio-078": {
+  "why": "Bryophyllum grows new plantlets along the edges of its leaves. These fall off and grow into new plants.",
+  "A": "Hibiscus is propagated by stem cuttings.",
+  "C": "Crotalaria reproduces by seeds.",
+  "D": "Spirogyra is an alga that reproduces by fragmentation and conjugation."
+ },
+ "bio-079": {
+  "why": "Abscisin (abscisic acid) is the plant hormone that causes dormancy. It keeps seeds from sprouting.",
+  "A": "Auxin promotes growth and cell elongation.",
+  "B": "Gibberellins break dormancy and cause germination.",
+  "D": "Cytokinins promote cell division and growth."
+ },
+ "bio-080": {
+  "why": "Accommodation is when the ciliary muscles change the shape of the lens so the eye focuses on near or far objects.",
+  "A": "Astigmatism is a defect caused by an uneven cornea.",
+  "B": "Myopia is short-sightedness, a defect.",
+  "C": "Adjustment is not the scientific term."
+ },
+ "bio-081": {
+  "why": "In photosynthesis, plants take in carbon dioxide from the air and use it to make glucose. This removes carbon dioxide from the atmosphere.",
+  "A": "Burning fuels releases carbon dioxide.",
+  "B": "Putrefaction (decay) releases carbon dioxide.",
+  "D": "Respiration releases carbon dioxide."
+ },
+ "bio-082": {
+  "why": "Bile breaks large fat drops into tiny droplets (emulsification). This gives lipase a larger surface to work on. If bile cannot flow, fats are poorly digested.",
+  "A": "Bile does not contain enzymes, so it does not digest fat chemically.",
+  "B": "Fats are absorbed better when bile is present.",
+  "D": "Adding water is not bile's role."
+ },
+ "bio-083": {
+  "why": "A climax community is the final stable stage of ecological succession. Its species make-up and size stay roughly the same for a long time.",
+  "A": "Pioneer organisms are found at the start of succession.",
+  "B": "Constant change is the opposite of a climax.",
+  "C": "New species arriving shows the community is still changing."
+ },
+ "bio-084": {
+  "why": "Respiration, the release of energy from food, happens in every living cell of every organism.",
+  "A": "Gametogenesis happens only in organisms that reproduce sexually.",
+  "B": "Hibernation happens in only some animals.",
+  "C": "Photosynthesis happens only in plants and some protists."
+ },
+ "bio-085": {
+  "why": "Adrenaline is released by the adrenal glands in fright, flight or fight situations. It speeds up heartbeat and breathing so the body can react quickly.",
+  "B": "Insulin controls blood sugar.",
+  "C": "Oestrogen is a female sex hormone.",
+  "D": "Thyroxine controls the metabolic rate over a long period."
+ },
+ "bio-086": {
+  "why": "Crop rotation means growing different crops on the same land in turns. It restores soil nutrients naturally and breaks pest cycles without chemicals.",
+  "A": "Too much fertiliser can wash into rivers and pollute them.",
+  "C": "Monocropping exhausts the soil and encourages pests.",
+  "D": "Herbicides can poison the soil and water."
+ },
+ "bio-087": {
+  "why": "Plants need carbon dioxide, water, chlorophyll and light to make food. Oxygen is a by-product of photosynthesis, not a raw material.",
+  "A": "Carbon(IV) oxide is a raw material.",
+  "B": "Chlorophyll is needed to trap light.",
+  "D": "Water is a raw material."
+ },
+ "bio-088": {
+  "why": "In a hypertonic solution, a plant cell loses water by osmosis and becomes soft and limp (flaccid). If water loss continues, it becomes plasmolysed.",
+  "A": "Crenation is the shrinking of animal cells such as red blood cells.",
+  "C": "Haemolysis is the bursting of red blood cells in a hypotonic solution.",
+  "D": "Turgidity is caused by gaining water in a hypotonic solution."
+ },
+ "bio-089": {
+  "why": "Evolutionary thinking holds that life went from water to land, simple to complex, and single cells to many cells. Plants did not evolve from animals, so animals to plant life is not true.",
+  "B": "Aquatic to terrestrial is accepted.",
+  "C": "Simple to complex is accepted.",
+  "D": "Unicellular to multicellular is accepted."
+ },
+ "bio-090": {
+  "why": "The coracoid is a bone in the shoulder girdle of birds and reptiles. It is an animal structure, not a plant tissue.",
+  "A": "Collenchyma supports young stems.",
+  "C": "Sclerenchyma has thick walls that give strength.",
+  "D": "Xylem gives support and carries water."
+ },
+ "bio-091": {
+  "why": "Homoiothermic (warm-blooded) animals keep their body temperature fairly constant regardless of the surroundings.",
+  "A": "Body temperature can be lower than very hot surroundings.",
+  "B": "Body temperature is usually higher than cool surroundings.",
+  "C": "This describes cold-blooded (poikilothermic) animals."
+ },
+ "bio-092": {
+  "why": "Meiosis halves the chromosome number to make gametes. Mitosis keeps the number the same. So halving is not true of both.",
+  "A": "Chromosomes line up at the equator in both.",
+  "B": "A spindle forms in both.",
+  "D": "Chromosomes thicken and shorten in both."
+ },
+ "bio-093": {
+  "why": "Oxytocin and vasopressin (ADH) are made in the hypothalamus. They are stored in and released from the posterior pituitary.",
+  "A": "Auxin is a plant hormone. Somatotropin comes from the anterior pituitary.",
+  "C": "Parathormone comes from the parathyroid glands, and progesterone from the ovary.",
+  "D": "Testosterone comes from the testes, and insulin from the pancreas."
+ },
+ "bio-094": {
+  "why": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis, not a virus.",
+  "A": "Chicken pox is caused by the varicella zoster virus.",
+  "B": "The common cold is caused by rhinoviruses.",
+  "C": "Measles is caused by the measles virus."
+ },
+ "bio-095": {
+  "why": "Alleles are the pair of genes on matching chromosomes that control one trait, like T and t for tallness.",
+  "B": "Dominant describes an allele that shows over another.",
+  "C": "A hybrid is an offspring of two different parents.",
+  "D": "Recessive describes an allele that is hidden by a dominant one."
+ },
+ "bio-096": {
+  "why": "A test cross mates an organism showing the dominant trait with a homozygous recessive. If any offspring show the recessive trait, the parent was heterozygous.",
+  "A": "A test cross does not count offspring.",
+  "B": "It does not count gametes.",
+  "D": "It is not used to test for sex chromosomes."
+ },
+ "bio-097": {
+  "why": "Measles is caused by the measles virus.",
+  "A": "Cholera is caused by the bacterium Vibrio cholerae.",
+  "C": "Tetanus is caused by the bacterium Clostridium tetani.",
+  "D": "Typhoid is caused by the bacterium Salmonella typhi."
+ },
+ "bio-098": {
+  "why": "Only the female Anopheles mosquito spreads malaria. Females suck blood for egg production, passing on Plasmodium.",
+  "B": "Culex spreads elephantiasis (filariasis), not malaria.",
+  "C": "Male mosquitoes feed on plant juice, not blood.",
+  "D": "Male Culex mosquitoes do not suck blood."
+ },
+ "bio-099": {
+  "why": "Isaac Newton was a physicist known for gravity and the laws of motion. He played no part in the cell theory.",
+  "B": "Schleiden said all plants are made of cells.",
+  "C": "Virchow said all cells come from pre-existing cells.",
+  "D": "Schwann said all animals are made of cells."
+ },
+ "bio-100": {
+  "why": "Cassava stores starch in swollen roots called root tubers.",
+  "B": "Cocoyam stores food in a corm, an underground stem.",
+  "C": "Irish potato stores food in stem tubers.",
+  "D": "Onion stores food in fleshy leaves of a bulb."
+ },
+ "bio-101": {
+  "why": "A tissue is a group of similar cells that work together to do one job, such as muscle tissue contracting or xylem carrying water. The order of organisation is cell, then tissue, then organ, then system.",
+  "B": "Tissues grouped together make an organ, not a tissue.",
+  "C": "Systems are the level above organs, far above tissues.",
+  "D": "Related organs working together form a system, not a tissue."
+ },
+ "bio-102": {
+  "why": "A community is all the populations of different species living and interacting in one habitat, for example the grasses, insects, birds and snakes of a field.",
+  "A": "A biome is a very large region with one climate and vegetation type, such as the savanna or desert.",
+  "B": "The biosphere is every part of the Earth where life exists, much larger than one habitat.",
+  "D": "Ecology is the study of organisms and their environment, not a group of organisms."
+ },
+ "bio-103": {
+  "why": "The skull, specifically its cranium, is the bony box that encloses and protects the brain. That is why it is called the brain box.",
+  "A": "The skeleton is the whole bony framework of the body, not the part around the brain.",
+  "C": "The head contains the skull, but 'head' also includes skin, muscles, eyes and jaws; the protective box itself is the skull.",
+  "D": "The spinal column protects the spinal cord, not the brain."
+ },
+ "bio-104": {
+  "why": "The kidneys control the water content of the blood and pass out the excess as urine. Of all the excretory organs they remove the most water each day.",
+  "A": "The liver breaks down substances and makes urea, but it does not remove water from the body.",
+  "B": "The lungs lose some water vapour in exhaled air, but far less than the kidneys.",
+  "D": "The skin loses water as sweat, mainly for cooling, and usually less than the kidneys."
+ },
+ "bio-105": {
+  "why": "Influenza is caused by a virus spread through droplets in the air when infected people cough or sneeze. It is not passed on through sexual contact.",
+  "A": "Gonorrhoea is a sexually transmitted infection caused by the bacterium Neisseria gonorrhoeae.",
+  "B": "Genital herpes is a sexually transmitted infection caused by the herpes simplex virus.",
+  "D": "Syphilis is a sexually transmitted infection caused by the bacterium Treponema pallidum."
+ },
+ "bio-106": {
+  "why": "Cowpea is a legume. Its seed has two cotyledons, so it is a dicot. Maize, millet and wheat are grasses (cereals), whose grains have one cotyledon.",
+  "B": "Maize is a cereal grass with one cotyledon, a monocot.",
+  "C": "Millet is a cereal grass, a monocot.",
+  "D": "Wheat is a cereal grass, a monocot."
+ },
+ "bio-107": {
+  "why": "Classification goes kingdom, phylum, class, order, family, genus, species. Species is the smallest, most specific unit: members can interbreed to give fertile offspring.",
+  "A": "Class is a high level that contains many orders.",
+  "B": "Genus is one level above species; a genus contains several species.",
+  "C": "Phylum is the level just under kingdom, very broad."
+ },
+ "bio-108": {
+  "why": "Coffee leaf rust is caused by the fungus Hemileia vastatrix, which produces orange rusty spots on coffee leaves.",
+  "A": "Cassava mosaic disease is caused by a virus spread by whiteflies.",
+  "C": "Cassava leaf blight is caused by a bacterium.",
+  "D": "Groundnut rosette disease is caused by a virus spread by aphids."
+ },
+ "bio-109": {
+  "why": "In photosynthesis, carbon(IV) oxide and water are used to make glucose. Oxygen, released when water is split, is the by-product that the plant gives off.",
+  "A": "CO₂ is a raw material that the plant takes in, not a product.",
+  "C": "Glucose is the main product, the food the plant is making, not a by-product.",
+  "D": "Water is a raw material used up in photosynthesis."
+ },
+ "bio-110": {
+  "why": "Alveoli are tiny thin-walled air sacs surrounded by capillaries. Oxygen diffuses into the blood and carbon(IV) oxide out of it across their walls.",
+  "B": "Bronchi are air tubes leading into each lung; their walls are too thick for gas exchange.",
+  "C": "Bronchioles carry air to the alveoli but do not exchange gases themselves.",
+  "D": "The trachea (windpipe) only carries air to and from the lungs."
+ },
+ "bio-111": {
+  "why": "In eukaryotic cells the mitochondrion is where aerobic respiration releases most of the energy as ATP. That is why it is called the powerhouse of the cell.",
+  "A": "The nucleus holds the genetic material and controls the cell; it does not respire.",
+  "B": "Only the first stage of respiration (glycolysis) happens in the cytoplasm; the main energy release is in the mitochondrion.",
+  "C": "Centrioles help organise the spindle during cell division; they do not respire."
+ },
+ "bio-112": {
+  "why": "Ebola fever is caused by the Ebola virus, spread through contact with the blood or body fluids of infected people or animals.",
+  "A": "Bacteria cause diseases such as cholera and typhoid, not Ebola.",
+  "B": "Fungi cause diseases such as ringworm, not Ebola.",
+  "C": "Protozoa cause diseases such as malaria, not Ebola."
+ },
+ "bio-113": {
+  "why": "Charles Darwin's theory of natural selection says that individuals best suited to their environment survive and reproduce. This idea is summed up as 'survival of the fittest'.",
+  "B": "Robert Hooke first described and named cells; he did not write about evolution.",
+  "C": "Lamarck proposed use and disuse and inheritance of acquired characters, a different theory.",
+  "D": "Linnaeus created the binomial system of naming organisms."
+ },
+ "bio-114": {
+  "why": "Vitamin D helps the body absorb calcium and phosphorus. Without it, children's bones stay soft and bend, a condition called rickets.",
+  "A": "Beriberi is caused by lack of vitamin B1 (thiamine).",
+  "B": "Pellagra is caused by lack of niacin (vitamin B3).",
+  "D": "Scurvy is caused by lack of vitamin C."
+ },
+ "bio-115": {
+  "why": "Earthworms excrete with nephridia, coiled tubes found in almost every body segment that remove wastes from the body fluid.",
+  "A": "Contractile vacuoles remove excess water in protozoa such as Amoeba.",
+  "B": "Flame cells are the excretory structures of flatworms such as Planaria.",
+  "C": "Malpighian tubules are the excretory organs of insects."
+ },
+ "bio-116": {
+  "why": "Every plant cell, young or mature, has a cell wall made of cellulose. In a mature cell a large central vacuole pushes the cytoplasm and nucleus to the edge.",
+  "A": "In a mature plant cell the large vacuole pushes the nucleus to the side, not the centre.",
+  "C": "The nucleus is not described as small and irregular; it is usually rounded and pressed to one side.",
+  "D": "In a mature plant cell the vacuole, not the cytoplasm, fills most of the space."
+ },
+ "bio-117": {
+  "why": "The nucleus stores genetic information and directs the cell's activities. Energy is released in the mitochondria and stored as starch or fat, so the nucleus is not an energy reservoir.",
+  "A": "This is a nuclear function: DNA in the nucleus carries the code used to make proteins.",
+  "B": "This is a nuclear function: chromosomes in the nucleus carry hereditary information.",
+  "D": "This is a nuclear function: the nucleus controls the cell's life processes."
+ },
+ "bio-118": {
+  "why": "The fern plant we normally see, with roots, stem and fronds, is the sporophyte. It is the large, long-lived, dominant generation.",
+  "A": "The prothallus is the small, short-lived gametophyte of a fern.",
+  "C": "The antheridium is only the male sex organ on the prothallus, not a phase of the life cycle.",
+  "D": "The gametophyte (prothallus) is the small, short-lived phase in ferns; it is dominant in mosses."
+ },
+ "bio-119": {
+  "why": "Birds build nests, incubate their eggs and feed and protect their young. That is a clear example of parental care.",
+  "A": "Snails lay eggs and leave them; they give no care.",
+  "B": "Earthworms leave their eggs in cocoons in the soil and give no care.",
+  "D": "Most toads lay thousands of eggs in water and leave them."
+ },
+ "bio-120": {
+  "why": "Monera (bacteria and blue-green algae) are prokaryotes. Their DNA lies free in the cytoplasm with no nuclear membrane, so they have no true nucleus.",
+  "A": "Algae are eukaryotes with a true nucleus (blue-green algae are now grouped with Monera).",
+  "C": "Fungi are eukaryotes with true nuclei.",
+  "D": "Viruses are not cells at all, so 'cells without nuclei' does not apply to them."
+ },
+ "bio-121": {
+  "why": "In a dicot stem the vascular bundles form a ring, and in each bundle the xylem faces the centre while the phloem faces outward. So the xylem lies more interiorly.",
+  "B": "The cambium lies inside each vascular bundle, between xylem and phloem, not between the cortex and the bundles.",
+  "C": "Scattered bundles are a feature of monocot stems; dicot bundles form a ring.",
+  "D": "The epidermis is the outermost layer and surrounds the cortex, not the other way round."
+ },
+ "bio-122": {
+  "why": "Kwashiorkor is a disease of children who get enough calories, mostly starch, but too little protein. Signs include a swollen belly, swollen legs and reddish hair.",
+  "B": "Lack of carbohydrates and all food causes marasmus, not kwashiorkor.",
+  "C": "Lack of minerals causes problems such as anaemia (iron) or goitre (iodine).",
+  "D": "Lack of vitamins causes diseases such as scurvy or rickets."
+ },
+ "bio-123": {
+  "why": "Benedict's test detects reducing sugars such as glucose. On warming, the blue copper(II) solution is reduced, and the colour changes through green and yellow to brick-red.",
+  "B": "Fats and fatty acids are tested with Sudan III or the grease-spot test.",
+  "C": "Sucrose is a non-reducing sugar; it gives no colour change with Benedict's unless first boiled with acid.",
+  "D": "Proteins and amino acids are tested with Biuret or Millon's reagent."
+ },
+ "bio-124": {
+  "why": "The left ventricle has the thickest muscular wall in the heart. It pumps oxygenated blood into the aorta and around the whole body.",
+  "A": "Veins only return blood to the heart; they do not pump.",
+  "B": "The right auricle only receives blood from the body and passes it to the right ventricle.",
+  "C": "Arteries carry blood away from the heart, but the pumping force comes from the ventricles."
+ },
+ "bio-125": {
+  "why": "Systemic circulation carries oxygenated blood from the left ventricle to every part of the body except the lungs, then back to the right auricle.",
+  "A": "The pulmonary artery carries blood to the lungs, the one place systemic circulation leaves out.",
+  "C": "The lymphatic system drains tissue fluid; it is not the blood's route to the organs.",
+  "D": "Pulmonary circulation is the route between the heart and the lungs only."
+ },
+ "bio-126": {
+  "why": "Without oxygen, yeast ferments glucose into ethanol (alcohol) and carbon(IV) oxide, releasing a little energy. This is used in brewing and baking.",
+  "B": "Lactic acid is made in muscles during anaerobic respiration, not by yeast.",
+  "C": "Oxygen is not produced in respiration; aerobic respiration uses it up.",
+  "D": "Water is a product of aerobic respiration, not of anaerobic respiration in yeast."
+ },
+ "bio-127": {
+  "why": "The diaphragm is a dome-shaped sheet of muscle separating the thorax (chest) from the abdomen. Its contraction and relaxation help breathing.",
+  "B": "Intercostal muscles lie between the ribs and move them during breathing.",
+  "C": "The pleural membranes line the lungs and the chest cavity.",
+  "D": "The pericardium is the membrane around the heart."
+ },
+ "bio-128": {
+  "why": "Sebaceous glands open into hair follicles and secrete sebum, an oily substance that keeps hair and skin supple and waterproof.",
+  "A": "Sweat glands secrete sweat (water, salts and urea) for cooling and excretion, not oil.",
+  "C": "Fatty cells under the skin store fat and insulate the body; they do not oil the hair.",
+  "D": "The granular layer is part of the epidermis; it does not secrete oil."
+ },
+ "bio-129": {
+  "why": "The kidney's outer region, the cortex, contains the Bowman's capsules and glomeruli, where blood is filtered.",
+  "B": "The pelvis is the inner funnel that collects urine and leads into the ureter.",
+  "C": "The medulla, the middle region, contains the loops of Henle and collecting ducts.",
+  "D": "Pyramids are cone-shaped parts of the medulla containing collecting ducts."
+ },
+ "bio-130": {
+  "why": "Sperm made in the seminiferous tubules move into the epididymis, a long coiled tube on the testis, where they are stored and mature.",
+  "A": "The vas deferens carries sperm from the epididymis to the urethra during ejaculation.",
+  "B": "The urethra carries semen and urine out of the body.",
+  "D": "Seminiferous tubules are where sperm are made, not stored."
+ },
+ "bio-131": {
+  "why": "Chemosynthetic bacteria get the energy to make food by oxidising simple inorganic substances, such as ammonia, nitrites or hydrogen sulphide, instead of using sunlight.",
+  "B": "Denitrification turns nitrates into nitrogen gas; it is not how chemosynthetic organisms make food.",
+  "C": "The energy comes from oxidising, not reducing, the inorganic substances.",
+  "D": "Phosphorylation makes ATP, but the key step that releases energy here is oxidation."
+ },
+ "bio-132": {
+  "why": "The stomach wall secretes hydrochloric acid, so stomach contents are strongly acidic (about pH 2). This kills germs and suits the enzyme pepsin.",
+  "B": "In the duodenum, bile and pancreatic juice neutralise the acid, making contents alkaline.",
+  "C": "Ileum contents are slightly alkaline.",
+  "D": "Colon contents are roughly neutral to slightly alkaline."
+ },
+ "bio-133": {
+  "why": "Every food chain starts with a producer, usually a green plant, which makes food from sunlight by photosynthesis. Consumers follow.",
+  "A": "Consumers come after the producer because they eat other organisms.",
+  "B": "Decomposers break down dead matter and are not placed at the start of a food chain.",
+  "D": "The primary consumer is the second link, feeding on the producer."
+ },
+ "bio-134": {
+  "why": "In the placenta, the mother's blood and the foetus's blood come very close but do not mix. Materials pass across the thin placental barrier by diffusion.",
+  "B": "The liver is not involved in separating maternal and foetal blood.",
+  "C": "The umbilical cord only carries foetal blood between the foetus and placenta.",
+  "D": "The uterine wall holds the placenta, but the barrier itself is in the placenta."
+ },
+ "bio-135": {
+  "why": "Erythrocytes (red blood cells) contain haemoglobin, which combines readily with oxygen to form oxyhaemoglobin. They carry oxygen around the body.",
+  "A": "Lymphocytes are white cells that make antibodies; they do not carry oxygen.",
+  "B": "Leucocytes (white blood cells) fight infection; they have no haemoglobin.",
+  "D": "Thrombocytes (platelets) help blood clot."
+ },
+ "bio-136": {
+  "why": "The dogfish is a small shark that lives in the sea, a marine habitat.",
+  "A": "Achatina is the giant African land snail, a terrestrial animal.",
+  "B": "Tilapia is a freshwater fish.",
+  "D": "Tortoises live on land."
+ },
+ "bio-137": {
+  "why": "The two hip bones meet at the front of the pelvis at a joint called the pubic symphysis, held together by cartilage.",
+  "B": "The ilium is the large upper bone of each half; it does not join the halves.",
+  "C": "The pubis is the front bone of each half; the joint between the two pubes is the pubic symphysis.",
+  "D": "The obturator foramen is a hole in each hip bone, not a joint."
+ },
+ "bio-138": {
+  "why": "Deserts have very little rain, few plants, and very hot days, while nights turn cold because dry air and bare ground lose heat quickly.",
+  "A": "Tropical rainforests have heavy rainfall and dense vegetation.",
+  "C": "Montane forests are cool and wet with thick vegetation.",
+  "D": "Guinea savanna has moderate rainfall and fairly tall grass with trees."
+ },
+ "bio-139": {
+  "why": "Biotic factors are the effects of living things on one another, such as predation, competition and parasitism.",
+  "A": "Edaphic factors are soil factors such as texture and pH.",
+  "B": "Abiotic factors are non-living, such as light, temperature and rainfall.",
+  "D": "Physiographic factors relate to land shape, such as slope and altitude."
+ },
+ "bio-140": {
+  "why": "Population density is the number of individuals per unit area, for example 20 grasshoppers per square metre.",
+  "B": "Frequency describes how often a species appears in samples, not the number per area.",
+  "C": "Population size is the total number in the whole habitat, not per unit area.",
+  "D": "Distribution describes how individuals are spread out, not how many per area."
+ },
+ "bio-141": {
+  "why": "Secondary thickening needs two cambiums: the vascular cambium adds new xylem and phloem, and the cork cambium adds cork to protect the widening stem.",
+  "A": "Collenchyma and xylem do not divide to make new tissues.",
+  "B": "Vascular cambium alone widens the stem but cannot make the new protective bark.",
+  "C": "Sclerenchyma is a dead supporting tissue that cannot divide."
+ },
+ "bio-142": {
+  "why": "A bean pod is a legume, which develops from a single carpel and splits along two seams.",
+  "A": "Okro develops from an ovary of several fused carpels, seen as ridges and chambers.",
+  "B": "Tomato develops from an ovary of two or more fused carpels.",
+  "D": "Orange develops from many fused carpels, seen as its segments."
+ },
+ "bio-143": {
+  "why": "Gibberellins make stems lengthen fast. Applied artificially they increase plant height and growth and can break seed dormancy.",
+  "B": "Kinins (cytokinins) mainly promote cell division and delay ageing; gibberellin is the classic growth booster.",
+  "C": "Abscisic acid inhibits growth and causes dormancy.",
+  "D": "Ethylene causes fruit ripening and leaf fall, not growth."
+ },
+ "bio-144": {
+  "why": "The autonomic nervous system controls involuntary actions such as heartbeat, breathing rate, digestion and the size of the pupil.",
+  "A": "Voluntary muscles are controlled by the somatic nervous system, by choice.",
+  "C": "Movements of the tongue during speech and eating are voluntary.",
+  "D": "Moving the hands is voluntary."
+ },
+ "bio-145": {
+  "why": "Water evaporates from seas, rivers and land, then condenses into clouds and falls as rain. This evaporation and condensation keeps the cycle going.",
+  "A": "Evaporation alone would only remove water; condensation is needed to return it.",
+  "C": "Condensation alone cannot happen without water first evaporating.",
+  "D": "Transpiration adds water vapour, but the cycle mainly depends on evaporation and condensation."
+ },
+ "bio-146": {
+  "why": "An estuary is where a river meets the sea, so the saltiness of the water rises and falls with the tides and with rainfall. Organisms there must withstand wide changes in salinity.",
+  "A": "Temperature in an estuary changes no more than elsewhere; salinity is the special challenge.",
+  "B": "Estuary water can be quite salty at high tide, so they cannot survive only in low salinity.",
+  "D": "Estuarine organisms have many diets; their key adaptation is to salinity."
+ },
+ "bio-147": {
+  "why": "Mangrove swamps have salty, waterlogged mud with little oxygen. Stilt roots hold the plant up, pneumatophores take in air, and salt glands remove excess salt.",
+  "A": "Rainforest soils are not salty or waterlogged, so these features are not needed there.",
+  "C": "Grassland plants face dry spells and fire, not salt water.",
+  "D": "Montane forests are cool highland forests, not salty swamps."
+ },
+ "bio-148": {
+  "why": "Some desert animals, such as the kangaroo rat, never drink. They survive on water in their food and on metabolic water made when they respire.",
+  "A": "Tree-dwelling forest animals have plenty of water around them and need not rely on metabolic water.",
+  "C": "Forest-ground dwellers can find water easily.",
+  "D": "Rainforests are very wet, so their animals can drink freely."
+ },
+ "bio-149": {
+  "why": "Lichens, partnerships of an alga and a fungus, can grow on bare rock. They release acids that slowly break the rock into soil, making room for later plants.",
+  "A": "Mosses usually come after lichens, once a thin layer of soil has formed.",
+  "B": "Ferns need more soil and moisture and appear later in succession.",
+  "D": "Fungi alone cannot make food on bare rock; they need organic matter."
+ },
+ "bio-150": {
+  "why": "When a population reaches the carrying capacity, births and deaths balance, so the population stops growing and remains steady.",
+  "A": "Slow growth happens near the start of the curve or as it approaches the limit, not at it.",
+  "B": "Exponential growth happens early, when resources are plentiful.",
+  "C": "Growth slows down as the population nears carrying capacity; at carrying capacity it stays level."
+ },
+ "bio-151": {
+  "why": "Abiotic factors are non-living. Floods and earthquakes are physical events that can kill many people at once, so they are abiotic factors that control population.",
+  "A": "Disease is caused by living organisms (biotic), and famine depends largely on crops, which are living.",
+  "B": "Rainfall is abiotic, but space alone is not usually listed as a killer; the pair that both directly reduce population is flooding and earthquake.",
+  "D": "Temperature is abiotic, but disease is biotic, so the pair is mixed."
+ },
+ "bio-152": {
+  "why": "Traditional farmers keep soil fertile by crop rotation, growing different crops in turn, and by shifting cultivation, leaving land fallow to recover. Neither needs bought chemicals.",
+  "A": "Burning clears land but destroys organic matter and soil organisms, lowering fertility over time.",
+  "B": "Growing one crop type (monocropping) drains the same nutrients year after year.",
+  "C": "Inorganic fertilizers are a modern method, not an indigenous one."
+ },
+ "bio-153": {
+  "why": "Typhoid (Salmonella typhi) and cholera (Vibrio cholerae) both spread through water and food contaminated by faeces.",
+  "A": "Gonorrhoea is sexually transmitted. Polio can spread through contaminated water, but the pair is not both water-borne.",
+  "B": "Syphilis is sexually transmitted, not water-borne.",
+  "C": "Tuberculosis spreads through droplets in the air, not water."
+ },
+ "bio-154": {
+  "why": "Group AB blood has both A and B antigens, so it can only be given to someone who also has both: another AB person. AB people can receive from all groups, but donate only to AB.",
+  "B": "A and B are not compatible: anti-B in group A blood attacks B cells, and anti-A in group B blood attacks A cells.",
+  "C": "AB is the universal recipient; it can receive from A, B, AB and O, not only A or B.",
+  "D": "O is the universal donor; it can give to every group, not only O."
+ },
+ "bio-155": {
+  "why": "Colour blindness is carried on the X chromosome. A colour-blind man (XᶜY) and a carrier woman (XᶜX) give the children XᶜXᶜ, XᶜX, XᶜY and XY. Two of the four, XᶜXᶜ and XᶜY, are colour blind: 50%.",
+  "A": "25% would need only one of the four outcomes to be colour blind, but here two are.",
+  "C": "75% would need three affected outcomes; the normal-X daughter and normal son are not affected.",
+  "D": "100% is wrong because the mother passes on her normal X half the time."
+ },
+ "bio-156": {
+  "why": "In DNA, adenine always pairs with thymine and guanine always pairs with cytosine. This complementary pairing lets DNA copy itself exactly.",
+  "B": "Adenine and guanine are both purines and do not pair with each other.",
+  "C": "Adenine does not pair with cytosine, nor guanine with thymine; the shapes and hydrogen bonds do not fit.",
+  "D": "A base never pairs with itself."
+ },
+ "bio-157": {
+  "why": "A short, thick, strong beak, as in sparrows and weaver birds, gives the force needed to crack seeds.",
+  "B": "Sucking nectar needs a long, thin beak, as in sunbirds.",
+  "C": "Tearing flesh needs a hooked, sharp beak, as in hawks.",
+  "D": "Straining mud needs a broad, flat beak, as in ducks."
+ },
+ "bio-158": {
+  "why": "Lizards are cold-blooded, so their body temperature follows their surroundings. Basking in the sun warms them so they can move and hunt actively.",
+  "A": "The colour change in Agama is linked to dominance and mating, not the purpose of basking.",
+  "C": "Fighting over territory is a different behaviour from basking.",
+  "D": "Courtship involves head-bobbing and bright colours, not basking."
+ },
+ "bio-159": {
+  "why": "Many swarming termites are eaten by birds, lizards and people. Releasing very large numbers makes sure some survive to mate and start new colonies, so the species continues.",
+  "A": "Birds do benefit, but that is not the significance for the termites themselves.",
+  "C": "They do look for new sites, but the large number is about surviving predators.",
+  "D": "Large numbers do not guarantee every individual a mate; most are eaten."
+ },
+ "bio-160": {
+  "why": "Lamarck proposed that body parts used often grow stronger, unused parts weaken (use and disuse), and that these acquired changes are passed to offspring.",
+  "A": "Darwin's theory is natural selection: variation, competition and survival of the fittest.",
+  "C": "Genetic drift is a chance change in gene frequency in small populations.",
+  "D": "Gene flow is the movement of genes between populations by migration."
+ },
+ "bio-161": {
+  "why": "The plasmalemma (cell membrane) surrounds every living cell, plant and animal, controlling what enters and leaves.",
+  "A": "Centrioles are found in animal cells but not in most plant cells.",
+  "C": "Cell walls are found in plant cells but not in animal cells.",
+  "D": "Chloroplasts are found only in green plant cells."
+ },
+ "bio-162": {
+  "why": "A sperm cell must swim fast to the egg, which needs a lot of energy. Its middle piece is packed with mitochondria to supply that energy.",
+  "B": "White blood cells have mitochondria, but they do not need as much energy for movement as a swimming sperm.",
+  "C": "The egg cell is large but does not move, so its mitochondria are spread thinly.",
+  "D": "Mature human red blood cells have no mitochondria at all."
+ },
+ "bio-163": {
+  "why": "Fungal cell walls are made of chitin, a tough polysaccharide (also found in insect skeletons). It makes the hyphal wall rigid.",
+  "A": "'Cell wall' is the structure itself; the question asks what substance makes it rigid.",
+  "B": "Lignin strengthens woody plant cell walls, not fungal walls.",
+  "C": "Cellulose is the main material of plant cell walls, not fungal walls."
+ },
+ "bio-164": {
+  "why": "Spermatophyta are the seed-bearing plants: gymnosperms with naked seeds and angiosperms with seeds inside fruits.",
+  "A": "Schizophyta are bacteria and blue-green algae.",
+  "C": "Pteridophyta are ferns, which reproduce by spores, not seeds.",
+  "D": "Bryophyta are mosses and liverworts, which reproduce by spores."
+ },
+ "bio-165": {
+  "why": "Hydra has a cylindrical body with tentacles around its mouth. Any cut through its central axis gives two similar halves, which is radial symmetry.",
+  "A": "Planaria has a head end and a tail end and left and right sides: bilateral symmetry.",
+  "C": "Tapeworm is bilaterally symmetrical.",
+  "D": "Roundworms are bilaterally symmetrical."
+ },
+ "bio-166": {
+  "why": "Leeches and earthworms are segmented worms, so they belong to phylum Annelida.",
+  "A": "Molluscs, such as snails, have soft unsegmented bodies, often with a shell.",
+  "B": "Crustaceans, such as crabs, are arthropods with jointed legs.",
+  "C": "Arachnids, such as spiders, are arthropods with eight legs."
+ },
+ "bio-167": {
+  "why": "Vertebrates evolved from fish to amphibians to reptiles to mammals. So the order from least to most advanced is Tilapia (IV), Bufo (III), Agama (II), Rattus (I).",
+  "A": "I, II, III, IV runs from mammal down to fish, the reverse order.",
+  "B": "This puts the rat first and the lizard last, which matches no evolutionary order.",
+  "C": "This starts with the reptile and ends with the mammal but puts fish third, which is wrong."
+ },
+ "bio-168": {
+  "why": "The caterpillar (larva) of a moth feeds almost all the time on leaves and stems, so it is the stage that destroys crops.",
+  "A": "Nymphs belong to insects with incomplete metamorphosis, such as grasshoppers, not moths.",
+  "B": "The imago (adult moth) feeds mainly on nectar.",
+  "C": "The pupa does not feed at all."
+ },
+ "bio-169": {
+  "why": "The blackfly (Simulium) carries the worm Onchocerca volvulus, which causes onchocerciasis, also called river blindness.",
+  "A": "Malaria is spread by the female Anopheles mosquito.",
+  "B": "Trypanosomiasis (sleeping sickness) is spread by the tsetse fly.",
+  "D": "Yellow fever is spread by the Aedes mosquito."
+ },
+ "bio-170": {
+  "why": "The caudal (tail) fin is swept from side to side to push the fish forward. It provides propulsion.",
+  "B": "Steering is done mainly by the paired pectoral and pelvic fins.",
+  "C": "Balance is kept mainly by the dorsal and anal fins.",
+  "D": "Floating is controlled by the swim bladder."
+ },
+ "bio-171": {
+  "why": "Veins usually carry deoxygenated blood, but the pulmonary vein carries oxygen-rich blood from the lungs back to the left auricle of the heart.",
+  "A": "The renal vein carries deoxygenated blood from the kidneys.",
+  "C": "The hepatic vein carries deoxygenated blood from the liver.",
+  "D": "Veins of the leg carry deoxygenated blood back to the heart."
+ },
+ "bio-172": {
+  "why": "Each lung is wrapped in a double pleural membrane that seals the chest cavity. This airtight seal lets pressure changes inflate and deflate the lungs.",
+  "A": "The pleural cavity is the space between the membranes; the membranes make the seal.",
+  "B": "Mucous membranes line the airways and trap dust; they do not seal the lungs.",
+  "D": "The diaphragm forms the floor of the chest and helps breathing, but the lung's airtight covering is the pleura."
+ },
+ "bio-173": {
+  "why": "A species is a group of organisms that can interbreed and produce fertile offspring. That is the definition of the species.",
+  "A": "A kingdom contains a huge variety of organisms that cannot interbreed.",
+  "B": "A class contains many species that cannot interbreed.",
+  "C": "A family contains several genera whose members generally cannot interbreed."
+ },
+ "bio-174": {
+  "why": "The cytoplasm is the jelly-like fluid in which organelles such as mitochondria and ribosomes are suspended, and where many reactions take place.",
+  "A": "Energy release is mainly in the mitochondria, not the cytoplasm as a whole.",
+  "C": "The outermost part of an animal cell is the cell membrane, and of a plant cell the cell wall.",
+  "D": "Cell division is directed by the nucleus and centrioles, not solely by the cytoplasm."
+ },
+ "bio-175": {
+  "why": "Distilled water is hypotonic to red blood cells, so water enters by osmosis until they burst. The bursting of red cells is called haemolysis.",
+  "A": "Plasmolysis is when a plant cell loses water and its cytoplasm shrinks from the wall; it happens in strong solutions.",
+  "B": "Diffusion is the general movement of particles; it does not describe cells bursting.",
+  "D": "Wilting is drooping of plants due to water loss."
+ },
+ "bio-176": {
+  "why": "Hydrotropism is a growth movement in response to water. Roots grow towards moist soil.",
+  "B": "Geotropism is a response to gravity.",
+  "C": "Phototropism is a response to light.",
+  "D": "Thigmotropism is a response to touch, as in climbing tendrils."
+ },
+ "bio-177": {
+  "why": "The femur (thigh bone) is the longest and strongest bone in the human body.",
+  "A": "The humerus is the upper arm bone, shorter than the femur.",
+  "C": "The scapula is the flat shoulder blade.",
+  "D": "The tibia (shin bone) is long, but shorter than the femur."
+ },
+ "bio-178": {
+  "why": "A guard cell has a special bean shape and uneven wall thickness so it can open and close a stoma. That makes it a cell specialised for one job.",
+  "A": "Amoeba is a whole single-celled organism that does every life process itself.",
+  "B": "Plasmodium is a whole single-celled organism (the malaria parasite).",
+  "D": "Meristematic cells are unspecialised; they divide to form new cells."
+ },
+ "bio-179": {
+  "why": "Concentrated salt solution is hypertonic, so water leaves the Spirogyra cell by osmosis. Its cytoplasm shrinks away from the cell wall: the cell is plasmolysed.",
+  "B": "Turgidity happens in a weaker (hypotonic) solution, when the cell takes in water.",
+  "C": "The rigid wall keeps its shape; only the cytoplasm shrinks, which is called plasmolysis.",
+  "D": "Losing water does not make a cell longer."
+ },
+ "bio-180": {
+  "why": "Bryophyllum produces small plantlets along the notches of its leaves. These drop off and grow into new plants: vegetative propagation by leaves.",
+  "A": "Hibiscus is usually propagated by stem cuttings.",
+  "C": "Crotalaria is a legume grown from seed.",
+  "D": "Spirogyra is an alga that reproduces by fragmentation and conjugation."
+ },
+ "bio-181": {
+  "why": "Abscisin (abscisic acid) is the plant's dormancy hormone. It inhibits growth and can keep seeds from germinating.",
+  "A": "Auxins promote cell elongation and root formation.",
+  "B": "Gibberellins break dormancy and promote germination, the opposite effect.",
+  "D": "Cytokinins promote cell division and growth."
+ },
+ "bio-182": {
+  "why": "Smell is sensed in the nose, but the message is interpreted in the olfactory lobes of the brain. Injury to the skull that ends the sense of smell points to damage there.",
+  "A": "The nose itself is not inside the skull, and the question links the loss to a skull injury.",
+  "C": "The olfactory nerve is the passage, but the brain centre that perceives smell is the olfactory lobe.",
+  "D": "The bone near the nose does not sense smell."
+ },
+ "bio-183": {
+  "why": "Green plants take in carbon(IV) oxide during photosynthesis to make glucose, removing it from the air.",
+  "A": "Burning fuels adds carbon(IV) oxide to the air.",
+  "B": "Putrefaction (decay) releases carbon(IV) oxide.",
+  "D": "Respiration, in plants and animals, releases carbon(IV) oxide."
+ },
+ "bio-184": {
+  "why": "Most monocot flowers, such as lilies, have sepals and petals that look alike (called tepals), not clearly separate. So well differentiated sepals and petals is not a monocot feature.",
+  "B": "Fibrous roots are typical of monocots.",
+  "C": "Narrow leaves with parallel veins are typical of monocots.",
+  "D": "Floral parts in threes are typical of monocots."
+ },
+ "bio-185": {
+  "why": "A fruit develops from the ovary, so it has two scars: one where it joined the stalk and one where the style was. A seed has only the hilum.",
+  "A": "Size does not separate them; some fruits are tiny and some seeds are large.",
+  "C": "Both fruits and seeds can be coloured or plain.",
+  "D": "Many seeds are dispersed by animals too."
+ },
+ "bio-186": {
+  "why": "The human appendix is a small blind tube with no digestive role. It does not release enzymes, so that pairing is wrong.",
+  "A": "Correct pairing: the gall bladder stores bile made by the liver.",
+  "B": "Correct pairing: the liver stores excess glucose as glycogen.",
+  "D": "Correct pairing: teeth, especially molars, grind food."
+ },
+ "bio-187": {
+  "why": "Bile emulsifies fats, breaking them into tiny droplets so lipase can digest them. With the bile duct blocked, fat is poorly digested and causes discomfort.",
+  "A": "Bile has no enzymes, so it does not digest fat; it only emulsifies it.",
+  "B": "Fats are absorbed poorly, not better, without bile.",
+  "D": "Bile does not add water to food; its job is emulsifying fat and neutralising acid."
+ },
+ "bio-188": {
+  "why": "An ecosystem is all the living organisms in an area together with the non-living environment they interact with.",
+  "A": "This leaves out plants (the producers).",
+  "C": "This leaves out animals and decomposers.",
+  "D": "This leaves out animals; 'living and non-living' covers everything."
+ },
+ "bio-189": {
+  "why": "A tapeworm lives inside its host's intestine, so it is an endoparasite.",
+  "B": "Fleas live on the outside of the host's body: ectoparasites.",
+  "C": "Ticks attach to the skin outside: ectoparasites.",
+  "D": "Aphids feed on the outside of plants: ectoparasites."
+ },
+ "bio-190": {
+  "why": "Mosquito larvae breathe air through tubes at the water surface. An oil film blocks the tubes, so they suffocate.",
+  "A": "The larvae are still in water, so they do not dry out.",
+  "B": "Some oils may be mildly toxic, but the main effect is blocking air.",
+  "C": "The larvae die from lack of air long before they could starve."
+ },
+ "bio-191": {
+  "why": "Mineral deposits, such as coal, oil and metal ores, took millions of years to form and cannot be replaced once used. They are non-renewable.",
+  "A": "Forests can be replanted and regrow.",
+  "C": "Water is renewed by the water cycle.",
+  "D": "Wildlife can reproduce and recover if protected."
+ },
+ "bio-192": {
+  "why": "Cover crops grow over the soil so their roots bind it and their leaves shield it from rain and wind. That prevents erosion.",
+  "A": "Flooding washes soil away.",
+  "C": "Removing trees exposes the soil to erosion.",
+  "D": "Bare soil is easily carried away by rain and wind."
+ },
+ "bio-193": {
+  "why": "A and B are co-dominant: when both are present, both show (blood group AB). So 'A is dominant over B' is not true.",
+  "B": "True: O is recessive, so only OO gives group O.",
+  "C": "True: B is dominant over O, so BO is group B.",
+  "D": "True: A and B are co-dominant, giving group AB."
+ },
+ "bio-194": {
+  "why": "Monocots have one seed leaf, flower parts in threes or multiples of three, and leaves with parallel veins.",
+  "A": "A branched network of veins is a dicot feature.",
+  "B": "Two seed leaves is a dicot feature.",
+  "D": "Net-veined leaves are a dicot feature."
+ },
+ "bio-195": {
+  "why": "Coelenterates, such as Hydra and jellyfish, have only a gut cavity and no true body cavity (coelom).",
+  "A": "Molluscs have a coelom, though it is reduced.",
+  "B": "Reptiles, like all vertebrates, have a coelom.",
+  "C": "Arthropods have a body cavity (haemocoel) and a reduced coelom."
+ },
+ "bio-196": {
+  "why": "Plant evolution went from simple prokaryotes (Schizophyta) to algae and fungi (Thallophyta), then mosses (Bryophyta), ferns (Pteridophyta) and finally seed plants (Spermatophyta).",
+  "A": "Schizophyta, the simplest, came before Thallophyta, not after.",
+  "C": "This puts ferns and seed plants first, which reverses evolution.",
+  "D": "This puts mosses first and the simplest plants last, which is wrong."
+ },
+ "bio-197": {
+  "why": "Growth hormone is secreted by the pituitary gland at the base of the brain, in the head region.",
+  "B": "The waist region has the adrenal glands and pancreas, not the growth hormone source.",
+  "C": "The neck region has the thyroid gland, which makes thyroxine.",
+  "D": "The gonads make sex hormones."
+ },
+ "bio-198": {
+  "why": "Mosquito pupae, like the larvae, breathe through tubes at the water surface. An oil layer blocks the air and suffocates them.",
+  "A": "The larvae remain in water; oil does not take the water away.",
+  "B": "Adults fly in the air, so oil on water does not kill them directly.",
+  "D": "The main effect of the oil is suffocating larvae and pupae, not slowing egg development."
+ },
+ "bio-199": {
+  "why": "Cell walls and chloroplasts are found in plant cells but not animal cells.",
+  "A": "Cell membranes and cytoplasm are in both plant and animal cells.",
+  "B": "Chromatin and nucleolus are in both, inside the nucleus.",
+  "D": "Cell membranes are in both; lysosomes are mainly in animal cells."
+ },
+ "bio-200": {
+  "why": "A perfect (bisexual) flower has both the male parts (stamens) and female parts (pistils).",
+  "A": "A staminate flower has stamens only.",
+  "B": "A pistillate flower has pistils only.",
+  "D": "An imperfect flower has only one sex."
+ },
+ "bio-201": {
+  "why": "A monkey's thumb (and big toe) can be placed against its other digits. These opposable digits let it grip branches firmly when climbing.",
+  "A": "Extensible digits would stretch, which does not help gripping.",
+  "B": "Size alone does not give grip; opposability does.",
+  "D": "Long digits help a little, but the key adaptation for grasping is that they are opposable."
+ },
+ "bio-202": {
+  "why": "Climax vegetation is the stable, final community of succession. It stays much the same, with the same species, year after year.",
+  "A": "Annual species live only one season, so they change from year to year.",
+  "B": "Pioneer vegetation is the first to colonise and is replaced by later species.",
+  "C": "'Perennial species' names a kind of plant that lives many years, not a stable community."
+ },
+ "bio-203": {
+  "why": "Worldwide, most HIV infections, the cause of AIDS, are passed on through unprotected sexual intercourse with an infected person.",
+  "A": "Mother-to-child transmission happens, but it causes fewer cases than sexual contact.",
+  "B": "Blood transfusion is now rare as a cause because donated blood is screened.",
+  "D": "Sharing needles spreads HIV, but it is less common overall than sexual transmission."
+ },
+ "bio-204": {
+  "why": "Seed dispersal carries seeds away from the parent plant, so the young plants do not crowd together and compete for light, water and nutrients.",
+  "A": "Taking up water efficiently does not spread the plants out.",
+  "B": "Germination happens wherever the seed lands; it does not move seeds apart.",
+  "C": "Pollination leads to seed formation but does not spread seeds."
+ },
+ "bio-205": {
+  "why": "Of the features listed, only sebaceous glands are found in mammals alone. They are skin glands that secrete oil onto hair.",
+  "A": "Fish, amphibians and reptiles also have teeth.",
+  "B": "Birds are also warm-blooded.",
+  "C": "Birds, reptiles and amphibians also have lungs."
+ },
+ "bio-206": {
+  "why": "Rods are single light-sensitive cells in the retina that work in dim light.",
+  "B": "A tissue is a group of similar cells; one rod is a cell.",
+  "C": "The eye is the organ, made of several tissues.",
+  "D": "The nervous system is the system; a rod is just one cell in it."
+ },
+ "bio-207": {
+  "why": "Algae, liverworts and mosses have no xylem or phloem. Water and food move only by diffusion, which is slow, so these plants stay small.",
+  "B": "Ferns have xylem and phloem, so they can grow large.",
+  "C": "Pteridophytes (ferns) have vascular tissue.",
+  "D": "Pteridophytes have vascular tissue."
+ },
+ "bio-208": {
+  "why": "Insects live almost everywhere: air, land, fresh water, soil, deserts, even inside other organisms. Surviving such varied conditions is why they are the most successful invertebrates.",
+  "A": "The exoskeleton helps them, but it is one reason among many, not the measure of success.",
+  "C": "Wings help spread them, but many successful insects are wingless.",
+  "D": "Metamorphosis helps, but the overall sign of success is their range of habitats."
+ },
+ "bio-209": {
+  "why": "Mosquito larvae swim with jerky, wriggling movements in water, so they are called wrigglers.",
+  "B": "Grubs are beetle larvae.",
+  "C": "Maggots are housefly larvae.",
+  "D": "Caterpillars are butterfly and moth larvae."
+ },
+ "bio-210": {
+  "why": "Montane vegetation grows on high plateaus and mountains. The Jos Plateau in Plateau State is a highland area with such vegetation.",
+  "A": "Taraba has the Mambilla Plateau, but the standard textbook answer for montane vegetation is the Jos Plateau.",
+  "B": "Enugu is mainly derived savanna and lowland forest.",
+  "C": "Bauchi is mainly Sudan savanna."
+ },
+ "bio-211": {
+  "why": "Lamarck taught inheritance of acquired characters: features gained during life, like an athlete's big muscles, were passed to offspring. This is now known to be wrong.",
+  "B": "Darwin proposed natural selection of inherited variation.",
+  "C": "Mendel discovered the laws of heredity using pea plants.",
+  "D": "Pasteur worked on germs, vaccines and pasteurisation."
+ },
+ "bio-212": {
+  "why": "In the dry season the African lungfish buries itself in mud, makes a mucus cocoon and becomes inactive until rain returns. That is aestivation.",
+  "A": "Sharks live in the sea and do not aestivate.",
+  "B": "Croakers are sea fish and do not aestivate.",
+  "D": "Catfish can survive in mud for a while, but the textbook example of aestivation is the lungfish."
+ },
+ "bio-213": {
+  "why": "Each kidney has an adrenal gland sitting on top of it, like a cap. It makes adrenaline.",
+  "A": "The thyroid gland is in the neck.",
+  "C": "The pancreas lies below the stomach, not on the kidney.",
+  "D": "The prostate gland is near the bladder in males."
+ },
+ "bio-214": {
+  "why": "Photosynthetic pigments absorb light: chlorophyll (green) and carotenoids (yellow and orange).",
+  "B": "Chloroplasts are organelles, not pigments; cytochromes are carriers in respiration.",
+  "C": "Melanin colours skin and haemoglobin carries oxygen; neither is used in photosynthesis.",
+  "D": "Haemoglobin is an animal blood pigment, not photosynthetic."
+ },
+ "bio-215": {
+  "why": "Monocot stems have no cambium, so they cannot make secondary growth. Dicot stems have cambium between xylem and phloem.",
+  "B": "Many monocot stems have pith or ground tissue, so 'no pith' is not the key difference.",
+  "C": "Monocot stems usually have more vascular bundles, scattered through the stem.",
+  "D": "Phloem parenchyma is not what separates the two groups."
+ },
+ "bio-216": {
+  "why": "Guard cells open the stoma when they take in water by osmosis and become turgid, and close it when they lose water. Osmosis regulates the stoma.",
+  "A": "Transpiration is the water loss through open stomata; it does not open or close them.",
+  "B": "Respiration does not directly control the stoma.",
+  "C": "Gases diffuse through the stoma, but its opening is driven by osmosis in the guard cells."
+ },
+ "bio-217": {
+  "why": "Phosphorus is needed for root growth, energy transfer (ATP) and cell division. Lack of it causes stunted growth and poor roots.",
+  "A": "Sulphur deficiency causes yellowing of young leaves.",
+  "C": "Calcium deficiency damages growing tips and cell walls.",
+  "D": "Iron deficiency causes yellowing between leaf veins."
+ },
+ "bio-218": {
+  "why": "Genes are sections of DNA. In a non-dividing nucleus the DNA exists as chromatin threads, which condense into chromosomes during division.",
+  "A": "The nuclear membrane surrounds the nucleus but does not carry genes.",
+  "C": "Lysosomes contain digestive enzymes.",
+  "D": "Mitochondria have a little DNA, but the cell's genes are carried on chromatin."
+ },
+ "bio-219": {
+  "why": "Amphibians, the first land vertebrates, evolved from lobe-finned fish (Pisces).",
+  "B": "Reptiles evolved after amphibians, not before.",
+  "C": "Amphibia are the first land vertebrates themselves; the question asks what they evolved from.",
+  "D": "Mammals evolved much later from reptiles."
+ },
+ "bio-220": {
+  "why": "Xylem and phloem are the plant's transport tubes, carrying water and food around the plant as blood vessels do in animals.",
+  "B": "Root hairs absorb water but do not transport it around the plant.",
+  "C": "Lenticels let gases in and out of bark; they are not transport vessels.",
+  "D": "Roots and stems are organs, not the vessels inside them."
+ },
+ "bio-221": {
+  "why": "A streamlined shape, tapered at both ends, lets water flow smoothly past the fish with little resistance, so it moves easily.",
+  "A": "Scales protect the body but do not reduce water resistance much.",
+  "B": "Slime reduces friction slightly, but the main feature is streamlining.",
+  "D": "The lateral line senses vibrations; it does not help movement."
+ },
+ "bio-222": {
+  "why": "Bladderwort is a water plant with tiny bladders that suck in and digest small animals. It is carnivorous.",
+  "A": "Hydra is an animal, not a plant.",
+  "C": "Yeast is a fungus that feeds on sugars.",
+  "D": "Spirogyra is a green alga that makes its own food."
+ },
+ "bio-223": {
+  "why": "An onion bulb is a modified underground shoot made of several tissues working together to store food. That makes it an organ.",
+  "A": "A tissue is one type of cell group; the bulb contains several tissues.",
+  "C": "A system is a group of organs.",
+  "D": "The organism is the whole onion plant."
+ },
+ "bio-224": {
+  "why": "The bright orange-red head of the male Agama is a display signal used in courtship to attract females.",
+  "A": "The bright colour makes it conspicuous, the opposite of camouflage.",
+  "B": "Males do display to rivals, but the standard answer for the red head is attracting females.",
+  "D": "Agama is not distasteful, and the colour is not a warning to predators."
+ },
+ "bio-225": {
+  "why": "Spirogyra is a tiny green alga, so one individual weighs far less than a lizard, toad or fish.",
+  "A": "Agama is a lizard, much heavier than a filament of algae.",
+  "B": "Bufo is a toad, much heavier.",
+  "D": "Tilapia is a fish, much heavier."
+ },
+ "bio-226": {
+  "why": "Seed plants (Spermatophyta) are divided into gymnosperms, with naked seeds, and angiosperms, with seeds enclosed in fruits.",
+  "A": "Ferns are not seed plants.",
+  "C": "Monocots and dicots are subdivisions of angiosperms only.",
+  "D": "Thallophytes and bryophytes do not produce seeds."
+ },
+ "bio-227": {
+  "why": "Mammals give the most parental care: the young grow inside the mother, are fed milk and are protected for a long time.",
+  "A": "Most reptiles lay eggs and leave them.",
+  "B": "Most amphibians leave their eggs in water.",
+  "C": "Birds give good care, but mammals give more, including internal development and suckling."
+ },
+ "bio-228": {
+  "why": "In the nuptial flight, winged males and females leave the nest, mate and then set up new colonies elsewhere. It spreads the reproductives.",
+  "B": "Being eaten by birds is a cost, not the purpose.",
+  "C": "Mating between colonies can happen, but the main importance is founding new colonies.",
+  "D": "Food sharing in the old colony is not the reason for the flight."
+ },
+ "bio-229": {
+  "why": "A hypertonic solution is more concentrated than the cell's contents, so water leaves the cell by osmosis and the cell shrinks.",
+  "A": "In a hypotonic solution water enters, so the cell swells.",
+  "B": "In an isotonic solution water moves in and out equally, so there is no change.",
+  "C": "Deionized water is very dilute, so water enters and the cell swells."
+ },
+ "bio-230": {
+  "why": "Leucocytes (white blood cells) are larger than red cells and have a nucleus.",
+  "A": "Haemoglobin, in red cells, is the respiratory pigment.",
+  "B": "Red blood cells are far more numerous than white cells.",
+  "D": "Platelets, not leucocytes, are involved in clotting."
+ },
+ "bio-231": {
+  "why": "Assimilation is the use of absorbed nutrients to build new body molecules, such as making proteins from amino acids.",
+  "A": "Digestion breaks large food molecules down into small ones.",
+  "C": "Absorption is the passage of digested food into the blood.",
+  "D": "Ingestion is taking food into the mouth."
+ },
+ "bio-232": {
+  "why": "Irritability (sensitivity) is the ability to detect a stimulus and respond to it. It is a characteristic of all living things.",
+  "A": "Locomotion is moving from place to place.",
+  "C": "Growth is a permanent increase in size.",
+  "D": "Taxis is one particular kind of response (moving the whole body towards or away from a stimulus), not the general ability."
+ },
+ "bio-233": {
+  "why": "Taenia solium is the pork tapeworm. Its larvae live in pig muscle, and people are infected by eating undercooked pork.",
+  "A": "The cow carries Taenia saginata, the beef tapeworm.",
+  "B": "Goats are not the host for T. solium.",
+  "C": "Dogs carry a different tapeworm, Echinococcus."
+ },
+ "bio-234": {
+  "why": "Quill (flight) feathers on the wings and tail are long and stiff. They push against the air and steer.",
+  "B": "Filoplumes are hair-like and sense the position of other feathers.",
+  "C": "Coverts cover the bases of the quills and smooth the body outline.",
+  "D": "Down feathers are soft and fluffy for warmth."
+ },
+ "bio-235": {
+  "why": "Xerophytes are plants adapted to very dry places, such as cacti with thick cuticles and spines.",
+  "A": "Mesophytes grow where water is moderate.",
+  "B": "Hydrophytes grow in water.",
+  "C": "Epiphytes grow on other plants for support."
+ },
+ "bio-236": {
+  "why": "A virus is just genetic material in a protein coat, with no cell. That makes it the simplest of these, though it can only reproduce inside living cells.",
+  "A": "Paramecium is a single complex cell, far more complex than a virus.",
+  "C": "Amoeba is a complete cell with a nucleus.",
+  "D": "Chlamydomonas is a complete cell with a nucleus and chloroplast."
+ },
+ "bio-237": {
+  "why": "A proboscis is a long tube-like mouthpart for sucking, found mostly in insects such as butterflies, houseflies and mosquitoes.",
+  "B": "Tapeworms have hooks and suckers, not a proboscis.",
+  "C": "Amphibians catch prey with a sticky tongue.",
+  "D": "Molluscs mostly feed with a rasping radula."
+ },
+ "bio-238": {
+  "why": "The cell is the basic unit of life and the lowest level of organisation: cells form tissues, which form organs, which form systems.",
+  "A": "Organs are made of tissues, so they are higher.",
+  "C": "Systems are made of organs, so they are higher.",
+  "D": "Tissues are made of cells, so they are higher."
+ },
+ "bio-239": {
+  "why": "The heart is an organ: several tissues (muscle, nerve, connective) working together. That is the highest level of organisation among the options.",
+  "B": "A hair is made of dead cells and is not an organ.",
+  "C": "Euglena is a single cell.",
+  "D": "Hydra is at the tissue level of organisation, with no true organs."
+ },
+ "bio-240": {
+  "why": "Spirogyra forms long filaments made of many cells joined end to end, so it is multicellular.",
+  "A": "Chlamydomonas is a single cell.",
+  "C": "Amoeba is a single cell.",
+  "D": "Euglena is a single cell."
+ },
+ "bio-241": {
+  "why": "In mosses and liverworts the main green plant is the gametophyte, and it produces the sex organs (antheridia and archegonia).",
+  "A": "The protonema is the young thread-like stage that grows into the gametophyte.",
+  "B": "The sporophyte produces spores, not sex organs.",
+  "D": "Rhizoids only anchor the plant."
+ },
+ "bio-242": {
+  "why": "Seed plants produce seeds that can survive dry conditions and be spread widely by wind, water and animals. Efficient dispersal lets them colonise land.",
+  "A": "Most seed plants do not have swimming gametes; pollen is carried instead.",
+  "B": "Mosses, ferns and algae also photosynthesise, so this does not explain dominance.",
+  "D": "Water availability affects all plants equally."
+ },
+ "bio-243": {
+  "why": "Arboreal means living in trees. Many birds nest and perch in trees.",
+  "A": "Elephants live on the ground.",
+  "B": "Fish live in water (aquatic).",
+  "C": "Antelopes live on the ground."
+ },
+ "bio-244": {
+  "why": "There are no canines (c 0/0), leaving a gap (diastema), and there are many grinding premolars and molars. This is the dental formula of a herbivore such as the rabbit.",
+  "A": "An omnivore, such as a human, has canines.",
+  "B": "Detritus feeders such as earthworms have no teeth.",
+  "C": "A carnivore has large canines for tearing flesh."
+ },
+ "bio-245": {
+  "why": "Amoeba is so small that every part of it is close to the surface. Diffusion alone moves oxygen, food and wastes fast enough, so it needs no circulatory system.",
+  "A": "Living in fresh water is not the reason it needs no circulation.",
+  "C": "Lacking blood is a result of not needing transport, not the cause.",
+  "D": "Amoeba respires aerobically."
+ },
+ "bio-246": {
+  "why": "Phloem is made of sieve tubes, which carry food, and companion cells, which help them work.",
+  "A": "Cambium is a dividing tissue that makes new xylem and phloem.",
+  "B": "The cortex is a packing and storage tissue.",
+  "C": "Xylem is made of vessels and tracheids that carry water."
+ },
+ "bio-247": {
+  "why": "Stomata are pores through which leaves exchange gases with the air. Spiracles are pores on an insect's body that let air into its breathing tubes. Both are openings for gas exchange.",
+  "A": "The pharynx is a passage for food and air, not a body-surface pore.",
+  "B": "Fish scales are protective.",
+  "D": "The trachea is an internal tube, not an opening on the surface."
+ },
+ "bio-248": {
+  "why": "Agama eats insects, so it gets ready-made food: heterotrophism. Only pairing IV is correct.",
+  "A": "Amoeba eats other organisms; it is not autotrophic.",
+  "B": "Algae make their own food by photosynthesis; they are not saprophytes.",
+  "D": "Sundew is a carnivorous (insectivorous) plant, not a parasite."
+ },
+ "bio-249": {
+  "why": "Cane sugar (sucrose) breaks into glucose and fructose only when hydrolysed, by dilute acid (tube II) or by the enzyme sucrase (tube III). Water alone (tube I) does not break it down.",
+  "A": "Tube I has only water, which cannot hydrolyse sucrose.",
+  "C": "Tube I is the one tube with no glucose.",
+  "D": "Tube I has no glucose, so 'all three' is wrong."
+ },
+ "bio-250": {
+  "why": "The vestibular system, the semicircular canals with the utricle and saccule in the inner ear, senses head position and movement and keeps us balanced.",
+  "A": "The cochlea detects sound for hearing.",
+  "B": "The pinna is the outer ear flap that collects sound.",
+  "C": "Perilymph is a fluid in the inner ear, not the balance organ itself."
+ },
+ "bio-251": {
+  "why": "Air goes down the trachea (windpipe), splits into two bronchi, then into many small bronchioles, and finally reaches the alveoli, where gases are exchanged.",
+  "B": "Air enters the trachea before the bronchi, and reaches the bronchioles before the alveoli.",
+  "C": "This skips the bronchi, which come between the trachea and the bronchioles.",
+  "D": "This is backwards: it is the path of air going out, starting from the wrong end."
+ },
+ "bio-252": {
+  "why": "A taxis is the movement of a whole organism in response to a stimulus. Cockroaches run away from light, so this is negative phototaxis.",
+  "A": "Positive phototaxis would be moving towards light.",
+  "C": "Tropisms are growth responses of plants, not movements of whole animals.",
+  "D": "Tropisms are plant growth responses, and this one would be towards light."
+ },
+ "bio-253": {
+  "why": "Vascular tissues are xylem, which carries water and minerals, and phloem, which carries food. Together they move food and water around the plant.",
+  "B": "Suction pressure is a force involved in water uptake, not what the tissues are responsible for.",
+  "C": "Transpiration pull is a force that draws water up the xylem; it is not the tissues' function as a whole.",
+  "D": "Gases move mainly by diffusion through air spaces, not through vascular tissue."
+ },
+ "bio-254": {
+  "why": "The kidneys adjust how much water, salt, acid (hydrogen ions) and urea leave in urine. That keeps the blood's composition steady (osmoregulation and excretion).",
+  "A": "The liver makes urea but does not remove it or control water and salt levels.",
+  "C": "The bladder only stores urine.",
+  "D": "The colon absorbs some water from food waste but does not regulate blood composition."
+ },
+ "bio-255": {
+  "why": "A fish takes water in through its mouth, passes it over the gills where oxygen is absorbed, then pushes it out under the operculum (gill cover). The flow is one-way.",
+  "A": "This is the reverse of the real direction.",
+  "B": "Water enters through the mouth first, not the gills.",
+  "C": "Water passes over the gills before leaving by the operculum."
+ },
+ "bio-256": {
+  "why": "An ecosystem is a community of living things together with the non-living environment they interact with.",
+  "A": "A niche is the role and position of one species in its habitat.",
+  "B": "A food chain shows feeding relationships only.",
+  "D": "A microhabitat is a small specific place within a habitat, such as under a log."
+ },
+ "bio-257": {
+  "why": "Only the female Anopheles mosquito transmits the malaria parasite (Plasmodium), because only females suck blood.",
+  "A": "Female Aedes spreads yellow fever and dengue.",
+  "C": "Male mosquitoes feed on plant juices and do not bite.",
+  "D": "Female Culex spreads filariasis (elephantiasis), not malaria."
+ },
+ "bio-258": {
+  "why": "A hygrometer measures relative humidity, the amount of water vapour in the air compared with the most it can hold.",
+  "A": "A hydrometer measures the density of liquids.",
+  "B": "A thermometer measures temperature.",
+  "D": "An anemometer measures wind speed."
+ },
+ "bio-259": {
+  "why": "After an infected mosquito bites, the malaria parasites first multiply in the liver cells. This is the exo-erythrocytic phase, meaning outside the red cells.",
+  "B": "The phase is named for happening outside red blood cells, and its site is the liver.",
+  "C": "The mosquito part of the cycle happens in the gut wall and salivary glands, not the Malpighian tubules.",
+  "D": "The brain can be affected in severe malaria, but it is not the site of this phase."
+ },
+ "bio-260": {
+  "why": "Cacti have leaves reduced to spines. That cuts the leaf surface, so far less water is lost by transpiration.",
+  "A": "Broad leaves with many stomata lose a lot of water, the opposite of what desert plants need.",
+  "B": "Spongy mesophyll with large air spaces increases water loss.",
+  "D": "Prominent, exposed stomata increase water loss; desert plants have sunken stomata."
+ },
+ "bio-261": {
+  "why": "Long, sharp, curved claws (talons), as in eagles and hawks, let birds grip and hold their prey.",
+  "A": "Crushing seeds is done by a short, thick beak.",
+  "B": "Scooping mud is done by a broad, flat beak.",
+  "C": "Tearing flesh is done by the hooked beak, while the claws grasp."
+ },
+ "bio-262": {
+  "why": "Anabaena is a blue-green alga (cyanobacterium) with chlorophyll. It makes food by photosynthesis using sunlight.",
+  "B": "Sulphur bacteria are chemosynthetic: they get energy by oxidising sulphur compounds.",
+  "C": "Nitrosomonas is chemosynthetic: it oxidises ammonia.",
+  "D": "Nitrobacter is chemosynthetic: it oxidises nitrites."
+ },
+ "bio-263": {
+  "why": "Translocation is the movement of dissolved food and other substances around the plant, mainly in the phloem.",
+  "A": "Osmosis is the movement of water across a membrane.",
+  "C": "Transpiration is the loss of water vapour from leaves.",
+  "D": "Diffusion moves particles over short distances; long-distance transport in the plant is translocation."
+ },
+ "bio-264": {
+  "why": "Saliva contains ptyalin (salivary amylase), which starts breaking down starch into maltose in the mouth.",
+  "A": "Rennin is a stomach enzyme that curdles milk.",
+  "B": "Lipase digests fats and is made by the pancreas.",
+  "C": "Pepsin is a stomach enzyme that digests protein."
+ },
+ "bio-265": {
+  "why": "Carnivorous (insectivorous) plants, such as the Venus flytrap and sundew, trap insects and digest them to get extra nitrogen.",
+  "B": "Symbiotic organisms live together for mutual benefit.",
+  "C": "Parasitic plants take food from a living host plant.",
+  "D": "Saprophytes feed on dead and decaying matter."
+ },
+ "bio-266": {
+  "why": "Respiration breaks down food (cellular fuel) such as glucose and stores the released energy in the bonds of ATP. This happens in plants as in animals.",
+  "A": "Autotrophism is making your own food, not releasing energy from it.",
+  "B": "Photosynthesis stores light energy in glucose; respiration then releases it as ATP.",
+  "C": "Photolysis is the splitting of water by light during photosynthesis."
+ },
+ "bio-267": {
+  "why": "Fungi have no chlorophyll, so they cannot make their own food. They must take in ready-made food: they are heterotrophs.",
+  "A": "Being filamentous is about structure, not nutrition.",
+  "C": "Having a mycelium is about structure, not why they cannot make food.",
+  "D": "Lacking roots does not stop an organism from photosynthesising."
+ },
+ "bio-268": {
+  "why": "Plasmodium lives inside human liver and red blood cells and causes malaria. It is a parasitic protozoan.",
+  "A": "Paramecium is free-living in ponds.",
+  "C": "Euglena is free-living and can photosynthesise.",
+  "D": "Chlamydomonas is a free-living green alga."
+ },
+ "bio-269": {
+  "why": "Lymphocytes produce antibodies and attack specific invaders. They are the cells of the immune response.",
+  "A": "Phagocytes engulf germs, but the specific immune response with antibodies is carried out by lymphocytes.",
+  "C": "Erythrocytes carry oxygen.",
+  "D": "Monocytes are phagocytes too; the standard answer for the immune response is lymphocytes."
+ },
+ "bio-270": {
+  "why": "The vertebrate circulatory system is the heart plus three types of blood vessel: arteries, capillaries and veins.",
+  "B": "The aorta is just one artery, so this list leaves out the arteries as a group.",
+  "C": "This leaves out capillaries, where exchange with the tissues takes place.",
+  "D": "The vena cava is one vein, and the list leaves out capillaries."
+ },
+ "bio-271": {
+  "why": "Xylem carries water and dissolved mineral salts from the roots up to the leaves.",
+  "A": "Cambium makes new xylem and phloem but does not carry water.",
+  "C": "The cortex is a packing and storage tissue.",
+  "D": "Phloem carries food made in the leaves."
+ },
+ "bio-272": {
+  "why": "Platelets (thrombocytes) release substances at a wound that start the clotting process.",
+  "A": "Red blood cells carry oxygen; they get trapped in a clot but do not start it.",
+  "B": "White blood cells fight infection.",
+  "C": "Plasma carries clotting proteins, but platelets trigger the clot."
+ },
+ "bio-273": {
+  "why": "Sweat glands remove water, salts and a little urea from the body in sweat, so they are excretory.",
+  "B": "The Malpighian layer produces new skin cells and pigment.",
+  "C": "Sebaceous glands secrete oil, which is not excretion of waste.",
+  "D": "The horny layer is dead protective skin."
+ },
+ "bio-274": {
+  "why": "Plasma, the straw-coloured liquid part of blood, makes up about 55% of blood volume. Cells make up the other 45%.",
+  "A": "White blood cells are a tiny fraction of blood volume.",
+  "B": "Platelets are a tiny fraction of blood volume.",
+  "D": "Red blood cells make up most of the 45% cell portion, not 55%."
+ },
+ "bio-275": {
+  "why": "Insects excrete nitrogenous waste mainly as uric acid, which needs little water to remove. That helps them conserve water.",
+  "A": "Alkaloids are waste products of plants.",
+  "C": "Insects do not sweat.",
+  "D": "Mucilage is a plant product."
+ },
+ "bio-276": {
+  "why": "The skeleton gives the body its shape, supports it and protects organs such as the brain, heart and lungs.",
+  "B": "Ligaments only join bones at joints.",
+  "C": "Muscles move the body but are not its main support.",
+  "D": "Joints are where bones meet; they allow movement."
+ },
+ "bio-277": {
+  "why": "In crustaceans such as crabs, the chitin exoskeleton is hardened with calcium compounds (mainly calcium carbonate).",
+  "A": "Lipids form a waxy waterproof layer but do not harden the chitin.",
+  "B": "Proteins in the cuticle help but are not the hardening agent named here.",
+  "D": "'Organic salts' is not the hardener; it is inorganic calcium salts."
+ },
+ "bio-278": {
+  "why": "Pollination is the transfer of pollen from the anther to the stigma.",
+  "A": "Propagation is producing new plants.",
+  "B": "Placentation is the arrangement of ovules in the ovary.",
+  "D": "Fertilisation is the fusion of male and female gametes, which follows pollination."
+ },
+ "bio-279": {
+  "why": "The stamen (anther and filament) is the male part of a flower, where pollen is made.",
+  "A": "The carpel is the female part.",
+  "C": "Petals attract pollinators.",
+  "D": "Sepals protect the bud."
+ },
+ "bio-280": {
+  "why": "The Aedes mosquito (Aedes aegypti) spreads the yellow fever virus.",
+  "B": "Anopheles spreads malaria.",
+  "C": "Tsetse flies spread sleeping sickness.",
+  "D": "Blackflies spread river blindness."
+ },
+ "bio-281": {
+  "why": "Crop rotation keeps the land covered and the soil structure healthy, with roots binding the soil, so less is washed away.",
+  "A": "Watering does not protect soil from erosion; heavy watering can cause it.",
+  "C": "Manuring improves fertility and structure, but crop rotation is the standard answer for reducing erosion.",
+  "D": "Irrigation adds water and can increase erosion if poorly managed."
+ },
+ "bio-282": {
+  "why": "Plasmodium falciparum, the most dangerous malaria parasite, is transmitted by the bite of the female Anopheles mosquito.",
+  "B": "Female Aedes spreads yellow fever and dengue.",
+  "C": "Female Culex spreads filariasis.",
+  "D": "Blackflies spread river blindness."
+ },
+ "bio-283": {
+  "why": "People either taste PTC or they do not; there are no in-between groups. Clear-cut differences like this are discontinuous variation.",
+  "A": "'Taste bud variation' is not a recognised type of variation.",
+  "C": "Morphological variation concerns visible body form, not a chemical tasting ability.",
+  "D": "Continuous variation has a smooth range of values, like height."
+ },
+ "bio-284": {
+  "why": "Thyroxine affects activity levels and alertness, and adrenaline prepares the body for fight or flight. Both influence behaviour.",
+  "A": "Blood group is controlled by genes, not hormones.",
+  "B": "Tongue rolling is an inherited trait, not hormone-controlled.",
+  "D": "Colour variation is mainly genetic."
+ },
+ "bio-285": {
+  "why": "The gene pair that controls one trait is made of alleles, one from each parent. In this question the term expected is 'allele'.",
+  "B": "Recessive describes an allele hidden when a dominant one is present.",
+  "C": "Dominant describes an allele that shows its effect even with one copy.",
+  "D": "A hybrid is an offspring of two different varieties."
+ },
+ "bio-286": {
+  "why": "Meiosis halves the chromosome number: a diploid cell (2n) produces haploid cells (n), such as gametes.",
+  "A": "2n to 2n is mitosis, which keeps the number the same.",
+  "B": "Meiosis starts with a diploid cell, not a haploid one.",
+  "C": "n to 2n is what happens at fertilisation."
+ },
+ "bio-287": {
+  "why": "Sex is decided at conception, when the sperm (carrying X or Y) fertilises the egg (X). XX is female and XY is male.",
+  "A": "Adolescence is when secondary sexual characteristics develop; sex was already fixed.",
+  "B": "Puberty is when sex organs mature; sex was fixed long before.",
+  "C": "At birth sex is only seen, not set."
+ },
+ "bio-288": {
+  "why": "Soldier termites are wingless and have a very large head with powerful mandibles for defending the colony.",
+  "A": "Soldiers have no wings, and they have a large head, not a small one.",
+  "B": "Soldiers have no wings.",
+  "D": "Soldiers have big, strong mandibles; they do not lack them."
+ },
+ "bio-289": {
+  "why": "Whales (mammals) and fish are unrelated, but both live in water and evolved similar paddle-like limbs. Similar structures in unrelated groups are convergent evolution.",
+  "A": "Divergent evolution is when related groups become different.",
+  "B": "Coevolution is two species evolving in response to each other.",
+  "C": "Continuous variation is about differences within one species."
+ },
+ "bio-290": {
+  "why": "Arthropods such as the cockroach, with jointed legs, a well-developed nervous system and complex organs, are the most advanced of these invertebrates.",
+  "A": "The liver fluke is a flatworm, one of the simplest groups here.",
+  "B": "The earthworm is an annelid, less advanced than arthropods.",
+  "C": "The snail is a mollusc; in the usual evolutionary sequence arthropods are placed higher."
+ },
+ "bio-291": {
+  "why": "Species is the lowest (smallest) category, below genus.",
+  "A": "Class is a broad category above order.",
+  "C": "Family is above genus.",
+  "D": "Genus is just above species."
+ },
+ "bio-292": {
+  "why": "Dicots have cambium, which makes new xylem and phloem each year, so they can thicken (secondary growth). Trees are dicots.",
+  "A": "Thallophytes (algae, fungi) have no vascular tissue.",
+  "B": "Ferns do not usually show secondary growth.",
+  "C": "Monocots have no cambium in their vascular bundles, so they rarely thicken."
+ },
+ "bio-293": {
+  "why": "The butterfly's caterpillar stage eats leaves and crops voraciously, while the adult only sips nectar.",
+  "B": "Mosquito larvae live in water and do not destroy crops.",
+  "C": "Bee larvae are fed in the hive and cause no damage.",
+  "D": "Millipedes have no distinct destructive early stage."
+ },
+ "bio-294": {
+  "why": "In radial symmetry, any plane through the central axis divides the body into identical halves, as in Hydra and starfish.",
+  "B": "Bilateral symmetry allows only one plane of division (left and right halves).",
+  "C": "An asymmetrical body cannot be cut into identical halves at all.",
+  "D": "'Symmetrical' is too general; the 'any plane' description is specifically radial."
+ },
+ "bio-295": {
+  "why": "Whales are mammals, so females have mammary glands and feed their young milk.",
+  "A": "The dogfish is a fish.",
+  "C": "Sharks are fish.",
+  "D": "Catfish are fish."
+ },
+ "bio-296": {
+  "why": "Use and disuse was Lamarck's idea, not Darwin's.",
+  "A": "Darwin's theory depends on variation among individuals.",
+  "B": "Survival of the fittest is a key part of Darwin's theory.",
+  "D": "Darwin stressed competition (the struggle for existence)."
+ },
+ "bio-297": {
+  "why": "Sepals are the green leaf-like parts that enclose and protect the flower while it is a bud.",
+  "A": "Stamens are essential parts themselves, the male organs.",
+  "C": "Petals are inside the sepals and attract pollinators.",
+  "D": "Carpels are essential parts themselves, the female organs."
+ },
+ "bio-298": {
+  "why": "Cofactors are non-protein helpers, such as metal ions or vitamins (coenzymes), that some enzymes need in order to work.",
+  "B": "Enzymes are made by ribosomes; cofactors do not make them.",
+  "C": "Substances that slow enzymes are inhibitors, not cofactors.",
+  "D": "Cofactors do not break enzymes down."
+ },
+ "bio-299": {
+  "why": "The cell membrane is a double layer of lipids (phospholipids) with proteins embedded in and on it.",
+  "A": "It also has proteins, which act as channels and carriers.",
+  "C": "Cytosol is the fluid inside the cell, not part of the membrane.",
+  "D": "It is mostly lipid, not only protein."
+ },
+ "bio-300": {
+  "why": "Both plant and animal cells have a nucleus that controls the cell.",
+  "A": "Chloroplasts are found only in green plant cells.",
+  "B": "Cell walls are found only in plant cells.",
+  "D": "Centrioles are found in animal cells but not in most plant cells."
+ },
+ "bio-301": {
+  "why": "Gametes are made by meiosis, which halves the chromosome number. A body cell with 4 chromosomes (2n = 4) gives gametes with 2 (n = 2).",
+  "B": "4 is the full body-cell (diploid) number; gametes carry half.",
+  "C": "6 is more than the body cell has, which is impossible for a gamete.",
+  "D": "8 is double the body number; that would happen if chromosomes were never halved."
+ },
+ "bio-302": {
+  "why": "Sex-linked genes are on the X chromosome. Females (XX) can carry a hidden recessive allele; males (XY) have only one X, so if they have the allele it shows. So females, not males, are the usual carriers.",
+  "A": "True: sex-linked genes are usually on the X chromosome.",
+  "B": "True: males need only one recessive allele to be affected, so they show these traits more often.",
+  "D": "True: the small Y chromosome carries very few genes."
+ },
+ "bio-303": {
+  "why": "Breathing is the movement of air in and out so that gases are exchanged between the surroundings and the lungs or gills.",
+  "A": "Inhalation is only breathing in.",
+  "B": "Respiration is the release of energy from food inside cells; breathing supplies its oxygen.",
+  "C": "Expiration is only breathing out."
+ },
+ "bio-304": {
+  "why": "Protozoa live in water and excrete nitrogenous waste as ammonia, which is very soluble and diffuses away quickly in water.",
+  "A": "Amino acids are useful nutrients, not waste.",
+  "B": "Uric acid is the waste of insects, birds and reptiles, which need to save water.",
+  "D": "Urea is the main waste of mammals."
+ },
+ "bio-305": {
+  "why": "Yeast is a complete single-celled fungus that feeds, respires, grows and reproduces on its own. It is a living organism.",
+  "A": "Muscle is a tissue, part of an organism.",
+  "B": "The nucleus is an organelle inside a cell.",
+  "D": "A mitochondrion is an organelle inside a cell."
+ },
+ "bio-306": {
+  "why": "Lysosomes contain digestive enzymes. They break down worn-out organelles and can digest the whole cell when it dies.",
+  "A": "Centrioles help with cell division.",
+  "B": "Ribosomes make proteins.",
+  "D": "Mitochondria release energy by respiration."
+ },
+ "bio-307": {
+  "why": "Osmosis needs living cells with working membranes. Raw yam cells are alive, and peeling exposes them to the solution.",
+  "A": "Boiling kills the cells and destroys their membranes, so osmosis cannot happen.",
+  "C": "Boiled tissue is dead, so no osmosis.",
+  "D": "Roasting kills the cells, so no osmosis."
+ },
+ "bio-308": {
+  "why": "In mitosis, chromosomes first become visible (prophase), then line up at the equator (metaphase), then their chromatids separate (anaphase). Finally the cytoplasm divides (cytokinesis).",
+  "A": "Chromosomes must become visible before they can line up.",
+  "C": "Chromatids separate only after chromosomes have aligned at the equator.",
+  "D": "Cytokinesis comes last, not second."
+ },
+ "bio-309": {
+  "why": "Asexual reproduction involves one parent, with no fusion of gametes, so the offspring are genetically identical to the parent (clones).",
+  "A": "Offspring of asexual reproduction are identical to the parent, not different.",
+  "B": "Asexual reproduction never involves two parents.",
+  "D": "Two parents and offspring different from both describes sexual reproduction."
+ },
+ "bio-310": {
+  "why": "Mammalian skin does not take part in gas exchange; mammals breathe with their lungs. Skin breathing is found in amphibians.",
+  "A": "Skin regulates temperature by sweating and changing blood flow.",
+  "B": "Skin has receptors for touch, pain, heat and cold.",
+  "C": "Skin excretes water, salts and some urea in sweat."
+ },
+ "bio-311": {
+  "why": "To raise the legs, messages must go from the brain down the spinal cord to the leg muscles. If the cord is injured above that point, the brain's impulses cannot reach the legs.",
+  "A": "Feeling would be lost too, but the inability to move the legs is due to the brain's commands not reaching them.",
+  "C": "Releasing chemicals at synapses is normal transmission and does not explain paralysis.",
+  "D": "Simple reflexes in the legs may still work because they use the lower spinal cord; voluntary movement is what is lost."
+ },
+ "bio-312": {
+  "why": "Sponges (Porifera) are the simplest animals. They have no nerve cells or nervous system.",
+  "B": "Cnidaria, such as Hydra, have a simple nerve net.",
+  "C": "Flatworms have a simple brain and nerve cords.",
+  "D": "Roundworms have a nerve ring and nerve cords."
+ },
+ "bio-313": {
+  "why": "Plasmodium is a parasite that must live inside mosquitoes and human cells. It cannot survive freely on its own.",
+  "A": "Chlamydomonas lives freely in water and makes its own food.",
+  "B": "Amoeba lives freely in ponds.",
+  "C": "Paramecium lives freely in ponds."
+ },
+ "bio-314": {
+  "why": "Mitochondria carry out aerobic respiration and make most of the cell's ATP.",
+  "A": "Lysosomes digest materials; they do not make ATP.",
+  "B": "The nucleus controls the cell; it does not make ATP.",
+  "D": "Ribosomes make proteins and use ATP rather than produce it."
+ },
+ "bio-315": {
+  "why": "Euglena has chloroplasts and photosynthesises in light (autotrophic), but in darkness it can absorb ready-made food (heterotrophic).",
+  "A": "Chlamydomonas is autotrophic only.",
+  "B": "Eudorina is a colonial green alga, autotrophic.",
+  "D": "Spirogyra is autotrophic only."
+ },
+ "bio-316": {
+  "why": "Each Spirogyra cell carries out every life process by itself; the cells in the filament do not form specialised tissues. So it is at the cell level of organisation.",
+  "A": "A system is a group of organs, far above Spirogyra's level.",
+  "B": "An organ is made of several tissues; Spirogyra has none.",
+  "D": "Its cells are not specialised into tissues; each works alone."
+ },
+ "bio-317": {
+  "why": "Active transport uses energy (ATP) to move substances from low to high concentration, against the gradient. Diffusion can only move them down the gradient.",
+  "A": "Speed is not the difference; diffusion can be fast or slow too.",
+  "C": "Active transport is not defined by photosynthesis.",
+  "D": "Both processes occur in plant and animal tissues, so this does not distinguish them."
+ },
+ "bio-318": {
+  "why": "The axis is the second neck vertebra. Its odontoid process (dens) projects up into the atlas, letting the head turn from side to side.",
+  "B": "The atlas, the first vertebra, has no odontoid process; it rotates around the axis's process.",
+  "C": "Thoracic vertebrae have facets for the ribs.",
+  "D": "Sacral vertebrae are fused to form the sacrum."
+ },
+ "bio-319": {
+  "why": "Cleistogamous flowers never open, so pollen can only reach the stigma of the same flower. That ensures self-pollination.",
+  "B": "Heterostyly (styles of different lengths) encourages cross-pollination.",
+  "C": "Protandry (anthers ripen first) prevents self-pollination.",
+  "D": "Protogyny (stigma ripens first) prevents self-pollination."
+ },
+ "bio-320": {
+  "why": "The semicircular canals in the inner ear detect movement of the head and help keep balance. A defect there causes poor balance.",
+  "A": "The cochlea is for hearing.",
+  "B": "The Eustachian tube equalises air pressure on the eardrum.",
+  "D": "The oval window passes vibrations into the inner ear for hearing."
+ },
+ "bio-321": {
+  "why": "An inferior ovary lies below the point where the sepals, petals and stamens are attached.",
+  "B": "An ovary above the other parts is a superior ovary.",
+  "C": "An ovary level with them is half-inferior, not inferior.",
+  "D": "The ovary is always roughly central; inferior refers to its height."
+ },
+ "bio-322": {
+  "why": "Water is absorbed mainly by root hairs near the root tip. Older parts of the root have lost their root hairs and become corky, so they absorb little water.",
+  "A": "Older roots still have xylem.",
+  "B": "Older roots are often larger, but the main reason is the loss of root hairs.",
+  "C": "Phloem in older roots is not dead, and phloem does not absorb water anyway."
+ },
+ "bio-323": {
+  "why": "During germination, stored starch is broken into sugar. The sugar is respired for energy and used to build new cells for the growing seedling.",
+  "B": "Some is used for cell walls, but this is only part of the use.",
+  "C": "Meristems use some, but respiration and building cells covers the overall use.",
+  "D": "Enzymes are proteins made from amino acids, not from starch."
+ },
+ "bio-324": {
+  "why": "Yam gives carbohydrate, and vegetables give vitamins, minerals and fibre. The meal has no meat, fish, eggs or beans, so it lacks protein.",
+  "A": "Yam is rich in carbohydrate.",
+  "C": "Vegetables supply vitamins.",
+  "D": "Vegetables supply minerals."
+ },
+ "bio-325": {
+  "why": "In the Biuret test, sodium hydroxide and a few drops of copper(II) sulphate are added. A violet or purple colour shows protein.",
+  "A": "Mercurous nitrate is not used in the Biuret test (Millon's reagent contains mercury).",
+  "C": "Sodium carbonate is not part of the Biuret test.",
+  "D": "Silver nitrate is used to test for chlorides."
+ },
+ "bio-326": {
+  "why": "Parasitic plants such as dodder send haustoria, special sucking roots, into the host plant to take its food and water.",
+  "A": "Holdfasts anchor seaweeds to rocks.",
+  "B": "Rhizoids anchor mosses.",
+  "C": "Hanging roots are aerial roots of epiphytes, which are not parasites."
+ },
+ "bio-327": {
+  "why": "Temperate grassland is found in cooler regions such as North America and Asia, not in West Africa.",
+  "A": "Mangrove swamps line the West African coast, for example the Niger Delta.",
+  "B": "The Sahel savanna lies along the southern edge of the Sahara.",
+  "C": "Savanna grassland covers much of West Africa."
+ },
+ "bio-328": {
+  "why": "Clawed digits on the feet are for perching and grasping, not for flight.",
+  "A": "A light body, with hollow bones, makes flight easier.",
+  "B": "A streamlined shape reduces air resistance.",
+  "C": "Powerful breast muscles flap the wings."
+ },
+ "bio-329": {
+  "why": "A population is all the individuals of one species in an area. A community is several populations of different species living together.",
+  "A": "This is the reverse: a population is one species and a community is many.",
+  "C": "Niches exist for each species within a community, not only in populations.",
+  "D": "Competition occurs in both, within species and between species."
+ },
+ "bio-330": {
+  "why": "Water evaporated from the ocean returns as rain, so it is recycled, not lost. The statement that it is permanently lost is false.",
+  "A": "True: water evaporates constantly from seas, rivers, lakes and soil.",
+  "B": "True: vapour rises, cools, condenses into clouds and falls as rain or dew.",
+  "D": "True: plants release water by transpiration and decay."
+ },
+ "bio-331": {
+  "why": "Spirogyra is a green alga that makes its own food by photosynthesis. It is a producer, not a consumer.",
+  "A": "Earthworms feed on dead organic matter, so they are consumers.",
+  "C": "Most bacteria feed on organic matter, so they are consumers or decomposers.",
+  "D": "Rhizopus is a mould that feeds on food, so it is a consumer."
+ },
+ "bio-332": {
+  "why": "Sewage comes from homes: toilets, kitchens and bathrooms. It is domestic waste.",
+  "A": "Fertilizers are agricultural chemicals.",
+  "C": "Crude oil pollution comes from industry.",
+  "D": "Insecticides are agricultural, and sulphur dioxide comes from industry and vehicles."
+ },
+ "bio-333": {
+  "why": "Coal formed over millions of years from buried plants. Once burnt it cannot be replaced, so it is non-renewable.",
+  "A": "Water is renewed by the water cycle.",
+  "C": "Forests can regrow if replanted.",
+  "D": "Air is constantly recycled."
+ },
+ "bio-334": {
+  "why": "Quick regrowth of grass after burning is a supposed benefit, not a reason to ban burning. The other options are harms.",
+  "B": "Killing soil organisms is a harm, so it is a reason to ban burning.",
+  "C": "Leaving soil bare exposes it to erosion, so it is a reason to ban burning.",
+  "D": "Burning off organic nutrients is a harm, so it is a reason to ban burning."
+ },
+ "bio-335": {
+  "why": "Guard cells are special cells in the epidermis, the outer skin of the leaf, around each stoma.",
+  "B": "The mesophyll is the inner leaf tissue where photosynthesis happens.",
+  "C": "Vascular bundles are the veins.",
+  "D": "Meristems are growing regions."
+ },
+ "bio-336": {
+  "why": "In parasitism one organism (the parasite) benefits and the other (the host) is harmed.",
+  "A": "Saprophytism involves feeding on dead matter, with no living host harmed.",
+  "B": "In commensalism one gains and the other is unaffected.",
+  "C": "In mutualism both gain."
+ },
+ "bio-337": {
+  "why": "Villi are finger-like folds lining the small intestine. They greatly increase the surface area for absorbing digested food.",
+  "A": "Gastric juice is secreted by the stomach.",
+  "B": "Milk is curdled by rennin in the stomach.",
+  "C": "Fat is emulsified by bile."
+ },
+ "bio-338": {
+  "why": "The kidney belongs to the excretory system, not the digestive system.",
+  "A": "The oesophagus carries food to the stomach.",
+  "B": "The pancreas secretes digestive enzymes.",
+  "C": "The stomach digests protein."
+ },
+ "bio-339": {
+  "why": "An ecological community is all the populations of different species living and interacting in a habitat.",
+  "A": "Individuals of one species form a population.",
+  "C": "This is too narrow; a community exists in any habitat, not only abandoned farmland.",
+  "D": "The dominant species is only one part of a community."
+ },
+ "bio-340": {
+  "why": "A wind vane points in the direction the wind is coming from.",
+  "A": "An anemometer measures wind speed, not direction.",
+  "B": "A Secchi disc measures how clear (turbid) water is.",
+  "D": "A barometer measures air pressure."
+ },
+ "bio-341": {
+  "why": "Most animals eat more than one kind of food and are eaten by more than one predator. So they belong to several food chains, which interlock into a complex web.",
+  "A": "Many producers alone would not make chains interlock.",
+  "B": "Animals eating producers forms simple chains.",
+  "C": "A single chain can include all these consumer levels and still be simple."
+ },
+ "bio-342": {
+  "why": "Adaptations are features of structure, behaviour or body function that help an organism survive in its habitat.",
+  "B": "Tolerance is the range of conditions an organism can survive, not the features themselves.",
+  "C": "Mimicry is one particular kind of adaptation.",
+  "D": "Colouration is one particular kind of adaptation."
+ },
+ "bio-343": {
+  "why": "A saprophyte feeds on dead organic matter, so no second living organism is involved.",
+  "A": "Commensalism involves two living organisms.",
+  "C": "Symbiosis involves two living organisms.",
+  "D": "Parasitism involves two living organisms."
+ },
+ "bio-344": {
+  "why": "Overcrowding causes competition, death and migration. Commensalism is a feeding relationship between two species; overcrowding does not produce it.",
+  "A": "Overcrowding can lead to death from starvation or disease.",
+  "C": "Overcrowding increases competition for food and space.",
+  "D": "Overcrowding can drive animals to migrate."
+ },
+ "bio-345": {
+  "why": "A pandemic is a disease outbreak spread across many countries or continents, such as COVID-19.",
+  "A": "An outbreak confined to one town is local.",
+  "C": "An outbreak that will not spread cannot be a pandemic.",
+  "D": "Limited spread describes an epidemic or local outbreak, not a pandemic."
+ },
+ "bio-346": {
+  "why": "Conservation is the careful, wise use of natural resources so they last for the future.",
+  "A": "Preservation means keeping things unused and untouched.",
+  "C": "Utilization is simply using resources, not necessarily wisely.",
+  "D": "Management is broader and includes conservation; the specific term is conservation."
+ },
+ "bio-347": {
+  "why": "Protecting endangered species from extinction is a direct aim of conservation.",
+  "B": "Keeping trees only for timber is exploitation, not conservation.",
+  "C": "Permitting hunting reduces wildlife.",
+  "D": "Making money for government is not a conservation goal."
+ },
+ "bio-348": {
+  "why": "Morphological variation is a difference in visible form, such as height, colour or shape, between members of a species.",
+  "A": "'Physical variation' is not the standard biological term used here.",
+  "C": "Physiological variation concerns body functions, such as blood group or tasting ability, not appearance.",
+  "D": "Discontinuous variation is about traits with clear categories, not specifically about appearance."
+ },
+ "bio-349": {
+  "why": "A germinating seed is alive and growing fast, so it respires actively.",
+  "B": "A decolourised leaf has been boiled in alcohol, so it is dead.",
+  "C": "A dry, dead leaf no longer respires.",
+  "D": "Boiling kills the cowpea seed."
+ },
+ "bio-350": {
+  "why": "Oxygen is taken in by animals, not excreted. Plants release oxygen in photosynthesis.",
+  "A": "Carbon(IV) oxide is a waste of respiration, excreted through the lungs.",
+  "B": "Urea is excreted by the kidneys.",
+  "C": "Sweat removes water, salts and some urea."
+ },
+ "bio-351": {
+  "why": "Ultrafiltration happens where blood in the glomerulus is forced under high pressure into the Bowman's capsule. Small molecules pass through and large proteins and cells stay behind.",
+  "A": "The renal vein carries filtered blood away from the kidney.",
+  "B": "The medulla contains loops and ducts that reabsorb water, not where filtering happens.",
+  "C": "The loop of Henle reabsorbs water and salt after filtration."
+ },
+ "bio-352": {
+  "why": "The thyroid gland is in the neck, wrapped around the front of the windpipe just below the larynx.",
+  "A": "The midbrain is part of the brain, nowhere near the thyroid.",
+  "B": "The adrenal glands, not the thyroid, sit on the kidneys.",
+  "D": "No endocrine gland named here sits at the base of the liver."
+ },
+ "bio-353": {
+  "why": "A neurone fires only if the stimulus reaches a minimum strength called the threshold. Weaker stimuli produce no impulse (the all-or-none law).",
+  "A": "Stimuli below the threshold produce no response.",
+  "B": "Very rapid stimuli can arrive during the refractory period, when the neurone cannot respond.",
+  "C": "During the absolute refractory period the neurone cannot respond at all."
+ },
+ "bio-354": {
+  "why": "Contact lenses sit directly on the eye. If they are not cleaned properly they can carry germs onto the cornea and cause infection.",
+  "B": "Convex lenses in spectacles do not touch the eye.",
+  "C": "Biconcave lenses in spectacles do not touch the eye.",
+  "D": "Concave lenses in spectacles do not touch the eye."
+ },
+ "bio-355": {
+  "why": "Breathing roots (pneumatophores) of mangroves stick up out of the mud. Small pores in their bark called lenticels let air in for the root cells.",
+  "A": "Stomata are on leaves, not roots.",
+  "C": "A cuticle is a waxy layer that reduces exchange.",
+  "D": "Mitochondria use oxygen inside cells; they are not openings to the air."
+ },
+ "bio-356": {
+  "why": "Members of the same species are the most alike: they can interbreed and produce fertile offspring.",
+  "A": "An order contains many families, so its members vary widely.",
+  "B": "A genus contains several species, so they differ more than members of one species.",
+  "D": "A phylum is very broad, with very different members."
+ },
+ "bio-357": {
+  "why": "Root hairs absorb water and minerals; mammalian hairs insulate the body. Their jobs are completely different.",
+  "A": "Lungs and spiracles both serve gas exchange.",
+  "C": "Feathers and scales both cover and protect the body.",
+  "D": "Contractile vacuoles and kidneys both control water balance."
+ },
+ "bio-358": {
+  "why": "Dry scaly skin, nostrils (nares) and a backbone together point to a reptile, such as a lizard.",
+  "A": "A toad has moist skin without scales.",
+  "C": "A rat has fur, not scales.",
+  "D": "A bat has fur, not scales."
+ },
+ "bio-359": {
+  "why": "Guard cells take in water by osmosis, become turgid and curve apart, which opens the stoma.",
+  "B": "Diffusion is the general movement of particles; the water movement into guard cells is osmosis.",
+  "C": "Active transport moves ions into the guard cells, but the opening itself happens as water enters by osmosis.",
+  "D": "Transpiration is water loss through open stomata, not what opens them."
+ },
+ "bio-360": {
+  "why": "Anaerobic respiration only partly breaks down glucose, so it releases much less energy (2 ATP per glucose) than aerobic respiration (about 38 ATP).",
+  "A": "It releases less energy than aerobic respiration, not more.",
+  "B": "It does release some energy; that is why it can keep muscles working briefly.",
+  "C": "The amounts are very different."
+ },
+ "bio-361": {
+  "why": "Plasma is the liquid part of blood, a connective tissue, not a skeletal material.",
+  "B": "Chitin forms the exoskeleton of insects.",
+  "C": "Cartilage is a flexible skeletal tissue.",
+  "D": "Bone is the main skeletal tissue of vertebrates."
+ },
+ "bio-362": {
+  "why": "Blood from the right ventricle goes through the pulmonary artery to the lungs, not through the aorta to the left auricle. So this statement is wrong.",
+  "A": "Correct: the pulmonary vein brings oxygenated blood to the left auricle.",
+  "B": "Correct: ventricles pump blood further, so their walls are thicker.",
+  "D": "Correct: the tricuspid valve stops blood flowing back into the right auricle."
+ },
+ "bio-363": {
+  "why": "Biology comes from Greek bios (life) and logos (study): the science of life.",
+  "A": "Anatomy is the study of body structure only.",
+  "C": "Ecology is the study of organisms and their environment.",
+  "D": "Phylogeny is the evolutionary history of organisms."
+ },
+ "bio-364": {
+  "why": "A tissue is a group of similar cells doing the same job. The epidermal cells are alike and together protect the leaf.",
+  "A": "Letting light through is one feature, but it does not define a tissue.",
+  "B": "Having a cuticle is not what makes something a tissue.",
+  "D": "Osmosis happens in many cells; it does not define a tissue."
+ },
+ "bio-365": {
+  "why": "A ginger rhizome is an organ, an underground stem made of several tissues. Of the options, ginger best illustrates the organ level of organisation.",
+  "A": "Euglena is single-celled (cell level).",
+  "B": "Spirogyra is at the cell level.",
+  "D": "A tapeworm is a complex animal with organ systems, a higher level."
+ },
+ "bio-366": {
+  "why": "In Volvox, cells are linked by cytoplasmic threads and some are specialised for reproduction. So the cells depend on one another.",
+  "A": "Spirogyra cells each work independently.",
+  "C": "Eudorina is a small colony where cells are largely independent.",
+  "D": "Pandorina is a small colony where cells are largely independent."
+ },
+ "bio-367": {
+  "why": "In a sprint the muscles need energy faster than oxygen arrives, so they respire anaerobically and produce lactic acid.",
+  "A": "Lactic acid in food would be digested; it does not build up in muscle.",
+  "B": "There is no reason to think lactic acid was injected.",
+  "D": "Lactic acid is not a gas and is not inhaled."
+ },
+ "bio-368": {
+  "why": "Pulmonary circulation carries deoxygenated blood from the heart to the lungs and brings oxygenated blood back.",
+  "A": "Blood reaches the brain through systemic circulation.",
+  "B": "Blood reaches the kidneys through systemic circulation.",
+  "C": "Blood reaches the liver through systemic circulation."
+ },
+ "bio-369": {
+  "why": "Walking is a learned, voluntary action controlled by the brain. Swallowing, sneezing and blinking are automatic reflexes.",
+  "A": "Swallowing is a reflex once food reaches the back of the throat.",
+  "B": "Sneezing is a reflex triggered by irritation of the nose.",
+  "D": "Blinking is a reflex that protects the eye."
+ },
+ "bio-370": {
+  "why": "Dendrons (dendrites) carry impulses towards the cell body. The axon carries them away.",
+  "A": "The myelin sheath insulates the axon.",
+  "C": "Axons carry impulses away from the cell body.",
+  "D": "Synaptic knobs at the axon end pass the impulse to the next neurone."
+ },
+ "bio-371": {
+  "why": "Amphibians, such as frogs and toads, have a three-chambered heart: two auricles and one ventricle.",
+  "A": "Fish have a two-chambered heart (one auricle, one ventricle).",
+  "B": "Most reptiles have two auricles and a ventricle that is partly divided.",
+  "D": "Birds have a four-chambered heart."
+ },
+ "bio-372": {
+  "why": "A convex lens bends light rays inward (converges them). In long sight it brings rays that would focus behind the retina onto it.",
+  "A": "Diverging light is what a concave lens does.",
+  "B": "Focusing behind the retina is the defect itself, not the correction.",
+  "C": "Focusing in front of the retina is the defect in short sight."
+ },
+ "bio-373": {
+  "why": "The retina contains rods and cones, the light-sensitive cells that turn light into nerve impulses.",
+  "A": "The choroid is a dark layer that supplies blood and absorbs stray light.",
+  "B": "The iris controls pupil size.",
+  "D": "The lens focuses light."
+ },
+ "bio-374": {
+  "why": "When the body is cold, tiny muscles pull the hairs upright (goose bumps). This traps a layer of air that reduces heat loss, so it happens in a cold air-conditioned room.",
+  "B": "In the sun the body is warm, so hairs lie flat.",
+  "C": "A hot drink warms the body.",
+  "D": "Exercise makes the body hot."
+ },
+ "bio-375": {
+  "why": "At fertilisation the nucleus of the sperm fuses with the nucleus of the egg, forming the zygote nucleus.",
+  "A": "The tail is left outside and does not fuse.",
+  "B": "Only the head (with its nucleus) enters; the tail is lost.",
+  "D": "Development without a sperm is parthenogenesis, not fertilisation."
+ },
+ "bio-376": {
+  "why": "After fertilisation the ovule develops into the seed, and the ovary develops into the fruit.",
+  "A": "The testa is the seed coat, formed from the integuments.",
+  "B": "The integuments become the testa, only part of the seed.",
+  "D": "The ovary becomes the fruit."
+ },
+ "bio-377": {
+  "why": "Bright petals attract insects and birds, which carry pollen from flower to flower.",
+  "A": "Petals do not help the plant feed.",
+  "C": "Dispersal concerns seeds and fruits, not petals.",
+  "D": "Shedding is not helped by colour."
+ },
+ "bio-378": {
+  "why": "Photosynthesis uses carbon(IV) oxide and water, with light energy absorbed by chlorophyll, to make glucose and oxygen.",
+  "A": "Oxygen is a product, not a raw material.",
+  "B": "Oxygen is a product, not a raw material.",
+  "C": "Oxygen is a product, and chlorophyll is a pigment, not a raw material."
+ },
+ "bio-379": {
+  "why": "Lightning makes nitrogen and oxygen in the air combine. The oxides dissolve in rain and reach the soil as nitrates, a plant nutrient.",
+  "B": "Lightning does not loosen soil.",
+  "C": "Lightning does not clean bacteria from soil.",
+  "D": "Rain comes with storms anyway; the special benefit of lightning is the nitrates."
+ },
+ "bio-380": {
+  "why": "Magnesium is part of the chlorophyll molecule. Without magnesium ions leaves turn yellow.",
+  "A": "Plants make their own amino acids; they absorb nitrates instead.",
+  "B": "Plants get carbon from carbon(IV) oxide in the air, not the soil.",
+  "C": "Plants make glucose by photosynthesis."
+ },
+ "bio-381": {
+  "why": "Proteins supply amino acids for building new cells and repairing damaged tissues, so they are needed for growth.",
+  "B": "Enzymes, which are proteins, break molecules down; that is not the dietary purpose of protein.",
+  "C": "The flow of chyme is controlled by sphincter muscles.",
+  "D": "Cofactors are usually minerals or vitamins, not dietary protein."
+ },
+ "bio-382": {
+  "why": "An adult toad exchanges gases through its moist skin, its lungs and the lining of its mouth (buccal cavity).",
+  "A": "Adult toads have no gills, and the eardrum is for hearing.",
+  "B": "The eardrum is for hearing, not gas exchange.",
+  "C": "Gills are found only in tadpoles."
+ },
+ "bio-383": {
+  "why": "The diaphragm is a sheet of muscle (with a tendon centre), not epithelial cells.",
+  "A": "Correct: it separates the thorax from the abdomen.",
+  "B": "Correct: it is a muscular sheet.",
+  "D": "Correct: its movement helps breathing."
+ },
+ "bio-384": {
+  "why": "Insects take air in through spiracles, small openings along the body that lead into a network of tracheae.",
+  "A": "Insects have no lungs.",
+  "B": "The thorax is a body region, not a breathing structure.",
+  "C": "The cuticle is the outer covering."
+ },
+ "bio-385": {
+  "why": "The glomerular filtrate contains all the small molecules in plasma, including glucose. Glucose is later reabsorbed.",
+  "B": "Fibrinogen is a large protein that stays in the blood.",
+  "C": "Albumin is a large protein that stays in the blood.",
+  "D": "Platelets are too large to pass the filter."
+ },
+ "bio-386": {
+  "why": "Homeostasis is keeping internal conditions such as temperature, water and sugar levels steady.",
+  "A": "Osmosis is movement of water across a membrane.",
+  "B": "Plasmolysis is shrinking of plant cell contents.",
+  "D": "Excretion is removal of waste, one part of homeostasis."
+ },
+ "bio-387": {
+  "why": "Ultrafiltration happens at the Bowman's capsule, where blood from the glomerulus is filtered under pressure.",
+  "A": "The distal tubule adjusts salt and water.",
+  "B": "The proximal tubule reabsorbs glucose and most water.",
+  "C": "The collecting duct carries urine and adjusts water."
+ },
+ "bio-388": {
+  "why": "Drinking lots of water dilutes the blood, so less antidiuretic hormone (ADH) is released. The kidneys then make plenty of dilute urine.",
+  "A": "High blood sugar makes the blood more concentrated, which tends to increase ADH.",
+  "C": "Higher osmotic pressure (more concentrated blood) increases ADH.",
+  "D": "Exercise causes water loss through sweat, which increases ADH."
+ },
+ "bio-389": {
+  "why": "Wind-pollinated flowers do not need to attract animals, so petals are small or absent. Anthers, ovary and stigma are essential.",
+  "A": "Anthers are essential; they make pollen.",
+  "B": "The ovary is essential; it holds the ovules.",
+  "C": "The stigma is essential; it catches pollen."
+ },
+ "bio-390": {
+  "why": "Resolution is the ability to show two close points as separate, giving clear detail.",
+  "A": "Increasing apparent size is magnification.",
+  "C": "Scanning describes a type of microscope, not resolution.",
+  "D": "Focusing is adjusting for a sharp image, not resolution."
+ },
+ "bio-391": {
+  "why": "Continuous variation, such as height or weight, shows a smooth range because many genes act together, along with the environment.",
+  "A": "A single gene usually gives discontinuous variation, with clear categories.",
+  "B": "Recessive genes alone do not cause continuous variation.",
+  "C": "Epistasis is one gene masking another; continuous variation is generally due to many genes."
+ },
+ "bio-392": {
+  "why": "Variation is the differences between individuals of the same species.",
+  "A": "Genetics is the study of heredity.",
+  "B": "Dominance is how one allele masks another.",
+  "C": "A hybrid is the offspring of a cross between different varieties."
+ },
+ "bio-393": {
+  "why": "Tasting PTC is a chemical (physiological) ability, not a visible body feature. Colour, fingerprints and size are morphological.",
+  "B": "Skin colour is visible, so morphological.",
+  "C": "Fingerprints are visible patterns, so morphological.",
+  "D": "Size is visible, so morphological."
+ },
+ "bio-394": {
+  "why": "Each species has a fixed chromosome number; humans have 46 in each body cell.",
+  "A": "Chromosomes differ in size and shape.",
+  "C": "Chromosomes are found in the nucleus, not arranged in the cytoplasm.",
+  "D": "Ribosomes are on the endoplasmic reticulum, not on chromosomes."
+ },
+ "bio-395": {
+  "why": "A stem cutting grows by mitosis without any gametes, so it is asexual and the new plant is genetically identical to its parent.",
+  "A": "Asexual offspring have the same genotype as the parent.",
+  "B": "No gametes were involved, so it was not sexual.",
+  "D": "Not sexual reproduction, since no gametes fused."
+ },
+ "bio-396": {
+  "why": "All the first-generation (F1) offspring showed red, so the red allele masked the white allele. Red is dominant.",
+  "A": "Segregation shows up in later generations; it does not explain an all-red F1.",
+  "C": "If white were dominant the offspring would be white.",
+  "D": "A recessive trait is hidden in the F1, but red is what showed."
+ },
+ "bio-397": {
+  "why": "Sickle cell anaemia is caused by a gene passed from parents to children.",
+  "A": "Pneumonia is caught from germs.",
+  "B": "AIDS is caused by HIV, an infection; a baby can catch it from its mother, but it is not inherited through genes.",
+  "D": "Goitre is caused by iodine deficiency."
+ },
+ "bio-398": {
+  "why": "In a dihybrid cross Mendel followed two pairs of contrasting characters at once, such as seed shape (round or wrinkled) and seed colour (yellow or green).",
+  "A": "One pair is a monohybrid cross.",
+  "C": "Three pairs would be a trihybrid cross.",
+  "D": "Four pairs were not part of Mendel's dihybrid work."
+ },
+ "bio-399": {
+  "why": "During the nuptial flight, winged reproductive termites leave the nest to mate and set up new colonies.",
+  "A": "They do not fly to escape bad conditions.",
+  "B": "They do not fly to look for food.",
+  "D": "Communication happens inside the colony by chemicals."
+ },
+ "bio-400": {
+  "why": "Grasshoppers live on their own and have no caste system or colony life. Termites, ants and bees are social insects.",
+  "A": "Termites live in colonies with castes.",
+  "B": "Ants live in colonies with castes.",
+  "D": "Bees live in colonies with castes."
+ },
+ "bio-401": {
+  "why": "In exhalation the diaphragm relaxes and domes upward. It flattens during inhalation, not exhalation.",
+  "A": "This does occur: the chest cavity gets smaller when breathing out.",
+  "C": "This does occur: the intercostal muscles relax and the ribs move down and in.",
+  "D": "This does occur: the smaller volume raises the pressure, pushing air out."
+ },
+ "bio-402": {
+  "why": "In deamination the liver removes the amino (nitrogen) group from excess amino acids. The nitrogen is turned into urea, which the kidneys excrete.",
+  "A": "The remaining carbon part can become sugar, but the named product of deamination is urea.",
+  "B": "Glycogen is stored sugar made from glucose.",
+  "C": "Bile is made by the liver, but not by deamination."
+ },
+ "bio-403": {
+  "why": "The pancreas is both endocrine, making insulin into the blood, and exocrine, sending digestive enzymes through a duct to the duodenum.",
+  "A": "The ovary releases eggs, but its secretions are hormones; it is not counted as exocrine.",
+  "C": "The adrenal gland is purely endocrine.",
+  "D": "The thyroid is purely endocrine."
+ },
+ "bio-404": {
+  "why": "To focus on a near object the ciliary muscles contract, the suspensory ligaments slacken, and the elastic lens becomes fatter (more curved) to bend light more.",
+  "A": "The lens becomes thin for distant objects.",
+  "B": "The ciliary muscles relax for distant objects.",
+  "C": "Suspensory ligaments are taut for distant objects."
+ },
+ "bio-405": {
+  "why": "Plants use light energy from the sun to make food.",
+  "A": "Photosynthesis is the process, not the energy source.",
+  "B": "Chlorophyll absorbs the energy but is not its source.",
+  "D": "Microorganisms do not supply energy for photosynthesis."
+ },
+ "bio-406": {
+  "why": "Amylase breaks starch into maltose by hydrolysis, splitting bonds using water.",
+  "B": "Condensation joins small molecules into large ones, the opposite.",
+  "C": "Translocation is the transport of food in the phloem.",
+  "D": "Photosynthesis makes sugar from carbon(IV) oxide and water."
+ },
+ "bio-407": {
+  "why": "As water evaporates from leaves, it pulls a continuous column of water up the xylem. This transpiration pull is the main force raising water in tall trees.",
+  "A": "Adhesion helps the water cling to the vessel walls, but it is not the main lifting force.",
+  "C": "Root pressure pushes water only a short distance.",
+  "D": "Cohesion holds the water column together, but the pull comes from transpiration."
+ },
+ "bio-408": {
+  "why": "Pancreatic juice and bile enter at the duodenum. Without it, digestion of starch (amylase), protein (trypsin) and lipids (lipase and bile) would all be affected.",
+  "A": "Lipid digestion would also suffer, since bile and lipase enter there.",
+  "B": "Protein digestion would also suffer, since trypsin enters there.",
+  "C": "Lipids are left out of this list; their digestion depends heavily on the duodenum."
+ },
+ "bio-409": {
+  "why": "The rabbit is a herbivore with no canines (c 0/0), two upper and one lower incisor, and many grinding teeth: i 2/1, c 0/0, pm 3/2, m 3/3.",
+  "B": "Canines (c 1/1) are not found in rabbits.",
+  "C": "The incisor and premolar numbers are wrong for a rabbit.",
+  "D": "A rabbit has no lower canine."
+ },
+ "bio-410": {
+  "why": "Cutaneous respiration is gas exchange through the skin. Amphibians' moist, thin skin lets oxygen diffuse in.",
+  "A": "Cellular respiration is the release of energy in cells.",
+  "C": "Buccal respiration is gas exchange through the mouth lining.",
+  "D": "Pulmonary respiration is gas exchange through the lungs."
+ },
+ "bio-411": {
+  "why": "Transpiration is the loss of water vapour from plants, mainly through stomata in the leaves.",
+  "A": "The vapour does diffuse out, but the process of water loss by plants is called transpiration.",
+  "B": "Osmosis moves water into cells, not out as vapour.",
+  "C": "Evaporation happens inside the leaf, but the whole process in plants is transpiration."
+ },
+ "bio-412": {
+  "why": "Perennation is surviving unfavourable seasons. A rhizome, such as ginger, is an underground stem that stores food and sprouts again later.",
+  "B": "A seed is for reproduction and dispersal; organs of perennation are vegetative.",
+  "C": "Petals fall off after flowering.",
+  "D": "The calyx protects the bud and does not store food."
+ },
+ "bio-413": {
+  "why": "Mosses show a clear alternation between a gametophyte generation (the green plant) and a sporophyte generation (the capsule on a stalk).",
+  "B": "Fungi do not show this classic alternation.",
+  "C": "In grasses the gametophyte is reduced to the pollen grain and embryo sac, so the alternation is not obvious.",
+  "D": "In conifers the gametophyte is greatly reduced, so mosses are the clear example."
+ },
+ "bio-414": {
+  "why": "Mammals coordinate their activities with nerves for fast responses and hormones for slower, longer-lasting control.",
+  "A": "Muscles respond to signals; they do not coordinate.",
+  "C": "Hormones also regulate many activities.",
+  "D": "Nerves are also needed for fast coordination."
+ },
+ "bio-415": {
+  "why": "The cerebellum coordinates muscle activity, keeping movements smooth and the body balanced.",
+  "A": "Most reflexes are controlled by the spinal cord.",
+  "C": "Emotions are linked to the cerebrum and limbic system.",
+  "D": "The endocrine system is controlled by the hypothalamus and pituitary."
+ },
+ "bio-416": {
+  "why": "The medulla oblongata controls automatic activities, including peristalsis, heartbeat and breathing.",
+  "A": "The olfactory lobe deals with smell.",
+  "C": "The hypothalamus controls temperature, thirst and hormones.",
+  "D": "The thalamus relays sensory information."
+ },
+ "bio-417": {
+  "why": "A barometer measures atmospheric pressure.",
+  "A": "A hydrometer measures the density of liquids.",
+  "B": "A hygrometer measures humidity.",
+  "C": "A thermometer measures temperature."
+ },
+ "bio-418": {
+  "why": "Edaphic factors are soil factors, such as texture, pH, water and nutrients, that affect organisms.",
+  "B": "Physiographic factors relate to land features such as slope and altitude.",
+  "C": "Biotic factors are effects of living things.",
+  "D": "Topographic factors concern the shape of the land."
+ },
+ "bio-419": {
+  "why": "The genotype is the set of genes (alleles) an organism carries, its genetic make-up.",
+  "A": "An allele is one form of a gene.",
+  "B": "A chromosome is a thread of DNA carrying many genes.",
+  "C": "The phenotype is what the organism looks like, its observable traits."
+ },
+ "bio-420": {
+  "why": "Primary consumers (herbivores) eat green plants directly.",
+  "B": "Secondary consumers eat primary consumers.",
+  "C": "Producers make food; they do not eat plants.",
+  "D": "Decomposers break down dead matter."
+ },
+ "bio-421": {
+  "why": "Tropical rainforests have the greatest variety of plant species of any land habitat.",
+  "A": "Rainforest trees typically have broad leaves.",
+  "C": "Rainforests have more species, not fewer.",
+  "D": "Rainforests get very high rainfall, often over 200 cm a year."
+ },
+ "bio-422": {
+  "why": "Population dynamics is the study of how and why a population's size changes over time, through births, deaths and migration.",
+  "A": "Population estimation is counting a population.",
+  "C": "Population ecology is a broader field.",
+  "D": "A population cycle is one regular pattern of change."
+ },
+ "bio-423": {
+  "why": "The Sahel savanna, bordering the Sahara, has the longest and harshest dry season in West Africa.",
+  "B": "Mangrove swamps are wet all year.",
+  "C": "The Sudan savanna has a long dry season, but the Sahel's is longer and more severe.",
+  "D": "The Guinea savanna has more rain and a shorter dry season."
+ },
+ "bio-424": {
+  "why": "Anabaena is a blue-green alga (cyanobacterium) that fixes nitrogen in soil and water.",
+  "A": "Rhizobium is a nitrogen-fixing bacterium in legume root nodules, not an alga.",
+  "B": "Nitrosomonas turns ammonia into nitrites; it does not fix nitrogen.",
+  "C": "Clostridium is a free-living nitrogen-fixing bacterium, not an alga."
+ },
+ "bio-425": {
+  "why": "Clay particles are very small and close-packed, with tiny pores that hold water tightly. Clay retains the most water.",
+  "B": "Stony soil drains very quickly.",
+  "C": "Sandy soil has large pores and drains fast.",
+  "D": "Loam holds water well but less than clay."
+ },
+ "bio-426": {
+  "why": "Poliomyelitis is caused by the poliovirus, spread through contaminated food and water.",
+  "B": "Fungi cause diseases such as ringworm.",
+  "C": "Protozoa cause diseases such as malaria.",
+  "D": "Bacteria cause diseases such as cholera."
+ },
+ "bio-427": {
+  "why": "Generators burn fuel incompletely and give off carbon(II) oxide (carbon monoxide), a poisonous gas that stops blood carrying oxygen.",
+  "B": "Water vapour is harmless.",
+  "C": "Ozone is not a main exhaust gas from generators.",
+  "D": "Carbon(IV) oxide is a greenhouse gas but not directly poisonous like carbon monoxide."
+ },
+ "bio-428": {
+  "why": "Smallpox was wiped out worldwide by vaccination. It is caused by a virus.",
+  "A": "Smallpox is caused by a virus, not bacteria.",
+  "B": "Antibiotics do not work against viruses.",
+  "D": "Smallpox spreads by contact and droplets, not water."
+ },
+ "bio-429": {
+  "why": "Nitrogen(IV) oxide and sulphur(IV) oxide dissolve in rainwater to form acids, causing acid rain.",
+  "B": "Ozone is linked to smog, not acid rain.",
+  "C": "Fluorine is not a main cause of acid rain.",
+  "D": "Carbon(IV) oxide forms only a very weak acid and is linked mainly to global warming."
+ },
+ "bio-430": {
+  "why": "Paramecium normally reproduces by binary fission, but from time to time two individuals join and exchange nuclear material (conjugation), which renews their vigour.",
+  "B": "Euglena reproduces only by binary fission.",
+  "C": "Amoeba reproduces by binary fission.",
+  "D": "Plasmodium has a complex life cycle with no conjugation."
+ },
+ "bio-431": {
+  "why": "Fingerprint ridges form patterns called whorls, arches, loops and composites.",
+  "A": "Colour is not classified this way.",
+  "C": "Hair colour is not described with these terms.",
+  "D": "Blood groups are A, B, AB and O."
+ },
+ "bio-432": {
+  "why": "A child's sex is decided by the father's sperm: an X sperm gives a girl and a Y sperm a boy. All girls means the man's X-carrying sperm fertilised the egg each time.",
+  "B": "Sperm count affects fertility, not the sex of the baby.",
+  "C": "The mother always gives an X, so she does not decide the sex.",
+  "D": "The man's Y chromosome would have produced boys."
+ },
+ "bio-433": {
+  "why": "Interferon is a protein made by cells infected by a virus. It helps nearby cells resist the virus.",
+  "B": "'Enzyme' is too general; enzymes are not antiviral agents as such.",
+  "C": "Antibiotics act on bacteria, not viruses.",
+  "D": "Disinfectants are chemicals used on surfaces, not biological agents in the body."
+ },
+ "bio-434": {
+  "why": "Group AB has no anti-A or anti-B antibodies in its plasma, so it can receive A, B, AB and O blood. It is the universal recipient.",
+  "B": "AB can also receive B.",
+  "C": "AB is not limited to AB blood.",
+  "D": "AB can also receive AB and O."
+ },
+ "bio-435": {
+  "why": "A streamlined body cuts water resistance so the fish moves easily and quickly.",
+  "A": "Body shape is not mainly about finding mates.",
+  "C": "Easier movement helps feeding, but the direct purpose of streamlining is easy movement.",
+  "D": "Streamlining is about motion, not defence."
+ },
+ "bio-436": {
+  "why": "In incomplete dominance neither allele fully masks the other, so the offspring show a blend: red × white gives pink.",
+  "A": "In codominance both traits show separately, such as red and white patches, not a blend.",
+  "C": "Mutation is a change in a gene.",
+  "D": "Linkage is genes inherited together on the same chromosome."
+ },
+ "bio-437": {
+  "why": "Bird eggs have the most yolk because the chick develops fully inside the egg before hatching, with no larval stage.",
+  "A": "Amphibian eggs are small, with little yolk.",
+  "B": "Fish eggs are usually small.",
+  "C": "Reptile eggs have a lot of yolk but generally less than bird eggs."
+ },
+ "bio-438": {
+  "why": "Muscle moves the skeleton but is not a skeletal material.",
+  "A": "Chitin forms the exoskeleton of insects.",
+  "B": "Cartilage is a skeletal tissue.",
+  "C": "Bone is the main skeletal material."
+ },
+ "bio-439": {
+  "why": "Slow flow in the capillaries gives time for oxygen, food and wastes to pass between the blood and the tissues.",
+  "A": "Capillary walls are thin anyway; slow flow does not make them thin.",
+  "B": "Pressure is lower there, but the purpose of slow flow is exchange.",
+  "C": "Dizziness is not related to capillary flow speed."
+ },
+ "bio-440": {
+  "why": "All vertebrates, including fishes, amphibians, birds and mammals such as man, excrete with kidneys.",
+  "B": "Annelids use nephridia and insects use Malpighian tubules.",
+  "C": "Tapeworms use flame cells.",
+  "D": "Protozoans use contractile vacuoles."
+ },
+ "bio-441": {
+  "why": "Arteries do not have valves along their length; veins do. Arteries rely on the heart's pressure.",
+  "B": "True of arteries: thick muscular, elastic walls.",
+  "C": "True of arteries: they carry blood away from the heart.",
+  "D": "True of arteries: most carry oxygenated blood; the pulmonary artery is the exception."
+ },
+ "bio-442": {
+  "why": "Saline matches the salt concentration of body fluids (isotonic). Pure water would enter blood cells by osmosis and burst them.",
+  "A": "Drips are not for preserving the body.",
+  "B": "Sterility prevents contamination, not the salt.",
+  "D": "Saline does not make new blood cells."
+ },
+ "bio-443": {
+  "why": "The cochlea contains sensory hair cells that respond to sound vibrations and send impulses to the brain.",
+  "B": "The ampulla, in the semicircular canals, senses head movement for balance.",
+  "C": "The tympanum (eardrum) vibrates but has no sensory cells for hearing.",
+  "D": "The malleus is a small bone that passes vibrations on."
+ },
+ "bio-444": {
+  "why": "In long sight, near objects focus behind the retina. A convex lens converges the rays before they enter the eye, so they focus on the retina.",
+  "B": "Diverging rays is what a concave lens does, for short sight.",
+  "C": "Changing brightness does not correct focus.",
+  "D": "Changing brightness does not correct focus."
+ },
+ "bio-445": {
+  "why": "A seed is a fertilised ovule that has developed, containing an embryo, food store and seed coat.",
+  "A": "The radicle and plumule are only parts of the embryo.",
+  "C": "The embryo and endosperm are only parts of the seed.",
+  "D": "A developed ovary is a fruit."
+ },
+ "bio-446": {
+  "why": "The adrenal glands sit on top of the kidneys.",
+  "B": "The gonads are the testes and ovaries.",
+  "C": "The pancreas lies below the stomach.",
+  "D": "The thyroid is in the neck."
+ },
+ "bio-447": {
+  "why": "Every cell, plant or animal, is surrounded by a cell membrane.",
+  "B": "Cell walls are found only in plant cells.",
+  "C": "Chloroplasts are found only in plant cells.",
+  "D": "A large central vacuole is typical of plant cells."
+ },
+ "bio-448": {
+  "why": "Isotonic means equal concentration inside and outside the cell, so there is no net movement of water.",
+  "A": "A hypertonic solution is more concentrated than the cell.",
+  "B": "A hypotonic solution is less concentrated than the cell.",
+  "D": "Acidity is about pH, not concentration of solutes."
+ },
+ "bio-449": {
+  "why": "The primary consumer is the first animal in the chain, the one that eats the producer. Here that is the grasshopper.",
+  "B": "Green plants are the producers.",
+  "C": "The hawk is the top (quaternary) consumer.",
+  "D": "The lizard eats the grasshopper, so it is the secondary consumer."
+ },
+ "bio-450": {
+  "why": "Angiosperms (flowering plants) produce seeds, so they belong to Spermatophyta, the seed plants.",
+  "A": "Bryophyta are mosses and liverworts.",
+  "B": "Pteridophyta are ferns.",
+  "D": "Thallophyta are algae and fungi."
+ },
+ "bio-451": {
+  "why": "Filtration in the Bowman's capsule removes both useful substances (glucose, salts, water) and wastes (urea) from the blood. The useful ones are reabsorbed later.",
+  "B": "Selective reabsorption takes useful substances back, the opposite step.",
+  "C": "Dialysis is an artificial process used in kidney machines.",
+  "D": "Excretion is the overall removal of wastes, not this particular step."
+ },
+ "bio-452": {
+  "why": "The vulva is the external female genital area.",
+  "A": "The epididymis is male; it stores sperm.",
+  "B": "The vas deferens is male; it carries sperm.",
+  "C": "The testis is male; it makes sperm."
+ },
+ "bio-453": {
+  "why": "Millon's reagent gives a pink or red colour with protein.",
+  "A": "Benedict's solution tests for reducing sugars.",
+  "B": "Fehling's solution tests for reducing sugars.",
+  "D": "Sudan III tests for fats."
+ },
+ "bio-454": {
+  "why": "Digestion is the breakdown of large food molecules into small soluble ones.",
+  "B": "Egestion is getting rid of undigested food (faeces).",
+  "C": "Excretion is removing metabolic wastes.",
+  "D": "Ingestion is taking food in."
+ },
+ "bio-455": {
+  "why": "Cross AB × BO: the gametes are A or B from one parent and B or O from the other. That gives AB, AO, BB and BO, exactly the four children.",
+  "A": "AA × BO gives only AB and AO.",
+  "B": "BB × AO gives only AB and BO.",
+  "D": "AB × AO gives AA, AO, AB and BO, but no BB."
+ },
+ "bio-456": {
+  "why": "A geneticist is a scientist who studies genes, heredity and variation.",
+  "A": "Genealogists trace family trees and ancestry, not genes.",
+  "C": "'Mendelists' is not the name of a profession.",
+  "D": "'Gene scientists' is a description, not the proper term."
+ },
+ "bio-457": {
+  "why": "Felix Dujardin studied protozoa and described protoplasm (cytoplasm). He did not work on heredity.",
+  "A": "Wilhelm Johannsen coined the words 'gene', 'genotype' and 'phenotype'.",
+  "C": "Thomas Morgan showed that genes are carried on chromosomes, using fruit flies.",
+  "D": "Gregor Mendel discovered the basic laws of inheritance."
+ },
+ "bio-458": {
+  "why": "'Survival of the fittest' is the phrase used to describe natural selection: the best-adapted individuals survive and reproduce.",
+  "A": "Adaptive radiation is the spread of one group into many forms, a result of evolution, not the term for natural selection.",
+  "B": "Differential reproduction is part of the idea, but the phrase linked to natural selection is survival of the fittest.",
+  "C": "Variability is needed for selection, but it is not the term associated with it."
+ },
+ "bio-459": {
+  "why": "Cockroaches live alone; they have no castes and do not work as a group. Ants, bees and termites live in organised colonies.",
+  "A": "Soldier ants work together to defend and hunt.",
+  "C": "Honey bees live in organised colonies with a queen, workers and drones.",
+  "D": "Termites live in organised colonies with castes."
+ },
+ "bio-460": {
+  "why": "An organism that cannot adapt to its habitat cannot survive or reproduce there, and the species may die out: extinction.",
+  "A": "Dormancy is a resting state, itself a form of adaptation.",
+  "B": "Adaptation is the opposite of failing to adapt.",
+  "D": "Survival is what successful adaptation brings."
+ },
+ "bio-461": {
+  "why": "A Secchi disc is lowered into water until it disappears. The depth shows how clear or cloudy (turbid) the water is.",
+  "A": "A hygrometer measures air humidity.",
+  "B": "A hydrometer measures the density of a liquid.",
+  "D": "A rain gauge measures rainfall."
+ },
+ "bio-462": {
+  "why": "Broad leaves have a large surface for losing water, so they are not a water-saving feature. Xerophytes have small, narrow or spiny leaves.",
+  "A": "A thick cuticle cuts water loss.",
+  "C": "Sunken stomata trap moist air and cut water loss.",
+  "D": "A waxy cuticle cuts water loss."
+ },
+ "bio-463": {
+  "why": "In parasitism one organism lives on or in another (the host) and feeds at its expense, harming it.",
+  "A": "In commensalism one benefits and the other is unharmed.",
+  "B": "In predation the predator kills and eats its prey; it does not live on it.",
+  "D": "In mutualism both benefit."
+ },
+ "bio-464": {
+  "why": "When many organisms need the same limited space, food or water, they immediately compete for it.",
+  "A": "Extinction may follow much later, but it is not the immediate result.",
+  "B": "Emigration may happen later as a response to competition.",
+  "D": "Immigration is organisms moving in, which would increase crowding."
+ },
+ "bio-465": {
+  "why": "Syphilis is caused by the bacterium Treponema pallidum.",
+  "A": "Ringworm is caused by a fungus.",
+  "B": "Poliomyelitis is caused by a virus.",
+  "D": "Malaria is caused by a protozoan, Plasmodium."
+ },
+ "bio-466": {
+  "why": "The main purpose of conserving wildlife is to stop species from dying out (extinction).",
+  "A": "Conservation does not make wild species more disease-resistant.",
+  "B": "Pest control by predators is a side benefit, not the main reason.",
+  "D": "Enjoyment and tourism are side benefits, not the main reason."
+ },
+ "bio-467": {
+  "why": "Gregor Mendel, the father of genetics, discovered the basic laws of inheritance through his pea plant experiments.",
+  "B": "Thomas Morgan made important later contributions, but Mendel founded the subject.",
+  "C": "Charles Darwin is known for natural selection, not genetics.",
+  "D": "Robert Hooke described cells."
+ },
+ "bio-468": {
+  "why": "Animals store extra carbohydrate as glycogen in the liver and muscles.",
+  "A": "Cellulose is a plant cell wall material.",
+  "C": "Chitin is found in insect skeletons and fungal walls.",
+  "D": "Lipids are fats; excess carbohydrate can become fat, but the carbohydrate stored in muscle is glycogen."
+ },
+ "bio-469": {
+  "why": "Calcium and phosphorus build strong bones. Too little of them (with vitamin D) during pregnancy and early childhood leads to weak, bent bones (rickets).",
+  "A": "Sodium is for nerves and fluid balance; iron is for blood.",
+  "B": "Iron is for blood; manganese is a trace element not linked to bone weakness.",
+  "D": "Magnesium and sulphur are not the main bone minerals."
+ },
+ "bio-470": {
+  "why": "Bile emulsifies fat into tiny droplets so lipase can digest it. Without bile, lipase works poorly.",
+  "A": "Amylase digests starch and does not depend on bile.",
+  "B": "Humans do not make cellulase.",
+  "D": "Proteases digest protein and do not depend on bile."
+ },
+ "bio-471": {
+  "why": "Water is essential, but it gives no energy (no calories).",
+  "A": "Proteins give energy (about 17 kJ per gram).",
+  "B": "Carbohydrates give energy (about 17 kJ per gram).",
+  "C": "Lipids give the most energy (about 38 kJ per gram)."
+ },
+ "bio-472": {
+  "why": "The biosphere is the part of the Earth (land, water and air) where living things are found.",
+  "B": "The lithosphere is the rocky outer layer of the Earth.",
+  "C": "A habitat is the particular place where one organism lives.",
+  "D": "An ecosystem is one community with its environment, much smaller than the biosphere."
+ },
+ "bio-473": {
+  "why": "Bacteria are living things, so they are biotic, not abiotic.",
+  "B": "Topography (land shape) is non-living, so abiotic.",
+  "C": "Water is non-living, so abiotic.",
+  "D": "Wind is non-living, so abiotic."
+ },
+ "bio-474": {
+  "why": "A barometer measures air pressure, so it can compare pressure at different places.",
+  "A": "A hygrometer measures humidity.",
+  "C": "A photometer measures light intensity.",
+  "D": "An anemometer measures wind speed."
+ },
+ "bio-475": {
+  "why": "In photosynthesis plants take carbon(IV) oxide from the air and lock the carbon into glucose.",
+  "A": "Putrefaction releases carbon(IV) oxide.",
+  "C": "Volcanoes release carbon(IV) oxide.",
+  "D": "Burning fuels releases carbon(IV) oxide."
+ },
+ "bio-476": {
+  "why": "Precipitation (rain) and transpiration (water loss from plants) are both steps in the water cycle.",
+  "B": "The carbon cycle involves photosynthesis, respiration and combustion.",
+  "C": "The nitrogen cycle involves fixation, nitrification and denitrification.",
+  "D": "The oxygen cycle involves photosynthesis and respiration."
+ },
+ "bio-477": {
+  "why": "Below the photic zone too little light penetrates the water for photosynthesis. So light intensity limits plant life there.",
+  "A": "Nutrients are often plentiful in deep water.",
+  "B": "Water is all around them.",
+  "D": "Carbon(IV) oxide is dissolved in the water."
+ },
+ "bio-478": {
+  "why": "A quadrat is a square frame placed on the ground to count plants inside it; the count is used to estimate the whole population.",
+  "A": "A pooter sucks up small insects.",
+  "B": "A pitfall trap catches ground-crawling animals.",
+  "D": "A sweep net catches flying insects."
+ },
+ "bio-479": {
+  "why": "Sandy soil has large particles and big air spaces. It is light, loose and easy to dig.",
+  "A": "Sandy soil has large air spaces.",
+  "C": "Sandy soil drains quickly.",
+  "D": "Heavy, poorly aerated soil describes clay."
+ },
+ "bio-480": {
+  "why": "Sheep eat grass, so they are primary consumers (herbivores).",
+  "A": "A dog eats meat: secondary or higher consumer.",
+  "C": "Grass is a producer.",
+  "D": "Fungi are decomposers."
+ },
+ "bio-481": {
+  "why": "P is the first link, the producer: a green plant that gets its energy from sunlight.",
+  "B": "Carbohydrates are made by the producer, not its energy source.",
+  "C": "P itself is the green plant.",
+  "D": "Mineral salts are nutrients, not an energy source."
+ },
+ "bio-482": {
+  "why": "R is third in the chain: P is the producer, Q the primary consumer, so R, which eats Q, is the secondary consumer.",
+  "A": "In the chain, S feeds on R, not the other way round.",
+  "B": "Q is the primary consumer.",
+  "C": "Only P is the producer."
+ },
+ "bio-483": {
+  "why": "Scabies is a skin infection caused by mites and spread by contact. It is not inherited.",
+  "A": "Albinism is inherited.",
+  "C": "Haemophilia is inherited (sex-linked).",
+  "D": "Colour blindness is inherited (sex-linked)."
+ },
+ "bio-484": {
+  "why": "In the anther, meiosis produces microspores, which develop directly into pollen grains. Among the options, the pollen grain is the immediate product.",
+  "A": "The sporophyte is the diploid plant itself, made by mitosis from the zygote.",
+  "B": "The gametophyte develops later from the spores.",
+  "C": "The zygote is formed at fertilisation, not meiosis."
+ },
+ "bio-485": {
+  "why": "Carbon(IV) oxide is excreted by the lungs, not the kidneys.",
+  "A": "The kidneys do regulate the water content of the blood.",
+  "B": "The kidneys do help keep blood pH steady.",
+  "D": "The kidneys do remove wastes such as urea."
+ },
+ "bio-486": {
+  "why": "Afforestation, planting trees, restores habitats and helps balance an ecosystem.",
+  "B": "Deforestation destroys habitats.",
+  "C": "Migration suddenly adds or removes organisms, upsetting the balance.",
+  "D": "Pollution harms organisms."
+ },
+ "bio-487": {
+  "why": "Viviparous animals give birth to live young. The pigeon lays eggs (oviparous).",
+  "A": "Cows give birth to live young.",
+  "B": "Dogs give birth to live young.",
+  "C": "Goats give birth to live young."
+ },
+ "bio-488": {
+  "why": "Hepatitis is inflammation of the liver, not the kidney.",
+  "A": "In this question, diuresis (abnormally large urine output) is grouped with kidney problems.",
+  "C": "Nephritis is inflammation of the kidney.",
+  "D": "Oedema (fluid build-up) can result from kidney failure."
+ },
+ "bio-489": {
+  "why": "Endocrine glands are ductless glands that release hormones straight into the blood.",
+  "A": "Digestive glands release enzymes through ducts.",
+  "C": "The circulatory system carries hormones but does not make them.",
+  "D": "The respiratory system exchanges gases."
+ },
+ "bio-490": {
+  "why": "Adrenaline is released in fear or danger. It speeds the heart and breathing and raises blood sugar to prepare for 'fight or flight', so it is called the emergency hormone.",
+  "B": "Prolactin controls milk production.",
+  "C": "Testosterone controls male characteristics.",
+  "D": "Thyroxine controls the metabolic rate."
+ },
+ "bio-491": {
+  "why": "Sneezing is a reflex: it happens automatically without conscious control.",
+  "A": "Dancing is chosen and controlled.",
+  "B": "Eating is a voluntary action.",
+  "D": "Writing is a voluntary action."
+ },
+ "bio-492": {
+  "why": "Biology is the scientific study of all life.",
+  "A": "Botany is the study of plants only.",
+  "C": "Zoology is the study of animals only.",
+  "D": "Ecology is the study of organisms and their environment."
+ },
+ "bio-493": {
+  "why": "The hepatic artery carries oxygenated blood to the liver.",
+  "B": "The mesenteric arteries supply the intestines.",
+  "C": "The renal artery supplies the kidneys.",
+  "D": "The subclavian artery supplies the arms."
+ },
+ "bio-494": {
+  "why": "Frogs have fully webbed hind feet, which push more water, so they swim better than toads.",
+  "B": "Long hind legs help jumping, but the textbook reason for better swimming is the webbing.",
+  "C": "Spending time in water is a habit, not a structural reason.",
+  "D": "Frogs are slimmer, but the key swimming adaptation given is webbed digits."
+ },
+ "bio-495": {
+  "why": "Denitrifying bacteria turn nitrates back into nitrogen gas, which escapes to the air.",
+  "A": "Nitrifying bacteria turn ammonia into nitrates, the opposite direction.",
+  "C": "Putrefying bacteria break down dead proteins into ammonia.",
+  "D": "Saprophytic bacteria feed on dead matter."
+ },
+ "bio-496": {
+  "why": "A pyramid of numbers shows how many organisms are at each feeding level. It is built by counting them (a census).",
+  "A": "Comparing living and non-living things gives no numbers for each level.",
+  "B": "Measuring productivity gives a pyramid of energy, not of numbers.",
+  "D": "Labelling organisms does not give their numbers."
+ },
+ "bio-497": {
+  "why": "A vaccine trains the immune system to make antibodies (and memory cells), so the child is protected if the real germ comes later.",
+  "A": "Vaccines do not directly destroy germs already present.",
+  "B": "The aim is specific antibodies, not just more white cells.",
+  "D": "Antigens are in the vaccine; the body responds by making antibodies."
+ },
+ "bio-498": {
+  "why": "In mutualism both partners benefit. Rhizobium gets food and shelter in the root nodule, and the legume gets nitrogen compounds.",
+  "A": "Commensalism benefits only one partner.",
+  "B": "Epiphytism is a plant growing on another for support.",
+  "D": "Saprophytism is feeding on dead matter."
+ },
+ "bio-499": {
+  "why": "Ascaris is a roundworm (nematode) that lives in the human intestine.",
+  "A": "Flatworms include tapeworms and flukes.",
+  "C": "Arthropods have jointed legs.",
+  "D": "Segmented worms include earthworms."
+ },
+ "bio-500": {
+  "why": "A tapeworm lives in the host's intestine, surrounded by already-digested food, which it absorbs through its body wall. So it needs no gut.",
+  "A": "It does feed, by absorption.",
+  "B": "It does have some enzymes; the point is that the food is already digested.",
+  "D": "Suckers attach it to the host; they do not explain the missing gut."
+ },
+ "bio-501": {
+  "why": "Keeping endangered species safely in zoos or breeding centres can help them survive and later be returned to the wild.",
+  "A": "Killing species speeds up extinction.",
+  "B": "Clearing forests destroys habitats.",
+  "D": "Irrigating natural habitats could harm them and does not protect the species."
+ },
+ "bio-502": {
+  "why": "Conserving wildlife does not increase rainfall, so this is not a reason.",
+  "A": "Tourism is a real reason to conserve wildlife.",
+  "B": "Wildlife is a source of food, for example bushmeat and fish.",
+  "C": "Wildlife brings income through tourism and products."
+ },
+ "bio-503": {
+  "why": "Food is complex organic matter that stores chemical energy organisms need.",
+  "A": "Water is inorganic and gives no energy.",
+  "B": "Air gives oxygen but no food energy.",
+  "D": "Mineral salts are inorganic and give no energy."
+ },
+ "bio-504": {
+  "why": "In photosynthesis, sunlight is absorbed (I), oxygen is given off (III) and glucose is made (IV). Carbon(IV) oxide is taken in, not given out.",
+  "A": "II is wrong: carbon(IV) oxide is used, not evolved.",
+  "B": "II is wrong, and III is missing.",
+  "D": "II is wrong."
+ },
+ "bio-505": {
+  "why": "Calcium forms calcium pectate, which holds neighbouring plant cell walls together. It is needed to form cell walls.",
+  "B": "Ribosomes need magnesium and phosphorus.",
+  "C": "Proteins need nitrogen and sulphur.",
+  "D": "Membranes need phosphorus (phospholipids)."
+ },
+ "bio-506": {
+  "why": "The carrying capacity is the largest population an environment can support for a long time.",
+  "A": "Growth rate is how fast a population increases.",
+  "B": "'Total capacity' is not the ecological term.",
+  "C": "'Population capacity' is not the ecological term."
+ },
+ "bio-507": {
+  "why": "Secondary succession happens where soil is still present after a disturbance, such as land after a forest fire. Plants regrow quickly from seeds and roots in the soil.",
+  "A": "A sand dune has no developed soil, so succession there is primary.",
+  "B": "A bare rock has no soil, so succession is primary.",
+  "D": "Barren land with no soil supports primary succession."
+ }
+}

@@ -18,9 +18,11 @@ export function TabBar() {
               <Link
                 href={n.href}
                 aria-current={on ? 'page' : undefined}
-                className={cx('flex h-12 w-full flex-col items-center justify-center gap-1 rounded-md text-caption transition-colors active:bg-subtle', on ? 'text-primary' : 'text-muted')}
+                className={cx('flex h-12 w-full flex-col items-center justify-center gap-1 rounded-md text-caption transition active:scale-95 active:bg-subtle', on ? 'text-primary' : 'text-muted')}
               >
-                <Icon name={n.icon} size={22} />
+                <span className={cx('grid h-7 w-12 place-items-center rounded-full transition-all duration-300', on ? 'bg-mint scale-100' : 'scale-90')}>
+                  <Icon name={n.icon} size={22} />
+                </span>
                 {n.label}
               </Link>
             </li>

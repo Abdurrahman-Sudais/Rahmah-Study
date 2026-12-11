@@ -1,0 +1,3002 @@
+{
+ "eng-001": {
+  "why": "A rite is a ceremony with fixed steps, like a funeral or a wedding. A burial is made up of several of these ceremonies, so we speak of the final burial rites, in the plural.",
+  "A": "Rite is singular. The set phrase is burial rites, because a burial involves several ceremonies.",
+  "B": "Rights are things you are entitled to, like the right to vote. It sounds the same as rites but means something different.",
+  "D": "Right means correct, or an entitlement. It has nothing to do with ceremonies."
+ },
+ "eng-002": {
+  "why": "Each is singular: it points to the contestants one at a time. A singular subject takes a singular verb, so we say each of the contestants has. The word contestants is plural, but it sits inside the phrase of the contestants and does not control the verb.",
+  "B": "Have is the plural form. It wrongly agrees with contestants instead of with each.",
+  "C": "Get is also a plural form, and the idiom is to have a chance, not to get a chance now.",
+  "D": "Gets is singular, but have a chance is the natural expression here. Has is the best fit."
+ },
+ "eng-003": {
+  "why": "To guess about the past with certainty that something did not happen, English uses could not have plus the past participle: could not have taken. Arriving late is the evidence, and the speaker concludes she did not take the right route.",
+  "A": "Cannot have taken is possible in some styles, but the past tense could fits the past action of arriving late better, and it is the standard form tested here.",
+  "B": "Take is the base form. After have we need the past participle taken.",
+  "C": "Had cannot follow could. Modal verbs are followed by the base form have, never had."
+ },
+ "eng-004": {
+  "why": "The expression can't help (meaning cannot stop yourself) is always followed by a verb ending in -ing. So the correct form is couldn't help laughing.",
+  "A": "Help is not followed by to plus a verb in this expression, and the tense should be past to match was.",
+  "B": "Laugh needs the -ing ending after can't help.",
+  "D": "To laugh is the wrong verb form after can't help."
+ },
+ "eng-005": {
+  "why": "Rhyming words share the same final vowel and consonant sound. PALE is pronounced /peɪl/, and pail is pronounced exactly the same way, so they rhyme perfectly.",
+  "B": "Palm has the vowel /ɑː/ and ends in /m/ (the l is silent).",
+  "C": "Mall has the vowel /ɔː/, not /eɪ/.",
+  "D": "Haul has the vowel /ɔː/, not /eɪ/."
+ },
+ "eng-006": {
+  "why": "The spelling rule is i before e except after c. Received has c, so the e comes first: rec-ei-ved. The sentence is in the past, so we need received.",
+  "A": "Recieved breaks the rule: after c, e comes before i.",
+  "B": "Receipt is a noun (a paper showing payment). The gap needs a verb.",
+  "D": "Recceived has an extra c. The word has only one c."
+ },
+ "eng-007": {
+  "why": "TENDERLY ends in the sound -enderly. Slenderly has exactly the same ending sound, so it rhymes.",
+  "A": "Actually ends in -ually, a different sound.",
+  "C": "Faithfully ends in -fully, a different sound.",
+  "D": "Constantly ends in -antly, a different sound."
+ },
+ "eng-008": {
+  "why": "The correct spelling is privilege: p-r-i-v-i-l-e-g-e. A good memory aid: there is no d in privilege, and both vowels after pr are i.",
+  "A": "Previlege wrongly uses e after pr.",
+  "C": "Previledge has a wrong e after pr and an extra d.",
+  "D": "Priviledge has an extra d. There is no d in privilege."
+ },
+ "eng-009": {
+  "why": "Possessive pronouns such as yours, hers, ours and theirs never take an apostrophe. Yours stands alone at the end of the sentence, meaning the choice belongs to you.",
+  "A": "Yours' has an apostrophe, which is never used with possessive pronouns.",
+  "B": "Your must be followed by a noun (your choice). It cannot stand alone at the end of a sentence.",
+  "D": "Your's has an apostrophe, which is wrong for possessive pronouns."
+ },
+ "eng-010": {
+  "why": "The word since shows an action that started in the past (2001) and is still continuing now. That needs the present perfect continuous tense: has been teaching.",
+  "A": "Taught is simple past. It suggests the teaching has ended, which does not fit with since.",
+  "B": "Was teaching describes a past action in progress at a moment, not one continuing up to now.",
+  "C": "Teaches is simple present. It cannot be used with since 2001."
+ },
+ "eng-011": {
+  "why": "FRET is pronounced /fret/ with the short vowel /e/. Threat is pronounced /θret/, with the same /et/ ending, so they rhyme.",
+  "A": "Freight has the vowel /eɪ/ (as in eight).",
+  "B": "Height has the vowel /aɪ/.",
+  "D": "Thread ends in /d/, not /t/."
+ },
+ "eng-012": {
+  "why": "The EA in seat is the long vowel /iː/. In people, the EO is also pronounced /iː/ (PEE-pul), so the sound matches.",
+  "A": "Hide has the vowel /aɪ/.",
+  "B": "In peasant, EA is the short /e/ sound (PEZ-ant).",
+  "C": "In head, EA is the short /e/ sound."
+ },
+ "eng-013": {
+  "why": "The OW in power is the diphthong /aʊ/, as in now. The OU in flour is the same /aʊ/ sound. In fact, flour and flower sound alike.",
+  "B": "Higher has /aɪ/.",
+  "C": "Liar has /aɪ/.",
+  "D": "Flier has /aɪ/."
+ },
+ "eng-014": {
+  "why": "To throw in the towel comes from boxing, where a trainer throws a towel into the ring to stop the fight. It means to give up or accept defeat.",
+  "A": "Succeeding is the opposite of giving up.",
+  "C": "Gaining confidence is not what the idiom means.",
+  "D": "Becoming indifferent means not caring. The idiom means admitting you cannot win."
+ },
+ "eng-015": {
+  "why": "In a row means one after another without a break. Third defeat in a row means they have lost three games consecutively.",
+  "A": "Defeated three times is true but misses the key idea that the defeats came one after another.",
+  "B": "This reverses the meaning. They were the losers, not the winners.",
+  "C": "The sentence does not say three different teams beat them."
+ },
+ "eng-016": {
+  "why": "To abhor something is to hate it intensely. Despise means the same strong hatred, so it is the closest meaning.",
+  "A": "Scorn means to show contempt, often openly. It is related but less exact than despise.",
+  "C": "Reject means to refuse, which is not the same as hating.",
+  "D": "Slight means to insult someone by ignoring them."
+ },
+ "eng-017": {
+  "why": "To defend a decision means to give good reasons that show it was right. That is what justify means.",
+  "B": "You can explain a decision without proving it was right.",
+  "C": "Support is close, but justify better captures giving reasons that make it acceptable.",
+  "D": "Express means to say or show something. It does not involve proving it right."
+ },
+ "eng-018": {
+  "why": "Inordinate means beyond what is reasonable or normal, too much. Excessive means exactly that.",
+  "A": "Frequent means happening often, not too large.",
+  "C": "Repeated means happening again and again, not too much.",
+  "D": "Indecent means morally improper."
+ },
+ "eng-019": {
+  "why": "Durable means able to last a long time without breaking or wearing out. Lasting is the closest meaning.",
+  "A": "Authentic means genuine or real.",
+  "B": "Expensive means costly. Costly items are not always durable.",
+  "C": "Permanent means lasting forever. Durable things last long but not forever."
+ },
+ "eng-020": {
+  "why": "To emanate from means to come from a source. The question asks where the document came from, so originate is the best match.",
+  "B": "Emerge means to come out into view.",
+  "C": "Appear means to become visible.",
+  "D": "Arise means to come up or happen. It is close but originate fits a document's source best."
+ },
+ "eng-021": {
+  "why": "None the wiser is a fixed expression meaning no better informed than before. Even after the explanations, the speaker still did not understand.",
+  "B": "Wise is not comparative. The idiom needs the comparative form wiser.",
+  "C": "Wisest is superlative and does not fit the idiom.",
+  "D": "None the worse means not harmed. It makes no sense with explanations."
+ },
+ "eng-022": {
+  "why": "Neither means not one of two. The speaker spoke to two people, Mary and Peter, and the sentence says the advice was not taken, so neither of them fits.",
+  "A": "All is used for three or more people.",
+  "C": "Either means one or the other, and is positive. The sense here is negative.",
+  "D": "Each of them took my advice would mean both took it, which clashes with the meaning implied by but."
+ },
+ "eng-023": {
+  "why": "A question tag repeats the auxiliary of the main verb with the opposite polarity. You like is simple present and positive, so the tag is negative: don't you?",
+  "A": "Didn't is past tense. The statement is in the present.",
+  "B": "Did you is past and positive. The tag must be negative and present.",
+  "C": "Isn't it does not match the subject you or the verb like."
+ },
+ "eng-024": {
+  "why": "To make up for something means to compensate for it. We make up for lost time by working harder or faster.",
+  "A": "Make in is not an English phrasal verb.",
+  "B": "Make by is not an English phrasal verb.",
+  "D": "Make through is not an English phrasal verb."
+ },
+ "eng-025": {
+  "why": "School principal is one noun phrase, and the possessive 's goes at the end of the whole phrase: the school principal's favourite. It means the favourite of the school principal.",
+  "A": "Without 's there is no possession, so the sentence would mean everyone wants to be the favourite school principal.",
+  "B": "Two possessives make it the favourite of the principal of the school, which is clumsy and not standard.",
+  "D": "The school's principal would mean everyone wants to be the principal, not the principal's favourite."
+ },
+ "eng-026": {
+  "why": "Two past actions are compared: everyone leaving happened before Obi still sat inside. The earlier action takes the past perfect: had left.",
+  "A": "Left is possible in casual speech but does not show which action came first. The past perfect is the precise answer.",
+  "B": "Is leaving is present, which clashes with sat.",
+  "C": "Has left is present perfect, which cannot be used with a past story."
+ },
+ "eng-027": {
+  "why": "To sight something means to see it, especially from far away. We sighted the plane means we saw it.",
+  "A": "Site is a noun meaning a place.",
+  "B": "Cited means quoted or mentioned.",
+  "C": "Sited means placed in a location."
+ },
+ "eng-028": {
+  "why": "A legacy is something handed down from the past. Western education was left behind by colonial rule, so it is one of its legacies. One of the needs a plural countable noun.",
+  "B": "Evidence is uncountable, so one of the evidence is wrong.",
+  "C": "Remnants are small leftover pieces, often worthless. It does not fit something lasting like education.",
+  "D": "Inheritance is usually uncountable and refers to property passed from a dead person."
+ },
+ "eng-029": {
+  "why": "To exonerate means to free from blame. Once the son confessed, the others were cleared of guilt.",
+  "A": "Implicated means shown to be involved in a crime, the opposite.",
+  "B": "Accused means blamed, the opposite of what happened.",
+  "C": "Punished means penalised. A confession by someone else would not lead to others being punished."
+ },
+ "eng-030": {
+  "why": "To proscribe means to ban or forbid. The government has banned child trafficking. Do not confuse it with prescribe.",
+  "A": "Postulated means suggested as a theory.",
+  "B": "Projected means estimated or forecast.",
+  "C": "Prescribed means recommended or ordered, like medicine. It is the opposite of proscribed."
+ },
+ "eng-031": {
+  "why": "The fixed expression is to have no alternative but to do something, meaning there is no other choice.",
+  "A": "Only is not used after no alternative.",
+  "B": "As does not complete this expression.",
+  "C": "Than is used for comparisons, not with alternative."
+ },
+ "eng-032": {
+  "why": "To circumvent the law means to find a clever way around it without directly breaking it.",
+  "A": "Arrogate means to claim something without the right to.",
+  "B": "Debase means to reduce the quality or value of something.",
+  "D": "Circumspect is an adjective meaning cautious. It cannot be used after to as a verb."
+ },
+ "eng-033": {
+  "why": "Coup is a French borrowing pronounced /kuː/ (the p is silent). The OU is the long /uː/ sound, which matches the OO in hoot.",
+  "A": "Whup has the short /ʌ/ sound.",
+  "C": "Couple has the short /ʌ/ sound.",
+  "D": "Scout has the diphthong /aʊ/."
+ },
+ "eng-034": {
+  "why": "In roared, OA before R is the long /ɔː/ sound. The OUGH in brought is also /ɔː/.",
+  "A": "Towered has the diphthong /aʊ/.",
+  "B": "Coast has the diphthong /əʊ/.",
+  "D": "Rod has the short /ɒ/ sound."
+ },
+ "eng-035": {
+  "why": "In the word of, the letter F is pronounced as /v/ (we say ov, not off). Over begins with /v/, so it shares the sound. This is a common trap because the letter looks like an F sound.",
+  "A": "In plough, GH is silent.",
+  "B": "In dough, GH is silent.",
+  "D": "In orphan, PH is /f/. That is the sound the letter F usually makes, but not in of."
+ },
+ "eng-036": {
+  "why": "The H in high is pronounced /h/. In who, the WH is also pronounced /h/ (hoo).",
+  "A": "In what, WH is pronounced /w/ in standard British English.",
+  "B": "In honest, the H is silent.",
+  "D": "In vehicle, the H is silent in standard pronunciation."
+ },
+ "eng-037": {
+  "why": "BOYS ends in /ɔɪz/: the oy diphthong plus a /z/ sound. Noise has exactly the same ending, /nɔɪz/, so they rhyme.",
+  "A": "Stays ends in /eɪz/, a different vowel.",
+  "B": "Moist ends in /ɔɪst/, with /st/ instead of /z/.",
+  "D": "Elbows ends in /əʊz/, a different vowel."
+ },
+ "eng-038": {
+  "why": "A panacea is a cure for every problem. The sentence says good leadership is the cure for economic mess.",
+  "B": "Hope is a feeling, not a solution.",
+  "C": "Foresight means planning ahead.",
+  "D": "Trouble is the opposite of a cure."
+ },
+ "eng-039": {
+  "why": "The adjective pleased is followed by with when talking about something someone did: pleased with my effort.",
+  "A": "Pleased on is not standard English.",
+  "B": "Pleased of is not standard English.",
+  "D": "Pleased about is used for situations or news, but with is the standard choice for a person's work or effort."
+ },
+ "eng-040": {
+  "why": "Adjectives follow a natural order. The intensifier more goes with rapid, and economic (a classifying adjective) sits right next to the noun growth: more rapid economic growth.",
+  "A": "Economic is placed before rapid, breaking the order.",
+  "B": "More is separated from rapid, so the meaning becomes confused.",
+  "C": "More is placed after economic, so it no longer modifies rapid."
+ },
+ "eng-041": {
+  "why": "Dogged means determined and refusing to give up. The opposite is indifferent, which means not caring at all.",
+  "A": "Strong is similar in meaning, not opposite.",
+  "B": "Indestructible is similar, not opposite.",
+  "C": "Classical has nothing to do with determination."
+ },
+ "eng-042": {
+  "why": "Ardent means showing strong feeling and enthusiasm. A passionate supporter is the closest meaning.",
+  "A": "Cogent means convincing, and is used for arguments, not people.",
+  "C": "Ignorant means lacking knowledge.",
+  "D": "Optimistic means hopeful."
+ },
+ "eng-043": {
+  "why": "Ardour means great enthusiasm or passion. Enthusiasm is the closest meaning.",
+  "A": "Discouragement is the opposite feeling.",
+  "B": "Knowledge is about what you know, not how you feel.",
+  "C": "Indifference means not caring, the opposite."
+ },
+ "eng-044": {
+  "why": "The vanguard was originally the front part of an army. Being in the vanguard means being in the leading position.",
+  "B": "Destructive has nothing to do with vanguard.",
+  "C": "Emerging means just appearing, not leading.",
+  "D": "Unforgettable is not related to the meaning."
+ },
+ "eng-045": {
+  "why": "A march past is a parade in which people march past an important person or flag. It is written as two words: march past.",
+  "A": "Pass is the wrong word. The parade moves past the stand.",
+  "B": "Match is a game, not a parade.",
+  "D": "Both words are wrong."
+ },
+ "eng-046": {
+  "why": "The verb mind is always followed by the -ing form: do you mind waiting?",
+  "A": "Wait is the base form. Mind needs waiting.",
+  "C": "To wait cannot follow mind.",
+  "D": "To have waited cannot follow mind."
+ },
+ "eng-047": {
+  "why": "To saturate means to soak something completely so it can hold no more liquid. Continuous rain saturates the soil.",
+  "A": "Satiated means satisfied with food, used for people or animals.",
+  "C": "Soil does not melt, and melted up is not a correct phrasal verb.",
+  "D": "Mopped up means wiped up liquid, the opposite of soaking."
+ },
+ "eng-048": {
+  "why": "Out of hand is an idiom meaning out of control. The police described the boy as being uncontrollable.",
+  "A": "Over at hand is not an English idiom.",
+  "C": "On by hand is not an English idiom.",
+  "D": "Up to hand is not an English idiom."
+ },
+ "eng-049": {
+  "why": "A coalition government is formed when two or more political parties join together to govern.",
+  "A": "Collusion is a secret agreement to cheat or deceive.",
+  "C": "A co-operative is a business owned by its members.",
+  "D": "Colonial relates to colonies and colonial rule."
+ },
+ "eng-050": {
+  "why": "A routine tour is a normal, regular visit that happens as part of usual duties.",
+  "B": "Unplanned is the opposite of routine.",
+  "C": "A surprise check is not routine.",
+  "D": "Homage means showing respect. It is not part of the meaning of routine."
+ },
+ "eng-051": {
+  "why": "Big-hearted means kind and generous. A big-hearted ruler is generous to the people.",
+  "A": "Proud is unrelated to kindness.",
+  "B": "Cruel is the opposite.",
+  "C": "Soft can mean weak. Generous is the precise meaning."
+ },
+ "eng-052": {
+  "why": "Nebulous means unclear or vague, like a cloud (nebula). The essay topic is vague.",
+  "A": "Distinct means clear, the opposite.",
+  "B": "Incorrect means wrong, not unclear.",
+  "D": "Clear is the opposite."
+ },
+ "eng-053": {
+  "why": "No love lost between people is an idiom meaning they dislike each other.",
+  "A": "Liking each other is the opposite.",
+  "B": "Working independently has nothing to do with feelings.",
+  "C": "Could not part company means they stay together, which is not the meaning."
+ },
+ "eng-054": {
+  "why": "If he were here uses the subjunctive to describe something not true: he is not here. The second half says it would be more fun, so his absence has made the occasion less fun.",
+  "B": "The sentence does not say people expected him to supply fun.",
+  "C": "It does not say there was no fun at all, only that there would be more fun.",
+  "D": "The sentence does not say he was expected."
+ },
+ "eng-055": {
+  "why": "Sycophancy means flattering powerful people to gain favour. Saying there should be a limit to it means people should know when to stop flattering.",
+  "A": "This talks about favours, not flattery.",
+  "B": "Sycophancy is about flattering, not talking all the time.",
+  "D": "Sycophants seek favours. They do not grant requests."
+ },
+ "eng-056": {
+  "why": "In a state of flux means constantly changing. The organization keeps going through changes.",
+  "B": "Difficulty is not the same as change.",
+  "C": "Good times is not the meaning of flux.",
+  "D": "Moribund means dying."
+ },
+ "eng-057": {
+  "why": "To aver means to state firmly that something is true. The opposite is to deny.",
+  "A": "Argued is closer to the meaning than opposite.",
+  "B": "Confirmed is a synonym.",
+  "D": "Affirmed is a synonym."
+ },
+ "eng-058": {
+  "why": "Ignoble means shameful or dishonourable. The opposite is honourable.",
+  "A": "Embarrassing is similar in meaning.",
+  "C": "Extraordinary means unusual.",
+  "D": "Dishonourable is a synonym, not an opposite."
+ },
+ "eng-059": {
+  "why": "To entitle means to give someone the right to do something. The opposite is to disqualify, which takes away that right.",
+  "B": "Discourages means makes less willing, not removes a right.",
+  "C": "Disenchants means makes disappointed.",
+  "D": "Satisfies means pleases."
+ },
+ "eng-060": {
+  "why": "Altruism means unselfish concern for others. The opposite is selfishness.",
+  "A": "Benevolence is a synonym.",
+  "B": "Sincerity means honesty.",
+  "D": "Selflessness is a synonym."
+ },
+ "eng-061": {
+  "why": "Working freelance means working for yourself and not being tied to one employer. The opposite is working dependently, as an employee of one company.",
+  "A": "Tireless means without tiring.",
+  "B": "Freelancers are paid, so without pay is wrong.",
+  "C": "Satisfactory means good enough."
+ },
+ "eng-062": {
+  "why": "Plucky means brave and determined. The opposite of a plucky defence is a weak one.",
+  "A": "Strong is a synonym.",
+  "C": "Careless is about lack of attention, not courage.",
+  "D": "Tactful means sensitive in dealing with people."
+ },
+ "eng-063": {
+  "why": "A shady place is covered and protected from the sun. The opposite is an open place exposed to the sky.",
+  "B": "Unsafe is another meaning of shady (dishonest), but here shady refers to shade from the sun.",
+  "C": "Stuffy means lacking fresh air.",
+  "D": "An enclosure is a closed-in area, more like shady."
+ },
+ "eng-064": {
+  "why": "To erode means to wear away gradually. Sea waves constantly wear away cliffs, which is called coastal erosion.",
+  "A": "Impair means to damage or weaken, but erode is the precise term for waves on rock.",
+  "B": "Rub is too simple and not the standard term.",
+  "C": "Knock means to strike once, not to wear away over time."
+ },
+ "eng-065": {
+  "why": "This is a third conditional sentence about an unreal past: would have been in the main clause needs had plus past participle in the if clause: if you had plucked.",
+  "A": "Plucked is simple past, used in second conditionals.",
+  "B": "Have plucked is wrong after if in this structure.",
+  "D": "Did pluck is emphatic simple past and does not fit."
+ },
+ "eng-066": {
+  "why": "The correct spelling is rheumatism: r-h-e-u-m-a-t-i-s-m. It comes from the Greek rheuma.",
+  "A": "Reumatism is missing the h.",
+  "B": "Rheumantism has an extra n.",
+  "C": "Rhuematism swaps the e and u."
+ },
+ "eng-067": {
+  "why": "The subject is knowledge, which is singular. The phrase as well as of idiom and lexical items is an addition and does not make the subject plural. So the verb is singular: is tested.",
+  "B": "Have is plural.",
+  "C": "Are is plural.",
+  "D": "Were is plural and past."
+ },
+ "eng-068": {
+  "why": "In a passive sentence, the people who did the action are introduced by by. The students did the discussing: discussed by the students.",
+  "A": "Between needs two things, and it does not show who did the action.",
+  "C": "For would mean on behalf of the students.",
+  "D": "To would mean the answers were discussed with the students as listeners."
+ },
+ "eng-069": {
+  "why": "Adjective order in English is number, opinion, age, then origin: two young but highly competent Nigerian accountants.",
+  "B": "The number two must come first.",
+  "C": "Breaking the phrase with commas after the noun type is not standard.",
+  "D": "The number two must come first."
+ },
+ "eng-070": {
+  "why": "Be used to means be accustomed to, and to here is a preposition. A preposition is followed by -ing, so used to eating.",
+  "A": "To eat would mean the past habit used to eat, which needs no am.",
+  "B": "In eating is not standard after used.",
+  "C": "Of eating is not standard after used."
+ },
+ "eng-071": {
+  "why": "The G in guitar is the hard /g/ sound. The G in rogue is also /g/ (the ue is silent).",
+  "A": "Judge has the soft /dʒ/ sound.",
+  "C": "Jam has /dʒ/.",
+  "D": "Strange has the soft /dʒ/ sound."
+ },
+ "eng-072": {
+  "why": "The SE in lose is pronounced /z/. In noise, SE is also /z/.",
+  "B": "In horse, SE is /s/.",
+  "C": "In mouse, SE is /s/.",
+  "D": "In nurse, SE is /s/."
+ },
+ "eng-073": {
+  "why": "Emphatic stress corrects the part of the question that was wrong. FOOTBALL is stressed, so the question must have asked about a different sport. Option B asks about the volleyball team.",
+  "A": "This would need NIGERIAN to be stressed.",
+  "C": "This would need MANY to be stressed.",
+  "D": "This would need PLAYERS to be stressed."
+ },
+ "eng-074": {
+  "why": "PAY is stressed, so it corrects a different action in the question. Option B asks if John must repair the glass.",
+  "A": "This would need JOHN to be stressed.",
+  "C": "This repeats the sentence exactly, so no word needs correcting.",
+  "D": "This is nearly the same as the sentence and corrects nothing about paying."
+ },
+ "eng-075": {
+  "why": "DECEMBER is stressed, so the question must have named a different month. Option D asks about March salaries.",
+  "A": "This repeats the sentence, so no stress is needed.",
+  "B": "This would need AGREED to be stressed.",
+  "C": "This would need FORGO to be stressed."
+ },
+ "eng-076": {
+  "why": "TENANT is stressed, so the question must have named a different person. Option D asks about the guest.",
+  "A": "This would need LANDLORD to be stressed.",
+  "B": "This repeats the sentence.",
+  "C": "This would need EJECT to be stressed."
+ },
+ "eng-077": {
+  "why": "REBUKED is stressed, so it corrects a different action. Option B asks if the principal commended the teachers.",
+  "A": "This would need PRINCIPAL to be stressed.",
+  "C": "This would need TEACHERS to be stressed.",
+  "D": "This would need LATENESS to be stressed."
+ },
+ "eng-078": {
+  "why": "/ʌ/ is the short vowel in cup and sun. In tough, OU is pronounced /ʌ/ (tuf).",
+  "A": "Bush has /ʊ/, as in put.",
+  "C": "Cop has /ɒ/.",
+  "D": "Loot has /uː/."
+ },
+ "eng-079": {
+  "why": "/uː/ is the long vowel in food. In suit, UI is pronounced /uː/.",
+  "A": "Plumber has /ʌ/.",
+  "B": "Pull has the short /ʊ/.",
+  "D": "Hunger has /ʌ/."
+ },
+ "eng-080": {
+  "why": "/iː/ is the long vowel in see. In seal, EA is /iː/.",
+  "A": "Fit has the short /ɪ/.",
+  "C": "Sailing has /eɪ/ then /ɪ/.",
+  "D": "Career has /ɪə/."
+ },
+ "eng-081": {
+  "why": "The letter X in axe is pronounced /ks/, so it contains the /k/ sound.",
+  "B": "In cease, C is /s/.",
+  "C": "In knew, the K is silent.",
+  "D": "In knob, the K is silent."
+ },
+ "eng-082": {
+  "why": "Slash starts with the /s/ sound.",
+  "A": "Cash has /k/ and /ʃ/, but no /s/.",
+  "B": "Church has /tʃ/, but no /s/.",
+  "D": "In bees, the final S is pronounced /z/."
+ },
+ "eng-083": {
+  "why": "In exist, X is pronounced /gz/ (ig-ZIST), so it contains /z/.",
+  "A": "In lice, C is /s/.",
+  "C": "Leave has no /z/.",
+  "D": "In measure, S is /ʒ/, not /z/."
+ },
+ "eng-084": {
+  "why": "/tʃ/ is the ch sound in church. Peach ends with /tʃ/.",
+  "A": "Leaf has no /tʃ/.",
+  "C": "Chic is a French borrowing, and its CH is /ʃ/ (sheek).",
+  "D": "Cede begins with /s/."
+ },
+ "eng-085": {
+  "why": "Denied is in the past, and the seeing happened before the denying. So we use the past perfect had seen. Deny already carries the negative meaning, so we do not add not.",
+  "A": "Didn't see makes a double negative with denied.",
+  "B": "Doesn't see is present and also a double negative.",
+  "D": "Hadn't seen makes a double negative with denied."
+ },
+ "eng-086": {
+  "why": "Your home country is the country where you were born or live. Soyinka honoured his home country.",
+  "A": "Ethnic relates to a group of people, not a country.",
+  "B": "Foreign is the opposite of his own country.",
+  "D": "Indigenous describes native people or things, not a country."
+ },
+ "eng-087": {
+  "why": "Information is an uncountable noun. It cannot take a or an, and it has no plural form.",
+  "A": "An information is wrong because information is uncountable.",
+  "B": "Informations is not a word.",
+  "D": "Informations is not a word."
+ },
+ "eng-088": {
+  "why": "Bag and baggage is an idiom meaning with all one's belongings. She left with all her possessions.",
+  "A": "Bags and boxes takes the idiom too literally.",
+  "B": "Clothes and shoes is only part of her belongings.",
+  "C": "Jewellery is only part of her belongings."
+ },
+ "eng-089": {
+  "why": "Subversive means trying to weaken or destroy an established system. Destructive is the closest meaning.",
+  "B": "Retrogressive means going backwards.",
+  "C": "Substantive means real or important.",
+  "D": "Uncontrolled means not restrained."
+ },
+ "eng-090": {
+  "why": "This is an imaginary situation (I am not you), so English uses the subjunctive were for all persons: if I were you.",
+  "A": "Am is used for real situations.",
+  "B": "Am being is not used here.",
+  "C": "Have been does not fit with would forgive."
+ },
+ "eng-091": {
+  "why": "Bag begins with the /b/ sound, so the B is pronounced.",
+  "B": "In comb, the final B is silent.",
+  "C": "In debt, the B is silent.",
+  "D": "In lamb, the final B is silent."
+ },
+ "eng-092": {
+  "why": "PLANT is stressed, so it corrects a different action. Option A asks if farmers harvest crops.",
+  "B": "This would need DURING to be stressed.",
+  "C": "This would need RAINY to be stressed.",
+  "D": "This would need FARMERS to be stressed."
+ },
+ "eng-093": {
+  "why": "Strictures are severe criticisms or restrictions. The lady ignores harsh criticism of her mannerisms.",
+  "A": "General complaints are too mild.",
+  "B": "Public outrage is anger, not criticism of her habits.",
+  "D": "Strictures are not necessarily unreasonable."
+ },
+ "eng-094": {
+  "why": "A new lease of life is an idiom meaning a fresh chance to be happy or successful.",
+  "A": "Brand is not part of this idiom.",
+  "B": "A new leaf is from turn over a new leaf, meaning to change behaviour.",
+  "D": "Model is not part of this idiom."
+ },
+ "eng-095": {
+  "why": "Uncertain (un-CER-tain), longevity (lon-GEV-i-ty) and felicity (fe-LIC-i-ty) are all stressed on the second syllable. Guarantee (gua-ran-TEE) is stressed on the last syllable, so it is different.",
+  "A": "Uncertain is stressed on the second syllable, like most of the group.",
+  "B": "Longevity is stressed on the second syllable.",
+  "C": "Felicity is stressed on the second syllable."
+ },
+ "eng-096": {
+  "why": "Bellicose means eager to fight or argue. Belligerent has the same meaning.",
+  "B": "Disenchanted means disappointed.",
+  "C": "Enthusiastic means eager in a positive way.",
+  "D": "Insistent means demanding firmly, not aggressive."
+ },
+ "eng-097": {
+  "why": "Say what you will is a fixed expression meaning whatever you say. The speaker will leave anyway.",
+  "A": "Say what you can is not the idiom.",
+  "B": "Say what you may is sometimes heard, but say what you will is the standard form.",
+  "C": "Must changes the meaning to an obligation."
+ },
+ "eng-098": {
+  "why": "Purportedly means claimed to be true but not proven. Allegedly has the same meaning.",
+  "B": "Cleverly describes how something was done.",
+  "C": "Deliberately means on purpose.",
+  "D": "Habitually means regularly."
+ },
+ "eng-099": {
+  "why": "PARKS is stressed, so the question must have named a different place. Option B asks about stadia.",
+  "A": "This would need EASTER to be stressed.",
+  "C": "This would need the holidays to be stressed.",
+  "D": "This would need CHILDREN to be stressed."
+ },
+ "eng-100": {
+  "why": "Advice is an uncountable noun. It cannot take a and has no plural. Advise, spelled with s, is the verb.",
+  "A": "A valuable advice is wrong because advice is uncountable.",
+  "B": "Advices is not standard English.",
+  "D": "Advise is the verb. The gap needs the noun advice."
+ },
+ "eng-101": {
+  "why": "To 'absolve' someone of a charge is to declare them free of blame. The court cleared her.",
+  "A": "Being convicted is the opposite of being absolved.",
+  "B": "Being charged to court happened before; absolving is the outcome, which cleared her.",
+  "C": "'Resolved' just means settled; it does not say she was freed."
+ },
+ "eng-102": {
+  "why": "'Throw your weight about' is an idiom for bossing people around and using your power or position too much.",
+  "A": "The idiom has nothing to do with exercise.",
+  "B": "It is not about body weight.",
+  "D": "Bossing people about does not earn respect."
+ },
+ "eng-103": {
+  "why": "'Ought to have issued' means it should have done so but did not. So the company did not issue the shares.",
+  "A": "'Ought to have' shows the action did not happen.",
+  "B": "Nothing suggests more than one billion was expected.",
+  "C": "Buying shares is not mentioned."
+ },
+ "eng-104": {
+  "why": "'Feet of clay' is an idiom for a hidden weakness or flaw. Here it explains why he was too weak or afraid to speak out.",
+  "A": "The idiom is not about real mud.",
+  "C": "Clumsiness and laziness are not the meaning.",
+  "D": "Shyness is not quite it; the idiom points to weakness and lack of courage."
+ },
+ "eng-105": {
+  "why": "To 'waste a golden opportunity' is to fail to use an excellent chance. In a shoot-out, that means he missed the penalty.",
+  "A": "Hitting the bar is one way to miss, but the sentence does not say how.",
+  "C": "Scoring would be using the chance, not wasting it.",
+  "D": "'Golden' means excellent, not a gold cup."
+ },
+ "eng-106": {
+  "why": "'At the most' sets an upper limit: in Abu's view, Mero should get fifty naira or less, not more.",
+  "A": "'All Abu is concerned with' adds a meaning that is not there.",
+  "B": "'At the most' means not more than fifty.",
+  "D": "'Probably more' is the opposite of 'at the most'."
+ },
+ "eng-107": {
+  "why": "An 'idiot' is a very foolish person. The opposite is a genius, someone exceptionally clever.",
+  "A": "A deviant breaks rules; that is not about intelligence.",
+  "B": "An expert is skilled in one field; genius is the direct opposite of idiot.",
+  "C": "A dunce is similar in meaning to idiot."
+ },
+ "eng-108": {
+  "why": "To be shocked is to be greatly upset or surprised. The opposite is unconcerned, not bothered at all.",
+  "A": "Astonished is similar to shocked.",
+  "C": "Disconcerted (unsettled) is similar to shocked.",
+  "D": "Surprised is similar to shocked."
+ },
+ "eng-109": {
+  "why": "Flexible means willing to change or adapt. The opposite is rigid, unwilling to change.",
+  "A": "Livid means very angry.",
+  "B": "Cautious means careful.",
+  "C": "Evasive means avoiding direct answers."
+ },
+ "eng-110": {
+  "why": "'Sober' here means serious and calm. The opposite is excited.",
+  "B": "Serious is a synonym of sober.",
+  "C": "Worried is not the opposite of calm seriousness.",
+  "D": "Hapless means unlucky."
+ },
+ "eng-111": {
+  "why": "Efficiency is doing work well without waste. The opposite is incompetence, lack of the ability to do it well.",
+  "A": "Ability is close in meaning to efficiency.",
+  "B": "Inconsistency means not steady; it is not the direct opposite.",
+  "D": "Rudeness is about manners."
+ },
+ "eng-112": {
+  "why": "Reticent means quiet and unwilling to say much. The opposite is loquacious, very talkative.",
+  "A": "Disapproving is about attitude, not talking.",
+  "B": "Disciplinarian means strict about rules.",
+  "C": "Contemplative means thoughtful."
+ },
+ "eng-113": {
+  "why": "Volatile means liable to change suddenly or become violent. The opposite is calm.",
+  "B": "Strange is not the opposite.",
+  "C": "Sudden is close to volatile.",
+  "D": "Latent means hidden."
+ },
+ "eng-114": {
+  "why": "Abrasive means harsh and rude. The opposite is gentle.",
+  "B": "Rude is a synonym.",
+  "C": "Lackadaisical means lazy and careless.",
+  "D": "Indifferent means not caring."
+ },
+ "eng-115": {
+  "why": "Infinitesimal means extremely small. The opposite is large.",
+  "B": "Small is a synonym.",
+  "C": "Supportive is not about size.",
+  "D": "Shameful is not about size."
+ },
+ "eng-116": {
+  "why": "To 'adduce' is to put forward as evidence. The opposite is to refute, to prove something wrong.",
+  "A": "Affirmed is similar.",
+  "B": "Diffused means spread out.",
+  "C": "Mentioned is similar."
+ },
+ "eng-117": {
+  "why": "An antidote is a remedy or cure for a problem. The opposite is an obstacle, something that blocks a solution.",
+  "A": "An answer is similar to a remedy.",
+  "B": "An inquiry is a question.",
+  "C": "A reply is similar to an answer."
+ },
+ "eng-118": {
+  "why": "Callous means unfeeling and cruel. The opposite is compassionate, caring about others.",
+  "A": "Parlous means dangerous.",
+  "B": "Wicked is similar to callous.",
+  "D": "Cheerful is about mood, not kindness."
+ },
+ "eng-119": {
+  "why": "Temporal means worldly, to do with earthly life and government. The opposite is spiritual (religious).",
+  "B": "Mundane is similar to temporal.",
+  "C": "Permanent is the opposite of temporary, which is a different word.",
+  "D": "Ephemeral means short-lived."
+ },
+ "eng-120": {
+  "why": "Hit-and-miss means careless and unplanned, sometimes working and sometimes not. The opposite is systematic, done by a careful plan.",
+  "B": "Hasty is close to hit-and-miss.",
+  "C": "Slow is not the opposite.",
+  "D": "Funny is unrelated."
+ },
+ "eng-121": {
+  "why": "To give someone a taste of their own medicine is to treat them as badly as they treated others: to take revenge on them.",
+  "A": "Placated means calmed or pleased.",
+  "C": "Recompensed means paid back for a loss.",
+  "D": "Cured is the literal meaning, not the idiom."
+ },
+ "eng-122": {
+  "why": "A derogatory remark is insulting and disrespectful, which is unsavoury (unpleasant and offensive).",
+  "A": "Complimentary is the opposite.",
+  "C": "Unwarranted means unjustified, which is not the meaning.",
+  "D": "Lacklustre means dull."
+ },
+ "eng-123": {
+  "why": "Sovereignty is supreme power or self-rule, which is autonomy.",
+  "B": "Position is too general.",
+  "C": "Leadership is not the same as self-rule.",
+  "D": "A kingdom is a territory, not the power."
+ },
+ "eng-124": {
+  "why": "Virtuous means morally good and honest: upright.",
+  "A": "Clever is about intelligence.",
+  "C": "Devilish is the opposite.",
+  "D": "Intelligent is about the mind."
+ },
+ "eng-125": {
+  "why": "Typical means showing the usual features: characteristic.",
+  "A": "Symptomatic means showing signs of a problem, a narrower meaning.",
+  "C": "Universal means found everywhere.",
+  "D": "Incontestable means beyond argument."
+ },
+ "eng-126": {
+  "why": "Petrified means so frightened that one cannot move.",
+  "B": "Agitated means nervous and restless.",
+  "C": "Delighted is the opposite in mood.",
+  "D": "Happy is the opposite in mood."
+ },
+ "eng-127": {
+  "why": "To shimmer is to shine with a soft, wavering light, as a hot road seems to.",
+  "A": "Darkens is the opposite.",
+  "B": "Lightens means becomes paler or brighter, not shining.",
+  "D": "Beams means shines brightly in rays."
+ },
+ "eng-128": {
+  "why": "Vulnerable to disease means likely to catch it: liable.",
+  "B": "Lifted makes no sense here.",
+  "C": "Immune is the opposite.",
+  "D": "Close is not the meaning."
+ },
+ "eng-129": {
+  "why": "Furtive means secretive and sly, as if hiding something.",
+  "A": "Intoxicated means drunk.",
+  "B": "Unfriendly is not the meaning.",
+  "C": "Sad is not the meaning."
+ },
+ "eng-130": {
+  "why": "Extempore means spoken without preparation, which is 'off the cuff'.",
+  "A": "'Out of hand' means out of control.",
+  "C": "Accurately is about correctness.",
+  "D": "Courageously is about bravery."
+ },
+ "eng-131": {
+  "why": "An inkling is a slight hint or vague idea.",
+  "B": "A taste is a small experience of something.",
+  "C": "A summary is a full short account, more than a hint.",
+  "D": "The right view implies full understanding."
+ },
+ "eng-132": {
+  "why": "To espouse a policy is to adopt and support it.",
+  "A": "Condemned is the opposite.",
+  "B": "Rejected is the opposite.",
+  "D": "Outlined means described briefly."
+ },
+ "eng-133": {
+  "why": "To foreclose is to rule out or exclude beforehand.",
+  "B": "Consider is the opposite.",
+  "C": "Underestimate means judge too low.",
+  "D": "Forgo means give up willingly."
+ },
+ "eng-134": {
+  "why": "To explode a belief is to prove it false: to debunk it.",
+  "A": "Challenged only questions it; exploded destroys it.",
+  "C": "Projected means forecast.",
+  "D": "Confirmed is the opposite."
+ },
+ "eng-135": {
+  "why": "'As' introduces a role: better as a singer means better in the role of singer.",
+  "A": "'As if' compares to something imagined.",
+  "B": "'Like' compares; it does not name a role.",
+  "D": "'To be' does not fit grammatically."
+ },
+ "eng-136": {
+  "why": "Job vacancies are made known by advertisement.",
+  "A": "A bulletin is a news report.",
+  "B": "Publication is printing in general.",
+  "C": "Publicity is general public attention."
+ },
+ "eng-137": {
+  "why": "The correct spelling is 'auxiliary' (meaning assisting): a-u-x-i-l-i-a-r-y.",
+  "A": "'Auxilliary' wrongly doubles the l.",
+  "B": "'Auxiluary' is misspelt.",
+  "C": "'Auxillary' wrongly doubles the l and drops an i."
+ },
+ "eng-138": {
+  "why": "To coast is to move downhill without power, using momentum, as a car does with its engine off.",
+  "A": "Glide is used for smooth movement through air or over surfaces.",
+  "C": "Wheeled means pushed on wheels.",
+  "D": "Taxi is used for aircraft on the ground."
+ },
+ "eng-139": {
+  "why": "The fixed expression is 'first and foremost', meaning most importantly.",
+  "A": "'Formost' is misspelt.",
+  "B": "'Formust' is misspelt.",
+  "C": "'Farmost' is misspelt."
+ },
+ "eng-140": {
+  "why": "'About three times' means approximately three times.",
+  "B": "'For about' is wrong with 'times'.",
+  "C": "'Like three times' is informal and wrong in standard English.",
+  "D": "'For like' is wrong."
+ },
+ "eng-141": {
+  "why": "The fixed phrase is 'on the verge of', meaning very close to.",
+  "A": "'At the verge of' is not idiomatic.",
+  "C": "'By the verge of' is not idiomatic.",
+  "D": "'With the verge of' is not idiomatic."
+ },
+ "eng-142": {
+  "why": "Infallible means never making mistakes. Since everyone makes mistakes, nobody is infallible.",
+  "A": "Incorrigible means unable to be reformed.",
+  "B": "Imperfect is what everyone is, which contradicts the sentence.",
+  "D": "Indestructible means cannot be destroyed."
+ },
+ "eng-143": {
+  "why": "English adjective order is opinion or condition, then colour, then material: 'discarded black earthen pot'.",
+  "A": "Material (earthen) must come last, after colour.",
+  "C": "Condition (discarded) should come first.",
+  "D": "Condition should come first, not last."
+ },
+ "eng-144": {
+  "why": "A positive past statement (We stood up) takes a negative tag with the same auxiliary: 'didn't we?'",
+  "A": "'Isn't it' does not match the subject or tense.",
+  "C": "'Not so' is not standard.",
+  "D": "'Did us' is ungrammatical."
+ },
+ "eng-145": {
+  "why": "The h in 'high' is pronounced /h/. 'Who' also begins with /h/.",
+  "A": "'What' begins with /w/; the h is silent.",
+  "B": "'Honest' has a silent h.",
+  "D": "'Vehicle' has a silent h."
+ },
+ "eng-146": {
+  "why": "'Boys' ends in the sound /ɔɪz/, and so does 'noise'.",
+  "A": "'Stays' ends in /eɪz/.",
+  "B": "'Moist' ends in /ɔɪst/.",
+  "D": "'Elbows' ends in /əʊz/."
+ },
+ "eng-147": {
+  "why": "'Shine' and 'fine' both end in /aɪn/.",
+  "A": "'Clean' ends in /iːn/.",
+  "C": "'Machine' ends in /iːn/.",
+  "D": "'Lain' ends in /eɪn/."
+ },
+ "eng-148": {
+  "why": "'Seer' and 'spear' both end in /ɪə/.",
+  "A": "'Snare' ends in /eə/.",
+  "B": "'Spare' ends in /eə/.",
+  "D": "'Square' ends in /eə/."
+ },
+ "eng-149": {
+  "why": "'Political' is stressed on the second syllable: po-LI-ti-cal.",
+  "A": "The last syllable is not stressed.",
+  "B": "The first syllable is not stressed.",
+  "C": "The third syllable is not stressed."
+ },
+ "eng-150": {
+  "why": "'Satisfactory' is stressed on the third syllable: sa-tis-FAC-to-ry.",
+  "A": "The fourth syllable is weak.",
+  "B": "The second syllable is weak.",
+  "C": "The first syllable has only secondary stress."
+ },
+ "eng-151": {
+  "why": "'Captivity' is stressed on the second syllable: cap-TI-vi-ty.",
+  "A": "The last syllable is not stressed.",
+  "B": "The third syllable is not stressed.",
+  "D": "The first syllable is not stressed."
+ },
+ "eng-152": {
+  "why": "Stressing EMEKA answers 'who?': it picks out the person who finished, rather than someone else.",
+  "A": "That would stress whether he was helped.",
+  "B": "That is a yes/no question with no focus on who.",
+  "C": "That would need stress on 'yesterday'."
+ },
+ "eng-153": {
+  "why": "Stressing SAILED corrects the way he travelled. It answers someone who thought he flew.",
+  "B": "That would need stress on 'London'.",
+  "C": "That would need no special stress; the answer is just yes.",
+  "D": "That would need stress on 'London'."
+ },
+ "eng-154": {
+  "why": "Stressing LEATHER corrects the material. It answers someone who thought the bag was made of polythene.",
+  "A": "That would need stress on 'My'.",
+  "C": "That would need stress on 'My'.",
+  "D": "That needs only a yes, with no contrast."
+ },
+ "eng-155": {
+  "why": "Deplorable means very bad, shocking. The opposite is admirable.",
+  "B": "Regrettable is similar to deplorable.",
+  "C": "Bearable means tolerable, not the opposite of very bad.",
+  "D": "Malignant means harmful."
+ },
+ "eng-156": {
+  "why": "Unwholesome means bad for health. The opposite is healthy.",
+  "A": "Imported is about origin.",
+  "C": "Banned is about law.",
+  "D": "Uncooked is about preparation."
+ },
+ "eng-157": {
+  "why": "Apathy is a lack of interest. The opposite is enthusiasm.",
+  "A": "Hospitality means welcoming guests.",
+  "B": "Criticism is disapproval.",
+  "C": "Consideration means thinking about something."
+ },
+ "eng-158": {
+  "why": "A dearth is a shortage. The opposite is an abundance.",
+  "A": "A lack is a synonym.",
+  "C": "A rebirth is a new start.",
+  "D": "A shortage is a synonym."
+ },
+ "eng-159": {
+  "why": "To vandalise is to damage on purpose. The opposite is to repair.",
+  "A": "Deserted means left empty.",
+  "C": "Protected means kept safe, which is not the exact opposite of damaging.",
+  "D": "Decorated means made beautiful."
+ },
+ "eng-160": {
+  "why": "Kind-hearted means generous and caring. The opposite here is stingy, unwilling to give.",
+  "B": "Generous is a synonym.",
+  "C": "Shrewd means clever.",
+  "D": "Angry is about mood."
+ },
+ "eng-161": {
+  "why": "Mutual love is felt equally by both people. The opposite is one-sided, felt by only one of them.",
+  "A": "Insincere means not genuine, which is not the opposite of shared.",
+  "B": "Unhappy is about mood.",
+  "D": "Disrespectful is about manners."
+ },
+ "eng-162": {
+  "why": "Legitimate means lawful and allowed. The opposite is illicit, unlawful.",
+  "B": "Legal is a synonym.",
+  "C": "Good is too general.",
+  "D": "Impure is about cleanliness, not lawfulness."
+ },
+ "eng-163": {
+  "why": "Out of date means old-fashioned. The opposite is fashionable, in style now.",
+  "A": "Genuine is the opposite of fake.",
+  "B": "Pragmatic means practical.",
+  "D": "Fake is about authenticity."
+ },
+ "eng-164": {
+  "why": "Frank means open and honest in speech. The opposite is secretive.",
+  "A": "Open is a synonym.",
+  "B": "Objective means unbiased.",
+  "D": "Deceitful means lying; secretive is the more exact opposite of being open."
+ },
+ "eng-165": {
+  "why": "Bold means confident and daring. The opposite is reserved, holding back.",
+  "A": "Unfair is about justice.",
+  "C": "Ashamed is a feeling of guilt.",
+  "D": "Formal is about style."
+ },
+ "eng-166": {
+  "why": "To soothe is to calm or comfort.",
+  "A": "Examine means check.",
+  "B": "Treat means give medical care.",
+  "D": "Induce means bring about."
+ },
+ "eng-167": {
+  "why": "Tenable means able to be defended or maintained (defensible). A charge that is 'hardly tenable' can barely be defended.",
+  "A": "Sensible is close but not the exact meaning.",
+  "C": "Meaningful is not the meaning.",
+  "D": "Flimsy is the opposite."
+ },
+ "eng-168": {
+  "why": "Wilful means stubbornly doing what one wants: obstinate.",
+  "A": "Wicked means evil.",
+  "C": "Wild means uncontrolled.",
+  "D": "Tricky means cunning."
+ },
+ "eng-169": {
+  "why": "A phantom story is imaginary and unreal: fanciful.",
+  "A": "Scary is about fear.",
+  "B": "Realistic is the opposite.",
+  "D": "Interesting is about appeal."
+ },
+ "eng-170": {
+  "why": "Repugnant means very unpleasant or disgusting.",
+  "B": "Attractive is the opposite.",
+  "C": "Ungodly means sinful, a different meaning.",
+  "D": "Encouraging is the opposite in feeling."
+ },
+ "eng-171": {
+  "why": "Optional means not compulsory: a matter of choice.",
+  "A": "Unnecessary means not needed.",
+  "B": "Recommended means advised.",
+  "C": "Hard to justify means hard to defend."
+ },
+ "eng-172": {
+  "why": "To invent a way is to devise it, to create a new method.",
+  "A": "Coined is used for new words.",
+  "C": "Arranged means put in order.",
+  "D": "Organised means planned."
+ },
+ "eng-173": {
+  "why": "Largely successful means mostly successful.",
+  "B": "Completely is too strong.",
+  "C": "Hardly means almost not.",
+  "D": "Totally is too strong."
+ },
+ "eng-174": {
+  "why": "To approve the award is to endorse it, to give official support.",
+  "A": "Appreciated means valued.",
+  "B": "Acknowledged means recognised.",
+  "C": "Vetoed is the opposite."
+ },
+ "eng-175": {
+  "why": "An offensive attitude is unpleasant and insulting: obnoxious.",
+  "A": "Unapproachable means hard to talk to.",
+  "C": "Wicked means evil.",
+  "D": "Unpardonable means unforgivable."
+ },
+ "eng-176": {
+  "why": "To withdraw a statement is to take it back.",
+  "B": "Take out means remove from inside.",
+  "C": "Take away means remove.",
+  "D": "'Take from' does not fit."
+ },
+ "eng-177": {
+  "why": "An open disagreement between two people is a confrontation.",
+  "A": "An insult is a rude remark.",
+  "C": "Passion is strong feeling.",
+  "D": "An insinuation is an indirect hint."
+ },
+ "eng-178": {
+  "why": "Recalcitrant means stubbornly refusing to obey: disobedient.",
+  "B": "Arrogant means proud.",
+  "C": "Voracious means greedy.",
+  "D": "Vengeful means wanting revenge."
+ },
+ "eng-179": {
+  "why": "To wane is to decrease gradually: decline.",
+  "A": "Increased is the opposite.",
+  "B": "Changed is too vague.",
+  "D": "Skyrocketed is the opposite."
+ },
+ "eng-180": {
+  "why": "Adjective order: number, then the noun modifiers in order of closeness: 'one hundred university French teachers'.",
+  "B": "The number must come first.",
+  "C": "The number must come first.",
+  "D": "The number must come first."
+ },
+ "eng-181": {
+  "why": "In a relative clause the object is not repeated: 'a language (that) I can't speak well'.",
+  "A": "'It' repeats the object, which is wrong.",
+  "B": "'That' with 'it' repeats the object.",
+  "C": "'Of which' does not fit, and 'it' repeats the object."
+ },
+ "eng-182": {
+  "why": "Reported speech uses 'whether' or 'if' with past perfect, and 'yesterday' changes to 'before' or 'the day before'. So 'whether I had come before'.",
+  "A": "Reported questions do not use question word order.",
+  "B": "This is direct speech, not reported.",
+  "D": "'Yesterday' should change to 'the day before' in reported speech."
+ },
+ "eng-183": {
+  "why": "After 'has', use the past participle 'begun'. The phrasal verb is 'sober up'.",
+  "A": "'Began' is past simple, not a participle.",
+  "B": "'Sober in' is not a phrasal verb.",
+  "D": "'Began' is wrong, and 'sober down' is not used."
+ },
+ "eng-184": {
+  "why": "'Split' is irregular: its past participle is also 'split'.",
+  "B": "'Splited' is not a word.",
+  "C": "'Splitted' is not a word.",
+  "D": "'Splitting' does not follow 'had'."
+ },
+ "eng-185": {
+  "why": "'Feuding' means in a bitter quarrel. The idiom is 'take the law into their own hands'.",
+  "B": "'Feuda' is not a word.",
+  "C": "The idiom uses 'into', not 'in'.",
+  "D": "'Feuda' is not a word."
+ },
+ "eng-186": {
+  "why": "To 'come down with' an illness means to catch it.",
+  "A": "'Come over with' is not used for illness.",
+  "C": "'Come in from' means arrive from.",
+  "D": "'Come on to' means start talking about."
+ },
+ "eng-187": {
+  "why": "In a time clause about the future, English uses the present tense: 'When he returns, tell him'.",
+  "B": "'Might have returned' is speculation about the past.",
+  "C": "'Returned' is past, but the instruction is for the future.",
+  "D": "'Must have returned' is a deduction about the past."
+ },
+ "eng-188": {
+  "why": "His leaving happened before the knocking, so use the past perfect: 'had already left'.",
+  "A": "Present perfect does not fit a past story.",
+  "B": "'Left already' does not show the earlier time clearly.",
+  "C": "'Would already leave' is wrong."
+ },
+ "eng-189": {
+  "why": "'Few' (without 'a') means not many, which explains why the lecture was cancelled. It goes with countable nouns like students.",
+  "B": "'Little' is for uncountable nouns.",
+  "C": "'A few' means some, which would not cause cancellation.",
+  "D": "'A little' is for uncountable nouns."
+ },
+ "eng-190": {
+  "why": "After 'a', a noun is needed: 'complaint'.",
+  "B": "'Complains' is a verb.",
+  "C": "'Complain' is a verb.",
+  "D": "'Complaining' is a verb form."
+ },
+ "eng-191": {
+  "why": "Capacity is the amount of space available, so a hotel lacks the capacity for many guests.",
+  "A": "Ability is used for people's skills.",
+  "B": "Capability is about being able to do things.",
+  "D": "Competence is about skill."
+ },
+ "eng-192": {
+  "why": "'Lose' is the verb meaning to stop having something.",
+  "A": "'Loss' is a noun.",
+  "C": "'Loose' is an adjective meaning not tight.",
+  "D": "'Lost' is the past tense; 'will' needs the base form."
+ },
+ "eng-193": {
+  "why": "You 'achieve' perfection, reaching a goal through effort.",
+  "A": "'Obtain' is used for getting things, not goals like this.",
+  "B": "'Have perfection' is not idiomatic.",
+  "C": "'Get perfection' is informal and less precise."
+ },
+ "eng-194": {
+  "why": "Intolerable means too bad to bear, which describes the room.",
+  "A": "Intolerant describes a person who does not accept others.",
+  "C": "Inconstant means changeable.",
+  "D": "Invariable means unchanging."
+ },
+ "eng-195": {
+  "why": "Inception means the beginning: commencement.",
+  "A": "A renaissance is a revival.",
+  "B": "'Coming' is vague.",
+  "D": "Publication is printing."
+ },
+ "eng-196": {
+  "why": "Detached means emotionally distant and uninterested: indifferent.",
+  "A": "Friendly is the opposite.",
+  "B": "Careless means not careful.",
+  "D": "Passionate is the opposite."
+ },
+ "eng-197": {
+  "why": "Dwelt is the past of 'dwell', meaning to live somewhere.",
+  "A": "Sat is a position.",
+  "B": "Worked is about a job.",
+  "C": "Slept is about resting."
+ },
+ "eng-198": {
+  "why": "Ignominious means shameful and humiliating: disgraceful.",
+  "A": "Good is the opposite.",
+  "B": "Palatable means acceptable.",
+  "D": "Satisfactory is the opposite."
+ },
+ "eng-199": {
+  "why": "To compliment someone is to praise them.",
+  "A": "'Complements' (with an e) means completes, a different word.",
+  "B": "Imitates means copies.",
+  "C": "Disgusts is the opposite feeling."
+ },
+ "eng-200": {
+  "why": "To ensnare is to trap someone by trickery: tricked.",
+  "B": "Encouraged is not trapping.",
+  "C": "Forced uses power, not trickery.",
+  "D": "Enslaved means made a slave."
+ },
+ "eng-201": {
+  "why": "Astute means clever and quick to see an advantage: shrewd.",
+  "A": "Bad is the opposite.",
+  "C": "Unprofitable is the opposite.",
+  "D": "Insincere is not the meaning."
+ },
+ "eng-202": {
+  "why": "Tactful means careful not to offend people: discreet.",
+  "A": "Passionate means full of strong feeling.",
+  "C": "Hard-working is about effort.",
+  "D": "Innovative is about new ideas."
+ },
+ "eng-203": {
+  "why": "Deleterious means harmful.",
+  "A": "Debilitating means weakening, which is close but narrower.",
+  "B": "Helpful is the opposite.",
+  "D": "Healing is the opposite."
+ },
+ "eng-204": {
+  "why": "Belligerent means eager to fight: combative.",
+  "A": "Beautiful is about looks.",
+  "B": "Attractive is about looks.",
+  "D": "Innocent is unrelated."
+ },
+ "eng-205": {
+  "why": "Forlorn means lonely and unhappy.",
+  "A": "Wise and intelligent is unrelated.",
+  "C": "Smart and healthy is unrelated.",
+  "D": "Short and ugly is about looks."
+ },
+ "eng-206": {
+  "why": "To supersede is to replace or take the place of: displaces.",
+  "A": "Supports is not replacing.",
+  "C": "Eliminates means removes entirely.",
+  "D": "Circumvents means gets around."
+ },
+ "eng-207": {
+  "why": "To exacerbate is to make worse: aggravated.",
+  "A": "Exaggerated means overstated.",
+  "B": "Solved is the opposite.",
+  "D": "Infuriated means made very angry."
+ },
+ "eng-208": {
+  "why": "Postponement means moving to a later date, and unforeseen means unexpected. So the date was shifted for unexpected reasons.",
+  "B": "'Off' suggests cancelled, and 'strange' is not 'unforeseen'.",
+  "C": "The meeting was moved, not called.",
+  "D": "Breaking off is ending a meeting already started."
+ },
+ "eng-209": {
+  "why": "A bird's-eye view is a view from high above, as a bird in flight would see.",
+  "B": "It is not about a bird's actual eye.",
+  "C": "It is not about one eye.",
+  "D": "Watching closely is not the meaning."
+ },
+ "eng-210": {
+  "why": "'Wasn't too different from what had been expected' means her result was about what people expected.",
+  "A": "Last place, but the sentence is about expectations.",
+  "B": "It matched expectations, so it was not a disappointment.",
+  "D": "Her seriousness is not stated."
+ },
+ "eng-211": {
+  "why": "'More haste, less speed' means rushing causes mistakes, so it is better to work carefully. She works carefully to avoid errors.",
+  "A": "This takes the proverb literally and wrongly.",
+  "B": "Hurrying is what the proverb warns against.",
+  "C": "Working very quickly is what the proverb warns against."
+ },
+ "eng-212": {
+  "why": "A novice is a beginner. The opposite is a professional, an experienced expert.",
+  "A": "A manager is a job title.",
+  "B": "A clerk is a job title.",
+  "C": "A supervisor is a job title."
+ },
+ "eng-213": {
+  "why": "Candour is frankness and honesty. The opposite is dishonesty.",
+  "A": "Reproach means blame.",
+  "C": "Frankness is a synonym.",
+  "D": "Fairness is about justice."
+ },
+ "eng-214": {
+  "why": "Anaemic means pale and weak from lack of blood. The opposite is strong.",
+  "A": "Strange is unrelated.",
+  "B": "Sick is similar.",
+  "C": "Weak is similar."
+ },
+ "eng-215": {
+  "why": "Superficial means only on the surface, shallow. The opposite is deep.",
+  "A": "Strong is not the opposite of shallow.",
+  "B": "Fake is close in meaning.",
+  "D": "Unrealistic is not the opposite."
+ },
+ "eng-216": {
+  "why": "Prudent means careful and sensible. The opposite is careless.",
+  "A": "Frugal means careful with money, close in meaning.",
+  "B": "Shrewd is similar.",
+  "D": "Unsuccessful is about results."
+ },
+ "eng-217": {
+  "why": "For a single past event, use the simple past. The past of 'burst' is 'burst'.",
+  "A": "Present perfect does not fit a past story.",
+  "B": "Past perfect is not needed; both events are in sequence.",
+  "C": "'Bursted' is not standard English."
+ },
+ "eng-218": {
+  "why": "'Used to + base verb' describes a past habit that no longer happens.",
+  "A": "'Had been working' needs a later past reference point.",
+  "B": "'Use to' is missing the -d.",
+  "C": "Present perfect does not fit 'when he was young'."
+ },
+ "eng-219": {
+  "why": "'Persist' takes the preposition 'in': persisted in revealing.",
+  "A": "'Persist for' is not idiomatic here.",
+  "C": "'Persist on' is not standard.",
+  "D": "'Persist to' is wrong."
+ },
+ "eng-220": {
+  "why": "To be 'in correspondence with' someone is to exchange letters with them, as pen pals do.",
+  "A": "'In exchange with' is not idiomatic.",
+  "C": "'In favour with' means liked by.",
+  "D": "'Cord' is a wrong word (perhaps confused with 'accord')."
+ },
+ "eng-221": {
+  "why": "Despondent means in low spirits and without hope, which fits someone who keeps failing an exam.",
+  "B": "Disenchanted means disappointed with something once admired; it does not fit failing an exam.",
+  "C": "Dogmatic means stubbornly certain of one's opinions.",
+  "D": "Joyful is the opposite of how he would feel."
+ },
+ "eng-222": {
+  "why": "'Caught' has the long vowel /ɔː/. 'Water' has the same sound.",
+  "A": "'Hot' has the short /ɒ/.",
+  "C": "'Sup' has /ʌ/.",
+  "D": "'Wrong' has the short /ɒ/."
+ },
+ "eng-223": {
+  "why": "The 'ou' in 'country' is pronounced /ʌ/, as in 'cup'. 'Worry' has the same sound.",
+  "B": "'Courteous' has /ɜː/.",
+  "C": "'Bought' has /ɔː/.",
+  "D": "'Poultry' has /əʊ/."
+ },
+ "eng-224": {
+  "why": "'Trap' has the short /æ/. 'Plait' is pronounced /plæt/, with the same vowel.",
+  "A": "'Wonder' has /ʌ/.",
+  "B": "'Because' has /ɒ/ (or /ə/).",
+  "D": "'Quantity' has /ɒ/."
+ },
+ "eng-225": {
+  "why": "The j in 'joint' is /dʒ/. In 'advantage' the final 'ge' is also /dʒ/.",
+  "A": "'Dagger' has a hard /g/.",
+  "C": "'Guardian' has a hard /g/.",
+  "D": "'Mightier' has no /dʒ/ sound."
+ },
+ "eng-226": {
+  "why": "The th in 'thought' is the voiceless /θ/. 'Theatre' begins with the same sound.",
+  "A": "'Taught' begins with /t/.",
+  "B": "The th in 'weather' is voiced /ð/.",
+  "D": "'Fate' begins with /f/."
+ },
+ "eng-227": {
+  "why": "Depraved means morally bad and corrupt: immoral.",
+  "A": "Violent is about force, not morals in general.",
+  "C": "Indolent means lazy.",
+  "D": "Loquacious means talkative."
+ },
+ "eng-228": {
+  "why": "A perennial problem keeps coming back again and again: recurring.",
+  "B": "Seasonal means only at certain times of the year.",
+  "C": "Annual means once a year.",
+  "D": "Incurable means cannot be solved, which is different from returning."
+ },
+ "eng-229": {
+  "why": "Verve is energy, enthusiasm and spirit.",
+  "A": "Intelligence is about the mind.",
+  "B": "Handsomeness is about looks.",
+  "C": "Work is not the meaning."
+ },
+ "eng-230": {
+  "why": "'Umpteen times' means a great many times: often.",
+  "B": "Seldom is the opposite.",
+  "C": "Twice is too few.",
+  "D": "Occasionally means now and then, not very many times."
+ },
+ "eng-231": {
+  "why": "Intolerable means too much to bear: insupportable.",
+  "A": "Inevitable means unavoidable.",
+  "B": "Unprecedented means never seen before.",
+  "D": "Dangerous is not the meaning."
+ },
+ "eng-232": {
+  "why": "A concession is something allowed as a special favour: an allowance.",
+  "A": "A donation is a gift to charity.",
+  "C": "An incentive is something that encourages effort.",
+  "D": "An emolument is a salary or fee."
+ },
+ "eng-233": {
+  "why": "To drown a sound is to make it impossible to hear by being louder: to overshadow it.",
+  "A": "Neutralised means cancelled out, not overpowered.",
+  "C": "Balanced means made equal.",
+  "D": "Equalised means made equal."
+ },
+ "eng-234": {
+  "why": "Precarious means not secure and likely to get worse: uncertain.",
+  "A": "Redeemable means can be saved.",
+  "B": "Buoyant means strong and lively.",
+  "D": "Unattractive is not the meaning."
+ },
+ "eng-235": {
+  "why": "The 'ue' in 'blue' is the long /uː/. 'Root' has the same sound.",
+  "A": "'Book' has the short /ʊ/.",
+  "C": "'Foot' has the short /ʊ/.",
+  "D": "'Look' has the short /ʊ/."
+ },
+ "eng-236": {
+  "why": "A transit camp is for passing through, temporary. The opposite is permanent.",
+  "A": "Passage is similar to transit.",
+  "C": "Temporary is a synonym.",
+  "D": "Nearby is about place."
+ },
+ "eng-237": {
+  "why": "To redeem mortgaged property is to buy it back from the lender. The opposite is to pawn, to hand it over as security for a loan.",
+  "A": "Ransom means pay to free something, similar to redeem.",
+  "B": "Acquire means get.",
+  "D": "Recover is similar to redeem."
+ },
+ "eng-238": {
+  "why": "Munificent means very generous. The opposite is niggardly, very mean with money.",
+  "A": "Wealthy is about having money, not giving it.",
+  "B": "Angry is about mood.",
+  "C": "Happy is about mood."
+ },
+ "eng-239": {
+  "why": "'A number of' means several, so it takes a plural verb: 'a number of cars have been recovered'.",
+  "B": "'Has' is singular.",
+  "C": "'Has being' is ungrammatical.",
+  "D": "'Have being' is ungrammatical."
+ },
+ "eng-240": {
+  "why": "'He's been' is short for 'he has been', the present perfect.",
+  "A": "'He'll been' is ungrammatical.",
+  "C": "A question form does not fit.",
+  "D": "'He is been' is ungrammatical."
+ },
+ "eng-241": {
+  "why": "'Low' is an adjective describing 'level', and an adverb ('dangerously') describes 'low'.",
+  "A": "'Lowly' means humble, not low in amount.",
+  "B": "'Dangerous' must be an adverb here, and 'lowly' is wrong.",
+  "D": "'Dangerous' must be the adverb 'dangerously'."
+ },
+ "eng-242": {
+  "why": "With 'would succeed' in the main clause, the if-clause takes the simple past: 'If he applied'.",
+  "A": "'Will apply' does not match 'would'.",
+  "C": "'Had applied' goes with 'would have succeeded'.",
+  "D": "'Has applied' does not match 'would'."
+ },
+ "eng-243": {
+  "why": "Ruthless means without mercy or pity, which matches 'showed no mercy'.",
+  "A": "Loquacious means talkative.",
+  "B": "Senseless means foolish.",
+  "D": "Benevolent means kind, the opposite."
+ },
+ "eng-244": {
+  "why": "The correct British spelling is 'diarrhoea'.",
+  "B": "'Diarrehea' is misspelt.",
+  "C": "'Diarhoea' is missing an r.",
+  "D": "'Diarhea' is misspelt."
+ },
+ "eng-245": {
+  "why": "After 'if', use the simple present for a real condition. In British spelling the verb is 'practise' (with s).",
+  "A": "'Are practising' is less natural here.",
+  "B": "'Practical' is an adjective.",
+  "C": "'Would practice' does not fit a real condition, and 'practice' is the noun in British English."
+ },
+ "eng-246": {
+  "why": "Adjective order: size (big), colour (black), then purpose or type (spitting), then the noun: 'big black spitting cobra'.",
+  "A": "The colour cannot come after the noun.",
+  "B": "Size comes before colour.",
+  "D": "Colour comes before the type word 'spitting'."
+ },
+ "eng-247": {
+  "why": "A positive simple past statement takes 'didn't' plus the subject: 'didn't he?'",
+  "A": "'Hadn't' goes with past perfect.",
+  "B": "'Wouldn't' goes with 'would'.",
+  "D": "'Hasn't' goes with present perfect."
+ },
+ "eng-248": {
+  "why": "To 'found' is to establish. The past participle is 'founded': founded on a solid base.",
+  "A": "'Funded' means given money.",
+  "B": "'Found' is the past of 'find'.",
+  "C": "'Created' does not go with 'on a base'."
+ },
+ "eng-249": {
+  "why": "'I watched' is past, so the action is in the past: 'as he dug'.",
+  "B": "'Digs' is present.",
+  "C": "'Is digging' is present.",
+  "D": "'Dugged' is not a word."
+ },
+ "eng-250": {
+  "why": "Portable means easy to carry, which suits a radio carried about.",
+  "A": "'Pointable' is not the word.",
+  "B": "'Pottable' is not a word.",
+  "C": "Potable means drinkable."
+ },
+ "eng-251": {
+  "why": "Formal written complaints or requests to a commission are petitions.",
+  "A": "Protests are demonstrations of disapproval.",
+  "C": "Applications are requests for jobs or places.",
+  "D": "Enquiries are questions."
+ },
+ "eng-252": {
+  "why": "'Those of his elder brother's' uses the possessive. 'Elder' (not 'senior') is used for siblings.",
+  "A": "'Senior' is not used for brothers in standard English.",
+  "B": "'Elder brothers' with no apostrophe is not possessive.",
+  "D": "'Senior brother' is non-standard and not possessive."
+ },
+ "eng-253": {
+  "why": "An aroma is a pleasant smell, especially from food.",
+  "A": "Flavour is about taste.",
+  "B": "Stench is a bad smell.",
+  "C": "Scent is often used for perfume or flowers."
+ },
+ "eng-254": {
+  "why": "To 'air one's view' means to express it publicly.",
+  "B": "Hear does not fit.",
+  "C": "'Show' is not the idiom.",
+  "D": "'Share' is possible but less idiomatic than 'air'."
+ },
+ "eng-255": {
+  "why": "'Come off' means to take place or happen as planned.",
+  "A": "'Come along' means progress or accompany.",
+  "B": "'Come by' means obtain.",
+  "C": "'Come on' means start or hurry up."
+ },
+ "eng-256": {
+  "why": "To 'beat up' is to attack violently. 'Rusticated' means suspended from university.",
+  "B": "'Beat on' is not the phrase.",
+  "C": "'Beat at' is not the phrase.",
+  "D": "'Beat away' is not the phrase."
+ },
+ "eng-257": {
+  "why": "Living peacefully but sometimes hearing rumours fits 'occasionally'.",
+  "A": "'Again' does not fit with 'but'.",
+  "B": "'Slowly' does not fit hearing rumours.",
+  "D": "'Eventually' means in the end."
+ },
+ "eng-258": {
+  "why": "'Genealogy' is stressed on the third syllable: ge-ne-AL-o-gy.",
+  "A": "The last syllable is not stressed.",
+  "C": "The second syllable is not stressed.",
+  "D": "The first syllable is not stressed."
+ },
+ "eng-259": {
+  "why": "'Represent' is stressed on the last syllable: re-pre-SENT. The others are stressed on the first.",
+  "A": "COM-pe-tent: first syllable.",
+  "C": "SYL-la-bles: first syllable.",
+  "D": "QUA-li-ty: first syllable."
+ },
+ "eng-260": {
+  "why": "'Apparent' is stressed on the second syllable: a-PPA-rent. 'Arrested' is also stressed on the second: a-RRES-ted.",
+  "B": "TE-le-phone is stressed on the first syllable.",
+  "C": "PA-ra-graph is stressed on the first syllable.",
+  "D": "AP-pe-tite is stressed on the first syllable."
+ },
+ "eng-261": {
+  "why": "'Dovetail' is stressed on the first syllable: DOVE-tail. 'Jargon' is also stressed on the first: JAR-gon.",
+  "A": "pro-VI-so: second syllable.",
+  "B": "sim-PLI-ci-ty: second syllable.",
+  "D": "psy-CHI-a-try: second syllable."
+ },
+ "eng-262": {
+  "why": "Noun-verb pairs shift stress: the noun is IN-sult and the verb is in-SULT. So the noun is stressed on the first syllable.",
+  "B": "pre-PARE: second syllable.",
+  "C": "pro-VOKE: second syllable.",
+  "D": "pro-NOUNCE: second syllable."
+ },
+ "eng-263": {
+  "why": "'Madam' is stressed on the first syllable: MA-dam.",
+  "A": "The verb is fre-QUENT, stressed on the second syllable.",
+  "B": "ma-TURE: second syllable.",
+  "D": "The verb is con-VICT, stressed on the second syllable."
+ },
+ "eng-264": {
+  "why": "'Takes after' means resembles in character. 'Fawns upon' means flatters to win favour. So, like his father, Ogiri flatters influential people.",
+  "B": "He flatters them; he does not hate them.",
+  "C": "'Takes after' does not mean follows about.",
+  "D": "'Takes after' is about character, not looks or following."
+ },
+ "eng-265": {
+  "why": "Potency is power or effectiveness. The opposite is inefficacy, lack of effect.",
+  "A": "Action is not the opposite.",
+  "B": "Loss is not the precise opposite.",
+  "D": "Power is a synonym."
+ },
+ "eng-266": {
+  "why": "Tractable means easy to control. The opposite is unruly.",
+  "A": "Reliable is not the opposite.",
+  "B": "Intelligent is unrelated.",
+  "C": "Tough is unrelated."
+ },
+ "eng-267": {
+  "why": "Vindictive means wanting revenge. The opposite here is friendly.",
+  "B": "Vociferous means loud.",
+  "C": "Arrogant means proud.",
+  "D": "Treacherous means disloyal."
+ },
+ "eng-268": {
+  "why": "Imperilled means put in danger. The opposite is saved.",
+  "A": "Piloted means steered.",
+  "B": "Destroyed goes further than danger; it is not the opposite.",
+  "C": "Deceived is unrelated."
+ },
+ "eng-269": {
+  "why": "Outlandish means strange and unusual. The opposite is familiar.",
+  "A": "Beautiful is about looks.",
+  "B": "Flashy is similar.",
+  "D": "Attractive is about looks."
+ },
+ "eng-270": {
+  "why": "Casual means relaxed and informal. The opposite is formal.",
+  "B": "Vital means essential.",
+  "C": "Informal is a synonym.",
+  "D": "Divisive means causing disagreement."
+ },
+ "eng-271": {
+  "why": "Deranged means mentally disturbed. The opposite is sane.",
+  "B": "Amorous means loving.",
+  "C": "Crazy is a synonym.",
+  "D": "Dangerous is unrelated."
+ },
+ "eng-272": {
+  "why": "To 'get back at' someone is to take revenge. The opposite is to forgive.",
+  "A": "Attack is similar.",
+  "B": "Identify is unrelated.",
+  "C": "Visit is unrelated."
+ },
+ "eng-273": {
+  "why": "To writhe is to twist and turn in pain. The opposite is to remain still.",
+  "B": "Crying out is another pain reaction.",
+  "C": "Walking out is unrelated.",
+  "D": "Shaking violently is similar."
+ },
+ "eng-274": {
+  "why": "To unnerve is to make someone lose confidence and feel nervous. The opposite is to calm.",
+  "A": "Refreshed is not the opposite.",
+  "B": "Confused is close to unnerved.",
+  "C": "Helped is not the precise opposite."
+ },
+ "eng-275": {
+  "why": "An ecstatic welcome is wildly happy. The opposite is a cold, unfriendly welcome.",
+  "A": "Unexpected is about surprise.",
+  "B": "Joyous is a synonym.",
+  "D": "Thunderous means very loud, which is similar."
+ },
+ "eng-276": {
+  "why": "'Expostulate' is stressed on the second syllable: ex-POS-tu-late.",
+  "A": "The third syllable is not stressed.",
+  "B": "The last syllable is not stressed.",
+  "C": "The first syllable is not stressed."
+ },
+ "eng-277": {
+  "why": "'Sufficiency' is stressed on the second syllable: suf-FI-cien-cy.",
+  "B": "The first syllable is not stressed.",
+  "C": "The last syllable is not stressed.",
+  "D": "The third syllable is not stressed."
+ },
+ "eng-278": {
+  "why": "Turmoil is a state of great confusion and disorder.",
+  "A": "Mourning is grieving.",
+  "B": "Rain is about weather.",
+  "C": "Darkness is not the meaning."
+ },
+ "eng-279": {
+  "why": "Heritage is what is handed down from the past: a legacy.",
+  "A": "History is past events, not what is inherited.",
+  "B": "An heirloom is one valued object passed down.",
+  "D": "A possession is something owned."
+ },
+ "eng-280": {
+  "why": "'Funnily enough' introduces something surprising: unexpectedly.",
+  "A": "Timidly means shyly.",
+  "C": "Disappointingly means sadly.",
+  "D": "Fearlessly means bravely."
+ },
+ "eng-281": {
+  "why": "'Ill at ease' means uncomfortable or nervous. It has nothing to do with sickness.",
+  "B": "'Ill' here does not mean sick.",
+  "C": "Impatient means unwilling to wait.",
+  "D": "This takes the words literally."
+ },
+ "eng-282": {
+  "why": "Order: article, quantity, colour, noun: 'a dozen white eggs'.",
+  "A": "The colour cannot come before the quantity.",
+  "C": "'White' cannot come between 'a' and 'dozen'.",
+  "D": "'Dozen' needs 'a' before it."
+ },
+ "eng-283": {
+  "why": "The writers produce course materials (plural), so the plural possessive is 'materials''. The phrase means writers of course materials.",
+  "A": "'Material's' is singular possessive.",
+  "C": "'Materials' with no apostrophe does not show possession.",
+  "D": "'Material' is singular, while the course has many materials."
+ },
+ "eng-284": {
+  "why": "'The reason ... was that ...' is the correct structure. Using 'because' after 'reason' repeats the idea.",
+  "B": "'When' is about time.",
+  "C": "'Owing to' must be followed by a noun phrase, not a clause.",
+  "D": "'The reason ... was because' is considered redundant."
+ },
+ "eng-285": {
+  "why": "'If you saw' (past) goes with 'would' in the main clause, for an imagined situation.",
+  "A": "'Could' expresses ability; the standard pairing for this conditional is 'would'.",
+  "C": "'Can' does not match 'saw'.",
+  "D": "'Will' does not match 'saw'."
+ },
+ "eng-286": {
+  "why": "'Some kind man' means one unknown kind person. 'Will put him up' and the singular sense need the singular 'man'.",
+  "B": "'Men' is plural, while one host is meant.",
+  "C": "'Inhabitants' is plural.",
+  "D": "'Individuals' is plural."
+ },
+ "eng-287": {
+  "why": "In reported speech the question becomes a statement and the tense moves back: 'what the problem was'.",
+  "A": "After past 'asked', 'is' should change to 'was'.",
+  "B": "This keeps question word order and 'your'.",
+  "D": "This keeps question word order."
+ },
+ "eng-288": {
+  "why": "'Three quarters of the people' refers to many people, so 'were'. 'Half of their huts' refers to many huts, so also 'were'.",
+  "B": "Both subjects are plural in meaning.",
+  "C": "'Half of their huts' is plural, so 'were', not 'was'.",
+  "D": "'Three quarters of the people' is plural."
+ },
+ "eng-289": {
+  "why": "When a noun is used to describe a plural noun, it becomes plural too: 'women occupants' (occupants who are women).",
+  "A": "'Woman' should be plural to match 'three occupants'.",
+  "B": "The possessive is wrong here.",
+  "C": "The possessive is wrong here."
+ },
+ "eng-290": {
+  "why": "The fixed idiom is 'take the law into their own hands'.",
+  "A": "The idiom uses 'into'.",
+  "C": "The idiom needs 'own'.",
+  "D": "The idiom uses 'into' and 'own'."
+ },
+ "eng-291": {
+  "why": "'Determining factor' is a fixed phrase meaning a factor that decides the result.",
+  "A": "'Determinant' is a noun.",
+  "B": "'Determinate' means fixed.",
+  "D": "'Determinable' means able to be determined."
+ },
+ "eng-292": {
+  "why": "'I can't stand ...' is a negative statement. To agree with a negative, English uses 'Me neither' (or 'Nor can I').",
+  "A": "'Me too' agrees with a positive statement.",
+  "B": "'Likewise myself' is not standard.",
+  "D": "'I also' is incomplete and agrees with positives."
+ },
+ "eng-293": {
+  "why": "A period of time treated as one amount takes a singular verb: 'Four weeks is enough'.",
+  "A": "'Were' treats it as plural and is the wrong tense.",
+  "C": "'Are' treats it as separate weeks.",
+  "D": "'Has been' is the wrong tense."
+ },
+ "eng-294": {
+  "why": "The possessive is formed on the whole phrase: 'someone else's property'.",
+  "A": "This is missing the possessive.",
+  "C": "The apostrophe is in the wrong place.",
+  "D": "There are two possessives, which is wrong."
+ },
+ "eng-295": {
+  "why": "The classmate is the object of 'haven't seen', so use 'whom' for a person.",
+  "A": "'Whose' shows possession.",
+  "B": "'Which' is for things.",
+  "C": "'That' cannot be used after a comma (in a non-defining clause)."
+ },
+ "eng-296": {
+  "why": "We use 'the' with musical instruments when talking about playing them: plays the violin.",
+  "A": "'A violin' refers to any one violin.",
+  "C": "'Their' does not match 'Ali'.",
+  "D": "'Some' is wrong here."
+ },
+ "eng-297": {
+  "why": "The correct spelling is 'privilege', with no d.",
+  "A": "'Priviledge' adds a wrong d.",
+  "B": "'Privedge' is misspelt.",
+  "C": "'Previledge' is misspelt."
+ },
+ "eng-298": {
+  "why": "Coarse means rough and rude, describing a manner of speaking.",
+  "B": "'Causal' means relating to cause.",
+  "C": "'Coerce' is a verb meaning force.",
+  "D": "'Course' is a path or a subject of study."
+ },
+ "eng-299": {
+  "why": "'Lest' (for fear that) is followed by 'should' plus a verb, or by the plain verb.",
+  "A": "'Lest ... may' is not standard.",
+  "C": "'Lest ... almost' is ungrammatical.",
+  "D": "'Lest ... will' is not standard."
+ },
+ "eng-300": {
+  "why": "'By leaps and bounds' means very quickly. He recovered rapidly.",
+  "B": "It is not about bandaged wounds.",
+  "C": "It is not about exercise.",
+  "D": "It is not about jogging."
+ },
+ "eng-301": {
+  "why": "To be 'taken bad' (or taken ill) means to suddenly become ill.",
+  "A": "'Taken' here does not mean arrested.",
+  "B": "It is not about robbery.",
+  "D": "It is not about drunkenness."
+ },
+ "eng-302": {
+  "why": "'A wide range of options' takes a plural verb in this usage, and the elections are over, so the past: 'were'.",
+  "A": "'Are' is present tense.",
+  "C": "'Was' is singular; the meaning here is the many options.",
+  "D": "'Is' is present and singular."
+ },
+ "eng-303": {
+  "why": "To endorse a document is to sign it as approval.",
+  "A": "Corrected means fixed errors.",
+  "B": "Checked means examined.",
+  "C": "Reviewed means looked over again."
+ },
+ "eng-304": {
+  "why": "'Run off copies' means to print or photocopy them.",
+  "B": "'Run on' means continue.",
+  "C": "'Run over' means hit with a vehicle or review quickly.",
+  "D": "'Run out' means finish a supply."
+ },
+ "eng-305": {
+  "why": "'Call for' means require. The singular subject 'birthday' takes 'calls for'.",
+  "A": "The passive does not fit.",
+  "B": "The passive future does not fit.",
+  "D": "'Call' does not agree with the singular subject."
+ },
+ "eng-306": {
+  "why": "'Despite' means in spite of and is followed by a noun phrase: 'despite the odds'.",
+  "A": "'Regardless' needs 'of' before a noun.",
+  "C": "'Moreover' adds information.",
+  "D": "'However' cannot come before a noun like this."
+ },
+ "eng-307": {
+  "why": "A third conditional (an unreal past) uses 'would have + past participle': 'would have been killed'.",
+  "B": "'Would be killed' is a second conditional.",
+  "C": "'Will' does not fit an unreal past.",
+  "D": "'Will be killed' does not fit."
+ },
+ "eng-308": {
+  "why": "'Hate' + -ing, in the passive: 'hates being kept in suspense'.",
+  "A": "'Been kept' needs 'having'.",
+  "B": "'Keeping' is active, meaning he keeps others.",
+  "D": "This is ungrammatical after 'hates'."
+ },
+ "eng-309": {
+  "why": "After 'all', the relative pronoun is 'that': 'all that he said'.",
+  "A": "'All what' is not standard.",
+  "B": "'All which' is not standard.",
+  "C": "'These' does not fit."
+ },
+ "eng-310": {
+  "why": "'Trousers' is always plural, so for one item we say 'a pair of trousers'.",
+  "A": "'A trousers' is wrong.",
+  "B": "'One trousers' is wrong.",
+  "D": "'Plenty trousers' is not standard."
+ },
+ "eng-311": {
+  "why": "The correct phrase is 'charged with' a crime.",
+  "A": "'Charged about' is wrong.",
+  "B": "'Charged in' is wrong.",
+  "C": "'Charged of' is wrong."
+ },
+ "eng-312": {
+  "why": "'Hardly ... when' is the correct pair: one thing had hardly happened when the next did.",
+  "A": "'Than' goes with 'no sooner'.",
+  "C": "'Then' is wrong here.",
+  "D": "'Hence' means therefore."
+ },
+ "eng-313": {
+  "why": "'By a hair's breadth' means by a very small margin: narrowly.",
+  "A": "It is not about speed.",
+  "B": "Luck may be involved, but the idiom means narrowly.",
+  "C": "It is not about surprise."
+ },
+ "eng-314": {
+  "why": "A 'free hand' is freedom to act as you think best.",
+  "B": "This is too narrow.",
+  "C": "This is unrelated.",
+  "D": "This is too narrow."
+ },
+ "eng-315": {
+  "why": "'Give-and-take' means both sides compromise.",
+  "A": "It is not one-sided giving.",
+  "B": "This takes the words literally.",
+  "C": "It is not about gifts."
+ },
+ "eng-316": {
+  "why": "'True to a degree' means partly true.",
+  "A": "It is partly, not totally, wrong.",
+  "B": "It is not about clarity.",
+  "C": "It is not completely true."
+ },
+ "eng-317": {
+  "why": "To win 'hands down' is to win very easily.",
+  "A": "It is not about surprise.",
+  "C": "Narrowly is the opposite.",
+  "D": "With difficulty is the opposite."
+ },
+ "eng-318": {
+  "why": "'By hook or by crook' means by any means possible, fair or unfair.",
+  "A": "Peaceful negotiation is too narrow.",
+  "C": "Bribery is too specific.",
+  "D": "Honesty is not implied."
+ },
+ "eng-319": {
+  "why": "'Learning the ropes' means learning how a job is done.",
+  "A": "This takes it literally.",
+  "C": "Knowing already is the opposite.",
+  "D": "He was learning, not refusing to."
+ },
+ "eng-320": {
+  "why": "'Go with the crowd' means do what everyone else does. The advice is not to be unduly influenced by others.",
+  "A": "This takes it literally.",
+  "B": "This takes it literally.",
+  "C": "It is not about the number of friends."
+ },
+ "eng-321": {
+  "why": "Solitary confinement means being kept alone. Solitary means lonely or alone.",
+  "A": "Idle means doing nothing.",
+  "B": "Quiet is not the meaning.",
+  "D": "Harsh is not the meaning."
+ },
+ "eng-322": {
+  "why": "Alluring means very attractive and tempting.",
+  "B": "Intricate means complicated.",
+  "C": "Deceptive means misleading.",
+  "D": "Interesting is weaker and not the meaning."
+ },
+ "eng-323": {
+  "why": "Detrimental means harmful.",
+  "A": "Paramount means most important.",
+  "B": "Ineffective means not working.",
+  "C": "Necessary is the opposite in sense."
+ },
+ "eng-324": {
+  "why": "Inflexible means refusing to change: unyielding.",
+  "A": "Certain means sure.",
+  "B": "Relaxed is the opposite.",
+  "C": "Permanent is about time."
+ },
+ "eng-325": {
+  "why": "Obnoxious means very unpleasant and offensive.",
+  "A": "Prudent means wise.",
+  "C": "Unpredictable means hard to foresee.",
+  "D": "Queer means strange."
+ },
+ "eng-326": {
+  "why": "To prevail upon someone is to persuade them.",
+  "A": "Provoke means anger.",
+  "C": "Cajole means coax by flattery, which is narrower.",
+  "D": "Force is not the meaning."
+ },
+ "eng-327": {
+  "why": "Arduous means requiring great effort: strenuous.",
+  "A": "Severe means harsh or serious.",
+  "B": "Heavy is not the exact meaning.",
+  "D": "Enjoyable is the opposite."
+ },
+ "eng-328": {
+  "why": "Concurrently means at the same time: simultaneously.",
+  "A": "Consecutively means one after another.",
+  "B": "Alternatively means by turns.",
+  "C": "Immediately means at once."
+ },
+ "eng-329": {
+  "why": "To review is to look at again carefully: re-examine.",
+  "B": "Recount means count again or tell.",
+  "C": "Inspect means examine, but not again.",
+  "D": "Return means give back."
+ },
+ "eng-330": {
+  "why": "Stamina is the energy to keep going for a long time.",
+  "A": "Courage is bravery.",
+  "C": "Determination is will.",
+  "D": "Ability is skill."
+ },
+ "eng-331": {
+  "why": "Sugar is uncountable. 'A little' means a small amount.",
+  "A": "'A few' is for countable nouns.",
+  "B": "'Small sugar' is not idiomatic.",
+  "C": "'Little' alone means hardly any."
+ },
+ "eng-332": {
+  "why": "Talks 'break down' when they fail.",
+  "A": "'Break up' means separate or end a gathering.",
+  "C": "'Break through' means overcome a barrier.",
+  "D": "'Break out' means start suddenly."
+ },
+ "eng-333": {
+  "why": "We have confidence 'in' someone.",
+  "A": "'Confidence for' is wrong.",
+  "B": "'Confidence on' is wrong.",
+  "C": "'Confidence with' is wrong."
+ },
+ "eng-334": {
+  "why": "A third conditional: 'If I had heard ..., I would have stayed'.",
+  "B": "'Will have' does not fit.",
+  "C": "'Will not have' does not fit.",
+  "D": "'Would have not' is the wrong word order."
+ },
+ "eng-335": {
+  "why": "We say 'in bed'.",
+  "A": "'On bed' is wrong.",
+  "B": "'Inside bed' is wrong.",
+  "D": "'Within bed' is wrong."
+ },
+ "eng-336": {
+  "why": "To 'shake off' a habit is to get rid of it.",
+  "B": "'Shake over' is not a phrase.",
+  "C": "'Shake down' means extort.",
+  "D": "'Shake of' is wrong."
+ },
+ "eng-337": {
+  "why": "Nobody sensible would swallow live coals, so 'No one in his right senses will ...'.",
+  "A": "'Anyone' gives the wrong meaning.",
+  "C": "'Everyone' gives the opposite meaning.",
+  "D": "'Each one' gives the wrong meaning."
+ },
+ "eng-338": {
+  "why": "'One of the pupils' is singular, so 'was'.",
+  "A": "'Can able' is ungrammatical.",
+  "C": "'Were' is plural.",
+  "D": "'Are' is plural and present."
+ },
+ "eng-339": {
+  "why": "'He has stopped' is present perfect, so the tag is 'hasn't he?'",
+  "A": "'Doesn't' does not match 'has'.",
+  "B": "A positive tag would need a negative statement.",
+  "D": "'Isn't it' does not match."
+ },
+ "eng-340": {
+  "why": "A possessive pronoun standing alone after 'is' must be 'mine'.",
+  "B": "'Our' needs a noun after it.",
+  "C": "'My' needs a noun after it.",
+  "D": "'Their' needs a noun after it."
+ },
+ "eng-341": {
+  "why": "The m in 'man' is /m/. 'Manager' begins with the same sound.",
+  "A": "'Sing' ends in /ŋ/.",
+  "B": "'Bring' ends in /ŋ/.",
+  "D": "'Finger' has /ŋg/."
+ },
+ "eng-342": {
+  "why": "'Great' ends in /eɪt/, as does 'freight'.",
+  "A": "'Heat' ends in /iːt/.",
+  "C": "'Boast' ends in /əʊst/.",
+  "D": "'Greet' ends in /iːt/."
+ },
+ "eng-343": {
+  "why": "'Leech' ends in /iːtʃ/, as does 'bleach'.",
+  "A": "'Fetch' ends in /etʃ/.",
+  "B": "'Witch' ends in /ɪtʃ/.",
+  "D": "'Lease' ends in /iːs/."
+ },
+ "eng-344": {
+  "why": "'Written' ends in /ɪtn/, as does 'bitten'.",
+  "B": "'Brighter' ends in /aɪtə/.",
+  "C": "'Rotting' ends in /ɒtɪŋ/.",
+  "D": "'Writing' has /aɪ/."
+ },
+ "eng-345": {
+  "why": "'Coffee' ends in /ɒfi/, as does 'toffee'.",
+  "A": "'Curfew' ends in /juː/.",
+  "B": "'Muffle' ends in /ʌfl/.",
+  "C": "'Feeder' ends in /iːdə/."
+ },
+ "eng-346": {
+  "why": "'Conglomerate' is stressed on the second syllable: con-GLO-me-rate.",
+  "A": "The first syllable is weak.",
+  "C": "The third syllable is weak.",
+  "D": "The last syllable is weak."
+ },
+ "eng-347": {
+  "why": "'Defensible' is stressed on the second syllable: de-FEN-si-ble.",
+  "A": "The first syllable is weak.",
+  "C": "The third syllable is weak.",
+  "D": "The last syllable is weak."
+ },
+ "eng-348": {
+  "why": "'Superstitious' is stressed on the third syllable: su-per-STI-tious.",
+  "A": "The first syllable has only secondary stress.",
+  "B": "The second syllable is weak.",
+  "D": "The last syllable is weak."
+ },
+ "eng-349": {
+  "why": "'Bilateral' is stressed on the second syllable: bi-LA-te-ral.",
+  "A": "The first syllable is not the main stress.",
+  "C": "The third syllable is weak.",
+  "D": "The last syllable is weak."
+ },
+ "eng-350": {
+  "why": "'Generally' is stressed on the first syllable: GE-ne-ral-ly.",
+  "B": "The second syllable is weak.",
+  "C": "The third syllable is weak.",
+  "D": "The last syllable is weak."
+ },
+ "eng-351": {
+  "why": "'Elope' is stressed on the second syllable: e-LOPE. The others are stressed on the first.",
+  "A": "GOB-ble: first syllable.",
+  "B": "FAIL-ure: first syllable.",
+  "C": "GOOD-ness: first syllable."
+ },
+ "eng-352": {
+  "why": "'Career' is stressed on the second syllable: ca-REER. The others are stressed on the first.",
+  "A": "CEI-ling: first syllable.",
+  "B": "YOG-hurt: first syllable.",
+  "C": "VAN-quish: first syllable."
+ },
+ "eng-353": {
+  "why": "'Catharsis' is stressed on the second syllable: ca-THAR-sis. The others are stressed on the first.",
+  "A": "LEX-i-cal: first syllable.",
+  "B": "IN-ter-view: first syllable.",
+  "C": "CAR-di-gan: first syllable."
+ },
+ "eng-354": {
+  "why": "'Colonel' (said 'kernel') is stressed on the first syllable: COL-onel. The others are stressed on the second.",
+  "B": "rou-TINE: second syllable.",
+  "C": "con-NIVE: second syllable.",
+  "D": "bal-LOON: second syllable."
+ },
+ "eng-355": {
+  "why": "'Elevate' is stressed on the first syllable: EL-e-vate. The others are stressed on the second.",
+  "A": "vo-RA-cious: second syllable.",
+  "B": "con-GE-nial: second syllable.",
+  "C": "in-TES-tate: second syllable."
+ },
+ "eng-356": {
+  "why": "Essential means absolutely necessary: indispensable.",
+  "A": "Desired means wanted, which is weaker.",
+  "C": "Effective means working well.",
+  "D": "Appropriate means suitable."
+ },
+ "eng-357": {
+  "why": "Reliable means able to be trusted: dependable.",
+  "B": "Realistic means practical.",
+  "C": "Sensible means wise.",
+  "D": "Resolute means determined."
+ },
+ "eng-358": {
+  "why": "A chance of a lifetime is a rare opportunity.",
+  "A": "An advantage is a benefit.",
+  "B": "A privilege is a special right.",
+  "D": "A possibility is something that might happen."
+ },
+ "eng-359": {
+  "why": "Virtuous means morally good: righteous.",
+  "A": "Modest means humble.",
+  "B": "Brave means courageous.",
+  "C": "Normal means ordinary."
+ },
+ "eng-360": {
+  "why": "To hinder is to get in the way of: impede.",
+  "B": "Retarding means slowing down.",
+  "C": "Stopping is too strong.",
+  "D": "Delaying means making late."
+ },
+ "eng-361": {
+  "why": "Lucid means clear and easy to understand.",
+  "A": "Long is about length.",
+  "C": "Prompt means quick.",
+  "D": "Complicated is the opposite."
+ },
+ "eng-362": {
+  "why": "Luminous means giving out light, glowing: bright.",
+  "B": "Colourful is about colour.",
+  "C": "Glaring means harshly bright.",
+  "D": "Beautiful is about looks."
+ },
+ "eng-363": {
+  "why": "'Come off it!' is an informal way to tell someone to stop saying something foolish or untrue.",
+  "A": "'Come through' means survive.",
+  "B": "'Come of it' means result from.",
+  "D": "'Come against' is not idiomatic."
+ },
+ "eng-364": {
+  "why": "'Take up an appointment' means start a job or position.",
+  "A": "'Take in' means absorb or deceive.",
+  "C": "'Take on' means hire or accept work.",
+  "D": "'Take to' means start to like."
+ },
+ "eng-365": {
+  "why": "'Run into' means meet unexpectedly.",
+  "A": "'Run upon' is not idiomatic.",
+  "B": "'Run by' means pass.",
+  "D": "'Run through' means rehearse or pierce."
+ },
+ "eng-366": {
+  "why": "'Count on' means rely on.",
+  "A": "'Count in' means include.",
+  "B": "'Count to' means reach a number.",
+  "C": "'Count with' is not the phrase."
+ },
+ "eng-367": {
+  "why": "'Hold on' (or 'hold the line') means wait on the phone.",
+  "A": "'Hold off' means delay.",
+  "B": "'Hold up' means delay or rob.",
+  "D": "'Hold the line' would work without a preposition, but the expected phrasal verb is 'hold on'."
+ },
+ "eng-368": {
+  "why": "A negative statement ('shouldn't') takes a positive tag with the same auxiliary: 'should he?'",
+  "A": "'Isn't it' does not match.",
+  "B": "'Would' does not match 'should'.",
+  "D": "The subject is 'he', not 'it'."
+ },
+ "eng-369": {
+  "why": "'But' joins two contrasting ideas: she tried hard but failed.",
+  "B": "'However' needs a semicolon or a new sentence.",
+  "C": "'So' shows result.",
+  "D": "'And' does not show contrast."
+ },
+ "eng-370": {
+  "why": "'Give in' means yield or surrender to demands.",
+  "A": "'Give off' means emit.",
+  "B": "'Give away' means donate or reveal.",
+  "C": "'Give over' means stop."
+ },
+ "eng-371": {
+  "why": "In negative sentences with uncountable nouns like time, use 'much': not much time.",
+  "A": "'Some' is used in positive sentences.",
+  "C": "'Plenty' does not follow 'not'.",
+  "D": "'Not any time' means none, which is too strong here."
+ },
+ "eng-372": {
+  "why": "'Ought to have built' means he should have, but has not. So he has not built a house yet.",
+  "A": "Nothing says he is unhappy with his pay.",
+  "C": "There is no house being built.",
+  "D": "The sentence says he has plenty of money."
+ },
+ "eng-373": {
+  "why": "Latitude means freedom to act or choose.",
+  "A": "Advice is guidance.",
+  "C": "Luxury is comfort.",
+  "D": "Variety is diversity."
+ },
+ "eng-374": {
+  "why": "Humdrum means dull and unchanging: monotonous.",
+  "A": "Busy is the opposite.",
+  "B": "Careless is unrelated.",
+  "D": "Humble means modest."
+ },
+ "eng-375": {
+  "why": "Impeccable means without fault.",
+  "A": "Serious is about manner.",
+  "B": "Dangerous is the opposite.",
+  "D": "Rigid means inflexible."
+ },
+ "eng-376": {
+  "why": "Impertinence is rudeness and lack of respect.",
+  "A": "Timidity is shyness.",
+  "B": "Indifference is not caring.",
+  "D": "Cheating is dishonesty."
+ },
+ "eng-377": {
+  "why": "An abridged book is shortened.",
+  "A": "Edited means corrected or prepared.",
+  "B": "Detailed is the opposite.",
+  "D": "Revised means updated."
+ },
+ "eng-378": {
+  "why": "Charred means partly burnt and blackened.",
+  "A": "Destroyed is too general.",
+  "B": "Vandalised means deliberately damaged.",
+  "C": "Broken does not mean burnt."
+ },
+ "eng-379": {
+  "why": "Concurrently means at the same time: simultaneously.",
+  "A": "Consecutively means one after another.",
+  "B": "Alternatively means by turns.",
+  "C": "Immediately means at once."
+ },
+ "eng-380": {
+  "why": "To wane is to decrease gradually: decline.",
+  "A": "Disappear is too strong.",
+  "B": "Change is too vague.",
+  "C": "Disperse means scatter."
+ },
+ "eng-381": {
+  "why": "To impair is to weaken or damage.",
+  "A": "Attack is too strong.",
+  "B": "Terminate means end.",
+  "D": "Reduce is not quite the meaning."
+ },
+ "eng-382": {
+  "why": "Comical means funny in a silly way: ridiculous.",
+  "A": "Shabby means worn out.",
+  "C": "Strange is not the exact meaning.",
+  "D": "Awkward means clumsy."
+ },
+ "eng-383": {
+  "why": "The sweeping was finished before he arrived, so use the past perfect: 'had swept'.",
+  "B": "Present perfect does not fit a past story.",
+  "C": "Present continuous does not fit.",
+  "D": "Future does not fit."
+ },
+ "eng-384": {
+  "why": "'Should not have issued' criticises a past action that was a mistake.",
+  "A": "'Must not issue' is a present prohibition.",
+  "B": "'Ought not to issue' is about the present or future.",
+  "D": "'Will have issued' is future."
+ },
+ "eng-385": {
+  "why": "Questions with uncountable nouns like chalk use 'any'.",
+  "A": "'A chalk' is wrong for the uncountable sense.",
+  "C": "'Many' is for countable nouns.",
+  "D": "'Plenty' needs 'of'."
+ },
+ "eng-386": {
+  "why": "'Result in' means lead to an outcome.",
+  "B": "'Result to' is wrong.",
+  "C": "'Result into' is wrong.",
+  "D": "'Result through' is wrong."
+ },
+ "eng-387": {
+  "why": "An action in progress when another happened uses the past continuous: 'was having'.",
+  "A": "'Is having' is present.",
+  "C": "'Had' would suggest they ate after the knock.",
+  "D": "'Has had' is present perfect."
+ },
+ "eng-388": {
+  "why": "After 'all', use 'that': 'all that the president said'.",
+  "A": "'All what' is not standard.",
+  "B": "'All which' is not standard.",
+  "D": "'Those' does not fit."
+ },
+ "eng-389": {
+  "why": "When comparing two things, use the comparative: 'more difficult'.",
+  "A": "'Most' is for three or more.",
+  "B": "'The much difficult' is ungrammatical.",
+  "C": "'The most difficult' is for three or more."
+ },
+ "eng-390": {
+  "why": "The main clause uses 'will', so the tag is 'won't it?'",
+  "A": "'Wouldn't' does not match 'will'.",
+  "B": "'Isn't it' does not match.",
+  "D": "'Can't' does not match."
+ },
+ "eng-391": {
+  "why": "'Besides' adds another reason: the rent is high, and besides, the location is poor.",
+  "A": "'Therefore' shows result.",
+  "C": "'Nevertheless' shows contrast.",
+  "D": "'In as much as' shows reason and does not fit."
+ },
+ "eng-392": {
+  "why": "'Keep your shirt on' means stay calm and don't get angry.",
+  "A": "It is not about commitment.",
+  "C": "It is not about joining.",
+  "D": "This takes the idiom literally."
+ },
+ "eng-393": {
+  "why": "A clinging child stays very close to a parent and wants their constant attention: possessive or dependent.",
+  "B": "Clinging to a particular person like a sister takes it too literally.",
+  "C": "A bully is aggressive, not clingy.",
+  "D": "It is not about looks."
+ },
+ "eng-394": {
+  "why": "'Not unfavourable' (a double negative) means favourable: her result was good.",
+  "A": "A good result met expectations.",
+  "C": "Nothing says it failed to earn admission.",
+  "D": "She did not fail."
+ },
+ "eng-395": {
+  "why": "To 'brush up on' a skill is to improve it by practising again.",
+  "B": "This takes it literally.",
+  "C": "It is not about playing.",
+  "D": "It is not about history."
+ },
+ "eng-396": {
+  "why": "To 'pass for' something is to be accepted as it: she could be taken for a beauty queen.",
+  "B": "This is the wrong meaning of 'pass'.",
+  "C": "She is not acting.",
+  "D": "This takes 'pass' literally."
+ },
+ "eng-397": {
+  "why": "'I can't wait' means I am very eager: she is excited.",
+  "B": "This is the opposite.",
+  "C": "This takes 'wait' literally.",
+  "D": "This is the opposite."
+ },
+ "eng-398": {
+  "why": "To 'get your act together' means to get organised and work properly.",
+  "B": "It is not about speed.",
+  "C": "This takes 'act' literally.",
+  "D": "This makes no sense."
+ },
+ "eng-399": {
+  "why": "A curt nod is short and rudely abrupt. The opposite is polite.",
+  "A": "Rude is a synonym.",
+  "C": "Shocking is not the opposite.",
+  "D": "Gentle is close, but polite is the direct opposite of curt."
+ },
+ "eng-400": {
+  "why": "Cursory means quick and not thorough. The opposite is lasting (long).",
+  "A": "Concise means short.",
+  "B": "Brief is a synonym.",
+  "D": "Sententious means preachy."
+ },
+ "eng-401": {
+  "why": "Frosty means cold and unfriendly. The opposite is cordial, warm and friendly.",
+  "B": "Amenable means willing.",
+  "C": "Frugal means thrifty.",
+  "D": "Fraudulent means dishonest."
+ },
+ "eng-402": {
+  "why": "Heinous means very wicked. The opposite is laudable, deserving praise.",
+  "B": "Deplorable is a synonym.",
+  "C": "Forgettable is unrelated.",
+  "D": "Indelible means permanent."
+ },
+ "eng-403": {
+  "why": "Plebs are ordinary common people. The opposite is the elite, the top class.",
+  "B": "The middle class is in between.",
+  "C": "Politicians are a profession.",
+  "D": "The masses is a synonym."
+ },
+ "eng-404": {
+  "why": "Appalling means very bad. The opposite is pleasant.",
+  "A": "Cloudy is about weather.",
+  "C": "Complex is about difficulty.",
+  "D": "Simple is about difficulty."
+ },
+ "eng-405": {
+  "why": "To wax is to grow or increase. The opposite is decreasing.",
+  "B": "Increasing is a synonym.",
+  "C": "Wavering means unsteady.",
+  "D": "Happening is unrelated."
+ },
+ "eng-406": {
+  "why": "Mordant wit is sharp and biting. The opposite is kind.",
+  "A": "Scathing is a synonym.",
+  "B": "Caustic is a synonym.",
+  "C": "Withering is a synonym."
+ },
+ "eng-407": {
+  "why": "On the verge of means on the brink of, about to happen.",
+  "B": "Summit is the top.",
+  "C": "Height is a measure.",
+  "D": "Shore is the edge of the sea."
+ },
+ "eng-408": {
+  "why": "Feeble means weak.",
+  "A": "Loving is unrelated.",
+  "C": "Fat is unrelated.",
+  "D": "Quiet is unrelated."
+ },
+ "eng-409": {
+  "why": "'Eternal' here means never-ending, constant.",
+  "B": "Useless is unrelated.",
+  "C": "Open is unrelated.",
+  "D": "Strong is unrelated."
+ },
+ "eng-410": {
+  "why": "'A nose for' something is a natural instinct for finding it.",
+  "B": "A command is an order.",
+  "C": "A soft comment is unrelated.",
+  "D": "A cynical statement is unrelated."
+ },
+ "eng-411": {
+  "why": "'Averse to' means opposed to or disliking.",
+  "B": "'Averse with' is wrong.",
+  "C": "'Averse for' is wrong.",
+  "D": "'Averse from' is old-fashioned and not the standard answer."
+ },
+ "eng-412": {
+  "why": "The correct spelling is 'onomatopoeia': o-no-ma-to-POE-ia.",
+  "B": "Misspelt.",
+  "C": "Misspelt.",
+  "D": "Misspelt; it is missing the e."
+ },
+ "eng-413": {
+  "why": "Outlandish means strange and unusual.",
+  "A": "Outdated means old-fashioned.",
+  "C": "Unique means one of a kind, which is not the exact meaning.",
+  "D": "Foreign means from another country."
+ },
+ "eng-414": {
+  "why": "Dominant here means most noticeable: outstanding.",
+  "A": "Admirable means worthy of praise.",
+  "C": "Suitable means fitting.",
+  "D": "Influential means having influence."
+ },
+ "eng-415": {
+  "why": "To applaud someone is to praise them: commended.",
+  "A": "Adored means loved.",
+  "C": "Encouraged means gave confidence.",
+  "D": "Recommended means suggested."
+ },
+ "eng-416": {
+  "why": "'Just in time' means not late, with little time to spare.",
+  "B": "'Just after time' is not idiomatic.",
+  "C": "'Just before time' is not idiomatic.",
+  "D": "'Just at time' is not idiomatic."
+ },
+ "eng-417": {
+  "why": "'Beside oneself with worry' means extremely worried.",
+  "A": "'At themselves' is wrong.",
+  "B": "'Upon themselves' is wrong.",
+  "C": "'Within themselves' is wrong."
+ },
+ "eng-418": {
+  "why": "'Claim' takes 'to' + infinitive. For a past event use the perfect infinitive: 'claims to have seen'.",
+  "A": "'Claim seeing' is wrong.",
+  "C": "'Claim having seen' is wrong.",
+  "D": "'To be seeing' is continuous and wrong."
+ },
+ "eng-419": {
+  "why": "'Made of' gives the material something is made from: made of leather.",
+  "A": "'Made on' is wrong.",
+  "C": "'Made with' lists ingredients, not the main material.",
+  "D": "'Made by' gives the maker."
+ },
+ "eng-420": {
+  "why": "'Queer' here means strange or odd, as in feeling unwell or unusual.",
+  "A": "Fine is the opposite.",
+  "C": "Strong is unrelated.",
+  "D": "Tired is not the meaning."
+ },
+ "eng-421": {
+  "why": "To decline an offer is to turn it down: reject.",
+  "A": "To ignore is to take no notice of.",
+  "B": "To deny is to say something is untrue.",
+  "C": "To snub is to insult by ignoring."
+ },
+ "eng-422": {
+  "why": "Benevolence is kindness and generosity to others: charity.",
+  "A": "Affluence is wealth.",
+  "B": "Sincerity is honesty.",
+  "D": "An association is a group."
+ },
+ "eng-423": {
+  "why": "Inimical means harmful or hostile.",
+  "A": "Unhelpful is too mild.",
+  "B": "Unimportant is unrelated.",
+  "D": "Useless means of no use, not damaging."
+ },
+ "eng-424": {
+  "why": "Most qualified here means best fitted for the job: suitable.",
+  "B": "Accommodating means obliging.",
+  "C": "Responsible means trustworthy.",
+  "D": "Interesting means holding attention."
+ },
+ "eng-425": {
+  "why": "Inanimate means not alive: lifeless.",
+  "A": "Lively is the opposite.",
+  "B": "Fascinating means very interesting.",
+  "C": "Precious means valuable."
+ },
+ "eng-426": {
+  "why": "A lame excuse is weak and unconvincing: unsatisfactory.",
+  "A": "Verbose means wordy.",
+  "B": "Precise means exact.",
+  "D": "Unconditional means without conditions."
+ },
+ "eng-427": {
+  "why": "A candid opinion is honest and open: frank.",
+  "A": "Quick is about speed.",
+  "B": "Brief is about length.",
+  "D": "Hurried is about speed."
+ },
+ "eng-428": {
+  "why": "The adjective 'jealous' takes 'of': jealous of other people.",
+  "B": "'Jealous at' is wrong.",
+  "C": "'Jealous about' is used for things, not people, here.",
+  "D": "'Jealous with' is wrong."
+ },
+ "eng-429": {
+  "why": "'The rich' means rich people, which is plural, so it takes 'don't'.",
+  "A": "'Doesn't' is singular.",
+  "C": "'Do pity' is positive, but the sentence says it is sad, so a negative is needed.",
+  "D": "'Did' is past tense and positive."
+ },
+ "eng-430": {
+  "why": "After a verb, use the object pronoun: hit Jane and me.",
+  "B": "'I' is a subject pronoun.",
+  "C": "'Myself' is reflexive and needs 'I' as subject.",
+  "D": "'Mine' is possessive."
+ },
+ "eng-431": {
+  "why": "'It is (about) time' is followed by the past tense: it is time you went.",
+  "A": "Present tense is wrong after this phrase.",
+  "B": "Present perfect is wrong.",
+  "D": "'Should go' is wrong after this phrase."
+ },
+ "eng-432": {
+  "why": "The subject is 'one', which is singular: one of his friends is.",
+  "B": "'Are' agrees with 'friends', the wrong word.",
+  "C": "'Have been' is plural.",
+  "D": "'Were' is plural."
+ },
+ "eng-433": {
+  "why": "After 'does', use the base form of the verb: does Omar live.",
+  "A": "The past form is wrong after 'does'.",
+  "B": "'Lives' doubles the s that 'does' already carries.",
+  "D": "The -ing form is wrong after 'does'."
+ },
+ "eng-434": {
+  "why": "In 'secretary general' the main word is 'secretary', so the plural is 'secretaries general'.",
+  "B": "Adds the s to the wrong word.",
+  "C": "Wrong plural with a stray apostrophe.",
+  "D": "This is a possessive, not a plural."
+ },
+ "eng-435": {
+  "why": "Adjective order is opinion, then shape, then material: beautiful round wooden table.",
+  "A": "Puts shape before opinion.",
+  "B": "Puts material first.",
+  "C": "Grammatical but drops the round and wooden description, so it is not the best fit."
+ },
+ "eng-436": {
+  "why": "Inadvertently means without meaning to: unintentionally.",
+  "A": "Automatically means by itself.",
+  "B": "Hurriedly means quickly.",
+  "C": "Carelessly suggests blame, not lack of intent."
+ },
+ "eng-437": {
+  "why": "Magnificent means impressively beautiful: splendid.",
+  "A": "Real means genuine.",
+  "C": "Colourful is about colour.",
+  "D": "Fine is too weak."
+ },
+ "eng-438": {
+  "why": "To verify is to check and confirm: ascertain.",
+  "A": "Support means back up.",
+  "B": "Improve means make better.",
+  "C": "Correct means fix."
+ },
+ "eng-439": {
+  "why": "Obstinate means refusing to change your mind: stubborn.",
+  "A": "Proud means self-satisfied.",
+  "C": "Careless means not careful.",
+  "D": "Rude means impolite."
+ },
+ "eng-440": {
+  "why": "Prescribed textbooks are the officially recommended ones.",
+  "A": "Highlighted means pointed out.",
+  "B": "Right is too vague.",
+  "C": "Actual means real."
+ },
+ "eng-441": {
+  "why": "The fixed phrase is 'my sympathies are with' someone.",
+  "A": "'Sympathies on' is wrong.",
+  "B": "'Sympathies to' is not the standard phrase here.",
+  "D": "'Sympathies about' is wrong."
+ },
+ "eng-442": {
+  "why": "'At this very moment' needs the present continuous passive: is being considered.",
+  "A": "Past continuous does not fit 'this moment'.",
+  "B": "Simple present does not show an action in progress.",
+  "D": "Past tense does not fit."
+ },
+ "eng-443": {
+  "why": "'In spite of' is followed by a noun phrase and shows contrast: he built despite the orders.",
+  "B": "'Besides' adds, it does not contrast.",
+  "C": "'But for' means without.",
+  "D": "'Although' needs a full clause with a verb."
+ },
+ "eng-444": {
+  "why": "'In the event of' means if something happens.",
+  "B": "'In view of' means because of.",
+  "C": "'In view to' is wrong.",
+  "D": "'In place of' means instead of."
+ },
+ "eng-445": {
+  "why": "'Set a dog on' someone means make it attack them.",
+  "A": "'Set off' means start a journey.",
+  "C": "'Unto' is old-fashioned and wrong here.",
+  "D": "'Into' is wrong."
+ },
+ "eng-446": {
+  "why": "The past participle 'given' describes the task: the task that was given to them.",
+  "A": "'Giving' would mean the task gave something.",
+  "C": "The base form cannot describe the noun here.",
+  "D": "'Gave' would need a subject."
+ },
+ "eng-447": {
+  "why": "Each boy looked at his own face, so use the reflexive 'themselves'.",
+  "A": "'Oneself' is for a general person, not two boys.",
+  "B": "'Each other' would mean they drew one another.",
+  "C": "'One another' would also mean they drew one another."
+ },
+ "eng-448": {
+  "why": "'Hardly a day passes without' means nearly every day.",
+  "A": "'That' does not fit.",
+  "C": "'While' does not fit.",
+  "D": "'When' does not fit."
+ },
+ "eng-449": {
+  "why": "A habit in the present uses the simple present, matching 'opens': he says.",
+  "B": "'Saying' needs a helping verb.",
+  "C": "Past tense does not match 'opens'.",
+  "D": "'Say' does not agree with 'he'."
+ },
+ "eng-450": {
+  "why": "The idiom is 'as best they could', with no extra 'as'.",
+  "A": "'As they could' loses the meaning.",
+  "B": "Has an extra 'as'.",
+  "D": "Word order is wrong."
+ },
+ "eng-451": {
+  "why": "Incensed means very angry: enraged.",
+  "B": "Disappointed is sad, not angry.",
+  "C": "Displeased is too mild.",
+  "D": "Frightened means scared."
+ },
+ "eng-452": {
+  "why": "Catastrophic means causing great damage: disastrous.",
+  "A": "Unfortunate is too mild.",
+  "C": "Devilish means evil.",
+  "D": "Infuriating means making angry."
+ },
+ "eng-453": {
+  "why": "Valuable means worth a lot of money: costly.",
+  "A": "Beautiful is about looks.",
+  "C": "Useful is about use.",
+  "D": "Admirable means worthy of respect."
+ },
+ "eng-454": {
+  "why": "Irrevocable means cannot be changed or undone: irreversible.",
+  "A": "Inapplicable means not relevant.",
+  "B": "Unacceptable means not allowed.",
+  "D": "Irregular means not even."
+ },
+ "eng-455": {
+  "why": "A fitting speech suits the occasion: appropriate.",
+  "A": "Short is about length.",
+  "B": "Improved means made better.",
+  "D": "Brief is about length."
+ },
+ "eng-456": {
+  "why": "'August' as an adjective means respected and dignified: honourable.",
+  "A": "This confuses it with the month.",
+  "B": "Popular means well liked.",
+  "C": "Crowded means full of people."
+ },
+ "eng-457": {
+  "why": "A disorderly class is badly behaved: unruly.",
+  "B": "Lawless means without law, too strong.",
+  "C": "Aggressive means hostile.",
+  "D": "Unrestrained means without limits."
+ },
+ "eng-458": {
+  "why": "Substantially correct means correct in most respects: largely.",
+  "A": "Completely is too strong.",
+  "C": "Probably is about likelihood.",
+  "D": "Understandably is unrelated."
+ },
+ "eng-459": {
+  "why": "'Take off' here means become successful or popular quickly.",
+  "A": "'Take out' means remove.",
+  "C": "'Take of' is wrong.",
+  "D": "'Take up' means begin."
+ },
+ "eng-460": {
+  "why": "'Look out for' means watch for someone.",
+  "B": "'Look at' means view.",
+  "C": "'Look to' means rely on.",
+  "D": "'Look on' means watch without helping."
+ },
+ "eng-461": {
+  "why": "The taking happened before the report, so use the perfect infinitive: reported to have taken.",
+  "A": "Simple infinitive does not show it was earlier.",
+  "C": "'To having' is wrong.",
+  "D": "Continuous does not fit a finished act."
+ },
+ "eng-462": {
+  "why": "'Make someone do' takes the bare infinitive without 'to'.",
+  "B": "'To swallow' is wrong after 'made him'.",
+  "C": "Past form is wrong.",
+  "D": "'To have swallowed' is wrong."
+ },
+ "eng-463": {
+  "why": "'Blow up' means destroy with explosives.",
+  "A": "'Blow out' means put out a flame.",
+  "B": "'Blow off' means remove by blowing.",
+  "C": "'Blow through' is wrong here."
+ },
+ "eng-464": {
+  "why": "Reported speech about yesterday shifts back to the past: he had to leave.",
+  "A": "'Has to have' is wrong.",
+  "B": "Present perfect does not fit 'yesterday'.",
+  "D": "Past continuous does not express the need to leave."
+ },
+ "eng-465": {
+  "why": "'In case' means if: in case he comes.",
+  "A": "'Should he come' would need inversion.",
+  "B": "'Should in case' is wrong.",
+  "D": "'Whether' introduces a choice."
+ },
+ "eng-466": {
+  "why": "'Many a' + singular noun takes a singular verb: many a player wants.",
+  "A": "'Wants' is a state verb, not used in the continuous.",
+  "C": "'Want' is plural.",
+  "D": "'Have' is plural."
+ },
+ "eng-467": {
+  "why": "'Be supposed to' means be expected to: you are supposed to know.",
+  "B": "Missing 'are'.",
+  "C": "'Suppose' changes the meaning.",
+  "D": "Missing the d."
+ },
+ "eng-468": {
+  "why": "An action in progress in the past, passive: was being questioned.",
+  "A": "'Was been' is wrong.",
+  "B": "'Was been' and missing -ed.",
+  "D": "Missing -ed."
+ },
+ "eng-469": {
+  "why": "With two items, the second is 'the other'.",
+  "A": "'Either' means one or the other.",
+  "B": "'Another' is for one more of many.",
+  "C": "'Each' means every one."
+ },
+ "eng-470": {
+  "why": "'Between a rock and a hard place' means facing a choice where every option is bad.",
+  "A": "This takes it literally.",
+  "B": "Nothing about dreaming.",
+  "C": "This takes it literally."
+ },
+ "eng-471": {
+  "why": "'Like a bear with a sore head' means very bad-tempered: grumpy.",
+  "A": "A bully attacks others.",
+  "C": "It is not about looks.",
+  "D": "Quiet is the opposite."
+ },
+ "eng-472": {
+  "why": "Giving someone 'a bumpy ride' means giving them a difficult time.",
+  "A": "This is the opposite.",
+  "B": "This takes it literally.",
+  "D": "This takes it literally."
+ },
+ "eng-473": {
+  "why": "'Doesn't have to' means it is not necessary, so he may go if he wants.",
+  "B": "This refers to the past.",
+  "C": "'Must not' is a prohibition.",
+  "D": "'Should not' is advice against."
+ },
+ "eng-474": {
+  "why": "To be hedged in is to be surrounded and hemmed in.",
+  "B": "Killing is not mentioned.",
+  "C": "Exposed means revealed.",
+  "D": "Caught is not quite it; he is surrounded."
+ },
+ "eng-475": {
+  "why": "'Hand-to-mouth' means earning just enough to survive day by day.",
+  "A": "This takes 'hand' literally.",
+  "B": "Voracious and avaricious mean greedy.",
+  "D": "This takes it literally."
+ },
+ "eng-476": {
+  "why": "Debilitated means weakened. The opposite is invigorated, made strong.",
+  "A": "Destroyed is near a synonym.",
+  "C": "Isolated means cut off.",
+  "D": "Weakened is a synonym."
+ },
+ "eng-477": {
+  "why": "A plagiarised copy is copied from someone else. The opposite is an original.",
+  "A": "Annotated means with notes.",
+  "B": "Used means second-hand.",
+  "D": "Revised means updated."
+ },
+ "eng-478": {
+  "why": "Taken aback means surprised. The opposite is unmoved.",
+  "A": "Nonplussed is a synonym.",
+  "B": "Shocked is a synonym.",
+  "D": "Surprised is a synonym."
+ },
+ "eng-479": {
+  "why": "The correct phrase is 'with regard to'.",
+  "A": "'As regard to' is wrong; it is 'as regards'.",
+  "C": "'In regard of' is wrong.",
+  "D": "'With regards to' wrongly adds an s."
+ },
+ "eng-480": {
+  "why": "Adjective order is opinion, then participle describing type, then material: an attractive carved wooden tray.",
+  "A": "Opinion is out of order.",
+  "B": "Material is out of order.",
+  "D": "Opinion is out of order."
+ },
+ "eng-481": {
+  "why": "The fixed phrase is 'step by step'.",
+  "A": "'Step from step' is wrong.",
+  "C": "Wrong phrase.",
+  "D": "Wrong plural."
+ },
+ "eng-482": {
+  "why": "'Several' goes directly before a plural noun: several reasons.",
+  "A": "'Concerned' does not fit.",
+  "C": "'Plenty' needs 'of'.",
+  "D": "'Myriad of' would need 'a'."
+ },
+ "eng-483": {
+  "why": "We sit 'in' silence, and eyes 'roam' a room when looking around it.",
+  "A": "'Under the silence' is wrong.",
+  "B": "'Over the silence' is wrong.",
+  "D": "'Along the silence' is wrong."
+ },
+ "eng-484": {
+  "why": "A library lends books to readers.",
+  "A": "Readers borrow; the library lends.",
+  "C": "Renting means for payment.",
+  "D": "'Loaning' is less standard than lending here."
+ },
+ "eng-485": {
+  "why": "In a time clause about the future, use the simple present: until it stops.",
+  "A": "'Will' is not used after 'until'.",
+  "B": "Past tense does not fit.",
+  "D": "Possible, but the simple present is the standard answer."
+ },
+ "eng-486": {
+  "why": "Historic means important in history: a historic event.",
+  "A": "Historical means about the past.",
+  "B": "Historicity means whether something really happened.",
+  "D": "Wrong structure."
+ },
+ "eng-487": {
+  "why": "A fluent speaker speaks smoothly and well: eloquent.",
+  "B": "Superficial means shallow.",
+  "C": "Insightful means wise.",
+  "D": "Persuasive means convincing."
+ },
+ "eng-488": {
+  "why": "An urge is a strong desire.",
+  "A": "A compulsion is an irresistible force.",
+  "C": "A need is a requirement.",
+  "D": "Courage is bravery."
+ },
+ "eng-489": {
+  "why": "A thick forest has trees close together: dense.",
+  "A": "Tight is wrong.",
+  "B": "Deep is about distance in.",
+  "D": "Close is not the usual word."
+ },
+ "eng-490": {
+  "why": "Timely means at the right time: prompt.",
+  "A": "Suitable means fitting.",
+  "B": "Accurate means exact.",
+  "D": "Major means important."
+ },
+ "eng-491": {
+  "why": "Scrupulous means very careful and thorough: painstaking.",
+  "B": "Ambitious means wanting success.",
+  "C": "Pleasant means nice.",
+  "D": "Daring means bold."
+ },
+ "eng-492": {
+  "why": "A tricky situation is hard to handle: difficult.",
+  "A": "Deceitful means dishonest.",
+  "B": "Trivial means unimportant.",
+  "C": "Unexpected means surprising."
+ },
+ "eng-493": {
+  "why": "Impeccable means without any fault: faultless.",
+  "A": "Erroneous is the opposite.",
+  "B": "Correct is too weak.",
+  "C": "Satisfactory is too weak."
+ },
+ "eng-494": {
+  "why": "A marked change is clear and noticeable: significant.",
+  "B": "Real is too vague.",
+  "C": "Full is unrelated.",
+  "D": "Complete is unrelated."
+ },
+ "eng-495": {
+  "why": "Directed to write means told to: instructed.",
+  "A": "Advised means suggested.",
+  "C": "Persuaded means convinced.",
+  "D": "Forced is too strong."
+ },
+ "eng-496": {
+  "why": "'Every one' is singular and 'seem' is a state verb: every one seems.",
+  "A": "Continuous is wrong with 'seem'.",
+  "B": "Continuous is wrong with 'seem'.",
+  "C": "'Seem' is plural."
+ },
+ "eng-497": {
+  "why": "A positive statement with 'should' takes the negative tag 'shouldn't we?'",
+  "A": "'Shall' does not match.",
+  "B": "Word order is wrong.",
+  "C": "'Isn't it' does not match."
+ },
+ "eng-498": {
+  "why": "With 'either ... or', the verb agrees with the nearer subject, 'you': you have.",
+  "A": "'Has' agrees with 'he', the farther subject.",
+  "C": "Past tense does not fit.",
+  "D": "'Was' is singular and past."
+ },
+ "eng-499": {
+  "why": "A third conditional uses 'would have' + past participle: would not have missed.",
+  "B": "'Ought not to miss' is wrong.",
+  "C": "'Shall have missed' is wrong.",
+  "D": "'May have missed' changes the meaning."
+ },
+ "eng-500": {
+  "why": "'Would rather ... than' takes the bare infinitive on both sides: appeal than accept.",
+  "A": "'Instead of accepting' does not pair with 'rather'.",
+  "B": "'Than accepting' should match 'appeal'.",
+  "C": "'Accepts' is wrong."
+ }
+}

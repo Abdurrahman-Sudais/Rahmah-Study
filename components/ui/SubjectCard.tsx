@@ -11,7 +11,7 @@ export function SubjectCard({ subject, best, comingSoon }: { subject: Subject; b
       <span className="text-body font-semibold text-ink">{SUBJECT_LABEL[subject]}</span>
       <span className="text-small text-muted">{comingSoon ? 'Coming soon' : best === null ? 'Not tried yet' : `Best: ${best}%`}</span>
       <span className="h-1.5 w-full overflow-hidden rounded-[3px] bg-subtle" aria-hidden="true">
-        <span className="block h-full rounded-[3px] bg-primary" style={{ width: `${best ?? 0}%` }} />
+        <span className="block h-full rounded-[3px] bg-primary animate-grow-x" style={{ width: `${best ?? 0}%` }} />
       </span>
     </>
   )
@@ -20,7 +20,7 @@ export function SubjectCard({ subject, best, comingSoon }: { subject: Subject; b
   return (
     <Link
       href={`/practice?subject=${subject}`}
-      className="flex flex-col gap-2 rounded-md border border-border bg-surface p-4 transition hover:border-border-strong active:scale-[0.98]"
+      className="flex flex-col gap-2 rounded-md border border-border bg-surface p-4 transition duration-200 hover:-translate-y-0.5 hover:border-border-strong hover:shadow-sm active:translate-y-0 active:scale-[0.98]"
       aria-label={`${SUBJECT_LABEL[subject]}, best score ${best === null ? 'none yet' : best + ' percent'}. Practise ${SUBJECT_LABEL[subject]}`}
     >
       {inner}

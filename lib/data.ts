@@ -66,8 +66,10 @@ export async function getAttempts(supabase: Awaited<ReturnType<typeof createClie
 /** How many questions each subject has. A subject with none yet is shown as "Coming soon". Server only (answer key table). */
 export const getQuestionCounts = cache(async function getQuestionCounts(): Promise<Record<Subject, number>> {
   const counts = Object.fromEntries(SUBJECTS.map((s) => [s, 0])) as Record<Subject, number>
-  const { data } = await createAdminClient().from('questions').select('subject').in('subject', [...SUBJECTS])
-  for (const r of data ?? []) if (r.subject in counts) counts[r.subject as Subject]++
+  // One count per subject (a head request: no rows sent), so the 1,000-row page limit doesn't apply.
+  const db = createAdminClient()
+  const results = await Promise.all(SUBJECTS.map((s) => db.from('questions').select('id', { count: 'exact', head: true }).eq('subject', s)))
+  SUBJECTS.forEach((s, i) => (counts[s] = results[i].count ?? 0))
   return counts
 })
 

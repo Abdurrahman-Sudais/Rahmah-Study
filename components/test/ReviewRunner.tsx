@@ -8,7 +8,7 @@ import { OptionTile, type OptionState } from '@/components/ui/OptionTile'
 import { SourceTag } from '@/components/ui/SourceTag'
 import type { CellState } from '@/components/ui/GridCell'
 import { QuestionGrid } from './QuestionGrid'
-import { CHOICES, SUBJECT_LABEL, type Choice, type Subject, type TestSubject } from '@/lib/types'
+import { CHOICES, SUBJECT_LABEL, type Choice, type Explanation, type Subject, type TestSubject } from '@/lib/types'
 
 export interface ReviewItem {
   id: string
@@ -18,6 +18,7 @@ export interface ReviewItem {
   options: Record<Choice, string>
   answer: Choice
   chosen: Choice | null
+  explanation?: Explanation | undefined
 }
 
 type Filter = 'all' | 'wrong' | 'skipped'
@@ -87,7 +88,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
         </div>
       </header>
 
-      <main id="main" className="mx-auto grid max-w-[1440px] gap-4 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
+      <main id="main" className="animate-fade mx-auto grid max-w-[1440px] gap-4 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
         <div className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
           <div role="radiogroup" aria-label="Show" className="flex gap-2">
             <ChoiceChip label={`All ${items.length}`} selected={filter === 'all'} onSelect={() => pickFilter('all')} />
@@ -99,7 +100,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
             <p className="rounded-md border border-border bg-surface p-5 text-body">{filter === 'wrong' ? 'No wrong answers here. 🌹' : 'You answered every question.'}</p>
           ) : (
             <>
-              <article className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 lg:p-8" aria-labelledby="rq-heading">
+              <article key={item.id} className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 animate-slide-in lg:p-8" aria-labelledby="rq-heading">
                 <div className="flex items-center justify-between gap-2">
                   <SourceTag source={item.source} />
                   <h2 id="rq-heading" ref={headingRef} tabIndex={-1} className="text-label text-muted outline-none">
@@ -108,7 +109,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
                 </div>
                 <p className="whitespace-pre-line text-body-lg lg:text-h3 lg:font-normal">{item.question}</p>
               </article>
-              <div className="flex flex-col gap-3" aria-label="Options">
+              <div key={`o-${item.id}`} className="flex flex-col gap-3 animate-slide-in [animation-delay:50ms]" aria-label="Options">
                 {CHOICES.map((c) => (
                   <OptionTile key={c} letter={c} text={item.options[c]} state={tileState(c)} readOnly />
                 ))}
@@ -148,18 +149,50 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
 }
 
 function Feedback({ item }: { item: ReviewItem }) {
-  if (item.chosen === item.answer)
-    return (
-      <p className="flex items-center gap-3 rounded-md bg-mint px-4 py-3 text-body font-semibold text-primary" role="status">
-        <Icon name="check" size={20} /> You got this one right.
-      </p>
-    )
+  const right = item.chosen === item.answer
+  const ex = item.explanation
+  const others = CHOICES.filter((c) => c !== item.answer && c !== item.chosen && ex?.[c])
   return (
-    <div className={`flex items-center gap-3 rounded-md px-4 py-3 ${item.chosen ? 'bg-wrong-tint' : 'bg-subtle'}`} role="status">
-      <Icon name="x" size={20} className={item.chosen ? 'text-wrong' : 'text-muted'} />
-      <p className="text-body font-semibold">
-        {item.chosen ? `You chose ${item.chosen} — the answer is ${item.answer}` : `Skipped — the answer is ${item.answer}`}
-      </p>
-    </div>
+    <section key={item.id} className="flex flex-col gap-3 animate-rise" aria-label="Explanation">
+      {right ? (
+        <p className="flex items-center gap-3 rounded-md bg-mint px-4 py-3 text-body font-semibold text-primary" role="status">
+          <Icon name="check" size={20} /> You got this one right.
+        </p>
+      ) : (
+        <div className={`flex items-center gap-3 rounded-md px-4 py-3 ${item.chosen ? 'bg-wrong-tint' : 'bg-subtle'}`} role="status">
+          <Icon name="x" size={20} className={item.chosen ? 'text-wrong' : 'text-muted'} />
+          <p className="text-body font-semibold">
+            {item.chosen ? `You chose ${item.chosen}. The answer is ${item.answer}.` : `You skipped this. The answer is ${item.answer}.`}
+          </p>
+        </div>
+      )}
+      {ex && (
+        <div className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 lg:p-6">
+          <div className="flex flex-col gap-1.5">
+            <h3 className="text-label text-primary">Why {item.answer} is correct</h3>
+            <p className="text-body leading-relaxed">{ex.why}</p>
+          </div>
+          {item.chosen && !right && ex[item.chosen] && (
+            <div className="flex flex-col gap-1.5 rounded-md bg-wrong-tint p-4">
+              <h3 className="text-label text-wrong">Why {item.chosen} is wrong</h3>
+              <p className="text-body leading-relaxed">{ex[item.chosen]}</p>
+            </div>
+          )}
+          {others.length > 0 && (
+            <div className="flex flex-col gap-2 border-t border-border pt-4">
+              <h3 className="text-label text-muted">The other options</h3>
+              <ul className="flex flex-col gap-2">
+                {others.map((c) => (
+                  <li key={c} className="flex gap-3 text-body">
+                    <span className="grid size-6 shrink-0 place-items-center rounded-full bg-subtle text-caption font-semibold">{c}</span>
+                    <span className="leading-relaxed text-muted">{ex[c]}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      )}
+    </section>
   )
 }

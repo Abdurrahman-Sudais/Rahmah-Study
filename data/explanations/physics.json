@@ -1,0 +1,3068 @@
+{
+ "phy-001": {
+  "why": "Relative velocity for objects moving in the same direction is the difference of their speeds: 130 − 100 = 30 km/h. To someone in the slower car, the faster car seems to pull ahead at 30 km/h.",
+  "B": "130 km/h is the speed measured from the ground, not from the slower car.",
+  "C": "200 km/h has no basis in the numbers given.",
+  "D": "230 km/h is the sum. You add speeds only when the cars move in opposite directions."
+ },
+ "phy-002": {
+  "why": "Without air resistance, every object falls with the same acceleration g, whatever its mass. So the stone and the feather land together. This was shown on the Moon by the Apollo 15 astronaut.",
+  "A": "With no air there is no wind to blow the feather.",
+  "C": "The feather is only slower in air because of air resistance.",
+  "D": "Heavier objects do not fall faster when air resistance is ignored."
+ },
+ "phy-003": {
+  "why": "Acceleration = change in velocity ÷ time = (45 − 25) ÷ 10 = 20 ÷ 10 = 2 m/s².",
+  "B": "5 m/s² comes from dividing the final speed 45 by 10 and rounding, which ignores the starting speed.",
+  "C": "20 is the change in velocity. You must still divide by the time.",
+  "D": "25 is the starting speed."
+ },
+ "phy-004": {
+  "why": "Mechanical advantage = load ÷ effort = 800 ÷ 400 = 2. Efficiency = MA ÷ VR × 100% = 2 ÷ 6 × 100% = 33.3%.",
+  "A": "55.6% does not come from MA ÷ VR.",
+  "B": "50% would need a velocity ratio of 4.",
+  "D": "22.2% would need a mechanical advantage of about 1.33."
+ },
+ "phy-005": {
+  "why": "Extension e = 30.5 − 30 = 0.5 cm = 0.005 m. Energy stored = ½ × F × e = ½ × 300 × 0.005 = 0.75 J. Always change cm to m first.",
+  "B": "7.5 J comes from using 0.05 m, a units mistake.",
+  "C": "75 J comes from using 0.5 m.",
+  "D": "750 J comes from leaving the extension in cm and not halving."
+ },
+ "phy-006": {
+  "why": "Pressure is passed equally through a liquid (Pascal's principle). Force = pressure × area = 100 × 3 = 300 N.",
+  "B": "200 N would need an area of 2 m².",
+  "C": "150 N would need an area of 1.5 m².",
+  "D": "100 N is just the pressure value, not a force."
+ },
+ "phy-007": {
+  "why": "A density bottle holds an exact, fixed volume. Weighing it empty, with powder, with powder and water, and with water alone gives an accurate relative density for powders.",
+  "B": "A eureka can measures displaced volume of large solids, not powders.",
+  "C": "A pipette measures a fixed volume of liquid.",
+  "D": "A burette delivers variable amounts of liquid in titration."
+ },
+ "phy-008": {
+  "why": "Alcohol freezes at about −115 °C, while mercury freezes at −39 °C. So alcohol can measure very low temperatures, such as in polar regions.",
+  "A": "Low density is not why alcohol is chosen.",
+  "C": "A high specific heat capacity is actually a disadvantage, since the thermometer responds slowly.",
+  "D": "A low boiling point (78 °C) is a disadvantage, as it cannot measure high temperatures."
+ },
+ "phy-009": {
+  "why": "Angular velocity ω = linear speed ÷ radius = 1 ÷ 0.5 = 2 rad/s.",
+  "A": "8 rad/s does not follow from v ÷ r.",
+  "B": "4 rad/s would need a radius of 0.25 m.",
+  "D": "1 rad/s would need a radius of 1 m."
+ },
+ "phy-010": {
+  "why": "Force = mg = 1 × 10 = 10 N. Extension = 1.2 cm = 0.012 m. Force constant k = F ÷ e = 10 ÷ 0.012 = 833 N/m.",
+  "A": "866 N/m is a miscalculation.",
+  "C": "769 N/m would need an extension of 1.3 cm.",
+  "D": "667 N/m would need an extension of 1.5 cm."
+ },
+ "phy-011": {
+  "why": "Real weight = mg = 2 × 10 = 20 N. Upthrust = density × volume × g = 1 × 1 × 10 = 10 N. Apparent weight = 20 − 10 = 10 N.",
+  "A": "20 N is the real weight, before upthrust is subtracted.",
+  "C": "2 N is the mass, not a weight.",
+  "D": "1 N has no basis in the calculation."
+ },
+ "phy-012": {
+  "why": "A metre rule's smallest division is 1 mm. The least error you can make in reading it is half of that, 0.5 mm.",
+  "A": "0.1 mm is too fine for a metre rule. That is the reading of a vernier caliper.",
+  "B": "1.0 mm is the smallest division, not the least error.",
+  "D": "0.2 mm has no basis for a metre rule."
+ },
+ "phy-013": {
+  "why": "A vector quantity needs both size and direction. Displacement is distance in a stated direction, like 5 m east.",
+  "A": "Temperature is a scalar, it has size only.",
+  "B": "Distance is a scalar.",
+  "D": "Mass is a scalar."
+ },
+ "phy-014": {
+  "why": "Torque (turning effect) and momentum (mass × velocity) both have direction, so they are vectors. Electrical potential and kinetic energy have size only, so they are scalars.",
+  "B": "Electrical potential is a scalar.",
+  "C": "Both electrical potential and kinetic energy are scalars.",
+  "D": "Kinetic energy is a scalar."
+ },
+ "phy-015": {
+  "why": "A wheel spins about its axle (rotational motion) while the whole car moves forward (translational motion). It has both at once.",
+  "A": "The wheel is not vibrating to and fro.",
+  "B": "The motion is not random. It follows the road.",
+  "C": "Oscillatory motion is back-and-forth movement, like a pendulum."
+ },
+ "phy-016": {
+  "why": "Use v² = u² + 2as with u = 0. v² = 0 + 2 × 3 × 24 = 144, so v = 12 m/s.",
+  "B": "144 is v². You must take the square root.",
+  "C": "72 is 3 × 24, missing the factor of 2 and the square root.",
+  "D": "36 has no basis in the formula."
+ },
+ "phy-017": {
+  "why": "Escape velocity v = √(2gR) = √(2 × 10 × 6.4 × 10⁶) = √(1.28 × 10⁸) ≈ 11 300 m/s = 11.3 km/s.",
+  "A": "25.3 km/s is too large.",
+  "B": "4.2 km/s is too small.",
+  "C": "4.0 km/s is too small."
+ },
+ "phy-018": {
+  "why": "For three non-parallel forces in equilibrium, their lines of action must all pass through one point. Otherwise they would create a turning effect.",
+  "A": "Non-parallel forces cannot have parallel lines of action.",
+  "B": "Forces in equilibrium are represented by both magnitude and direction (the triangle of forces).",
+  "C": "Direction alone is not enough. Magnitudes matter too."
+ },
+ "phy-019": {
+  "why": "Potential energy at the top changes fully into kinetic energy at the bottom. KE = mgh = 20 × 10 × 10 = 2000 J.",
+  "A": "200 J is mg × 1, missing a factor of 10.",
+  "B": "4000 J doubles the right answer.",
+  "D": "500 J has no basis."
+ },
+ "phy-020": {
+  "why": "In myopia, the eye focuses distant light in front of the retina. A concave (diverging) lens spreads the light out so it focuses on the retina.",
+  "A": "Mirrors are not used to correct eyesight.",
+  "C": "Prisms do not correct short sight.",
+  "D": "A convex lens corrects long sight (hypermetropia)."
+ },
+ "phy-021": {
+  "why": "The magnetic force on a moving charge is F = qvB sin θ. When moving parallel to the field, θ = 0, so sin θ = 0 and the force is zero. The particle keeps going in a straight line.",
+  "B": "A curve needs a force, but there is none.",
+  "C": "A parabola happens in an electric field, not here.",
+  "D": "There is no force to curve it outwards."
+ },
+ "phy-022": {
+  "why": "Low humidity means the air holds little water vapour. Water molecules can escape into the dry air easily, so evaporation is rapid.",
+  "A": "The temperature may drop because of evaporation, but the main effect is rapid evaporation.",
+  "B": "Slow evaporation happens when the air is humid.",
+  "C": "Evaporation cools water. It does not heat it."
+ },
+ "phy-023": {
+  "why": "Gravity weakens with the square of distance from the earth's centre. At 4R, the acceleration is g ÷ 4² = g ÷ 16.",
+  "B": "g/4 forgets to square the distance.",
+  "C": "4/g has the wrong form.",
+  "D": "16/g has the wrong form."
+ },
+ "phy-024": {
+  "why": "Chemical energy changes directly to light in burning, glow sticks and fireflies. Electrical energy changes directly to light in bulbs and LEDs. Sound cannot be changed directly into light.",
+  "A": "Sound cannot be changed directly into light.",
+  "B": "Sound cannot be changed directly into light.",
+  "C": "Sound cannot be changed directly into light."
+ },
+ "phy-025": {
+  "why": "Friction wastes energy as heat. So more friction means less useful work out, which lowers efficiency.",
+  "A": "Efficiency is always less than 1 (100%) in real machines.",
+  "C": "Velocity ratio depends only on the machine's design (distances moved), not on friction.",
+  "D": "Friction lowers mechanical advantage."
+ },
+ "phy-026": {
+  "why": "A telescope collects light from distant objects and magnifies them. It is used to view stars and planets.",
+  "A": "Prism binoculars are for distant objects on earth.",
+  "C": "A film projector throws images onto a screen.",
+  "D": "A microscope magnifies tiny nearby objects."
+ },
+ "phy-027": {
+  "why": "For an astronomical telescope, magnifying power = focal length of objective ÷ focal length of eyepiece = 30 ÷ 3 = 10.",
+  "A": "60 does not follow from the formula.",
+  "C": "30 is just the objective's focal length.",
+  "D": "90 is 30 × 3, which multiplies instead of divides."
+ },
+ "phy-028": {
+  "why": "The two walks form a right-angled triangle. Displacement = √(1² + 1²) = √2 km. Since both sides are equal, the angle is 45°, so the direction is N 45° E.",
+  "B": "The size should be √2 km, and the angle 45°.",
+  "C": "The size should be √2 km, and the angle 45°.",
+  "D": "The angle should be 45°, not 60°."
+ },
+ "phy-029": {
+  "why": "Mass stays the same since nothing spills. Mass = 400 × 0.9 = 360 g. New volume = mass ÷ new density = 360 ÷ 0.6 = 600 cm³.",
+  "A": "1360 cm³ has no basis.",
+  "C": "240 cm³ comes from multiplying 400 by 0.6.",
+  "D": "8000 cm³ has no basis."
+ },
+ "phy-030": {
+  "why": "Natural radioactive substances give out three kinds of radiation: alpha (α) particles, beta (β) particles and gamma (γ) rays.",
+  "A": "This misses gamma rays.",
+  "B": "X-rays are not produced by natural radioactive decay.",
+  "D": "X-rays are not produced by natural radioactive decay, and α and β are missing."
+ },
+ "phy-031": {
+  "why": "A plane mirror image is the same size as the object. It is not magnified.",
+  "A": "The image is upright (erect), which is true.",
+  "B": "Left and right are swapped (lateral inversion), which is true.",
+  "C": "The image is as far behind as the object is in front, which is true."
+ },
+ "phy-032": {
+  "why": "Burning fuel gives heat, which makes steam drive the engine (kinetic). The engine turns the generator (electrical). The lamp gives out light and also some heat.",
+  "A": "Heat cannot go straight to electrical in a steam engine. It first becomes motion.",
+  "B": "The chain starts with heat, not kinetic energy.",
+  "D": "The chain starts with heat, not electrical energy."
+ },
+ "phy-033": {
+  "why": "Each colour has a different speed in glass, so each bends by a different amount. Violet bends most and red least, spreading white light into a spectrum. This is dispersion.",
+  "A": "All light is electromagnetic, but that does not explain the separation.",
+  "B": "The prism does not contain colours. The colours come from the white light.",
+  "D": "Total internal reflection does not separate colours."
+ },
+ "phy-034": {
+  "why": "Nuclear fusion is when light nuclei, such as hydrogen, join to form a heavier nucleus, releasing huge energy. It powers the sun.",
+  "B": "Fission is when a heavy nucleus splits into smaller ones.",
+  "C": "A chain reaction is a series of fissions that keep going.",
+  "D": "Radioactive decay is the spontaneous breakdown of an unstable nucleus."
+ },
+ "phy-035": {
+  "why": "Light travels in straight lines (rectilinear propagation). An opaque object blocks the light, making a shadow. Eclipses are huge shadows of the moon or the earth.",
+  "A": "Refraction is the bending of light between materials.",
+  "B": "Reflection is the bouncing of light off surfaces.",
+  "C": "Diffraction is the spreading of light around edges."
+ },
+ "phy-036": {
+  "why": "An accumulator (lead-acid battery) has very low internal resistance, so it can give large currents, for example to start a car.",
+  "A": "A Leclanché cell has fairly high internal resistance.",
+  "B": "A Daniell cell has fairly high internal resistance.",
+  "C": "A torch battery (dry cell) has fairly high internal resistance."
+ },
+ "phy-037": {
+  "why": "In circular motion at constant speed, the direction keeps changing. A change of direction is a change in velocity, so there is an acceleration towards the centre.",
+  "A": "Oscillatory motion is back and forth.",
+  "C": "Rotational motion is spinning about an axis.",
+  "D": "Rectilinear motion is in a straight line, with no change of direction."
+ },
+ "phy-038": {
+  "why": "Centripetal force F = mv² ÷ r. It is needed to keep an object moving in a circle.",
+  "B": "This has the wrong form.",
+  "C": "This has the wrong form.",
+  "D": "This has the wrong form."
+ },
+ "phy-039": {
+  "why": "Momentum is conserved. The gun and bullet start at rest, so the gun's backward momentum equals the bullet's forward momentum. 0.05 × 100 = 5 × v, so v = 1 m/s.",
+  "A": "0.5 m/s would need half the bullet momentum.",
+  "B": "1.5 m/s has no basis.",
+  "D": "2 m/s would need double the bullet momentum."
+ },
+ "phy-040": {
+  "why": "The period T = 2π√(L/g), so T depends on √L. If L becomes 4 times longer, T becomes √4 = 2 times longer.",
+  "A": "4 forgets the square root.",
+  "B": "π/2 has no basis.",
+  "C": "1/4 is the wrong direction and forgets the square root."
+ },
+ "phy-041": {
+  "why": "Most liquids expand when heated, but water between 0 °C and 4 °C contracts when heated. This is anomalous expansion. Water is densest at 4 °C.",
+  "A": "208 to 212 °C is above water's boiling point.",
+  "B": "−80 to −76 °C is well below freezing.",
+  "D": "Below 0 °C water is ice."
+ },
+ "phy-042": {
+  "why": "Alpha particles are positive, beta particles are negative (electrons), and gamma rays have no charge. So statements i, ii and iii are true.",
+  "A": "Statement iv is false. An alpha particle, not a beta particle, has the mass of a helium nucleus.",
+  "C": "Both iv and v are false.",
+  "D": "Statement v is false. Gamma rays are not charged."
+ },
+ "phy-043": {
+  "why": "Temperature tells you the average kinetic energy of molecules. Heat is the total energy that flows. Different materials need different heat for the same temperature change (specific heat capacity). All three statements are correct.",
+  "A": "This is correct but not the whole answer.",
+  "B": "This is correct but not the whole answer.",
+  "C": "This is correct but not the whole answer."
+ },
+ "phy-044": {
+  "why": "Fingerprints are revealed with powders, chemicals or ultraviolet light, not X-rays.",
+  "A": "X-rays are used in hospitals to photograph bones.",
+  "B": "X-rays (radiotherapy) are used to treat cancer.",
+  "D": "X-rays are used to find hidden cracks in metal."
+ },
+ "phy-045": {
+  "why": "A derived unit is made from base units. The newton is kg m s⁻².",
+  "A": "The kilogram is a base unit.",
+  "B": "The metre is a base unit.",
+  "D": "The second is a base unit."
+ },
+ "phy-046": {
+  "why": "Each tiny region of a magnet is a little magnet. When broken, each piece gets its own north and south pole, so you get two complete smaller magnets.",
+  "B": "Each piece is weaker, not stronger.",
+  "C": "Breaking a magnet does not create an electric field.",
+  "D": "The pieces stay magnetised."
+ },
+ "phy-047": {
+  "why": "A wave written as y = A sin(kx − ωt) has wave number k in front of x. Here k = 1, so the wave number is 1.0 cm⁻¹.",
+  "A": "0.1 cm⁻¹ is a misreading.",
+  "B": "10 cm⁻¹ is a misreading.",
+  "D": "2 cm⁻¹ is a misreading."
+ },
+ "phy-048": {
+  "why": "In a pinhole camera, image height ÷ object height = image distance ÷ object distance. 20 ÷ 40 = v ÷ 30, so v = 15 cm.",
+  "B": "70 cm is 30 + 40, which has no meaning.",
+  "C": "40 cm is the object height.",
+  "D": "50 cm has no basis."
+ },
+ "phy-049": {
+  "why": "A current is induced only when the magnetic field through the coil changes. If neither the magnet nor the solenoid moves, nothing changes, so the needle stays at zero.",
+  "A": "Moving the magnet towards the coil changes the flux.",
+  "C": "Moving the magnet away changes the flux.",
+  "D": "Moving the coil away changes the flux."
+ },
+ "phy-050": {
+  "why": "Starting from rest, s = ½at². 40 = ½ × a × 10² = 50a, so a = 0.8 m/s².",
+  "A": "3.20 m/s² has no basis.",
+  "B": "0.25 m/s² inverts the calculation.",
+  "D": "4.00 m/s² is 40 ÷ 10, which is the average speed, not acceleration."
+ },
+ "phy-051": {
+  "why": "Volume depends on three dimensions, each expanding by α. So the cubic expansivity is about three times the linear expansivity: γ = 3α.",
+  "A": "This has the wrong form.",
+  "B": "This ignores the three dimensions.",
+  "D": "The expansivities add, they do not multiply."
+ },
+ "phy-052": {
+  "why": "Lost voltage is the voltage used up inside the cell: Ir = 4 × 0.55 = 2.2 V.",
+  "A": "4 V is just the current value.",
+  "C": "0.15 V has no basis.",
+  "D": "8 V has no basis."
+ },
+ "phy-053": {
+  "why": "Work done = change in kinetic energy = ½m(v² − u²) = ½ × 1200 × (225 − 100) = 600 × 125 = 75 000 J = 7.5 × 10⁴ J.",
+  "A": "1.95 × 10⁵ J adds the energies instead of subtracting.",
+  "B": "1.35 × 10⁴ J has no basis.",
+  "D": "6.0 × 10⁴ J is the starting kinetic energy only."
+ },
+ "phy-054": {
+  "why": "An a.c. generator uses slip rings, which keep the current alternating. A d.c. generator uses a split-ring commutator, which reverses the connections every half turn so current flows one way.",
+  "A": "A stronger field gives more voltage, but it is still a.c.",
+  "B": "This is the reverse of what is needed.",
+  "C": "Fewer turns gives less voltage, but it is still a.c."
+ },
+ "phy-055": {
+  "why": "The decay constant λ = 0.693 ÷ half-life = 0.693 ÷ 12 = 0.05775 day⁻¹.",
+  "A": "0.8663 has no basis.",
+  "B": "0.04331 has no basis.",
+  "C": "0.17325 has no basis."
+ },
+ "phy-056": {
+  "why": "A pyrometer measures very high temperatures, as in furnaces, from the radiation a hot body gives out, without touching it.",
+  "A": "A thermocouple works by voltage between two metals in contact.",
+  "B": "A resistance thermometer works by change in resistance.",
+  "D": "A gas thermometer works by gas pressure or volume."
+ },
+ "phy-057": {
+  "why": "In a pure (intrinsic) semiconductor, each electron that breaks free leaves a hole. So the number of holes always equals the number of free electrons.",
+  "A": "They are equal, not different.",
+  "B": "More holes than electrons happens in a p-type semiconductor.",
+  "D": "Fewer holes than electrons happens in an n-type semiconductor."
+ },
+ "phy-058": {
+  "why": "First find the starting speed. s = ut + ½at² gives 250 = 10u + ½ × 4 × 100, so u = 5 m/s. Over 20 s: s = 5 × 20 + ½ × 4 × 400 = 900 m. The next 10 s = 900 − 250 = 650 m.",
+  "B": "900 m is the total over 20 s, not the next 10 s.",
+  "C": "800 m has no basis.",
+  "D": "250 m assumes no acceleration."
+ },
+ "phy-059": {
+  "why": "Current I = E ÷ (R + r) = 24 ÷ (5 + 1) = 4 A. Terminal p.d. = IR = 4 × 5 = 20 V.",
+  "A": "18 V has no basis.",
+  "B": "12 V has no basis.",
+  "C": "16 V has no basis."
+ },
+ "phy-060": {
+  "why": "Sound speed changes with the square root of absolute temperature. v = 331 × √(263 ÷ 273) ≈ 325 m/s. Time = 312 ÷ 325 ≈ 0.96 s.",
+  "A": "0.94 s comes from using 331 m/s without the temperature correction.",
+  "C": "0.93 s is too short.",
+  "D": "0.95 s is not precise enough."
+ },
+ "phy-061": {
+  "why": "Pressure = force ÷ area = (kg m s⁻²) ÷ m² = kg m⁻¹ s⁻².",
+  "A": "kg m s⁻² is the unit of force.",
+  "C": "This has the wrong power of m.",
+  "D": "This has the wrong power of s."
+ },
+ "phy-062": {
+  "why": "A floating object displaces its own weight of liquid. Weight 3.06 N means mass 306 g, so it displaces 306 g of liquid. Volume = 306 ÷ 0.9 = 340 cm³.",
+  "A": "510 cm³ is the whole block's volume (306 ÷ 0.6).",
+  "C": "254 cm³ has no basis.",
+  "D": "170 cm³ has no basis."
+ },
+ "phy-063": {
+  "why": "Average speed = total distance ÷ total time. Distances: 30 + 45 + 80 = 155 m. Time: 10 s. Average = 15.5 m/s.",
+  "A": "4.5 m/s has no basis.",
+  "B": "15.0 m/s is the simple average of the speeds, which ignores the different times.",
+  "D": "51.7 m/s has no basis."
+ },
+ "phy-064": {
+  "why": "From rest, h = ½gt² = ½ × 10 × 16 = 80 m.",
+  "A": "20 m forgets to square the time.",
+  "B": "40 m is gt, not ½gt².",
+  "D": "160 m forgets the half."
+ },
+ "phy-065": {
+  "why": "The newton (N) is a derived unit, equal to kg m s⁻².",
+  "A": "The kilogram is a base unit.",
+  "B": "The metre is a base unit.",
+  "C": "The kelvin is a base unit."
+ },
+ "phy-066": {
+  "why": "Law of flotation: a floating object displaces its own weight of the fluid.",
+  "A": "The volume displaced is usually less than the object's volume.",
+  "B": "Mass is also equal, but the law is stated in terms of weight.",
+  "D": "Density is a property, not something displaced."
+ },
+ "phy-067": {
+  "why": "A couple is two equal and opposite parallel forces. They add up to zero, so there is no resultant force, only a turning effect.",
+  "B": "Infinite is not possible.",
+  "C": "The forces point in opposite directions, so they cancel.",
+  "D": "Forces are not multiplied to find a resultant."
+ },
+ "phy-068": {
+  "why": "The slope of a velocity-time graph is acceleration. A straight line means a constant slope, so uniform acceleration.",
+  "B": "Uniform speed would be a flat line.",
+  "C": "Distance is the area under the graph, not the slope.",
+  "D": "Work done is not shown by this graph."
+ },
+ "phy-069": {
+  "why": "A ball inside a bowl returns to the bottom when pushed slightly. That is stable equilibrium.",
+  "A": "A tightrope walker is in unstable equilibrium.",
+  "B": "A ball on a flat table is in neutral equilibrium.",
+  "C": "A ball on top of a dome is in unstable equilibrium."
+ },
+ "phy-070": {
+  "why": "Momentum = mass × velocity. Mass is M and velocity is LT⁻¹, so momentum is MLT⁻¹.",
+  "A": "MLT has the wrong power of T.",
+  "B": "This has the wrong power of L.",
+  "D": "This has the wrong powers."
+ },
+ "phy-071": {
+  "why": "Density = mass ÷ volume. Having measured the volume, you must measure the mass of the liquid.",
+  "A": "Depth is not needed.",
+  "B": "The cylinder's mass alone does not give the liquid's mass.",
+  "D": "Temperature is not part of the density formula."
+ },
+ "phy-072": {
+  "why": "Mass = 400 × 2.5 = 1000 g. Half the volume (200 cm³) is in water, displacing 200 g of water. Reading = 1000 − 200 = 800 g.",
+  "A": "1200 g adds the upthrust instead of subtracting.",
+  "B": "1000 g is the mass in air.",
+  "D": "400 g subtracts too much."
+ },
+ "phy-073": {
+  "why": "Take moments about the pivot at 35 cm. Clockwise: rule's weight at 50 cm, 15 cm away. Anticlockwise: 120 g at 10 cm, 25 cm away. M × 15 = 120 × 25, so M = 200 g.",
+  "A": "60 g has no basis.",
+  "B": "80 g has no basis.",
+  "C": "120 g assumes equal distances."
+ },
+ "phy-074": {
+  "why": "All energy, including sound energy, is measured in joules (J) in SI units.",
+  "A": "Hertz measures frequency.",
+  "B": "Candela measures light intensity.",
+  "C": "Decibel measures sound level, not energy."
+ },
+ "phy-075": {
+  "why": "Modulus of elasticity = stress ÷ strain. Young's modulus is an example.",
+  "B": "This is upside down.",
+  "C": "Stress and strain are not multiplied.",
+  "D": "There is no square root."
+ },
+ "phy-076": {
+  "why": "Inertia is the tendency of a body to stay at rest or keep moving uniformly in a straight line. This is Newton's first law.",
+  "A": "Momentum is mass × velocity.",
+  "C": "Impulse is force × time.",
+  "D": "Energy is the ability to do work."
+ },
+ "phy-077": {
+  "why": "Water pressure increases with depth (P = hρg). The bottom of the dam faces the greatest pressure, so it is made thickest there.",
+  "A": "Pressure is least at the top.",
+  "B": "Pressure is greatest at the bottom, not the middle.",
+  "D": "Equal thickness would be weak at the bottom."
+ },
+ "phy-078": {
+  "why": "The centripetal force points to the centre, while motion is along the circle. The force is always at 90° to the motion, so no work is done (W = Fd cos 90° = 0).",
+  "A": "Fv is power, and it is still zero here.",
+  "C": "This has no physical meaning.",
+  "D": "This has no physical meaning."
+ },
+ "phy-079": {
+  "why": "Maximum range R_max = u² ÷ g, which happens at 45°. Rearranging gives u² ÷ R_max = g, the acceleration due to gravity.",
+  "A": "This does not give a vertical distance.",
+  "C": "This does not give a horizontal distance.",
+  "D": "It is g, not the body's own acceleration in general."
+ },
+ "phy-080": {
+  "why": "Horizontal velocity stays constant in projectile motion. u_x = u cos 45° = 15 × 0.707 = 10.6 m/s. At the top, only the vertical speed is zero.",
+  "A": "0 m/s is the vertical velocity at the top.",
+  "B": "5.6 m/s has no basis.",
+  "D": "15 m/s is the total starting speed."
+ },
+ "phy-081": {
+  "why": "Higher atmospheric pressure pushes down on the water surface and makes it harder for molecules to escape. So it slows evaporation.",
+  "B": "Higher temperature speeds up evaporation.",
+  "C": "A larger surface speeds up evaporation.",
+  "D": "Wind carries vapour away, speeding up evaporation."
+ },
+ "phy-082": {
+  "why": "Frequency = number of oscillations ÷ time = 10 ÷ 8 = 1.25 Hz.",
+  "A": "0.125 Hz is a decimal slip.",
+  "C": "7.50 Hz has no basis.",
+  "D": "8.00 Hz is the time, not frequency."
+ },
+ "phy-083": {
+  "why": "Frequency is the number of waves per second. Its SI unit is the hertz (Hz).",
+  "A": "Metres per second is a unit of speed.",
+  "B": "Seconds measure the period, not frequency.",
+  "D": "Farads measure capacitance."
+ },
+ "phy-084": {
+  "why": "Energy of electromagnetic radiation increases with frequency. Gamma rays have the highest frequency, so they carry the most energy.",
+  "A": "Radio waves have the lowest energy.",
+  "B": "X-rays are energetic but less than gamma rays.",
+  "D": "Ultraviolet is less energetic than X-rays and gamma rays."
+ },
+ "phy-085": {
+  "why": "As air is pumped out, the bell's sound fades, but you can still see the hammer moving. This shows sound needs a medium, while light does not.",
+  "A": "Light passes through the vacuum, so it needs no medium.",
+  "B": "Sound fades in a vacuum, so it does need a medium.",
+  "D": "This experiment does not compare speeds."
+ },
+ "phy-086": {
+  "why": "The metre and the second are fundamental (base) units. Metres per second is a derived unit. So two units are fundamental and one is derived.",
+  "A": "m/s is derived.",
+  "B": "m and s are fundamental.",
+  "C": "All three are SI units."
+ },
+ "phy-087": {
+  "why": "In ³₂He, the bottom number is the proton number (2), and the top number is the mass number (3). Neutrons = 3 − 2 = 1.",
+  "A": "It has two protons, not three.",
+  "C": "It has one neutron, not three.",
+  "D": "It has two protons, not one."
+ },
+ "phy-088": {
+  "why": "Thermionic emission is the release of electrons from a hot metal surface. It is used in cathode ray tubes.",
+  "A": "The photoelectric effect uses light to release electrons.",
+  "C": "Field emission uses a strong electric field.",
+  "D": "Secondary emission happens when fast particles hit a surface."
+ },
+ "phy-089": {
+  "why": "A fuse is a thin wire that melts if the current is too high. This breaks the circuit and protects wiring and appliances from overheating and fire.",
+  "A": "Earthing prevents shocks. A fuse protects against too much current.",
+  "B": "A fuse does not supply electricity.",
+  "C": "A fuse limits current. It does not help it flow."
+ },
+ "phy-090": {
+  "why": "When fast electrons (cathode rays) hit a heavy metal target, they suddenly slow down and produce X-rays. This is how X-ray tubes work.",
+  "A": "Alpha rays come from radioactive nuclei.",
+  "B": "Gamma rays come from nuclei, not electron collisions.",
+  "C": "Ultraviolet rays are produced by much lower energy processes."
+ },
+ "phy-091": {
+  "why": "Cells and batteries store chemical energy, which changes into electrical energy when they are used.",
+  "B": "Heat energy is not stored.",
+  "C": "There are no moving parts storing mechanical energy.",
+  "D": "Nuclear energy is not involved."
+ },
+ "phy-092": {
+  "why": "Lenz's law says the induced current flows in a direction that opposes the change that caused it. This follows from conservation of energy.",
+  "A": "This is Faraday's first law.",
+  "B": "This is Faraday's second law.",
+  "D": "This is the motor effect."
+ },
+ "phy-093": {
+  "why": "I is true: the same mass in a bigger volume means lower density. II is true: the glass heats and expands first, so the mercury drops slightly before rising. III is false: apparent expansion is less than real, because the container also expands.",
+  "A": "Statement II is also true.",
+  "B": "Statement I is also true.",
+  "C": "Statement III is false."
+ },
+ "phy-094": {
+  "why": "Isotopes have the same number of protons (proton number) but different numbers of neutrons. Because chemistry depends on electrons, which equal protons, they have the same chemical properties.",
+  "A": "They also share the same proton number.",
+  "B": "Nucleon number differs between isotopes.",
+  "D": "Nucleon number differs between isotopes."
+ },
+ "phy-095": {
+  "why": "Using 1/f = 1/u + 1/v: 1/20 = 1/30 + 1/v, so 1/v = 1/60 and v = 60 cm. The distance between object and image is 60 − 30 = 30 cm.",
+  "A": "90 cm adds the distances.",
+  "B": "40 cm has no basis.",
+  "D": "20 cm is the focal length."
+ },
+ "phy-096": {
+  "why": "Polarisation only happens with transverse waves. Sound in air is longitudinal, so it cannot be polarised.",
+  "A": "Sound diffracts, which is why you hear around corners.",
+  "C": "Sound reflects, which causes echoes.",
+  "D": "Sound refracts when passing through air at different temperatures."
+ },
+ "phy-097": {
+  "why": "Surface tension pulls a liquid's surface into the smallest possible area. For a given volume, a sphere has the smallest area, so bubbles are round.",
+  "A": "Adhesion is attraction between different substances.",
+  "B": "Capillarity is the rise of liquid in narrow tubes.",
+  "C": "Cohesion is attraction between like molecules. It causes surface tension, but surface tension is the direct cause."
+ },
+ "phy-098": {
+  "why": "The equation has ωt with ω = 200π. Since ω = 2πf, f = 200π ÷ 2π = 100 Hz.",
+  "A": "4 Hz has no basis.",
+  "B": "10 Hz has no basis.",
+  "D": "200 Hz forgets to divide by 2."
+ },
+ "phy-099": {
+  "why": "Efficiency = output power ÷ input power. Ideal primary current = 9 × 45 ÷ 128 ≈ 3.16 A. Because 7.5% is lost, the real primary current is 3.16 ÷ 0.925 ≈ 3.42 A.",
+  "A": "2.93 A multiplies by 0.925 instead of dividing.",
+  "B": "3.16 A ignores efficiency.",
+  "D": "25.6 A uses the turns ratio the wrong way round."
+ },
+ "phy-100": {
+  "why": "Heat needed = mcΔθ = 1 × 4200 × 30 = 126 000 J. Time = energy ÷ power = 126 000 ÷ 1500 = 84 s.",
+  "B": "112 s has no basis.",
+  "C": "130 s has no basis.",
+  "D": "168 s doubles the right answer."
+ },
+ "phy-101": {
+  "why": "With no spillage the mass stays the same. Mass = 0.4 × 20 = 8 kg. Initial volume = mass ÷ initial density = 8 ÷ 0.8 = 10 m³.",
+  "A": "12 m³ does not come from mass ÷ density with these numbers.",
+  "C": "8 is the mass in kg, not the volume.",
+  "D": "5 m³ comes from dividing wrongly; 8 ÷ 0.8 is 10."
+ },
+ "phy-102": {
+  "why": "Hot objects give off heat mainly as infrared radiation, invisible waves just beyond red light. You feel it as warmth.",
+  "A": "X-rays come from very high-energy processes, not ordinary hot objects.",
+  "B": "Only very hot objects glow with visible light; heat radiation is mainly infrared.",
+  "D": "Solar energy is energy from the sun, not the name of the radiation."
+ },
+ "phy-103": {
+  "why": "At night the grass cools. Water vapour in the air touching it condenses into small droplets called dew.",
+  "A": "Hail is balls of ice falling from storm clouds.",
+  "C": "Fog is tiny droplets suspended in the air near the ground, reducing visibility.",
+  "D": "Mist is a thin fog in the air, not drops sitting on grass."
+ },
+ "phy-104": {
+  "why": "A vapour is saturated when as many molecules leave the liquid as return to it each second. This balance is a dynamic equilibrium.",
+  "B": "If more molecules returned than left, the vapour would be condensing, not in equilibrium.",
+  "C": "Saturation does not depend on the temperature changing.",
+  "D": "Vapour pressure equals atmospheric pressure at the boiling point, not at saturation in general."
+ },
+ "phy-105": {
+  "why": "Use PV = nRT with T = 27 + 273 = 300 K. P = nRT ÷ V = (1 × 8.3 × 300) ÷ 0.01 = 249 000 = 2.49 × 10⁵ N/m².",
+  "A": "2.49 × 10⁴ is ten times too small; check that V = 10⁻² m³.",
+  "B": "2.24 × 10⁴ uses the wrong numbers and the wrong power of ten.",
+  "D": "2.24 × 10⁵ uses 273 K or 22.4 instead of 300 K."
+ },
+ "phy-106": {
+  "why": "How much an object radiates depends on its surface (dull black radiates most), its surface area and its temperature. Density does not affect it.",
+  "A": "The nature of the surface matters: dull black surfaces radiate more than shiny ones.",
+  "C": "A larger surface area radiates more.",
+  "D": "Hotter objects radiate much more."
+ },
+ "phy-107": {
+  "why": "Frequency f = v ÷ λ = 420 ÷ 42 = 10 Hz. Period T = 1 ÷ f = 1 ÷ 10 = 0.1 s.",
+  "A": "1.2 s is not consistent with v = fλ here.",
+  "B": "1.0 s would be a frequency of 1 Hz, but the frequency is 10 Hz.",
+  "C": "0.5 s would be a frequency of 2 Hz."
+ },
+ "phy-108": {
+  "why": "Sound is a vibration passed from particle to particle, so it needs a material medium. As air is pumped out, there are fewer particles to carry it, and the sound fades.",
+  "A": "Wavelength is not the reason; with no air the sound cannot travel at all.",
+  "B": "Sound passes through glass; the bell is heard well while air is present.",
+  "D": "Sound cannot travel through a vacuum; that is the point of the experiment."
+ },
+ "phy-109": {
+  "why": "Thunder rolls on because the sound reflects many times off clouds, hills and the ground, and the reflections merge into a long rumble. That is reverberation.",
+  "A": "Diffraction is bending around obstacles; it does not prolong sound.",
+  "B": "Refraction bends sound but does not make it last.",
+  "C": "Superposition is waves adding together; it is not the cause of the long rumble."
+ },
+ "phy-110": {
+  "why": "If the soldiers' regular steps match the bridge's natural frequency, the bridge vibrates with growing amplitude (resonance) and may collapse. Breaking step avoids this.",
+  "A": "All bridges oscillate a little; the danger is resonance.",
+  "C": "Swinging is not the specific danger.",
+  "D": "Small vibrations always happen; resonance makes them dangerously large."
+ },
+ "phy-111": {
+  "why": "Power P = 1 ÷ f (f in metres). f = 1 ÷ 4.0 = 0.25 m.",
+  "A": "2.50 m is 10 times too large.",
+  "B": "0.03 m does not come from 1 ÷ 4.",
+  "C": "5.00 m has no basis in the formula."
+ },
+ "phy-112": {
+  "why": "Magnification m = v ÷ u = 3, with v = 24 cm, so u = 8 cm. Then 1/f = 1/u + 1/v = 1/8 + 1/24 = 4/24, so f = 6 cm.",
+  "A": "16 cm comes from subtracting distances, not from the mirror formula.",
+  "C": "8 cm is the object distance, not the focal length.",
+  "D": "12 cm is half of 24, which would be the focal length only for a same-size image at C."
+ },
+ "phy-113": {
+  "why": "Displacement (distance in a stated direction) and torque (turning effect about an axis) both have magnitude and direction, so both are vectors.",
+  "A": "Power is a scalar.",
+  "B": "Distance is a scalar.",
+  "D": "Speed is a scalar."
+ },
+ "phy-114": {
+  "why": "For an ideal (frictionless) machine, MA = VR. For a wheel and axle, VR = R ÷ r, so MA = R ÷ r.",
+  "A": "The ratio is not squared.",
+  "B": "r ÷ R is upside down and would be less than 1.",
+  "C": "This is upside down and squared."
+ },
+ "phy-115": {
+  "why": "In a purely capacitive a.c. circuit, current leads the voltage by a quarter cycle, so the voltage lags the current by 90°.",
+  "A": "180° would mean the two are exactly opposite.",
+  "C": "60° is not the phase difference for a pure capacitor.",
+  "D": "30° is not the phase difference for a pure capacitor."
+ },
+ "phy-116": {
+  "why": "1/32 = (1/2)⁵, so 5 half-lives are needed. 5 × 50 = 250 days.",
+  "B": "150 days is 3 half-lives, leaving 1/8.",
+  "C": "300 days is 6 half-lives, leaving 1/64.",
+  "D": "200 days is 4 half-lives, leaving 1/16."
+ },
+ "phy-117": {
+  "why": "F = qvB sin θ, so sin θ = F ÷ (qvB) = 8.0 × 10⁻¹⁴ ÷ (1.6 × 10⁻¹⁹ × 10⁶ × 1) = 0.5. θ = 30°.",
+  "A": "sin 60° is about 0.87, not 0.5.",
+  "B": "At 90° the force would be the maximum, 1.6 × 10⁻¹³ N.",
+  "D": "sin 45° is about 0.71, not 0.5."
+ },
+ "phy-118": {
+  "why": "Weight is the pull of gravity on a body, and mass is the amount of matter in it. Both (i) and (ii) are correct.",
+  "B": "(iii) is false: weight is greatest at the poles, where g is largest.",
+  "C": "(iv) is false: mass is the same everywhere.",
+  "D": "Both (iii) and (iv) are false."
+ },
+ "phy-119": {
+  "why": "Elastic materials return to their original shape and size when the stretching force is removed.",
+  "B": "Elastomers are rubber-like materials, an example of elastic materials, not the property itself.",
+  "C": "Plastic materials stay deformed after the force is removed.",
+  "D": "Thermoplastics soften when heated; this is about heat, not stretching."
+ },
+ "phy-120": {
+  "why": "Atmospheric pressure = hρg = 0.735 × 13600 × 10 ≈ 1.0 × 10⁵ Pa. Water pressure = 30 × 1000 × 10 = 3.0 × 10⁵ Pa. Total = 4.0 × 10⁵ N/m².",
+  "B": "3.0 × 10⁵ is only the water's pressure; atmospheric pressure must be added.",
+  "C": "2.0 × 10⁵ does not match either part.",
+  "D": "1.0 × 10⁵ is only the atmospheric pressure."
+ },
+ "phy-121": {
+  "why": "East and north are at right angles, so use Pythagoras: √(40² + 30²) = √2500 = 50 m.",
+  "A": "10 m is the difference 40 − 30, which ignores the right angle.",
+  "B": "35 m is the average, not the resultant.",
+  "D": "70 m is the total distance walked, not the displacement."
+ },
+ "phy-122": {
+  "why": "All three statements are true: positive means fewer electrons than protons, negative means extra electrons, and current is a flow of charge.",
+  "A": "True, but B and C are also true.",
+  "B": "True, but A and C are also true.",
+  "C": "True, but A and B are also true."
+ },
+ "phy-123": {
+  "why": "Cathode rays are streams of fast-moving electrons given off by the cathode of a discharge tube.",
+  "A": "They are particles, bent by electric and magnetic fields, not electromagnetic waves.",
+  "B": "Protons are positive; cathode rays are negative.",
+  "C": "Neutrons are uncharged; cathode rays are bent by fields."
+ },
+ "phy-124": {
+  "why": "Pressure falls uniformly from 760 mmHg at 0 km to 0 at 80 km. At 20 km, a quarter of the way up, it has lost a quarter: 760 × 3/4 = 570 mmHg.",
+  "A": "380 mmHg is the pressure halfway up, at 40 km.",
+  "C": "190 mmHg is the pressure three quarters of the way up, at 60 km.",
+  "D": "480 mmHg does not follow a uniform decrease."
+ },
+ "phy-125": {
+  "why": "At 5 m the stone has fallen half its height. Half its potential energy has become kinetic energy, so KE = ½ × initial PE.",
+  "A": "On the ground all the PE has become KE, so the KE there is twice as much.",
+  "B": "Energy is conserved; KE can never exceed the initial PE.",
+  "C": "KE equals the full initial PE only at ground level."
+ },
+ "phy-126": {
+  "why": "Volume of bob = (4/3)π(3)³ = 36π cm³. This equals the volume of water raised: πr² × 1 = 36π. So r² = 36 and r = 6 cm.",
+  "A": "12 cm gives r² = 144, which is too much volume.",
+  "B": "1 cm would raise the water far more.",
+  "C": "3 cm is the bob's radius, not the cylinder's."
+ },
+ "phy-127": {
+  "why": "When two forces act in the same direction (angle 0°), they add fully, giving the largest resultant.",
+  "A": "At 45° the resultant is less than the full sum.",
+  "C": "At 90° the resultant is √(F₁² + F₂²), less than the sum.",
+  "D": "At 180° they act in opposite directions and the resultant is smallest."
+ },
+ "phy-128": {
+  "why": "Efficiency = MA ÷ VR × 100%. Friction and moving parts make MA smaller than VR, so efficiency is always under 100%.",
+  "A": "Work output is always less than work input.",
+  "B": "The load can be smaller than the effort in some machines, and this does not explain efficiency.",
+  "C": "Effort can be smaller than the load in a machine; that is the point of using one."
+ },
+ "phy-129": {
+  "why": "Heat flows from the warm water into the ice by conduction where they touch. The cold water then sinks and warm water rises, setting up convection currents that cool the rest.",
+  "A": "Convection currents also carry the cooling through the water.",
+  "B": "Conduction is also needed, where the ice touches the water and glass.",
+  "D": "Radiation plays very little part here."
+ },
+ "phy-130": {
+  "why": "When a mirror turns through an angle θ, the reflected ray turns through 2θ. 2 × 10° = 20°.",
+  "A": "70° is twice the angle of incidence, not twice the rotation.",
+  "B": "45° is 35° + 10°, which is not the rule.",
+  "C": "25° is 35° − 10°, which is not the rule."
+ },
+ "phy-131": {
+  "why": "An astronomical telescope gives an upside-down image, which is fine for stars. A terrestrial telescope adds an erecting lens so the image is the right way up.",
+  "A": "Sharpness is not the extra lens's job.",
+  "B": "The image is already inverted; the extra lens turns it upright.",
+  "C": "Magnification is set by the objective and eyepiece."
+ },
+ "phy-132": {
+  "why": "Upthrust = loss of weight. In oil: 0.25 − 0.17 = 0.08 N. In water: 0.25 − 0.15 = 0.10 N. Ratio 0.08 : 0.10 = 4 : 5.",
+  "A": "3 : 5 does not come from the weight losses.",
+  "C": "7 : 10 compares the wrong values.",
+  "D": "13 : 10 is greater than 1, but oil gives less upthrust than water."
+ },
+ "phy-133": {
+  "why": "MA = load ÷ effort = 500 ÷ 250 = 2. VR = R ÷ r = 0.4 ÷ 0.1 = 4. Efficiency = MA ÷ VR × 100% = 2 ÷ 4 × 100% = 50%.",
+  "A": "20% does not follow from these values.",
+  "B": "40% does not follow from these values.",
+  "D": "60% does not follow from these values."
+ },
+ "phy-134": {
+  "why": "Pressure difference = hρg, so h = P ÷ (ρg) = 16 500 ÷ (1100 × 10) = 1.5 m.",
+  "A": "0.5 m is a third of the correct value.",
+  "B": "0.6 m does not come from the formula.",
+  "D": "2.0 m does not come from the formula."
+ },
+ "phy-135": {
+  "why": "Gravitational force follows an inverse square law: F ∝ 1/d². Tripling the distance makes the force 1/3² = 1/9.",
+  "A": "One half would mean doubling the distance with an inverse (not square) law.",
+  "B": "One third treats the force as inversely proportional to distance, not distance squared.",
+  "C": "One quarter is what doubling the distance gives."
+ },
+ "phy-136": {
+  "why": "Two 10 N forces at right angles give a resultant √(10² + 10²) = 10√2 N. Since they are equal, it points midway between north and east: N 45° E.",
+  "A": "20 N is the simple sum, which applies only when the forces point the same way.",
+  "B": "20 N is wrong, and west is the wrong direction.",
+  "C": "The size is right, but the direction should be east of north."
+ },
+ "phy-137": {
+  "why": "30 revolutions in 6 s is 5 revolutions per second. Each revolution is 2π rad, so ω = 5 × 2π = 10π rad/s.",
+  "A": "5 is the revolutions per second, not radians.",
+  "B": "6 has no basis here.",
+  "C": "5π leaves out the factor of 2 in 2π."
+ },
+ "phy-138": {
+  "why": "Apparent depth = real depth ÷ refractive index = 9 ÷ 1.5 = 6 cm. The coin appears raised by 9 − 6 = 3 cm.",
+  "B": "5 cm does not come from the calculation.",
+  "C": "6 cm is the apparent depth, not the displacement.",
+  "D": "8 cm has no basis here."
+ },
+ "phy-139": {
+  "why": "Hot water rises out of the engine and cooled water sinks back. Air also flows across the radiator fins. Heat is carried away mainly by convection.",
+  "A": "Radiation plays a smaller part.",
+  "B": "Conduction passes heat through the metal, but the main removal is by moving fluids (convection).",
+  "D": "Radiation and conduction alone are not the main process."
+ },
+ "phy-140": {
+  "why": "Energy stored = ½kx² = ½ × 500 × 0.02² = 0.1 J. This becomes PE: mgh = 0.1, so h = 0.1 ÷ (0.005 × 10) = 2 m.",
+  "A": "8 m does not come from the energy calculation.",
+  "B": "4 m forgets the ½ in ½kx².",
+  "D": "1 m does not follow from the energy calculation."
+ },
+ "phy-141": {
+  "why": "A floating object displaces its own mass of water: 8.8 g, so 8.8 cm³. Volume = πr²h, so 8.8 = (22/7) × 1² × h, giving h = 8.8 × 7 ÷ 22 = 2.8 cm.",
+  "B": "5.2 cm does not follow from the calculation.",
+  "C": "25.5 cm is far too deep.",
+  "D": "28.0 cm is ten times too large."
+ },
+ "phy-142": {
+  "why": "Volume per second = area × speed = 0.5 × 60 = 30 m³/s. In 20 s: 30 × 20 = 600 m³.",
+  "A": "240 m³ does not come from area × speed × time.",
+  "C": "2400 m³ is four times too large.",
+  "D": "6000 m³ is ten times too large."
+ },
+ "phy-143": {
+  "why": "An object just starts to slide when μ = tan θ. tan 30° = 1/√3.",
+  "A": "√3 is tan 60°.",
+  "B": "√3/2 is sin 60° (or cos 30°).",
+  "C": "1/√2 is sin 45°."
+ },
+ "phy-144": {
+  "why": "Surface tension forms a skin of water across the small gaps in the fabric. Touching it breaks the skin and the water drips through.",
+  "A": "Capillarity is liquid rising in narrow tubes.",
+  "B": "Osmotic pressure involves membranes and solutions.",
+  "C": "Viscosity is resistance to flow."
+ },
+ "phy-145": {
+  "why": "Area = πr² = (22/7) × (10⁻⁵)² ≈ 3.14 × 10⁻¹⁰ m². Pressure = F ÷ A = 7.7 × 10⁻² ÷ 3.14 × 10⁻¹⁰ ≈ 2.45 × 10⁸ N/m².",
+  "B": "3.45 × 10⁸ comes from an arithmetic slip.",
+  "C": "4.90 × 10⁸ is double the correct value.",
+  "D": "2.42 × 10⁸ comes from rounding π differently than told."
+ },
+ "phy-146": {
+  "why": "With no string, there is no centripetal force, so the stone moves in a straight line along the tangent to the circle at the moment of release (Newton's first law).",
+  "A": "There is no force pushing it outward at right angles to the path.",
+  "B": "'Parallel to the path' is vague; it flies off along the tangent.",
+  "D": "Without the string's pull, nothing pulls it toward the centre."
+ },
+ "phy-147": {
+  "why": "The pivot is at 45 cm. The load hangs 15 cm from one end, so 30 cm from the pivot. The other end is 45 cm from the pivot. Moments: 30 × 30 = F × 45, so F = 20 N.",
+  "A": "15 N would not balance the moments.",
+  "C": "30 N would need equal distances.",
+  "D": "60 N would give too much moment."
+ },
+ "phy-148": {
+  "why": "A parking (geostationary) satellite takes 24 hours to orbit, the same as the Earth's rotation, so it stays over one point.",
+  "A": "A shorter period means it moves across the sky.",
+  "B": "A longer period means it falls behind the Earth's rotation.",
+  "D": "The square of the period has no meaning here."
+ },
+ "phy-149": {
+  "why": "Number of electrons per second = current ÷ charge per electron = 0.016 ÷ 1.6 × 10⁻¹⁹ = 1.0 × 10¹⁷.",
+  "A": "10²⁰ is 1000 times too many; check that 16 mA = 0.016 A.",
+  "B": "This multiplies instead of dividing.",
+  "C": "This multiplies instead of dividing."
+ },
+ "phy-150": {
+  "why": "Earthing connects the metal case to the ground. If a fault makes the case live, current flows to earth (and blows the fuse) instead of through a person.",
+  "A": "Earthing keeps the case at earth potential, not lower.",
+  "B": "Earthing has nothing to do with the type of supply.",
+  "D": "Earthing keeps the case at earth potential, not higher."
+ },
+ "phy-151": {
+  "why": "The smallest capacitance comes from connecting them in series: 1/C = 1/0.3 + 1/0.5 + 1/0.2 = 3.33 + 2 + 5 = 10.33, so C ≈ 0.097 ≈ 0.1 μF.",
+  "B": "0.3 μF is just one of the capacitors; in series the total is less than the smallest one.",
+  "C": "1.0 μF is the parallel total, which is the maximum, not the minimum.",
+  "D": "0.5 μF is just the largest capacitor."
+ },
+ "phy-152": {
+  "why": "X-rays are produced when fast electrons change energy in the electron shells of atoms. Gamma rays come from changes inside the nucleus.",
+  "A": "Gamma rays are usually more penetrating than X-rays.",
+  "B": "Both are electromagnetic radiation, and neither is charged.",
+  "C": "Gamma rays usually have higher frequencies than X-rays."
+ },
+ "phy-153": {
+  "why": "Soft iron is highly permeable: magnetic field lines prefer to pass through it, so they flow around the ring and leave the space inside nearly free of field.",
+  "A": "Steel is harder to magnetise and is a poorer shield than soft iron.",
+  "B": "Zinc is not magnetic, so it does not divert field lines.",
+  "D": "Copper is not magnetic."
+ },
+ "phy-154": {
+  "why": "An angle of 0° between two vectors means they point the same way: they are parallel.",
+  "A": "Intersecting at 45° means the angle is 45°.",
+  "B": "Intersecting at 60° means the angle is 60°.",
+  "D": "Perpendicular means the angle is 90°."
+ },
+ "phy-155": {
+  "why": "Acceleration a = F ÷ m = 12 ÷ 4 = 3 m/s². After 3 s, v = 3 × 3 = 9 m/s. KE = ½mv² = ½ × 4 × 81 = 162 J.",
+  "A": "144 J uses v² = 72 or a slip in squaring.",
+  "C": "81 J forgets to multiply by the mass and the ½ correctly.",
+  "D": "72 J does not follow from these values."
+ },
+ "phy-156": {
+  "why": "Efficiency = MA ÷ VR, so MA = 0.6 × 5 = 3. Load = MA × effort = 3 × 500 = 1500 N.",
+  "B": "500 N is the effort itself.",
+  "C": "4166 N comes from dividing by the efficiency instead of multiplying.",
+  "D": "750 N does not follow from MA = 3."
+ },
+ "phy-157": {
+  "why": "Volume = 10 × 10 × 10 = 1000 cm³, so density = 700 g ÷ 1000 cm³ = 0.7 g/cm³. That is less than water's 1 g/cm³, so it floats.",
+  "A": "Nothing here suggests it is ice; melting is irrelevant.",
+  "C": "It would sink only if denser than water.",
+  "D": "It would stay at any depth only if its density equalled water's."
+ },
+ "phy-158": {
+  "why": "Density of gold = 19.2 × 1000 = 19 200 kg/m³. Volume = mass ÷ density = 2.4 ÷ 19 200 = 1.25 × 10⁻⁴ m³.",
+  "A": "8.00 × 10⁻³ multiplies instead of dividing correctly.",
+  "C": "1.92 × 10⁻⁴ confuses the relative density with the answer.",
+  "D": "4.61 × 10⁻³ does not come from mass ÷ density."
+ },
+ "phy-159": {
+  "why": "With the volume kept fixed, the gas pressure rises as temperature rises. The thermometer reads temperature from this change in pressure.",
+  "A": "The volume is held constant, so it cannot be what changes.",
+  "B": "Differential expansion is how a bimetallic strip works.",
+  "D": "Change in length is how a liquid-in-glass thermometer works."
+ },
+ "phy-160": {
+  "why": "Heat needed = mcΔθ = 2.5 × 4200 × 48 = 504 000 J. Power = IV = 2 × 240 = 480 W. Time = 504 000 ÷ 480 = 1050 s = 1.05 × 10³ s.",
+  "B": "10⁵ s is a hundred times too long.",
+  "C": "10² s is ten times too short.",
+  "D": "10⁴ s is ten times too long."
+ },
+ "phy-161": {
+  "why": "A vacuum flask keeps hot things hot and cold things cold. The vacuum stops conduction and convection, and the silvered walls cut radiation.",
+  "B": "It also keeps cold drinks cold.",
+  "C": "It also prevents heat loss.",
+  "D": "It also prevents heat gain."
+ },
+ "phy-162": {
+  "why": "The liquid's visible rise is its expansion minus the glass's. If the glass expanded more, the bore would grow faster than the liquid, so the liquid would fall in the stem.",
+  "A": "Expansion alone would not break the glass.",
+  "B": "Heating makes glass expand, not shrink.",
+  "C": "The liquid would only rise if it expanded more than the glass."
+ },
+ "phy-163": {
+  "why": "Petrol evaporates quickly. To evaporate it takes latent heat of vaporisation from the finger, which cools the skin.",
+  "B": "Latent heat of fusion is for melting, which does not happen here.",
+  "C": "Viscosity does not affect cooling.",
+  "D": "Surface tension does not cause the cooling."
+ },
+ "phy-164": {
+  "why": "A source delivers maximum power to an external load when the load resistance equals the internal resistance (R = r).",
+  "A": "If R < r, most power is wasted inside the cell.",
+  "C": "R = 2r gives less than the maximum.",
+  "D": "R > r gives less than the maximum."
+ },
+ "phy-165": {
+  "why": "Charging moves electrons. Losing electrons leaves a body positive; gaining extra electrons makes it negative.",
+  "B": "Neutrons are uncharged, so their number is irrelevant.",
+  "C": "Protons are fixed in the nucleus and do not move during charging.",
+  "D": "Neutrons carry no charge."
+ },
+ "phy-166": {
+  "why": "Angular acceleration = change in angular velocity ÷ time = 4π ÷ 5 = 0.8π rad/s².",
+  "A": "0.4π is half the correct value.",
+  "C": "1.3π does not come from 4π ÷ 5.",
+  "D": "20π multiplies instead of dividing."
+ },
+ "phy-167": {
+  "why": "Centripetal force F = mv² ÷ r = 1500 × 40² ÷ 50 = 1500 × 1600 ÷ 50 = 48 000 = 4.8 × 10⁴ N.",
+  "B": "4.8 × 10³ is ten times too small.",
+  "C": "1.2 × 10³ uses v instead of v².",
+  "D": "1.2 × 10² is far too small."
+ },
+ "phy-168": {
+  "why": "F = Gm₁m₂ ÷ r² = 6.67 × 10⁻¹¹ × 5 × 10 ÷ 0.09 = 3.71 × 10⁻⁸ N.",
+  "A": "3.50 × 10⁻¹⁰ forgets to divide by r².",
+  "C": "3.57 × 10⁻² leaves out G.",
+  "D": "4.00 × 10² has no basis here."
+ },
+ "phy-169": {
+  "why": "Fluid pressure = hρg = 500 × 850 × 10 = 4.25 × 10⁶ Pa. Add atmospheric pressure 0.105 × 10⁶: total ≈ 4.36 × 10⁶ N/m².",
+  "A": "4.72 × 10⁶ is too large.",
+  "C": "4.28 × 10⁶ adds the wrong amount.",
+  "D": "4.25 × 10⁶ is only the fluid's pressure, without the atmosphere."
+ },
+ "phy-170": {
+  "why": "A clinical thermometer has a narrow kink (constriction) above the bulb. It stops the mercury falling back, so the reading can be taken after removing it from the patient.",
+  "B": "It uses ordinary mercury.",
+  "C": "Its stem is short.",
+  "D": "It has a narrow range, about 35 °C to 42 °C."
+ },
+ "phy-171": {
+  "why": "A thermometer is more sensitive if the liquid expands a lot (high expansivity) and the bore is narrow. Only II is right.",
+  "A": "A high melting point does not make a thermometer more sensitive.",
+  "C": "Statement I does not affect sensitivity.",
+  "D": "A wide capillary makes the thread move less, so it reduces sensitivity."
+ },
+ "phy-172": {
+  "why": "Heat = IVt = 3.5 × 200 × 120 = 84 000 J. Rise = Q ÷ (mc) = 84 000 ÷ (2 × 4200) = 10 °C.",
+  "A": "30 °C is three times too much.",
+  "B": "25 °C does not follow.",
+  "C": "15 °C does not follow."
+ },
+ "phy-173": {
+  "why": "A moment is force × distance, so its unit is newton metre (N m).",
+  "A": "N m⁻¹ is force per metre, the unit of a spring constant.",
+  "B": "N m⁻² is the unit of pressure.",
+  "D": "N m² is not the unit of a moment."
+ },
+ "phy-174": {
+  "why": "MA = load ÷ effort = 1600 ÷ 800 = 2. Efficiency = MA ÷ VR × 100% = 2 ÷ 4 × 100% = 50%.",
+  "A": "60% does not follow from these values.",
+  "C": "40% does not follow.",
+  "D": "2 is the MA, not a percentage efficiency."
+ },
+ "phy-175": {
+  "why": "Force is in newtons (N), current in amperes (A) and power in watts (W). Torque is in newton metres (N m), not N/m, so II is wrong.",
+  "A": "II is wrong: torque is N m.",
+  "B": "IV, power in watts, is also correct and is missing.",
+  "C": "II is wrong, and IV is missing."
+ },
+ "phy-176": {
+  "why": "Altitude is a height, a size only with no direction, so it is a scalar.",
+  "B": "Acceleration has direction.",
+  "C": "Displacement has direction.",
+  "D": "Weight is a force acting downward."
+ },
+ "phy-177": {
+  "why": "In one revolution a rim point travels the circumference: π × d = 3.142 × 1.2 = 3.77 m. At one revolution per second, speed = 3.77 m/s.",
+  "A": "3.6 m/s uses π = 3.",
+  "C": "4.0 m/s rounds too far.",
+  "D": "7.5 m/s uses the diameter as if it were the radius in 2πr."
+ },
+ "phy-178": {
+  "why": "Frequency = revolutions per second = 90 ÷ 25 = 3.6 Hz.",
+  "A": "0.01 Hz is far too small.",
+  "B": "0.04 Hz is close to 25 ÷ 90 ÷ 10, an upside-down calculation.",
+  "C": "2.27 Hz does not come from 90 ÷ 25."
+ },
+ "phy-179": {
+  "why": "At the start, KE = ½mu². At height h, PE = KE means each is half the total: mgh = ¼mu², so h = u² ÷ 4g.",
+  "A": "u²/g is twice the maximum height.",
+  "C": "4u²/g is far too high.",
+  "D": "u²/2g is the maximum height, where KE is zero."
+ },
+ "phy-180": {
+  "why": "Moist fingers grip paper because water molecules stick to both the skin and the paper. Attraction between different substances is adhesion.",
+  "A": "Diffusion is the spreading of particles.",
+  "B": "Cohesion is attraction between molecules of the same substance.",
+  "D": "Viscosity is resistance to flow."
+ },
+ "phy-181": {
+  "why": "Friction provides the centripetal force: μmg = mv² ÷ r, so μ = v² ÷ (rg) = 25 ÷ (10 × 10) = 0.25.",
+  "A": "25 is v² alone, not divided by rg.",
+  "B": "2.50 divides by r only.",
+  "C": "0.50 is double the correct value."
+ },
+ "phy-182": {
+  "why": "Energy stored = ½kx² = ½ × 500 × (0.05)² = 0.625 J. Convert 5 cm to 0.05 m first.",
+  "B": "6.25 J is ten times too much.",
+  "C": "62.5 J uses the wrong unit conversion.",
+  "D": "625 J uses x = 5 instead of 0.05."
+ },
+ "phy-183": {
+  "why": "In Hare's apparatus, height × density is the same in both limbs. RD = height of water ÷ height of liquid = 26.5 ÷ 20.4 ≈ 1.3.",
+  "A": "0.8 is upside down (20.4 ÷ 26.5).",
+  "B": "1.1 does not follow from the heights.",
+  "C": "1.2 is a rounding slip."
+ },
+ "phy-184": {
+  "why": "Accommodation is the eye's ability to change the shape of its lens to focus near and far objects on the retina.",
+  "A": "Interference is a wave effect, not focusing.",
+  "B": "Diffraction is waves spreading around obstacles.",
+  "D": "Superposition is waves adding together."
+ },
+ "phy-185": {
+  "why": "Orange is made by mixing primary colours, so it is not itself primary. Among the options it is the secondary colour.",
+  "A": "Blue is a primary colour of light.",
+  "C": "Red is a primary colour of light.",
+  "D": "Green is a primary colour of light."
+ },
+ "phy-186": {
+  "why": "Energy = power × time = 60 W × 3600 s = 216 000 J = 2.16 × 10⁵ J. The 240 V is not needed.",
+  "A": "3.86 × 10⁵ J does not come from 60 × 3600.",
+  "B": "3.56 × 10⁵ J does not come from 60 × 3600.",
+  "C": "1.80 × 10⁴ J uses 300 s instead of 3600 s."
+ },
+ "phy-187": {
+  "why": "Area = 0.2 × 0.2 = 0.04 m². Change in flux per turn = 0.04 × (1.0 − 0.4) = 0.024 Wb. e.m.f. = N × Δφ ÷ t = 500 × 0.024 ÷ 5 = 2.4 V.",
+  "A": "5.60 V uses the wrong field change.",
+  "B": "24 V forgets to divide by the 5 s, or misplaces a decimal.",
+  "C": "0.24 V is ten times too small."
+ },
+ "phy-188": {
+  "why": "X-rays (and gamma rays) are used in radiotherapy: high-energy beams destroy cancer cells.",
+  "A": "Ultraviolet rays only reach the skin.",
+  "B": "Alpha particles are stopped by skin and cannot reach deep tumours from outside.",
+  "D": "Infrared rays only warm the tissue."
+ },
+ "phy-189": {
+  "why": "Half-life = 0.693 ÷ decay constant = 0.693 ÷ 0.231 = 3.00 s.",
+  "B": "0.12 s does not come from 0.693 ÷ 0.231.",
+  "C": "0.33 s is 1 ÷ 3, upside down.",
+  "D": "1.50 s is half the correct value."
+ },
+ "phy-190": {
+  "why": "Decay constant λ = 0.693 ÷ 20 = 0.0347 s⁻¹. Atoms decaying per second = λN = 0.0347 × 10²⁰ = 3.47 × 10¹⁸.",
+  "B": "6.93 × 10²⁰ is larger than the whole sample.",
+  "C": "3.47 × 10²⁰ is more atoms than there are.",
+  "D": "6.93 × 10¹⁸ forgets to divide 0.693 by 20 properly."
+ },
+ "phy-191": {
+  "why": "Thermionic emission is when a heated metal surface gives off electrons. It is used in cathode ray tubes and old valves.",
+  "A": "Beta rays come from radioactive nuclei.",
+  "B": "Holes are found in semiconductors.",
+  "C": "X-rays are produced when fast electrons hit a target."
+ },
+ "phy-192": {
+  "why": "Copper is a metal: its outer electrons are free to move, so it conducts very well.",
+  "A": "Germanium is a semiconductor, conducting through electrons and holes, and only weakly.",
+  "B": "Silicon is a semiconductor.",
+  "C": "Graphite conducts through delocalised electrons too, but the standard metal example is copper."
+ },
+ "phy-193": {
+  "why": "We 'feel' weight as the floor pushing up on us. In free fall the man and the floor fall together, so the floor pushes on him with zero reaction: he feels weightless.",
+  "A": "Air has nothing to do with feeling weight.",
+  "B": "The lift is not in a vacuum.",
+  "D": "Gravity still pulls on him; that is why he falls."
+ },
+ "phy-194": {
+  "why": "h = ½gt² = ½ × 10 × 3² = 45 m.",
+  "A": "90 m forgets the ½.",
+  "B": "30 m is v = gt, a speed, not a height.",
+  "D": "60 m does not follow."
+ },
+ "phy-195": {
+  "why": "F = mv² ÷ r = 2 × 10² ÷ 4 = 50 N.",
+  "A": "25 N is half the correct value.",
+  "B": "100 N forgets to divide by r.",
+  "D": "40 N does not follow."
+ },
+ "phy-196": {
+  "why": "Just before landing, all the potential energy has become kinetic energy: mgh = 1.5 × 10 × 20 = 300 J.",
+  "A": "600 J is double.",
+  "B": "150 J is half.",
+  "D": "450 J does not follow."
+ },
+ "phy-197": {
+  "why": "A liquid that does not wet glass, such as mercury, is depressed in a narrow tube. Its level falls below the outside level.",
+  "A": "Liquids do move in narrow tubes (capillarity).",
+  "B": "A wetting liquid such as water rises, not falls.",
+  "D": "A non-wetting liquid falls, not rises."
+ },
+ "phy-198": {
+  "why": "Upthrust = loss of weight = (30 − 22) × 10 = 80 N.",
+  "A": "50 N does not follow.",
+  "B": "520 N adds the two weights.",
+  "C": "220 N is the apparent weight, not the upthrust."
+ },
+ "phy-199": {
+  "why": "Strain = stress ÷ Young's modulus = 7.7 × 10⁷ ÷ 1.1 × 10¹¹ = 7.0 × 10⁻⁴.",
+  "A": "2.0 × 10⁻⁵ does not follow.",
+  "B": "7.0 × 10⁻³ is ten times too large.",
+  "D": "2.2 × 10⁻⁴ does not follow."
+ },
+ "phy-200": {
+  "why": "A good thermometer is sensitive, easy to read and accurate over a wide range. It should have a low thermal capacity, so it does not change the temperature it measures.",
+  "A": "I is wrong: high thermal capacity is a drawback.",
+  "B": "I is wrong.",
+  "C": "I is wrong, and II is missing."
+ },
+ "phy-201": {
+  "why": "Mass is the amount of matter in the brick, which does not change from place to place. Only its weight changes, because the moon's gravity is weaker.",
+  "B": "Weight reduces on the moon, but mass stays the same.",
+  "C": "Nothing is added to the brick.",
+  "D": "Mass never becomes zero; the matter is still there."
+ },
+ "phy-202": {
+  "why": "The two perpendicular forces are the components of the resultant. The one at 30° to it is 50 cos 30° = 50 × 0.866 = 43.3 N.",
+  "A": "100 N is 50 ÷ sin 30°; a component cannot exceed the resultant.",
+  "B": "57.7 N is 50 ÷ cos 30°, which is larger than the resultant.",
+  "D": "25 N is 50 sin 30°, the other force, which makes 60° with the resultant."
+ },
+ "phy-203": {
+  "why": "Volume and area have size only, with no direction. Both are scalars.",
+  "B": "Moment and momentum both have direction (vectors).",
+  "C": "Displacement is a vector.",
+  "D": "Impulse is a vector."
+ },
+ "phy-204": {
+  "why": "T ∝ √L. Doubling the length multiplies the period by √2: 2 × √2 = 2√2 s.",
+  "A": "8 s assumes T ∝ L², far too large.",
+  "B": "4 s assumes T ∝ L.",
+  "D": "√2 s would mean the period got shorter."
+ },
+ "phy-205": {
+  "why": "Time = change in velocity ÷ deceleration = 20 ÷ 2 = 10 s.",
+  "A": "5 s would need a deceleration of 4 m/s².",
+  "C": "20 s would need 1 m/s².",
+  "D": "40 s would need 0.5 m/s²."
+ },
+ "phy-206": {
+  "why": "Going down with acceleration a, the floor pushes up with m(g − a). The loss compared with his true weight is ma = 70 × 1.5 = 105 N.",
+  "A": "686 N is about his normal weight using g = 9.8.",
+  "B": "595 N is his apparent weight, not the loss.",
+  "C": "581 N does not follow."
+ },
+ "phy-207": {
+  "why": "For a floating object, fraction immersed = density of object ÷ density of liquid = 0.25 ÷ 1.25 = 0.2.",
+  "A": "0.8 is the fraction above the surface.",
+  "B": "0.5 does not follow from the densities.",
+  "D": "0.1 does not follow."
+ },
+ "phy-208": {
+  "why": "Set mgh = ½mv². The mass cancels: h = v² ÷ 2g = 25 ÷ 20 = 1.25 ≈ 1.3 m.",
+  "A": "25 m forgets to divide by 2g.",
+  "B": "20 m does not follow.",
+  "D": "1.0 m is a rounding slip."
+ },
+ "phy-209": {
+  "why": "Work = mgh = 5000 × 10 × 60 = 3.0 × 10⁶ J. Time = 15 × 60 = 900 s. Power = 3.0 × 10⁶ ÷ 900 ≈ 3.3 × 10³ W.",
+  "A": "2.25 × 10⁵ W does not follow.",
+  "B": "2.5 × 10⁴ W does not follow.",
+  "D": "3.3 × 10² W is ten times too small."
+ },
+ "phy-210": {
+  "why": "Friction comes from surface roughness. Perfectly smooth surfaces would give no friction, so μ = 0.",
+  "A": "Infinite friction would mean the surfaces could never slide.",
+  "B": "μ = 1 is a rough surface.",
+  "C": "μ = 0.5 is still a rough surface."
+ },
+ "phy-211": {
+  "why": "A ray is a line showing the direction in which light travels.",
+  "A": "A locus is a path traced by a moving point in geometry.",
+  "B": "'Line' is too general.",
+  "D": "A beam is a bundle of many rays."
+ },
+ "phy-212": {
+  "why": "Inductive reactance X = 2πfL. So L = X ÷ (2πf) = 1 ÷ (2π × 50/π) = 1 ÷ 100 = 0.01 H.",
+  "A": "100 H is the reciprocal of the correct value.",
+  "C": "10 H does not follow.",
+  "D": "1 H forgets the frequency."
+ },
+ "phy-213": {
+  "why": "A stroboscope flashes at the same rate as the wave, so each flash catches the wave in the same position and it appears to stand still.",
+  "B": "The point of a stroboscope is to make motion look frozen.",
+  "C": "'Dip' is not a stroboscope effect.",
+  "D": "The wave is already rippling; the stroboscope freezes it."
+ },
+ "phy-214": {
+  "why": "Floating law: a floating body displaces its own weight (so its own mass) of fluid.",
+  "A": "It displaces its own volume only when fully submerged.",
+  "C": "Density is not something that can be displaced.",
+  "D": "Gravity still acts; it is balanced by upthrust."
+ },
+ "phy-215": {
+  "why": "The general gas law combines Boyle's and Charles's laws: PV/T = constant for a fixed mass of gas.",
+  "B": "PV = constant is Boyle's law, at constant temperature.",
+  "C": "V/T = constant is Charles's law, at constant pressure.",
+  "D": "P/T = constant is the pressure law, at constant volume."
+ },
+ "phy-216": {
+  "why": "The moon gives no light of its own; it reflects sunlight. It is non-luminous.",
+  "A": "The sun makes its own light.",
+  "C": "A burning candle makes its own light.",
+  "D": "Stars make their own light."
+ },
+ "phy-217": {
+  "why": "A vector needs both magnitude (size) and direction to be fully described.",
+  "A": "'Motion' is not a part of describing a vector.",
+  "C": "Distance and displacement are two separate quantities.",
+  "D": "Moment and momentum are quantities, not parts of a description."
+ },
+ "phy-218": {
+  "why": "Upthrust = Vρg = 50 × 10⁻⁶ m³ × 1000 × 10 = 0.5 N.",
+  "A": "0.8 N does not follow.",
+  "B": "2.5 N does not follow.",
+  "D": "1.0 N is double the correct value."
+ },
+ "phy-219": {
+  "why": "Cathode rays appear when the gas in the tube is at very low pressure, so electrons travel freely, and a high voltage accelerates them.",
+  "A": "At high pressure electrons collide too often.",
+  "B": "High pressure stops the rays forming.",
+  "C": "A low voltage cannot accelerate the electrons enough."
+ },
+ "phy-220": {
+  "why": "Efficiency = R ÷ (R + r) × 100% = 6 ÷ 8 × 100% = 75%.",
+  "A": "12% does not follow.",
+  "B": "25% is the power wasted inside the cell.",
+  "C": "33.3% is r ÷ R."
+ },
+ "phy-221": {
+  "why": "Liquid molecules are always moving about; they are not stationary. So this statement is not correct.",
+  "B": "True: Brownian motion shows unseen particles hitting visible ones.",
+  "C": "True: matter is made of tiny particles.",
+  "D": "True: particles are always moving."
+ },
+ "phy-222": {
+  "why": "The correct equation is s = ut + ½at². 's = ½ut + at²' puts the ½ in the wrong place, so it is incorrect.",
+  "A": "Correct: it is v² = u² + 2as rearranged.",
+  "B": "Correct: this is a standard equation.",
+  "D": "Correct: this is v² = u² + 2as rearranged."
+ },
+ "phy-223": {
+  "why": "Sound is a mechanical wave that needs a medium. It is not electromagnetic.",
+  "A": "X-rays are electromagnetic.",
+  "B": "Radio waves are electromagnetic.",
+  "C": "Sunlight is electromagnetic."
+ },
+ "phy-224": {
+  "why": "In a uniform field, E = V ÷ d = 6.5 ÷ 0.35 = 18.57 N/C. Convert 35 cm to 0.35 m first.",
+  "B": "53.06 does not follow.",
+  "C": "2.28 does not follow.",
+  "D": "0.80 does not follow."
+ },
+ "phy-225": {
+  "why": "Limiting friction depends on the normal reaction (how hard the surfaces press together) and the nature of the surfaces (how rough they are). It does not depend on the area of contact.",
+  "A": "The nature of the surfaces also matters.",
+  "C": "Friction is independent of the area of contact.",
+  "D": "Static (limiting) friction does not depend on relative velocity."
+ },
+ "phy-226": {
+  "why": "Mixing blue and green light gives cyan.",
+  "B": "Magenta is red and blue.",
+  "C": "Adding lights never gives black.",
+  "D": "Yellow is red and green."
+ },
+ "phy-227": {
+  "why": "The rod shortens by 0.6 cm. Change = L × α × Δθ, so 0.6 = 100 × 2 × 10⁻⁵ × Δθ, giving Δθ = 300 °C of cooling. 200 − 300 = −100 °C.",
+  "A": "200 °C is where it is 100 cm.",
+  "B": "300 °C would make it longer.",
+  "C": "100 °C would make it only 99.8 cm."
+ },
+ "phy-228": {
+  "why": "Gas particles are far apart, move fast and randomly, and spread out to fill any container.",
+  "B": "Vibrating about fixed positions describes a solid.",
+  "C": "Clusters slightly apart describes a liquid.",
+  "D": "Closely packed in a regular pattern describes a solid."
+ },
+ "phy-229": {
+  "why": "v = u + at = 44 + (−4 × 10) = 4 m/s.",
+  "A": "10 m/s does not follow.",
+  "B": "6 m/s does not follow.",
+  "C": "8 m/s does not follow."
+ },
+ "phy-230": {
+  "why": "House lamps are wired in parallel: each gets the full mains voltage and can be switched on or off without affecting the others.",
+  "A": "In series, one lamp failing would switch all the others off.",
+  "B": "'Divergent' is not a way of connecting circuits.",
+  "C": "'Convergent' is not a way of connecting circuits."
+ },
+ "phy-231": {
+  "why": "While melting, the heat (latent heat) is used to break the bonds holding the solid's particles, not to make them move faster. So the temperature stays the same.",
+  "B": "Heat capacity does not become very large; the energy goes into breaking bonds.",
+  "C": "The heat is used inside the substance, not lost.",
+  "D": "The substance is taking in heat overall."
+ },
+ "phy-232": {
+  "why": "At balance, X ÷ R = l₁ ÷ l₂ = 25 ÷ 75. So X = 3.6 × 25 ÷ 75 = 1.2 Ω.",
+  "A": "3.2 Ω does not follow.",
+  "B": "1.4 Ω does not follow.",
+  "C": "3.21 Ω does not follow."
+ },
+ "phy-233": {
+  "why": "Pressure = force ÷ area. His weight is the same, so the smallest contact area (the toes of one foot) gives the greatest pressure.",
+  "A": "Lying down spreads the weight over a large area.",
+  "B": "Lying down spreads the weight over a large area.",
+  "C": "Two whole feet give more area than the toes of one foot."
+ },
+ "phy-234": {
+  "why": "Area (m²), thrust (a force, N) and pressure (Pa) are built from base units. Mass (kg) is itself a base unit.",
+  "A": "Mass is a fundamental quantity.",
+  "C": "Mass is fundamental, and pressure is missing.",
+  "D": "Mass is fundamental."
+ },
+ "phy-235": {
+  "why": "Momentum is conserved: 0.5 × 10 = (0.5 + 0.5) × v, so v = 5.0 m/s.",
+  "A": "0.2 m/s does not follow.",
+  "B": "0.5 m/s does not follow.",
+  "D": "5.5 m/s does not follow."
+ },
+ "phy-236": {
+  "why": "In simple harmonic motion the acceleration always points towards a fixed centre (and is proportional to the distance from it). Of the options, A gives the essential direction rule.",
+  "B": "A straight path alone does not make the motion SHM.",
+  "C": "Acceleration is proportional to the distance, not its square.",
+  "D": "SHM acceleration is not constant; it changes with distance."
+ },
+ "phy-237": {
+  "why": "At constant volume P ÷ T is constant, with T in kelvin: P₂ = 80 × 300 ÷ 320 = 75 N/m².",
+  "A": "46 N/m² uses °C instead of kelvin.",
+  "C": "80 N/m² assumes no change.",
+  "D": "85.3 N/m² is the inverse ratio."
+ },
+ "phy-238": {
+  "why": "Cooling water from 10 °C to 0 °C: 0.5 × 4200 × 10 = 21 000 J. The rest, 88 000 − 21 000 = 67 000 J, freezes 0.5 kg. L = 67 000 ÷ 0.5 = 134 000 J/kg.",
+  "A": "9 kJ/kg does not follow.",
+  "B": "84 kJ/kg does not follow.",
+  "D": "168 kJ/kg forgets the heat lost in cooling the water first."
+ },
+ "phy-239": {
+  "why": "A hygrometer measures relative humidity.",
+  "A": "A hydrometer measures the density of a liquid.",
+  "B": "A manometer measures gas pressure.",
+  "D": "A hypsometer finds the boiling point of water (the steam point)."
+ },
+ "phy-240": {
+  "why": "Period T = λ ÷ v = 1.65 ÷ 330 = 0.005 s (frequency 200 Hz).",
+  "A": "200 is the frequency in Hz, not the period.",
+  "C": "0.5 s does not follow.",
+  "D": "0.02 s does not follow."
+ },
+ "phy-241": {
+  "why": "Acceleration is a change in velocity: speed, direction or both. So an accelerating bus must be changing its velocity.",
+  "A": "A bus going round a bend at steady speed is accelerating without changing speed.",
+  "C": "A bus at steady velocity also changes position.",
+  "D": "A bus speeding up in a straight line does not change direction."
+ },
+ "phy-242": {
+  "why": "Real depth = apparent depth × refractive index = 10 × 1.33 = 13.3 cm.",
+  "A": "7.5 cm divides instead of multiplying.",
+  "B": "10 cm is the apparent depth.",
+  "D": "6.87 cm does not follow."
+ },
+ "phy-243": {
+  "why": "Power = 1 ÷ f in metres = 1 ÷ 0.2 = 5 D.",
+  "A": "0.05 uses f in cm.",
+  "B": "0.50 is a decimal slip.",
+  "D": "50 does not follow."
+ },
+ "phy-244": {
+  "why": "A moving object has kinetic energy, the energy of motion.",
+  "A": "Mechanical energy covers both kinetic and potential; the energy of motion is specifically kinetic.",
+  "B": "Electrical energy is not the energy of motion.",
+  "C": "Potential energy is due to position."
+ },
+ "phy-245": {
+  "why": "Held close, a concave mirror gives an upright, magnified image, so it is good for shaving.",
+  "B": "A convex mirror gives a smaller image.",
+  "C": "A plane mirror gives a same-size image.",
+  "D": "Parabolic mirrors are used in headlamps."
+ },
+ "phy-246": {
+  "why": "Heat = mcΔθ = 0.06 × 460 × 40 = 1104 J. Convert 60 g to 0.06 kg.",
+  "A": "1000 J does not follow.",
+  "B": "1050 J does not follow.",
+  "C": "1067 J does not follow."
+ },
+ "phy-247": {
+  "why": "f = r ÷ 2 = 0.5 m, negative for a convex mirror (virtual). 1/v = 1/f − 1/u = −2 − 0.25 = −2.25, so v = −4/9 m. The image is 4/9 m behind the mirror.",
+  "A": "8/7 m does not follow.",
+  "C": "9/2 m is the reciprocal of 2/9.",
+  "D": "4/7 m does not follow."
+ },
+ "phy-248": {
+  "why": "λ = v ÷ f = 342 ÷ 85.5 = 4 m. The wall is a displacement node, and the nearest antinode is λ/4 = 1 m from it.",
+  "A": "2 m is λ/2, the next node.",
+  "B": "4 m is a whole wavelength.",
+  "D": "3 m is 3λ/4, the second antinode."
+ },
+ "phy-249": {
+  "why": "The second overtone is the 3rd harmonic. For a fixed string, λ = 2L ÷ 3 = 2 × 24 ÷ 3 = 16 cm.",
+  "A": "24 cm is the 2nd harmonic (first overtone).",
+  "C": "12 cm is the 4th harmonic.",
+  "D": "8 cm is the 6th harmonic."
+ },
+ "phy-250": {
+  "why": "Efficiency = R ÷ (R + r): 0.75 = 6 ÷ (6 + r), so 6 + r = 8 and r = 2.0 Ω.",
+  "A": "4.5 Ω does not follow.",
+  "B": "1.0 Ω does not follow.",
+  "C": "8.0 Ω is R + r, not r."
+ },
+ "phy-251": {
+  "why": "Terminal p.d. ÷ e.m.f. = R ÷ (R + r) = 3/5. So 5R = 3R + 6, giving 2R = 6 and R = 3 Ω.",
+  "B": "R = 2 Ω gives V = E/2, not 3/5 of E.",
+  "C": "R = 1 Ω gives V = E/3.",
+  "D": "R = 6 Ω gives V = 3/4 of E."
+ },
+ "phy-252": {
+  "why": "In a uniform field, E = V ÷ d = 10⁷ ÷ 4 = 2.5 × 10⁶ N/C.",
+  "A": "2.0 × 10⁶ would need a distance of 5 m.",
+  "C": "1.0 × 10⁷ forgets to divide by the distance.",
+  "D": "4.0 × 10⁷ multiplies by the distance instead of dividing."
+ },
+ "phy-253": {
+  "why": "Input power = IV = 1.5 × 250 = 375 W. Output = 80% of 375 = 300 W.",
+  "B": "469 W divides by 0.8 instead of multiplying.",
+  "C": "133 W does not follow.",
+  "D": "4.8 W does not follow."
+ },
+ "phy-254": {
+  "why": "When the object is between the focus F and the mirror (pole), a concave mirror forms a virtual, upright, magnified image. This is how shaving mirrors work.",
+  "A": "An object at F gives an image at infinity.",
+  "B": "Beyond C the image is real, inverted and smaller.",
+  "C": "Between F and C the image is real and inverted, though magnified."
+ },
+ "phy-255": {
+  "why": "A travelling (progressive) wave carries energy from one place to another without carrying the medium along.",
+  "A": "Frequency is a property of the wave, not what it carries.",
+  "B": "Amplitude describes the size of the vibration.",
+  "D": "Wavelength is a property of the wave."
+ },
+ "phy-256": {
+  "why": "Astigmatism is caused by the cornea or lens curving more in one direction than another. A cylindrical lens corrects curvature in just one direction.",
+  "A": "Myopia (short sight) is corrected with a concave lens.",
+  "C": "Presbyopia is corrected with a convex (reading) lens.",
+  "D": "Chromatic aberration is a lens fault, not an eye defect corrected by glasses."
+ },
+ "phy-257": {
+  "why": "Newton's law of cooling: the rate of heat loss is proportional to the temperature difference between the body and its surroundings.",
+  "B": "The surroundings' temperature alone does not set the rate.",
+  "C": "It is the difference, not the ratio.",
+  "D": "The body's temperature alone does not set the rate."
+ },
+ "phy-258": {
+  "why": "For the fundamental, λ = 2L = 1.2 m. Speed v = fλ = 220 × 1.2 = 264 m/s.",
+  "A": "528 m/s uses λ = 4L.",
+  "C": "132 m/s uses λ = L.",
+  "D": "66 m/s does not follow."
+ },
+ "phy-259": {
+  "why": "f = r ÷ 2 = 20 cm. For a real image twice the size, v = 2u. Then 1/u + 1/(2u) = 1/20, so 3/(2u) = 1/20 and u = 30 cm.",
+  "A": "At 10 cm (inside F) the image would be virtual.",
+  "C": "At 40 cm (at C) the image is the same size.",
+  "D": "At 60 cm (beyond C) the image is smaller."
+ },
+ "phy-260": {
+  "why": "A ray hitting a surface normally (at 90°) does not bend, so it is neither deviated nor displaced. Glass is denser, so the light travels more slowly inside it.",
+  "B": "A ray at normal incidence is not deviated.",
+  "C": "A ray at normal incidence is neither deviated nor displaced.",
+  "D": "Light is slower in glass, not faster, and it is not displaced."
+ },
+ "phy-261": {
+  "why": "Magnification = image distance ÷ object distance = 25 ÷ 10 = 2.5.",
+  "A": "15 is the difference 25 − 10, not a ratio.",
+  "C": "1.5 does not follow.",
+  "D": "0.4 is the inverse ratio."
+ },
+ "phy-262": {
+  "why": "Two objects are in thermal equilibrium when they are at the same temperature, so no net heat flows between them.",
+  "B": "They can hold different amounts of heat at the same temperature.",
+  "C": "Heat capacity does not decide equilibrium.",
+  "D": "Continuous heat flow means they are not in equilibrium."
+ },
+ "phy-263": {
+  "why": "A pipe closed at one end has a node at the closed end and an antinode at the open end, so l = λ/4. Then λ = 4l and f = v ÷ 4l.",
+  "A": "2v/l does not fit any harmonic.",
+  "B": "v/5l does not fit.",
+  "D": "v/2l is the fundamental of an open pipe."
+ },
+ "phy-264": {
+  "why": "Each mirror reflects the images formed in the other, again and again, so parallel mirrors form an infinite number of images.",
+  "B": "Eight is a finite number; parallel mirrors give unlimited images.",
+  "C": "Four images come from mirrors at 72°.",
+  "D": "Two would be one image in each mirror only."
+ },
+ "phy-265": {
+  "why": "Fog is water droplets condensed on dust near the ground that reduce visibility.",
+  "A": "Clouds form high in the sky.",
+  "B": "Mist is lighter and reduces visibility less; the standard answer for dense ground-level droplets is fog.",
+  "C": "Hail is balls of ice."
+ },
+ "phy-266": {
+  "why": "Rays from an object at the principal focus reflect parallel, so they meet at infinity: the image is at infinity.",
+  "A": "An object at the pole gives no useful image.",
+  "C": "An object at C gives an image at C.",
+  "D": "Between F and C the image forms beyond C."
+ },
+ "phy-267": {
+  "why": "Intensity follows an inverse square law: I ∝ 1/r². Doubling the distance makes the intensity 1/4, so it decreases by a factor of 4.",
+  "B": "A factor of 2 would apply if I ∝ 1/r.",
+  "C": "0.5 would be an increase, not a decrease.",
+  "D": "0.25 is the new fraction, but the question asks the factor of decrease, which is 4."
+ },
+ "phy-268": {
+  "why": "Pressure is the same on both pistons: 40 ÷ 0.4 = 100 Pa. Load area = 400 ÷ 100 = 4 m².",
+  "B": "8 m² would give twice the force.",
+  "C": "2 m² would give half.",
+  "D": "1 m² would give a quarter."
+ },
+ "phy-269": {
+  "why": "At uniform velocity the push equals friction: μmg = 500, so μ = 500 ÷ (100 × 10) = 0.5.",
+  "A": "0.4 does not follow.",
+  "B": "1.0 would need a 1000 N push.",
+  "C": "0.8 does not follow."
+ },
+ "phy-270": {
+  "why": "Pressing a liquid pushes its molecules closer together, so they resist flowing past each other more. Viscosity increases.",
+  "A": "Viscosity decreases with temperature rise, not pressure rise.",
+  "C": "There is no turning point here.",
+  "D": "It does change with pressure."
+ },
+ "phy-271": {
+  "why": "g = GM ÷ R², so M = gR² ÷ G. Mmoon ÷ Mearth = (gmoon ÷ gearth) × (Rmoon ÷ Rearth)² = (1/80) × (1/4)² = 1/1280.",
+  "A": "1 : 80 ignores the radii.",
+  "B": "1 : 320 uses R instead of R².",
+  "D": "1 : 4 uses only the radii."
+ },
+ "phy-272": {
+  "why": "Sound travels fastest in solids such as metals, where particles are closely packed and strongly linked.",
+  "A": "Sound in oil is slower than in metal.",
+  "C": "Gases are slowest.",
+  "D": "Water is faster than gas but slower than metal."
+ },
+ "phy-273": {
+  "why": "A parabolic mirror reflects light from a bulb at its focus into a strong parallel beam.",
+  "B": "A plane mirror does not concentrate light into a beam.",
+  "C": "A cylindrical mirror focuses in one direction only.",
+  "D": "A spherical mirror does not give a perfectly parallel beam (spherical aberration)."
+ },
+ "phy-274": {
+  "why": "Angles are measured from the normal. 35° from the mirror is 90° − 35° = 55° from the normal, so the angle of reflection is 55°.",
+  "A": "35° is measured from the mirror, not the normal.",
+  "C": "70° is double 35°.",
+  "D": "65° does not follow."
+ },
+ "phy-275": {
+  "why": "He is short-sighted (myopic): distant objects focus in front of his retina. A concave (diverging) lens corrects this.",
+  "A": "A convex lens corrects long sight.",
+  "B": "Binoculars are not spectacles.",
+  "D": "Plain glass does not change focus."
+ },
+ "phy-276": {
+  "why": "Doping a semiconductor with impurities adds extra free electrons or holes, so its conductivity increases.",
+  "A": "It keeps increasing with more doping.",
+  "C": "Doping increases conductivity.",
+  "D": "Conductivity changes greatly with doping."
+ },
+ "phy-277": {
+  "why": "Group V atoms (such as phosphorus) have five outer electrons. Four bond with silicon and the extra one is free, making an n-type (negative) semiconductor.",
+  "B": "Group III dopants make p-type semiconductors.",
+  "C": "Group I elements are not used for doping silicon.",
+  "D": "Group II elements are not used for doping silicon."
+ },
+ "phy-278": {
+  "why": "Cathode rays (electrons) strike gas molecules in the discharge tube and make them glow.",
+  "B": "Anode rays are positive ions moving the other way.",
+  "C": "'Molecular ray' is not a standard term.",
+  "D": "Gamma rays come from nuclei."
+ },
+ "phy-279": {
+  "why": "Ns ÷ Np = Vs ÷ Vp, so Ns = 4000 × 12 ÷ 240 = 200 turns.",
+  "B": "100 is half the correct value.",
+  "C": "250 does not follow.",
+  "D": "150 does not follow."
+ },
+ "phy-280": {
+  "why": "In reverse bias the majority carriers are pushed away from the junction. Only a tiny current flows, carried by minority carriers.",
+  "B": "Both electrons and holes can be minority carriers.",
+  "C": "Majority carriers carry the forward-bias current.",
+  "D": "Both types take part."
+ },
+ "phy-281": {
+  "why": "Sodium is a metal with free electrons, so it conducts electricity.",
+  "A": "Glass is an insulator.",
+  "B": "Wax is an insulator.",
+  "D": "Plastic is an insulator."
+ },
+ "phy-282": {
+  "why": "Water evaporates fast from the wet bulb in dry air, cooling it a lot. A large difference between the two readings means the air is dry: low relative humidity.",
+  "A": "Rain is more likely when the air is humid (small difference).",
+  "B": "High humidity gives a small difference.",
+  "C": "Sunshine is not what the hygrometer shows."
+ },
+ "phy-283": {
+  "why": "Total mass = 3 × 200 + 7 × 150 = 600 + 1050 = 1650 kg. Total volume = 10 m³. Density = 165 kg/m³.",
+  "B": "100 kg/m³ is less than either liquid, which is impossible.",
+  "C": "265 kg/m³ is more than either liquid.",
+  "D": "350 kg/m³ adds the two densities."
+ },
+ "phy-284": {
+  "why": "A radio runs on a low voltage, so its transformer steps the 240 V mains down.",
+  "A": "Transformers cannot increase power.",
+  "B": "Radios need lower, not higher, voltage.",
+  "C": "Converting a.c. to d.c. is done by a rectifier."
+ },
+ "phy-285": {
+  "why": "P = V² ÷ R = 240² ÷ 960 = 57 600 ÷ 960 = 60 W.",
+  "A": "0.25 W is V ÷ R, which is the current in amperes.",
+  "B": "4.00 W is R ÷ V.",
+  "C": "38.40 W does not follow."
+ },
+ "phy-286": {
+  "why": "In a pure capacitor the current leads the voltage by 90°. Energy stored in one quarter cycle is returned in the next, so no net power is used.",
+  "B": "Current lags voltage in a pure inductor.",
+  "C": "In-phase current and voltage happens in a resistor, which does use power.",
+  "D": "180° out of phase is not the case for a capacitor."
+ },
+ "phy-287": {
+  "why": "The NiFe (nickel and iron) accumulator uses potassium hydroxide solution, an alkali, as its electrolyte.",
+  "B": "Dilute sulphuric acid is used in the lead-acid accumulator.",
+  "C": "Copper sulphate is used in the Daniell cell.",
+  "D": "Ammonium chloride is used in the Leclanché cell."
+ },
+ "phy-288": {
+  "why": "Mass deposited ∝ charge (It). First: 0.5 × 3 = 1.5 A h. Second: 1.5 × 1 = 1.5 A h. The charge is the same, so the mass is the same: 2.0 g.",
+  "A": "1.0 g would need half the charge.",
+  "B": "0.5 g would need a quarter of the charge.",
+  "C": "3.0 g would need 1.5 times the charge."
+ },
+ "phy-289": {
+  "why": "The r.m.s. value of an a.c. supply is the d.c. value that gives the same heating effect. Same brightness as 12 V d.c. means 12 V r.m.s.",
+  "B": "3.5 V does not follow.",
+  "C": "17 V is the peak value (12 × √2), not r.m.s.",
+  "D": "8.5 V is 12 ÷ √2."
+ },
+ "phy-290": {
+  "why": "The shunt carries 5 − 0.05 = 4.95 A at the same voltage as the meter: 0.05 × 5 = 0.25 V. Shunt = 0.25 ÷ 4.95 ≈ 0.05 Ω.",
+  "A": "0.25 Ω is the voltage across the meter, not the resistance.",
+  "B": "5 Ω is the meter's own resistance.",
+  "C": "19.8 Ω would be a multiplier for a voltmeter."
+ },
+ "phy-291": {
+  "why": "Smoke particles are knocked about by air molecules and drift in all directions: random motion.",
+  "B": "They do not move in circles.",
+  "C": "They are not spinning about a fixed axis.",
+  "D": "They do not swing to and fro about a fixed point."
+ },
+ "phy-292": {
+  "why": "Speed in glass = c ÷ n = 3 × 10⁸ ÷ 1.5 = 2 × 10⁸ m/s. Time = 0.009 ÷ (2 × 10⁸) = 4.5 × 10⁻¹¹ s.",
+  "B": "10⁻¹⁰ is ten times too long.",
+  "C": "10⁻¹² is ten times too short.",
+  "D": "3.0 × 10⁻¹⁰ s does not follow."
+ },
+ "phy-293": {
+  "why": "Both are at the same temperature, but the metal blade conducts heat away from your hand much faster than wood, so it feels colder.",
+  "A": "Wood is a poor conductor.",
+  "B": "The handle does not store more heat.",
+  "D": "Both are at the same morning temperature."
+ },
+ "phy-294": {
+  "why": "Soft, perforated materials absorb sound instead of reflecting it, cutting down reverberation so speech and music are clear.",
+  "A": "The aim is to reduce reverberation, not increase it.",
+  "B": "Echoes are reduced, not increased.",
+  "C": "The ceiling height is not changed."
+ },
+ "phy-295": {
+  "why": "Diffraction is the spreading or bending of waves, including light, round the edges of an obstacle or through a gap.",
+  "B": "Refraction is bending when light changes medium.",
+  "C": "Reflection is bouncing off a surface.",
+  "D": "Polarisation is restricting the direction of vibration."
+ },
+ "phy-296": {
+  "why": "A kaleidoscope uses plane mirrors to make symmetrical, changing colour patterns. Designers use it for ideas.",
+  "A": "A periscope is for seeing over obstacles.",
+  "B": "A sextant measures angles in navigation.",
+  "C": "An episcope projects pictures of opaque objects."
+ },
+ "phy-297": {
+  "why": "An object inside F of a convex lens gives a magnified, upright, virtual image. This is a simple microscope (magnifying glass).",
+  "B": "'Reflecting lens' is not a real use.",
+  "C": "A compound microscope uses two lenses.",
+  "D": "A projector places the object between F and 2F."
+ },
+ "phy-298": {
+  "why": "A pure spectrum, with colours that do not overlap, needs a convex lens to make a parallel beam before the prism and another to focus the colours after it.",
+  "A": "A pin is not used.",
+  "C": "A prism alone gives an impure spectrum with overlapping colours.",
+  "D": "Concave lenses spread light; they cannot focus the spectrum."
+ },
+ "phy-299": {
+  "why": "Cooling condenses the steam inside, so the pressure inside drops sharply. The greater air pressure outside crushes the can.",
+  "A": "Condensing steam empties the can, so it cannot fill the vacuum.",
+  "B": "If the pressures balanced, the can would not collapse.",
+  "C": "The steam contracts (condenses), not expands."
+ },
+ "phy-300": {
+  "why": "Mass of water = 5 − 2 = 3 N. Mass of oil = 4 − 2 = 2 N. RD = oil ÷ water = 2/3.",
+  "A": "1/3 uses (5 − 4) ÷ 3.",
+  "C": "1/5 does not follow.",
+  "D": "2/5 divides by the full weight 5 N instead of the water's 3 N."
+ },
+ "phy-301": {
+  "why": "A thermocouple is two different metals joined together. A temperature difference between the junctions produces a voltage (e.m.f.), and this e.m.f. changes with temperature.",
+  "A": "Change in resistance is used by the resistance thermometer.",
+  "C": "Colour change is used in some optical methods, not thermocouples.",
+  "D": "Change in pressure is used by the constant-volume gas thermometer."
+ },
+ "phy-302": {
+  "why": "A larger balance wheel swings more slowly, so each tick takes longer and the clock falls behind: it loses time.",
+  "A": "It would gain time if the wheel got smaller and faster, as in cold weather.",
+  "B": "The change in size does affect its timing.",
+  "D": "A small expansion slows it but does not stop it."
+ },
+ "phy-303": {
+  "why": "At constant pressure V ÷ T is constant, with T in kelvin: V₂ = 600 × 308 ÷ 300 = 616 cm³.",
+  "A": "508 cm³ would be a decrease, but heating increases volume.",
+  "B": "516 cm³ is too small.",
+  "C": "608 cm³ just adds 8, ignoring the kelvin ratio."
+ },
+ "phy-304": {
+  "why": "Heat supplied = Pt = 25 × 300 = 7500 J. Heat capacity = heat ÷ temperature rise = 7500 ÷ 10 = 750 J/K.",
+  "A": "850 J/K does not follow.",
+  "C": "650 J/K does not follow.",
+  "D": "500 J/K does not follow."
+ },
+ "phy-305": {
+  "why": "Relative humidity = actual vapour pressure ÷ saturated vapour pressure × 100% = 18 ÷ 24 × 100% = 75%.",
+  "A": "25% is the remaining fraction, 6 ÷ 24.",
+  "B": "33% is 6 ÷ 18.",
+  "D": "82% does not follow."
+ },
+ "phy-306": {
+  "why": "Comparing with y = A sin(ωt − kx), k = 0.4. Wavelength λ = 2π ÷ k = 6.28 ÷ 0.4 = 15.7 m.",
+  "A": "12.4 m does not follow.",
+  "C": "17.5 m does not follow.",
+  "D": "18.6 m does not follow."
+ },
+ "phy-307": {
+  "why": "Frequency is set by the source. When a wave enters a new medium its speed and wavelength change, but its frequency stays the same.",
+  "A": "Wavelength changes with the medium.",
+  "B": "Harmonics depend on how the source vibrates; the property kept across media is frequency.",
+  "D": "Velocity depends on the medium."
+ },
+ "phy-308": {
+  "why": "A pentavalent impurity (group V) has five outer electrons. One is spare and free to move, giving an n-type (negative-carrier) semiconductor.",
+  "A": "A trivalent (group III) impurity gives p-type.",
+  "C": "Doping makes it conduct better, not worse.",
+  "D": "Intrinsic means pure, undoped."
+ },
+ "phy-309": {
+  "why": "From F = Gm₁m₂ ÷ r², G = Fr² ÷ m². Force is MLT⁻², so G = MLT⁻² × L² ÷ M² = M⁻¹L³T⁻². So x = −1, y = 3, z = −2.",
+  "A": "This has the sign of the mass power wrong.",
+  "C": "The powers of L and T are wrong.",
+  "D": "The powers are all wrong."
+ },
+ "phy-310": {
+  "why": "Distance in the nth second = u + a(2n − 1) ÷ 2 = 0 + 4 × 9 ÷ 2 = 18 m. (Check: total in 5 s is 50 m, in 4 s is 32 m, and 50 − 32 = 18 m.)",
+  "A": "100 m is double the 5-second total.",
+  "B": "50 m is the total in 5 seconds, not the fifth second.",
+  "C": "32 m is the total in 4 seconds."
+ },
+ "phy-311": {
+  "why": "Momentum is conserved: 12 × 4.2 = (12 + 18) × v, so 50.4 = 30v and v ≈ 1.7 m/s.",
+  "A": "1.5 m/s does not follow.",
+  "B": "1.4 m/s does not follow.",
+  "C": "2.1 m/s halves 4.2, ignoring the different masses."
+ },
+ "phy-312": {
+  "why": "At terminal velocity, weight is balanced by upthrust plus viscous drag. There is no resultant force, so the ball moves at a uniform velocity.",
+  "A": "Upthrust alone is less than the weight; drag also acts.",
+  "B": "At terminal velocity the acceleration is zero, not just uniform.",
+  "C": "A force cannot equal a velocity."
+ },
+ "phy-313": {
+  "why": "P = nRT ÷ V = 2 × 8.313 × 300 ÷ 0.01 ≈ 4.99 × 10⁵ N/m², using T = 27 + 273 = 300 K.",
+  "B": "9.80 × 10³ does not follow.",
+  "C": "4.98 × 10³ is a hundred times too small.",
+  "D": "9.80 × 10⁵ does not follow."
+ },
+ "phy-314": {
+  "why": "f = c ÷ λ = 3 × 10⁸ ÷ (500 × 10⁻⁹) = 6.0 × 10¹⁴ Hz.",
+  "A": "3.0 × 10¹⁴ is half the correct value.",
+  "C": "6.0 × 10¹² is a hundred times too small.",
+  "D": "2.5 × 10¹⁴ does not follow."
+ },
+ "phy-315": {
+  "why": "Useful work = load × height = 20 × 10 = 200 J. Efficiency 40% means work in = 200 ÷ 0.4 = 500 J.",
+  "A": "80 J multiplies by 0.4 instead of dividing.",
+  "C": "300 J does not follow.",
+  "D": "120 J does not follow."
+ },
+ "phy-316": {
+  "why": "Liquid pressure = hρg: it depends on depth (h) and density (ρ). It does not depend on the surface area.",
+  "B": "Surface area does not affect pressure.",
+  "C": "III is wrong.",
+  "D": "III is wrong, and depth is left out."
+ },
+ "phy-317": {
+  "why": "Grease is a thick lubricant that stays between moving metal parts and keeps them apart, greatly reducing friction.",
+  "A": "Kerosene is too thin and evaporates.",
+  "C": "Water is a poor lubricant and causes rust.",
+  "D": "Petrol is too thin and flammable."
+ },
+ "phy-318": {
+  "why": "Sound is a mechanical wave and needs a material medium (solid, liquid or gas).",
+  "B": "Light can travel through a vacuum.",
+  "C": "Radio waves can travel through a vacuum.",
+  "D": "X-rays can travel through a vacuum."
+ },
+ "phy-319": {
+  "why": "In order of rising frequency: radio, infrared, visible, ultraviolet, X-rays, gamma. Of the options, X-rays are highest.",
+  "A": "Ultraviolet is below X-rays.",
+  "B": "Radio waves have the lowest frequency.",
+  "D": "Infrared is low."
+ },
+ "phy-320": {
+  "why": "A black body absorbs all radiation falling on it and is also the best possible emitter.",
+  "A": "A conductor refers to heat or electricity flow, not radiation.",
+  "C": "A white or shiny surface is a poor absorber and emitter.",
+  "D": "'Red body' is not a physics term."
+ },
+ "phy-321": {
+  "why": "At night the Earth's surface keeps radiating heat into the atmosphere and space with no sunlight to replace it, so it cools.",
+  "A": "The sun does not shine at night, so nothing is absorbed from it.",
+  "C": "No sunshine is part of the reason, but the cooling happens because the ground radiates heat away.",
+  "D": "There is no sunlight to reflect at night."
+ },
+ "phy-322": {
+  "why": "Regelation: ice melts under pressure and refreezes when the pressure is removed. A wire with weights cutting through a block of ice shows this.",
+  "A": "Sublimation is solid turning directly into gas.",
+  "B": "Condensation is gas turning into liquid.",
+  "C": "Coagulation is clotting or clumping."
+ },
+ "phy-323": {
+  "why": "Pressure at a point in a liquid = hρg, so it depends on depth and density.",
+  "B": "Mass and volume of the whole liquid do not matter.",
+  "C": "Quantity and surface area do not matter.",
+  "D": "Surface area and viscosity do not matter."
+ },
+ "phy-324": {
+  "why": "Upthrust = weight of air displaced = Vρg = 300 × 1.3 × 10 = 3900 N.",
+  "A": "3000 N uses an air density of 1.",
+  "B": "3800 N does not follow.",
+  "D": "4200 N does not follow."
+ },
+ "phy-325": {
+  "why": "A clinical thermometer is a mercury-in-glass thermometer with a constriction in its bore.",
+  "A": "It is not a gas thermometer.",
+  "B": "It is not a resistance thermometer.",
+  "C": "It uses mercury, not alcohol."
+ },
+ "phy-326": {
+  "why": "Increase = L × α × Δθ, and Δθ is the same for both. Ratio = (3 × 2) : (4 × 3) = 6 : 12 = 1 : 2.",
+  "B": "2 : 1 is upside down.",
+  "C": "8 : 9 divides the ratios instead of multiplying.",
+  "D": "9 : 8 does not follow."
+ },
+ "phy-327": {
+  "why": "V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁) = 2000 × (700 ÷ 760) × (273 ÷ 300) ≈ 1676.3 cm³.",
+  "A": "1896.5 cm³ forgets the temperature change.",
+  "B": "1767.3 cm³ does not follow.",
+  "D": "1456.5 cm³ does not follow."
+ },
+ "phy-328": {
+  "why": "Rise = Q ÷ (mc) = 500 ÷ (0.1 × 4200) = 500 ÷ 420 ≈ 1.2 °C.",
+  "A": "12.1 °C uses 10 g instead of 100 g.",
+  "B": "2.1 °C does not follow.",
+  "D": "0.1 °C does not follow."
+ },
+ "phy-329": {
+  "why": "Warm the ice to 0 °C: 1 × 2100 × 30 = 63 000 J. Melt it: 1 × 350 000 = 350 000 J. Total = 413 000 J = 4.13 × 10⁵ J.",
+  "A": "4.13 × 10⁶ is ten times too large.",
+  "C": "3.56 × 10⁴ does not follow.",
+  "D": "3.56 × 10² does not follow."
+ },
+ "phy-330": {
+  "why": "Brownian motion is the irregular jiggling of tiny particles (I). It shows that molecules exist (II) and move randomly (IV). It happens in liquids as well as gases, so III is false.",
+  "A": "III is false.",
+  "B": "III is false.",
+  "C": "III is false."
+ },
+ "phy-331": {
+  "why": "VR = effort arm ÷ load arm = 2. MA = 0.9 × 2 = 1.8. Effort = load ÷ MA = 180 ÷ 1.8 = 100 N.",
+  "A": "80 N would mean efficiency above 100%.",
+  "B": "90 N is the effort for a perfect (100%) machine.",
+  "D": "120 N does not follow."
+ },
+ "phy-332": {
+  "why": "Work done stretching a spring = ½ × force × extension = ½ × 20 × 0.05 = 0.5 J.",
+  "B": "1.5 J does not follow.",
+  "C": "2.0 J does not follow.",
+  "D": "2.5 J does not follow."
+ },
+ "phy-333": {
+  "why": "Mass of petrol = 4.2 × 720 = 3024 kg. Volume of alcohol = 3024 ÷ 840 = 3.6 m³.",
+  "A": "0.8 m³ does not follow.",
+  "B": "1.4 m³ does not follow.",
+  "D": "4.9 m³ uses the inverse ratio."
+ },
+ "phy-334": {
+  "why": "400 mm covers 100 °C, so 4 mm per degree. 20 °C corresponds to 20 × 4 = 80 mm.",
+  "A": "20 mm assumes 1 mm per degree.",
+  "B": "30 mm does not follow.",
+  "C": "60 mm does not follow."
+ },
+ "phy-335": {
+  "why": "Temperature change = −40 K. Change in length = 100 × 2 × 10⁻⁵ × 40 = 0.08 m. New length = 100 − 0.08 = 99.92 m.",
+  "A": "100.08 m adds instead of subtracting.",
+  "B": "100.04 m adds and uses the wrong change.",
+  "C": "99.96 m uses half the change."
+ },
+ "phy-336": {
+  "why": "Work at constant pressure = PΔV = 10⁵ × (1.2 − 0.6) = 6.0 × 10⁴ J.",
+  "A": "7.0 × 10⁶ does not follow.",
+  "B": "6.0 × 10⁶ is a hundred times too large.",
+  "C": "6.0 × 10⁵ is ten times too large."
+ },
+ "phy-337": {
+  "why": "Q = mcΔθ with Q and m equal, so c ∝ 1/Δθ. X's rise is double, so its c is half: 1 : 2.",
+  "A": "2 : 1 is upside down.",
+  "C": "4 : 1 does not follow.",
+  "D": "1 : 4 squares the ratio wrongly."
+ },
+ "phy-338": {
+  "why": "Dissolved salt raises the boiling point of water, so the water boils at a higher temperature and cooks food faster.",
+  "B": "Atmospheric pressure is the same for both pots.",
+  "C": "Nutrients in the food are not the reason.",
+  "D": "Salt barely changes how water conducts heat."
+ },
+ "phy-339": {
+  "why": "An object held above the ground has potential energy because of its position.",
+  "A": "It has no kinetic energy while at rest, so 'mechanical energy only' is not the specific answer.",
+  "B": "'Stationary energy' is not a physics term.",
+  "D": "It is not vibrating."
+ },
+ "phy-340": {
+  "why": "In a plane mirror the image is as far behind the mirror as the object is in front. Distance from man to image = 4.7 + 4.7 = 9.4 m.",
+  "B": "7.5 m does not follow.",
+  "C": "5.7 m does not follow.",
+  "D": "6.9 m does not follow."
+ },
+ "phy-341": {
+  "why": "The primary colours of light are red, green and blue. Mixing them in different amounts makes all other colours.",
+  "B": "Cyan, magenta and yellow are the secondary colours of light (primary for paints and pigments).",
+  "C": "Black is not a colour of light.",
+  "D": "A is correct."
+ },
+ "phy-342": {
+  "why": "J. J. Thomson discovered the electron in 1897, through his work on cathode rays.",
+  "A": "James Chadwick discovered the neutron.",
+  "C": "Isaac Newton worked on gravity and motion.",
+  "D": "Charles Newton is not linked to the electron."
+ },
+ "phy-343": {
+  "why": "Efficiency = (MA ÷ VR) × 100%.",
+  "B": "MA = E × VR, not E ÷ VR.",
+  "C": "VR = MA ÷ E, not MA × E.",
+  "D": "This has no basis."
+ },
+ "phy-344": {
+  "why": "Kelvin = °C + 273 = 45 + 273 = 318 K.",
+  "B": "250 K does not follow.",
+  "C": "184 K does not follow.",
+  "D": "120 K does not follow."
+ },
+ "phy-345": {
+  "why": "The spaceship and astronaut are both falling around the Earth together, so the floor exerts no force on him and he feels weightless.",
+  "B": "Walking on a planet gives normal weight.",
+  "C": "Position between the sun and Earth is not the reason.",
+  "D": "In orbit he is still in Earth's gravitational field; gravity keeps him in orbit."
+ },
+ "phy-346": {
+  "why": "VR = number of pulleys = 6. MA = 200 ÷ 50 = 4. Efficiency = 4 ÷ 6 × 100% = 66.7%.",
+  "A": "80% does not follow.",
+  "B": "76.6% does not follow.",
+  "D": "60.7% does not follow."
+ },
+ "phy-347": {
+  "why": "1/R = 1/3 + 1/3 + 1/3 = 1, so R = 1 Ω. (For n equal resistors in parallel, R ÷ n = 3 ÷ 3 = 1.)",
+  "B": "9 Ω is the series total.",
+  "C": "3 Ω is just one resistor.",
+  "D": "0.33 Ω is 1/R, not R."
+ },
+ "phy-348": {
+  "why": "An air conditioner controls both the temperature and the humidity of air in a room.",
+  "A": "A compressor is one part inside it.",
+  "B": "A refrigerator cools only its inside cabinet.",
+  "C": "An air blower just moves air."
+ },
+ "phy-349": {
+  "why": "Isotopes of an element have the same number of protons but different numbers of neutrons.",
+  "A": "Changing the number of protons changes the element.",
+  "B": "Neutral isotopes have the same number of electrons.",
+  "C": "Ions differ in electrons, not isotopes."
+ },
+ "phy-350": {
+  "why": "Image height ÷ object height = image distance ÷ object distance. Image = 70 × 12 ÷ 60 = 14 cm.",
+  "A": "10 cm does not follow.",
+  "B": "16 cm does not follow.",
+  "C": "5 cm does not follow."
+ },
+ "phy-351": {
+  "why": "c = Q ÷ (mΔθ). For P the mass is half and the rise is double, so mΔθ is the same as for Q: (½m)(2Δθ) = mΔθ. With equal Q, the specific heat capacities are equal: 1 : 1.",
+  "A": "1 : 4 would follow if both the mass and the rise were doubled.",
+  "B": "4 : 1 would follow if both were halved.",
+  "D": "2 : 1 counts only one of the two changes."
+ },
+ "phy-352": {
+  "why": "Peak voltage = r.m.s. × √2 = 240 × 1.414 ≈ 340 V.",
+  "A": "240 V is the r.m.s. value itself.",
+  "C": "480 V doubles instead of multiplying by √2.",
+  "D": "57 600 V is 240 squared."
+ },
+ "phy-353": {
+  "why": "F = Gm₁m₂ ÷ r² = 6.67 × 10⁻¹¹ × 10²⁴ × 10²⁷ ÷ 10⁴⁰ = 6.67 × 10⁰ = 6.67 N.",
+  "B": "6.56 N is a slip in G.",
+  "C": "7.5 N does not follow.",
+  "D": "8.6 N does not follow."
+ },
+ "phy-354": {
+  "why": "A micrometer screw gauge reads to 0.01 mm, accurate enough for the diameter of a thin wire.",
+  "A": "Plain callipers are not precise enough.",
+  "B": "A metre rule reads only to 1 mm.",
+  "D": "Vernier callipers read to 0.1 mm, not fine enough for a thin wire."
+ },
+ "phy-355": {
+  "why": "Density = relative density × density of water = 0.72 × 1000 = 720 kg/m³.",
+  "A": "72 kg/m³ is ten times too small.",
+  "C": "7200 kg/m³ is ten times too large.",
+  "D": "72 000 kg/m³ is a hundred times too large."
+ },
+ "phy-356": {
+  "why": "The drum spins about its own axis (rotational motion) while moving down the slope as a whole (translational motion).",
+  "A": "It does not move in a circle as a whole.",
+  "C": "Its centre moves in a straight line, not a circle.",
+  "D": "It also rotates."
+ },
+ "phy-357": {
+  "why": "For opposite directions, the relative velocity is the sum: 110 + 90 = 200 km/h.",
+  "B": "100 km/h is the average.",
+  "C": "40 km/h does not follow.",
+  "D": "20 km/h is the difference, used only when they move the same way."
+ },
+ "phy-358": {
+  "why": "Average speed = (u + v) ÷ 2 is true only when acceleration is uniform (constant).",
+  "A": "With changing acceleration this formula fails.",
+  "C": "Increasing acceleration makes the formula wrong.",
+  "D": "Decreasing acceleration makes the formula wrong."
+ },
+ "phy-359": {
+  "why": "Time to fall 45 m: h = ½gt², so t² = 9 and t = 3 s. Horizontal speed = 30 ÷ 3 = 10 m/s.",
+  "B": "15 m/s would carry it 45 m.",
+  "C": "20 m/s would carry it 60 m.",
+  "D": "30 m/s would carry it 90 m."
+ },
+ "phy-360": {
+  "why": "The spacing between molecules is very different: close in ice and water, far apart in vapour. So 'equal intermolecular distances' is not correct.",
+  "B": "True: all three are H₂O molecules.",
+  "C": "True: vapour molecules are far apart and attract only weakly.",
+  "D": "True: liquids are much harder to compress than gases."
+ },
+ "phy-361": {
+  "why": "Volume = (4/3)πr³ with r = d/2, so V = πd³ ÷ 6. Density = m ÷ V = 6m ÷ (πd³).",
+  "A": "This uses r³ with d in place of r.",
+  "B": "This multiplies instead of dividing.",
+  "D": "This is not the volume of a sphere in terms of d."
+ },
+ "phy-362": {
+  "why": "Volume = mass ÷ density = 1.76 ÷ 7000 = 2.514 × 10⁻⁴ m³. Length = volume ÷ area = 2.514 × 10⁻⁴ ÷ 0.001257 = 0.20 m.",
+  "B": "0.25 m does not follow.",
+  "C": "0.40 m is double.",
+  "D": "0.50 m does not follow."
+ },
+ "phy-363": {
+  "why": "At any point in a liquid at rest, pressure acts equally in all directions.",
+  "A": "Pressure increases with depth, so it is not the same everywhere.",
+  "B": "Pressure increases with depth.",
+  "D": "Below the surface it is more than atmospheric."
+ },
+ "phy-364": {
+  "why": "A good lubricant must be thick enough to stay between moving parts and keep them apart, so its viscosity matters.",
+  "A": "Capillarity is rise in narrow tubes.",
+  "C": "Surface tension is not the key property for lubrication.",
+  "D": "Relative density does not decide lubrication."
+ },
+ "phy-365": {
+  "why": "Area under a velocity-time graph = velocity × time = distance travelled.",
+  "A": "Final velocity is read off the graph's end point.",
+  "C": "Acceleration is the slope of the graph.",
+  "D": "Work done is not shown on this graph."
+ },
+ "phy-366": {
+  "why": "Weight is the force of gravity on a mass (W = mg). With no gravity, the weight is zero; the mass stays.",
+  "A": "Mass stays, but weight becomes zero, not equal to mass.",
+  "C": "Density is not related to weight in this way.",
+  "D": "Volume is not related to weight in this way."
+ },
+ "phy-367": {
+  "why": "After falling 25 m, the PE lost becomes KE: mgh = 0.3 × 10 × 25 = 75 J.",
+  "A": "750 J uses 300 instead of 0.3 kg, or a slip.",
+  "B": "225 J is three quarters of the total 300 J.",
+  "D": "22.5 J does not follow."
+ },
+ "phy-368": {
+  "why": "Capillarity is the rise (or fall) of a liquid in a narrow tube, caused by surface tension and adhesion.",
+  "A": "Osmosis is water crossing a membrane.",
+  "B": "Adhesion contributes to the effect but is not its name.",
+  "D": "Surface tension causes the effect but is not its name."
+ },
+ "phy-369": {
+  "why": "Watt = joule per second. A joule is kg m² s⁻², so a watt is kg m² s⁻³.",
+  "A": "kg m s⁻² is the newton.",
+  "C": "kg m² s⁻² is the joule.",
+  "D": "kg m² s⁻¹ is the unit of angular momentum."
+ },
+ "phy-370": {
+  "why": "Both friction and viscosity always act to oppose motion.",
+  "A": "Viscous drag does depend on surface area, so this is not shared.",
+  "B": "Viscosity does depend on relative motion.",
+  "C": "Viscosity does not depend on a normal reaction."
+ },
+ "phy-371": {
+  "why": "The slope of a distance-time graph is distance ÷ time = speed.",
+  "A": "Acceleration is the slope of a velocity-time graph.",
+  "B": "Displacement is read directly, not from the slope.",
+  "D": "A distance (not displacement) graph gives speed, not velocity."
+ },
+ "phy-372": {
+  "why": "On a smooth slope, a = g sin θ = 10 × sin 60° = 10 × 0.866 = 8.7 m/s².",
+  "A": "3.1 m/s² does not follow.",
+  "B": "5.2 m/s² does not follow.",
+  "C": "6.0 m/s² does not follow."
+ },
+ "phy-373": {
+  "why": "It takes half the time, 0.6 s, to rise. At the top v = 0, so u = gt = 10 × 0.6 = 6.0 m/s.",
+  "A": "1.2 m/s confuses time with speed.",
+  "C": "12 m/s uses the full 1.2 s for the rise.",
+  "D": "0.6 m/s confuses time with speed."
+ },
+ "phy-374": {
+  "why": "The amplitude is the largest displacement from the centre (equilibrium) of the oscillation.",
+  "A": "The period is the time for one full oscillation.",
+  "C": "Wavelength is the length of one wave.",
+  "D": "Frequency is oscillations per second."
+ },
+ "phy-375": {
+  "why": "Three forces act: the weight pulls down, and upthrust and the viscous drag push up.",
+  "A": "The weight also acts.",
+  "B": "The viscous drag also acts.",
+  "C": "The upthrust also acts."
+ },
+ "phy-376": {
+  "why": "A stretched material stores elastic potential energy, which is released when it springs back.",
+  "A": "Kinetic energy is energy of motion.",
+  "C": "Thermal energy is heat.",
+  "D": "Electrical energy is not involved."
+ },
+ "phy-377": {
+  "why": "Force = rate of change of momentum (Newton's second law). If momentum is constant, the net force is zero.",
+  "B": "A force would change the momentum.",
+  "C": "A force would change the momentum.",
+  "D": "Any non-zero force changes the momentum."
+ },
+ "phy-378": {
+  "why": "Newton's first law (the law of inertia): a body stays at rest or keeps moving uniformly in a straight line unless a net external force acts.",
+  "B": "The second law is F = ma.",
+  "C": "The third law is action and reaction.",
+  "D": "The law of gravitation concerns attraction between masses."
+ },
+ "phy-379": {
+  "why": "Making palm oil involves pressing and heating fruit, not surface tension.",
+  "A": "Raincoats use surface tension: water beads up and does not soak through.",
+  "C": "A needle floats on water because of surface tension.",
+  "D": "Soap lowers surface tension so water can wet and clean plates."
+ },
+ "phy-380": {
+  "why": "Take up as positive: −2 = 10t − 5t². So 5t² − 10t − 2 = 0, and t = (10 + √140) ÷ 10 ≈ 2.18 s.",
+  "A": "1.00 s is only the time to the highest point.",
+  "B": "2.00 s is the time to return to the launch point, but it must fall 2 m more.",
+  "D": "3.00 s is too long."
+ },
+ "phy-381": {
+  "why": "Impulse = force × time = change in momentum, with units kg m s⁻¹. Its dimensions are MLT⁻¹.",
+  "B": "MLT⁻² is force.",
+  "C": "MLT is not impulse.",
+  "D": "ML is not impulse."
+ },
+ "phy-382": {
+  "why": "v² = u² + 2as = 0 + 2 × 2 × 9 = 36, so v = 6 m/s.",
+  "A": "3 m/s is half.",
+  "B": "4.5 m/s does not follow.",
+  "D": "18 m/s is v², roughly halved, not v."
+ },
+ "phy-383": {
+  "why": "With no air resistance, the only force is the weight, which is constant (II). That gives a constant downward acceleration, so the vertical speed keeps increasing (III).",
+  "A": "I is false: vertical acceleration stays g.",
+  "B": "III is also true.",
+  "C": "I is false."
+ },
+ "phy-384": {
+  "why": "Upthrust = weight of water displaced = 0.2 kg × 10 = 2.0 N.",
+  "B": "3.0 N does not follow.",
+  "C": "3.5 N does not follow.",
+  "D": "7.0 N is half the body's weight."
+ },
+ "phy-385": {
+  "why": "A chemical (beam) balance compares masses, so it measures mass.",
+  "A": "Volume is measured with a measuring cylinder.",
+  "C": "Thickness is measured with a micrometer or callipers.",
+  "D": "Density needs both mass and volume."
+ },
+ "phy-386": {
+  "why": "72 km/h = 72 ÷ 3.6 = 20 m/s. Distance = 20 × 0.4 = 8.0 m.",
+  "A": "50 m does not follow.",
+  "B": "28.8 m uses 72 × 0.4 without converting units.",
+  "C": "18 m does not follow."
+ },
+ "phy-387": {
+  "why": "Maximum speed in SHM, at the centre, = ωA. ω = 2π ÷ T = 2π ÷ 0.02 = 100π. Speed = 100π × 0.25 = 25π m/s.",
+  "A": "125π does not follow.",
+  "C": "100π is ω alone, without the amplitude.",
+  "D": "400π does not follow."
+ },
+ "phy-388": {
+  "why": "F = ma = 25 × 20 = 500 N.",
+  "A": "1.25 N divides instead of multiplying.",
+  "B": "8.00 N does not follow.",
+  "C": "45 N adds the numbers."
+ },
+ "phy-389": {
+  "why": "In a third-class lever the effort is between the fulcrum and the load, as in tweezers or the forearm.",
+  "A": "Load in the middle is a second-class lever.",
+  "B": "Fulcrum in the middle is a first-class lever.",
+  "D": "This does not define a lever class."
+ },
+ "phy-390": {
+  "why": "θ = (P − P₀) ÷ (P₁₀₀ − P₀) × 100 = (380 − 440) ÷ (680 − 440) × 100 = −60 ÷ 240 × 100 = −25 °C.",
+  "B": "−20 °C does not follow.",
+  "C": "20 °C has the wrong sign.",
+  "D": "25 °C has the wrong sign."
+ },
+ "phy-391": {
+  "why": "Shiny silvered surfaces reflect radiant heat back, cutting heat loss or gain by radiation.",
+  "B": "The vacuum stops conduction and convection.",
+  "C": "The stopper stops convection and evaporation.",
+  "D": "The cork supports reduce conduction."
+ },
+ "phy-392": {
+  "why": "The general gas law is PV ÷ T = constant, which rearranges to 1 ÷ T = constant ÷ (PV).",
+  "A": "PV = constant ÷ T would mean PV falls as T rises, which is wrong.",
+  "B": "P ÷ T = constant holds only at fixed volume.",
+  "C": "This is not a rearrangement of the gas law."
+ },
+ "phy-393": {
+  "why": "Specific heat capacity is the heat needed to raise 1 kg by 1 K. So 36.4 J raises 1 kg by 1 K.",
+  "A": "100 kg would need 100 times the heat.",
+  "B": "1000 K would need 1000 times the heat.",
+  "D": "Both numbers are wrong."
+ },
+ "phy-394": {
+  "why": "A pendulum's period depends only on its length and g, not on the mass of the bob. Equal lengths give equal periods.",
+  "A": "Mass does not affect the period.",
+  "B": "Mass does not affect the period.",
+  "D": "Mass does not affect the period."
+ },
+ "phy-395": {
+  "why": "Momentum = mass × velocity = 5 × 10 = 50 kg m/s.",
+  "B": "15 is the sum, not the product.",
+  "C": "2 is 10 ÷ 5.",
+  "D": "0.5 is 5 ÷ 10."
+ },
+ "phy-396": {
+  "why": "Fall time: 1.5 = 5t², so t = √0.3 ≈ 0.548 s. Horizontal distance = 15 × 0.548 ≈ 8.22 m.",
+  "A": "0.75 m does not follow.",
+  "B": "2.25 m does not follow.",
+  "D": "15 m assumes it falls for 1 s."
+ },
+ "phy-397": {
+  "why": "A simple machine, such as a lever or pulley, makes work easier, for example letting a small effort lift a large load.",
+  "A": "A generator produces electric current.",
+  "B": "Vehicles carry people; machines in physics are not limited to that.",
+  "D": "That describes a force."
+ },
+ "phy-398": {
+  "why": "VR = R ÷ r = 30 ÷ 6 = 5. At 100% efficiency MA = 5, so effort = 120 ÷ 5 = 24 N.",
+  "A": "600 N multiplies instead of dividing.",
+  "B": "40 N does not follow.",
+  "D": "20 N does not follow."
+ },
+ "phy-399": {
+  "why": "A hypsometer surrounds a thermometer with steam from boiling water, which is used to mark or check the steam point (upper fixed point).",
+  "B": "Relative humidity is measured with a hygrometer.",
+  "C": "The ice point is found with melting ice.",
+  "D": "Relative density is measured with a hydrometer or density bottle."
+ },
+ "phy-400": {
+  "why": "A solid expands in all three directions, so its cubic expansivity is about three times its linear expansivity: γ = 3α.",
+  "A": "γ = α ignores the other two directions.",
+  "B": "This formula has no meaning.",
+  "C": "2α is the area (superficial) expansivity."
+ },
+ "phy-401": {
+  "why": "Work = force × distance = 20 × 500 = 10 000 J. Time = work ÷ power = 10 000 ÷ 400 = 25 s.",
+  "A": "0.2 s does not follow.",
+  "B": "2.5 s is ten times too short.",
+  "D": "250 s uses 40 W instead of 400 W."
+ },
+ "phy-402": {
+  "why": "If tilting raises the centre of gravity, the body falls back to its original position when released. That is stable equilibrium.",
+  "A": "In unstable equilibrium a tilt lowers the centre of gravity and the body topples.",
+  "C": "In neutral equilibrium the centre of gravity stays at the same height.",
+  "D": "Raising of the centre of gravity clearly shows stable equilibrium."
+ },
+ "phy-403": {
+  "why": "Period = time ÷ number of oscillations = 60 s ÷ 50 = 1.2 s.",
+  "A": "0.04 s does not follow.",
+  "B": "0.83 s is the frequency (50 ÷ 60) in hertz, not the period.",
+  "D": "50 s is the number of oscillations, not the period."
+ },
+ "phy-404": {
+  "why": "Inertia is a body's tendency to stay at rest, or keep moving steadily, and resist any change in its motion.",
+  "A": "Friction is a force opposing sliding.",
+  "B": "Impulse is force × time.",
+  "D": "Momentum is mass × velocity."
+ },
+ "phy-405": {
+  "why": "a = F ÷ m = 15 ÷ 0.25 = 60 m/s². Convert 250 g to 0.25 kg first.",
+  "A": "0.06 m/s² uses 250 kg.",
+  "B": "3.75 m/s² multiplies instead of dividing.",
+  "C": "16.67 m/s² does not follow."
+ },
+ "phy-406": {
+  "why": "A scale reads less than her true weight when the lift accelerates downward: reading = m(g − a).",
+  "A": "At uniform speed the reading equals her weight.",
+  "B": "Accelerating upward makes the reading greater.",
+  "C": "At uniform speed the reading equals her weight."
+ },
+ "phy-407": {
+  "why": "Heat is a form of energy, so its SI unit is the joule.",
+  "B": "The kelvin is the unit of temperature.",
+  "C": "The watt is the unit of power.",
+  "D": "The ampere is the unit of current."
+ },
+ "phy-408": {
+  "why": "Area expansivity = 2α = 0.000034 per K. Increase = 100 × 0.000034 × 70 = 0.238 cm². New area ≈ 100.24 cm².",
+  "A": "100.06 cm² does not follow.",
+  "B": "100.12 cm² uses α instead of 2α.",
+  "D": "100.36 cm² uses 3α."
+ },
+ "phy-409": {
+  "why": "A thermopile is many thermocouples joined together. It gives a voltage when radiant heat falls on it, so it detects radiant energy.",
+  "A": "Radioactivity is detected by a Geiger counter.",
+  "C": "X-rays are detected with photographic film or counters.",
+  "D": "Electrons are detected by other instruments."
+ },
+ "phy-410": {
+  "why": "By day the land heats faster than the sea. Warm air over the land rises and cooler air from the sea flows in to replace it: a sea breeze blows from sea to land.",
+  "A": "Air does not blow from the sky to the land.",
+  "B": "The breeze moves along the surface, not up from the sea.",
+  "C": "Land to sea is the land breeze, at night."
+ },
+ "phy-411": {
+  "why": "At the highest point the body stops for an instant before falling back, so its velocity is zero.",
+  "A": "Velocity is greatest at launch.",
+  "C": "The speed never exceeds the starting speed.",
+  "D": "It is half its initial value only partway up."
+ },
+ "phy-412": {
+  "why": "Resonance happens when one body is made to vibrate at its own natural frequency by another vibrating body, giving large vibrations.",
+  "A": "Amplitude increases, but it is the frequency that matches.",
+  "B": "Speed is not what matches.",
+  "D": "Intensity increases, but the matching quantity is frequency."
+ },
+ "phy-413": {
+  "why": "The mouthpiece is a microphone: it turns the sound of your voice into an electrical signal.",
+  "A": "That is what the earpiece (speaker) does.",
+  "C": "A handset does not make radio waves from sound directly.",
+  "D": "Radio waves are not involved in the mouthpiece."
+ },
+ "phy-414": {
+  "why": "The constriction stops the mercury running back into the bulb (i), so the doctor can read it after taking the thermometer out of the patient's mouth (iv).",
+  "A": "(iv) is also a correct function.",
+  "B": "(ii) is the opposite of what the kink does.",
+  "D": "(iii) is not the kink's job, and (i) is missing."
+ },
+ "phy-415": {
+  "why": "A liquid boils when its saturated vapour pressure equals the atmospheric pressure above it.",
+  "B": "Equal rates of leaving and returning means saturation, which can happen at any temperature.",
+  "C": "Net evaporation happens at all temperatures, not only at boiling.",
+  "D": "That describes condensation."
+ },
+ "phy-416": {
+  "why": "Δθ = ΔL ÷ (Lα) = 0.007 ÷ (1.8 × 2.3 × 10⁻⁵) ≈ 169 °C. Final temperature = 10 + 169 = 179 °C.",
+  "A": "155 °C does not follow.",
+  "B": "160 °C does not follow.",
+  "C": "169 °C is the temperature rise, not the final temperature."
+ },
+ "phy-417": {
+  "why": "The 100 °C range covers 29 − 4 = 25 cm. Temperature = (9 − 4) ÷ 25 × 100 = 20 °C.",
+  "A": "13 °C does not follow.",
+  "C": "33 °C does not follow.",
+  "D": "38 °C does not follow."
+ },
+ "phy-418": {
+  "why": "Stirring spreads the heat evenly through the mixture, so it reaches a single uniform temperature for an accurate reading.",
+  "A": "Stirring is not meant to lose heat to the room.",
+  "C": "Stirring does not keep heat in; insulation does.",
+  "D": "Stirring is not meant to exchange heat with the surroundings."
+ },
+ "phy-419": {
+  "why": "Newton's first law: a body in uniform straight-line motion has no net force acting on it (forces are balanced).",
+  "A": "Bodies can rotate as well as translate.",
+  "B": "Forces can act on a body at rest; they are just balanced.",
+  "D": "Inertia depends on mass, not weight."
+ },
+ "phy-420": {
+  "why": "F = 110 N. A = πr² = 3.142 × (0.001)² = 3.142 × 10⁻⁶ m². Extension e = FL ÷ (AE) = 110 × 2 ÷ (3.142 × 10⁻⁶ × 7 × 10¹⁰) ≈ 1.0 × 10⁻³ m. Energy = ½Fe = ½ × 110 × 1.0 × 10⁻³ ≈ 5.5 × 10⁻² J.",
+  "A": "1.1 × 10⁻¹ J forgets the ½.",
+  "C": "1.1 × 10⁻⁴ J is far too small.",
+  "D": "5.5 × 10⁻⁸ J is far too small."
+ },
+ "phy-421": {
+  "why": "The constant-volume gas thermometer is very accurate and works over a wide range, so it is the standard for calibrating other thermometers.",
+  "A": "Liquid-in-glass thermometers are less accurate.",
+  "C": "Optical pyrometers measure very high temperatures only.",
+  "D": "Thermocouples are themselves calibrated against a standard."
+ },
+ "phy-422": {
+  "why": "V₂ = 76 × (800 ÷ 760) × (273 ÷ 300) ≈ 72.8 cm³.",
+  "A": "100 cm³ does not follow.",
+  "C": "60 cm³ does not follow.",
+  "D": "36.4 cm³ is half the correct value."
+ },
+ "phy-423": {
+  "why": "Warm the ice: 10 × 2.1 × 5 = 105 J. Melt it: 10 × 336 = 3360 J. Total = 3465 J.",
+  "A": "105 J is only the warming stage.",
+  "B": "3255 J subtracts instead of adding.",
+  "D": "16 821 J does not follow."
+ },
+ "phy-424": {
+  "why": "Heat = I²Rt = 4² × 50 × 120 = 96 000 J.",
+  "A": "400 J does not follow.",
+  "B": "1600 J leaves out the time.",
+  "C": "24 000 J uses I instead of I²."
+ },
+ "phy-425": {
+  "why": "Dissolved salt lowers the freezing point of water. That is why salt is spread on icy roads.",
+  "A": "Salt lowers the freezing point; it does not raise it.",
+  "C": "Dissolved substances do change the freezing point.",
+  "D": "There is no rise then fall."
+ },
+ "phy-426": {
+  "why": "Time for X's 20 oscillations = 20 × 5 = 100 s. In that time Y makes 50, so its period = 100 ÷ 50 = 2.0 s.",
+  "A": "12.5 s does not follow.",
+  "B": "2.5 s does not follow.",
+  "D": "1.2 s does not follow."
+ },
+ "phy-427": {
+  "why": "Volume of alcohol = 21 ÷ 0.7 = 30 cm³; water = 10 cm³. Total mass = 31 g, total volume = 40 cm³. Density = 31 ÷ 40 = 0.775 g/cm³.",
+  "B": "0.875 g/cm³ does not follow.",
+  "C": "0.780 g/cm³ is a rounding slip.",
+  "D": "0.880 g/cm³ does not follow."
+ },
+ "phy-428": {
+  "why": "A dynamo (generator) turns mechanical energy (rotation) into electrical energy.",
+  "B": "A motor does the opposite: electrical to mechanical.",
+  "C": "An induction coil changes voltage.",
+  "D": "A transformer changes a.c. voltage."
+ },
+ "phy-429": {
+  "why": "One turn moves the effort through 2πr while the load rises by one pitch P. VR = 2πr ÷ P.",
+  "A": "r should not be squared.",
+  "C": "This puts r in the wrong place.",
+  "D": "This is upside down."
+ },
+ "phy-430": {
+  "why": "In conduction, energy passes from particle to particle while the particles only vibrate in place. Waves also carry energy without carrying material.",
+  "A": "A temperature rise is not shared with wave motion.",
+  "B": "Neither conduction nor waves transfer material.",
+  "C": "This describes no particular link between them."
+ },
+ "phy-431": {
+  "why": "The dew point is the temperature at which air becomes saturated with water vapour and dew starts to form.",
+  "B": "The critical point is where a gas cannot be liquefied by pressure alone.",
+  "C": "The boiling point is where a liquid boils.",
+  "D": "The triple point is where solid, liquid and gas coexist."
+ },
+ "phy-432": {
+  "why": "A pure solid melts at a fixed temperature: the temperature stays constant while it melts.",
+  "B": "Melting happens at the melting point, not anywhere below boiling.",
+  "C": "It happens at the melting point exactly.",
+  "D": "The boiling point is for liquid to gas."
+ },
+ "phy-433": {
+  "why": "Resolving the weight Mg on a slope at angle θ, the part along the slope is Mg sin θ.",
+  "B": "Mg cos θ is the part perpendicular to the slope.",
+  "C": "Mg tan θ is not a component of the weight.",
+  "D": "Mg sec θ is not a component of the weight."
+ },
+ "phy-434": {
+  "why": "Range = u² sin 2θ ÷ g is greatest when sin 2θ = 1, which is when θ = 45°.",
+  "A": "30° gives a shorter range (same as 60°).",
+  "C": "60° gives a shorter range.",
+  "D": "At 90° the range is zero."
+ },
+ "phy-435": {
+  "why": "'Relative' describes how motion is measured from another viewpoint, not a type of motion. The types are random, rotational, translational and oscillatory.",
+  "A": "Random motion is a type.",
+  "B": "Rotational motion is a type.",
+  "C": "Translational motion is a type."
+ },
+ "phy-436": {
+  "why": "Heat to melt the ice = 50 × 336 = 16 800 J. This is 70% of the total, so total = 16 800 ÷ 0.7 = 24 000 J.",
+  "A": "2400 J is ten times too small.",
+  "B": "6800 J does not follow.",
+  "C": "7251 J does not follow."
+ },
+ "phy-437": {
+  "why": "Effort moves along the slope (length L) while the load rises the height h = L sin θ. VR = L ÷ h = 1 ÷ sin θ.",
+  "A": "sin θ is the inverse.",
+  "B": "tan θ is not the VR.",
+  "D": "1 ÷ tan θ is not the VR."
+ },
+ "phy-438": {
+  "why": "A solar cell converts light energy directly into electrical energy.",
+  "A": "A bulb does the opposite: electrical to light.",
+  "B": "A television converts electrical energy to light and sound.",
+  "D": "An LED converts electrical energy to light."
+ },
+ "phy-439": {
+  "why": "A quarter is wasted, so three quarters is useful. Efficiency = 75%.",
+  "A": "25% is the wasted part.",
+  "B": "36% does not follow.",
+  "C": "64% does not follow."
+ },
+ "phy-440": {
+  "why": "Latent heat is the heat that changes a substance's state, such as melting or boiling, without changing its temperature.",
+  "B": "Heat of reaction is from chemical reactions.",
+  "C": "Calorimetry is the measurement of heat.",
+  "D": "Specific heat changes temperature, not state."
+ },
+ "phy-441": {
+  "why": "Water is densest at 4 °C. Below this it expands as it cools (anomalous expansion).",
+  "A": "At 0 °C it is less dense than at 4 °C.",
+  "C": "At 37 °C it is less dense.",
+  "D": "273 °C is a temperature at which water would be steam."
+ },
+ "phy-442": {
+  "why": "At the top v = 0, so u² = 2gh = 2 × 10 × 500 = 10 000. u = 100 m/s.",
+  "A": "500 m/s confuses height with speed.",
+  "C": "70 m/s does not follow.",
+  "D": "50 m/s does not follow."
+ },
+ "phy-443": {
+  "why": "Sunshine heats the sheets and they expand. Where they are held by nails they buckle and slip, making crackling sounds.",
+  "A": "Equilibrium would mean no change.",
+  "B": "Conduction does not make noise.",
+  "C": "Contraction happens when they cool, in the evening."
+ },
+ "phy-444": {
+  "why": "Heat lost by hot water = heat gained by cold. m × 40 = 400 × 50, so m = 500 g.",
+  "A": "200 g does not follow.",
+  "B": "320 g does not follow.",
+  "C": "400 g would give 55 °C, not 60 °C."
+ },
+ "phy-445": {
+  "why": "0 °C, the ice point, is 273 K on the Kelvin scale.",
+  "A": "0 K is absolute zero, −273 °C.",
+  "B": "32 is the ice point on the Fahrenheit scale.",
+  "C": "100 K is −173 °C."
+ },
+ "phy-446": {
+  "why": "Energy = Pt = 400 × 20 = 8000 J. Rise = 8000 ÷ (0.4 × 400) = 50 °C.",
+  "A": "100 °C uses 0.2 kg.",
+  "B": "75 °C does not follow.",
+  "D": "45 °C does not follow."
+ },
+ "phy-447": {
+  "why": "Warm to 60 °C: 0.5 × 2000 × 10 = 10 000 J. Melt: 0.5 × 1000 = 500 J. Total = 10 500 J.",
+  "A": "1500 J does not follow.",
+  "B": "10 000 J leaves out the melting.",
+  "D": "15 000 J does not follow."
+ },
+ "phy-448": {
+  "why": "Distance between crests = wavelength = v ÷ f = 20 ÷ 0.25 = 80 m.",
+  "A": "5 m multiplies instead of dividing.",
+  "B": "40 m is half the wavelength.",
+  "C": "50 m does not follow."
+ },
+ "phy-449": {
+  "why": "Diffraction is the spreading of waves round corners and through gaps.",
+  "A": "Polarisation limits the direction of vibration.",
+  "B": "Dispersion splits white light into colours.",
+  "D": "Reflection is bouncing off a surface."
+ },
+ "phy-450": {
+  "why": "Prism binoculars use glass prisms (total internal reflection), not plane mirrors, to fold the light path.",
+  "A": "A periscope can use two plane mirrors.",
+  "B": "A sextant uses plane mirrors.",
+  "C": "A kaleidoscope uses plane mirrors."
+ },
+ "phy-451": {
+  "why": "Rays from an object at the focus reflect parallel, so the image forms at infinity.",
+  "A": "An image between F and the pole would need a different object position.",
+  "B": "This would need the object beyond C.",
+  "D": "An image at C needs the object at C."
+ },
+ "phy-452": {
+  "why": "Refractive index = speed in air ÷ speed in water. Since v = fλ and f is unchanged, this equals wavelength in air ÷ wavelength in water.",
+  "A": "This is upside down.",
+  "B": "This is upside down; n = sin i ÷ sin r.",
+  "C": "This is upside down; n = real ÷ apparent depth."
+ },
+ "phy-453": {
+  "why": "A lens thinner in the middle than at the edges is concave, a diverging lens.",
+  "B": "Converging lenses are thicker in the middle.",
+  "C": "A plano-convex lens is thicker in the middle.",
+  "D": "A converging meniscus is thicker in the middle."
+ },
+ "phy-454": {
+  "why": "Heat lost by metal = heat gained by water. 0.2 × c × 70 = 0.1 × 4200 × 5, so 14c = 2100 and c = 150 J kg⁻¹ K⁻¹.",
+  "B": "300 does not follow.",
+  "C": "320 does not follow.",
+  "D": "1960 does not follow."
+ },
+ "phy-455": {
+  "why": "Ether evaporates very quickly on the skin. Each gram that evaporates takes its latent heat of vaporisation from the hand, so the hand cools. The expected answer links the cooling to this latent heat.",
+  "A": "Low conductivity would not cause cooling.",
+  "B": "Conduction is not the main effect.",
+  "D": "The cooling comes from the latent heat taken during rapid evaporation."
+ },
+ "phy-456": {
+  "why": "A convex mirror spreads light out, so its image is always virtual (behind the mirror), upright and smaller than the object.",
+  "A": "Convex mirror images are virtual, not real.",
+  "B": "They are neither real nor inverted.",
+  "C": "They are upright, not inverted."
+ },
+ "phy-457": {
+  "why": "Total internal reflection happens when light inside a denser medium (glass) meets the surface at an angle greater than the critical angle. In a prism the light then reflects completely.",
+  "A": "It must travel towards a less dense medium, not a denser one.",
+  "C": "Light hitting a surface normally passes straight through.",
+  "D": "Travelling into air is needed, but only angles beyond the critical angle reflect totally."
+ },
+ "phy-458": {
+  "why": "Absolute refractive index = speed of light in a vacuum ÷ speed in the medium = C ÷ V.",
+  "A": "Adding the speeds is meaningless here.",
+  "C": "V ÷ C is upside down; it would be less than 1.",
+  "D": "Subtracting the speeds is meaningless here."
+ },
+ "phy-459": {
+  "why": "1/v = 1/f − 1/u = 1/15 − 1/20 = 1/60, so v = 60 cm.",
+  "A": "1.3 cm does not follow.",
+  "B": "8.6 cm adds 1/15 and 1/20.",
+  "C": "35 cm adds the distances."
+ },
+ "phy-460": {
+  "why": "Presbyopia comes with age: the ciliary muscles weaken and the lens stiffens, so the eye cannot focus on near objects.",
+  "B": "A short eyeball causes long sight (hypermetropia).",
+  "C": "An irregular lens or cornea causes astigmatism.",
+  "D": "A long eyeball causes short sight (myopia)."
+ },
+ "phy-461": {
+  "why": "In normal adjustment, magnification = focal length of objective ÷ focal length of eyepiece = f₂ ÷ f₁.",
+  "B": "This formula does not apply to telescopes.",
+  "C": "This formula does not apply to telescopes.",
+  "D": "This is upside down."
+ },
+ "phy-462": {
+  "why": "Higher pressure above a liquid makes it harder for molecules to escape, so evaporation slows.",
+  "B": "Lowering the boiling point makes evaporation easier.",
+  "C": "Drier air (lower humidity) speeds up evaporation.",
+  "D": "Wind carries vapour away and speeds up evaporation."
+ },
+ "phy-463": {
+  "why": "Superposition gives nodes, antinodes and stationary waves. Dispersion, splitting light into colours, is not caused by superposing two waves.",
+  "A": "Nodal lines appear where waves cancel.",
+  "B": "Antinodal lines appear where waves reinforce.",
+  "C": "Stationary waves form when two opposite waves superpose."
+ },
+ "phy-464": {
+  "why": "Only transverse waves can be polarised (vibrations restricted to one plane). Longitudinal waves vibrate along their direction of travel and cannot be polarised.",
+  "A": "All waves can be reflected.",
+  "B": "All waves can interfere.",
+  "C": "All waves can be diffracted."
+ },
+ "phy-465": {
+  "why": "1/v = 1/15 − 1/10 = −1/30, so v = −30 cm (a virtual image on the same side). Magnification = 30 ÷ 10 = 3.0.",
+  "B": "1.5 is 15 ÷ 10.",
+  "C": "0.6 does not follow.",
+  "D": "0.3 does not follow."
+ },
+ "phy-466": {
+  "why": "In normal adjustment, the focus of the objective coincides with the focus of the eyepiece, so the final image is at infinity.",
+  "A": "This is true of telescopes generally, but it is not what 'normal adjustment' means.",
+  "B": "The eyepiece normally has the shorter focal length.",
+  "C": "Equal focal lengths would give no magnification."
+ },
+ "phy-467": {
+  "why": "An echo is a reflected sound heard clearly as a separate repeat of the original.",
+  "A": "Reverberation is the blending of many quick reflections.",
+  "B": "Resonance is forced vibration at the natural frequency.",
+  "D": "Audibility is simply whether a sound can be heard."
+ },
+ "phy-468": {
+  "why": "Dissolving salt in water lowers its freezing point, so salty water freezes below 0 °C.",
+  "B": "It lowers, not raises, the freezing point.",
+  "C": "Dissolved substances do change it.",
+  "D": "The surroundings' temperature does not set this effect."
+ },
+ "phy-469": {
+  "why": "Heating gives gas molecules more kinetic energy, so they move faster (and hit the walls more often and harder, raising the pressure).",
+  "A": "Molecules themselves do not expand.",
+  "B": "They collide more often, not less.",
+  "D": "Molecules do not contract."
+ },
+ "phy-470": {
+  "why": "The wave equation is v = fλ, which rearranges to f = v ÷ λ.",
+  "A": "f is not squared.",
+  "C": "λ is not squared.",
+  "D": "This is not a rearrangement of v = fλ."
+ },
+ "phy-471": {
+  "why": "Distance between troughs = wavelength = 0.4 m. v = fλ = 825 × 0.4 = 330 m/s.",
+  "A": "165 m/s is half the correct value.",
+  "C": "41.5 m/s does not follow.",
+  "D": "85 m/s does not follow."
+ },
+ "phy-472": {
+  "why": "All electromagnetic waves travel at the same speed in a vacuum, 3 × 10⁸ m/s.",
+  "A": "Electromagnetic waves are transverse.",
+  "B": "X-rays have much higher frequency.",
+  "C": "X-rays have much shorter wavelength."
+ },
+ "phy-473": {
+  "why": "An object between C and F of a concave mirror gives a real, inverted image that is bigger than the object, formed beyond C.",
+  "A": "At F the image is at infinity.",
+  "B": "At C the image is the same size.",
+  "C": "Beyond C the image is smaller."
+ },
+ "phy-474": {
+  "why": "Complementary colours are two colours of light that mix to give white light, such as blue and yellow.",
+  "A": "Refractive index has nothing to do with it.",
+  "B": "Different colours have different wavelengths.",
+  "C": "Adding lights never gives black."
+ },
+ "phy-475": {
+  "why": "A flute and a trumpet both make sound from a vibrating column of air in a pipe.",
+  "A": "A piano uses struck strings.",
+  "B": "A guitar uses plucked strings.",
+  "C": "A violin uses bowed strings."
+ },
+ "phy-476": {
+  "why": "A convex mirror always forms a virtual image, which appears behind the mirror.",
+  "A": "The image is always smaller.",
+  "C": "The image is always virtual.",
+  "D": "The image is always upright."
+ },
+ "phy-477": {
+  "why": "sin C = 1 ÷ n = 1 ÷ 1.5 = 0.667, so C ≈ 42°.",
+  "A": "19° does not follow.",
+  "B": "21° does not follow.",
+  "C": "39° does not follow."
+ },
+ "phy-478": {
+  "why": "For a diverging lens the image is virtual: f = −30, v = −20. 1/u = 1/f − 1/v = −1/30 + 1/20 = 1/60, so u = 60 cm.",
+  "A": "10 cm does not follow.",
+  "B": "12 cm does not follow.",
+  "C": "50 cm adds the distances."
+ },
+ "phy-479": {
+  "why": "Radio waves have lower frequencies than infrared. Ultraviolet, X-rays and gamma rays are higher.",
+  "A": "Ultraviolet is higher than infrared.",
+  "B": "Gamma rays are the highest.",
+  "C": "X-rays are higher."
+ },
+ "phy-480": {
+  "why": "f ∝ √T. Quadrupling the tension doubles the frequency: 14 × 2 = 28 Hz.",
+  "A": "14 Hz assumes no change.",
+  "B": "18 Hz does not follow.",
+  "D": "56 Hz assumes f ∝ T."
+ },
+ "phy-481": {
+  "why": "A closed pipe has a node at the closed end and an antinode at the open end, so only odd harmonics (1st, 3rd, 5th ...) can form.",
+  "A": "An open pipe has two end corrections, one at each open end.",
+  "B": "A closed pipe has one open end, so one end correction.",
+  "D": "Even harmonics cannot form in a closed pipe."
+ },
+ "phy-482": {
+  "why": "The body and the earth conduct, so the extra electrons (negative charge) flow from the rod through the person to the ground.",
+  "B": "In metals and the body it is electrons that move, not positive charges.",
+  "C": "The main route is through the body to earth, not the air.",
+  "D": "The leakage is through the body to earth."
+ },
+ "phy-483": {
+  "why": "Heat gained = heat lost: m_cold × 20 = m_hot × 30. Ratio m_cold : m_hot = 30 : 20 = 3 : 2.",
+  "A": "7 : 2 does not follow.",
+  "C": "2 : 5 does not follow.",
+  "D": "1 : 2 does not follow."
+ },
+ "phy-484": {
+  "why": "Power = force × velocity = 100 × 30 = 3000 W = 3 kW. 3 ÷ 0.75 = 4.00 hp.",
+  "A": "0.23 hp does not follow.",
+  "B": "0.40 hp is ten times too small.",
+  "D": "4.40 hp does not follow."
+ },
+ "phy-485": {
+  "why": "Quality (timbre) is what makes the same note sound different on different instruments. It depends on which overtones are present.",
+  "A": "Frequency decides pitch.",
+  "B": "Pitch depends on frequency.",
+  "D": "Amplitude decides loudness."
+ },
+ "phy-486": {
+  "why": "Only transverse waves can be polarised, so polarisation tells them apart from longitudinal waves.",
+  "A": "Both types diffract.",
+  "B": "Both types reflect.",
+  "C": "Both types refract."
+ },
+ "phy-487": {
+  "why": "A lens bends light as it passes through (refraction). A mirror bounces light back (reflection).",
+  "A": "This is the wrong way round.",
+  "C": "A lens lets light through; it does not absorb it.",
+  "D": "A mirror reflects light; it does not absorb it."
+ },
+ "phy-488": {
+  "why": "Real depth = apparent depth × n = 1.5 × 1.3 = 1.95 m. Apparent displacement = 1.95 − 1.5 = 0.45 m.",
+  "A": "2.50 m does not follow.",
+  "B": "1.95 m is the real depth, not the displacement.",
+  "C": "1.50 m is the apparent depth."
+ },
+ "phy-489": {
+  "why": "A vapour in dynamic equilibrium with its liquid (molecules leaving = molecules returning) is saturated.",
+  "A": "An unsaturated vapour could hold more.",
+  "B": "'Gaseous' is not the specific term.",
+  "D": "'Diffused' is not the specific term."
+ },
+ "phy-490": {
+  "why": "Water droplets bend each colour of sunlight by a different amount, splitting white light into a spectrum. That is dispersion.",
+  "A": "Interference is not the main cause.",
+  "B": "Refraction happens, but the splitting into colours is called dispersion.",
+  "D": "Diffraction is not the main cause."
+ },
+ "phy-491": {
+  "why": "The third overtone is the 4th harmonic. An open pipe has antinodes at both ends, and for the 4th harmonic there are 4 nodes and 5 antinodes.",
+  "B": "5 is the number of antinodes, not nodes.",
+  "C": "3 antinodes is not right for the 4th harmonic.",
+  "D": "There are 5 antinodes, not 4."
+ },
+ "phy-492": {
+  "why": "In y = A sin(kx − ωt), A is the amplitude, the largest displacement. Here A = 10.",
+  "A": "Acceleration is not given directly by this number.",
+  "B": "Speed is ω ÷ k = 50.",
+  "D": "Wavelength is 2π ÷ k = 2π."
+ },
+ "phy-493": {
+  "why": "Waves spreading out after passing through a narrow gap is diffraction.",
+  "A": "Interference needs two sets of waves.",
+  "B": "Dispersion splits light into colours.",
+  "C": "Refraction is bending when the medium changes."
+ },
+ "phy-494": {
+  "why": "Number of images = (360 ÷ θ) − 1 = (360 ÷ 20) − 1 = 18 − 1 = 17.",
+  "B": "18 forgets to subtract 1.",
+  "C": "19 adds 1 instead of subtracting.",
+  "D": "20 does not follow."
+ },
+ "phy-495": {
+  "why": "An upright, magnified image from a convex lens is virtual, so v = −3u. 1/u − 1/(3u) = 1/10, so 2/(3u) = 1/10 and u = 6.67 cm; v = 20 cm on the same side. Distance between them = 20 − 6.67 ≈ 13.3 cm.",
+  "A": "6.6 cm is the object distance.",
+  "B": "11.1 cm does not follow.",
+  "D": "20 cm is the image distance."
+ },
+ "phy-496": {
+  "why": "Beat frequency = 12 − 10 = 2 Hz. Beat period = 1 ÷ 2 = 0.5 s.",
+  "B": "1.0 s does not follow.",
+  "C": "1.2 s does not follow.",
+  "D": "2.0 s is the beat frequency, not the period."
+ },
+ "phy-497": {
+  "why": "An echo returns after a noticeable delay and is heard separately. In reverberation the reflections arrive so quickly that they blend with the original sound.",
+  "A": "Both are reflected sound.",
+  "C": "Amplitude is not the key difference.",
+  "D": "Both can come from any reflecting surface."
+ },
+ "phy-498": {
+  "why": "At the surface, mg = GMm ÷ R², so g = GM ÷ R².",
+  "A": "R must be squared.",
+  "C": "M should not be squared.",
+  "D": "M should not be squared."
+ },
+ "phy-499": {
+  "why": "A dielectric between the plates increases the capacitance (C = εA ÷ d).",
+  "A": "Bringing the plates closer increases capacitance.",
+  "B": "Capacitance does not depend on the voltage applied.",
+  "C": "It is the other way round."
+ },
+ "phy-500": {
+  "why": "Charge concentrates at a sharp point. The point ionises the air, and the ions carry charge to and from the electroscope, so it slowly discharges and the leaves collapse.",
+  "B": "The leaves do not vibrate.",
+  "C": "The point does affect them.",
+  "D": "The charge leaks away, so the leaves close, not open."
+ },
+ "phy-501": {
+  "why": "Glass is an insulator.",
+  "A": "Graphite conducts.",
+  "C": "Dilute acid is an electrolyte and conducts.",
+  "D": "Salt solution is an electrolyte and conducts."
+ },
+ "phy-502": {
+  "why": "Capacitance is measured in farads (F).",
+  "B": "The coulomb is the unit of charge.",
+  "C": "The henry is the unit of inductance.",
+  "D": "The ohm is the unit of resistance."
+ },
+ "phy-503": {
+  "why": "R = ρl ÷ A, so ρ = RA ÷ l.",
+  "B": "This is upside down.",
+  "C": "The area and length are swapped.",
+  "D": "This is not a rearrangement of R = ρl ÷ A."
+ },
+ "phy-504": {
+  "why": "Like charges repel. Pushing them together needs work against the field, and that work is stored, so the potential energy increases.",
+  "B": "Work is done against the field, not by it.",
+  "C": "The energy increases, not decreases.",
+  "D": "Work against the field increases, not decreases, the energy."
+ },
+ "phy-505": {
+  "why": "In parallel each capacitor has the full 120 V. Q = CV = 2 × 10⁻⁶ × 120 = 2.4 × 10⁻⁴ C.",
+  "A": "6.0 × 10⁻⁵ C does not follow.",
+  "B": "1.2 × 10⁻⁴ C uses 1 μF.",
+  "D": "4.8 × 10⁻⁴ C is the total charge on both."
+ },
+ "phy-506": {
+  "why": "Identical cells in parallel give e.m.f. = 2.0 V and internal resistance = 1 ÷ 6 Ω. I = 2 ÷ (3 + 0.167) ≈ 0.63 A.",
+  "B": "0.50 A ignores the internal resistance in a different way.",
+  "C": "0.31 A does not follow.",
+  "D": "0.22 A does not follow."
+ },
+ "phy-507": {
+  "why": "A relay uses a small current in an electromagnet to switch on or off a separate circuit carrying a larger current.",
+  "A": "It is not a timer.",
+  "B": "It does not store magnetic fields.",
+  "C": "It does not measure flux."
+ },
+ "phy-508": {
+  "why": "Laminating the core (thin insulated sheets) blocks the circulating eddy currents that would waste energy as heat.",
+  "A": "Leakage is reduced by core design, not lamination.",
+  "C": "Lamination is not for vibration.",
+  "D": "Reversal is eased by using soft iron, not by laminating."
+ },
+ "phy-509": {
+  "why": "Power loss in cables = I²R. Sending power at high voltage and low current keeps losses small, and a.c. is easy to step up and down with transformers.",
+  "A": "High current wastes much energy.",
+  "B": "High current wastes much energy.",
+  "D": "Low voltage d.c. needs a high current, which wastes energy."
+ },
+ "phy-510": {
+  "why": "An object at the centre of curvature C gives a real, inverted image at C, the same size as the object.",
+  "B": "At F the image is at infinity.",
+  "C": "Between F and the pole the image is magnified and virtual.",
+  "D": "Between C and F the image is magnified."
+ },
+ "phy-511": {
+  "why": "The Galilean telescope uses a concave eyepiece and gives an erect (upright) final image, so 'inverted' is not correct.",
+  "B": "True: it is shorter than a terrestrial telescope.",
+  "C": "True: the image is erect.",
+  "D": "True: its field of view is small."
+ }
+}

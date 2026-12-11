@@ -7,7 +7,7 @@ import { TabBar } from '@/components/TabBar'
 import { Icon } from '@/components/ui/Icon'
 import { ResultsView } from '@/components/views/ResultsView'
 import { ReviewRunner, type ReviewItem } from '@/components/test/ReviewRunner'
-import { getResult, loadBank, resultAsAttempt, syncResults, type LocalResult } from '@/lib/offline'
+import { getResult, loadBank, resultAsAttempt, syncResults, type Bank, type LocalResult } from '@/lib/offline'
 import { subjectsLabel } from '@/lib/types'
 
 /**
@@ -27,6 +27,11 @@ function OfflineResult() {
   const id = params.get('id') ?? ''
   const review = params.get('review') === '1'
   const [r, setR] = useState<LocalResult | null | undefined>(undefined)
+  // The saved bank (questions, answers, explanations), read from IndexedDB when the review is opened.
+  const [bank, setBank] = useState<Bank | null | undefined>(undefined)
+  useEffect(() => {
+    if (review) loadBank().then(setBank)
+  }, [review])
 
   useEffect(() => {
     setR(getResult(id))
@@ -51,11 +56,11 @@ function OfflineResult() {
 
   const self = `/offline-result?id=${encodeURIComponent(r.localId)}`
   if (review) {
-    const bank = loadBank()
+    if (bank === undefined) return null
     const byId = new Map((bank?.questions ?? []).map((q) => [q.id, q]))
     const items: ReviewItem[] = r.ids.flatMap((qid) => {
       const q = byId.get(qid)
-      return q ? [{ id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen: r.answers[qid] ?? null }] : []
+      return q ? [{ id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen: r.answers[qid] ?? null, explanation: q.explanation }] : []
     })
     const when = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', day: 'numeric', month: 'short' }).format(new Date(r.createdAt))
     return <ReviewRunner attemptId={r.localId} label={subjectsLabel(r.subjects)} items={items} correct={r.correct} when={when} backHref={self} />

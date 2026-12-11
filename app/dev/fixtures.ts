@@ -3,6 +3,7 @@
 import questions from '@/questions.json'
 import type { AttemptRow } from '@/lib/data'
 import type { ReviewItem } from '@/components/test/ReviewRunner'
+import { explanationsFor } from '@/lib/explanations'
 import { MIX_SUBJECTS, SUBJECTS, type Choice, type PublicQuestion, type Subject } from '@/lib/types'
 
 type Raw = { id: string; source: string; question: string; options: Record<Choice, string>; answer: Choice }
@@ -35,14 +36,16 @@ export function testFixture() {
   }
 }
 
-export function reviewFixture(): ReviewItem[] {
+export async function reviewFixture(): Promise<ReviewItem[]> {
   const wrong = new Set([3, 7, 12, 18, 25, 29, 33])
   const skipped = new Set([36, 39])
-  return mixQuestions().map((q, i) => {
+  const qs = mixQuestions()
+  const explained = await explanationsFor(qs.map((q) => q.id))
+  return qs.map((q, i) => {
     const n = i + 1
     const other = (['A', 'B', 'C', 'D'] as Choice[]).find((c) => c !== q.answer)!
     const chosen: Choice | null = skipped.has(n) ? null : wrong.has(n) ? (n === 12 ? 'B' : other) : q.answer
-    return { id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen }
+    return { id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen, explanation: explained[q.id] }
   })
 }
 

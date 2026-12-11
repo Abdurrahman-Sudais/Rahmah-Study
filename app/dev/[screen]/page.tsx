@@ -72,7 +72,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
         </Shell>
       )
     case 'review':
-      return <ReviewRunner attemptId="r1" label="UTME mix" items={reviewFixture()} correct={31} when="8 Dec" />
+      return <ReviewRunner attemptId="r1" label="UTME mix" items={await reviewFixture()} correct={31} when="8 Dec" />
     case 'progress':
       return (
         <Shell>
@@ -98,7 +98,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
         </AdminShell>
       )
     case 'admin-test': {
-      const f = adminAttemptFixture()
+      const f = await adminAttemptFixture()
       return (
         <AdminShell>
           <AttemptDetail a={f.a} who={f.who} questions={f.questions.slice(0, 6)} />

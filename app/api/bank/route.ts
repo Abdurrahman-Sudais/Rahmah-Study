@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { SUBJECTS } from '@/lib/types'
+import { explanationsFor } from '@/lib/explanations'
+import { selectAll } from '@/lib/supabase/select-all'
 
 export const dynamic = 'force-dynamic'
 
@@ -15,11 +17,11 @@ export async function GET() {
   const { data: auth } = await supabase.auth.getClaims()
   if (!auth?.claims?.sub) return NextResponse.json({ error: 'Please sign in again.' }, { status: 401 })
 
-  const { data, error } = await createAdminClient()
-    .from('questions')
-    .select('id, subject, source, question, options, answer')
-    .in('subject', [...SUBJECTS])
-    .order('id')
+  const admin = createAdminClient()
+  const { data, error } = await selectAll((from, to) =>
+    admin.from('questions').select('id, subject, source, question, options, answer').in('subject', [...SUBJECTS]).order('id').range(from, to),
+  )
   if (error) return NextResponse.json({ error: 'Could not load questions.' }, { status: 500 })
-  return NextResponse.json({ questions: data ?? [] }, { headers: { 'Cache-Control': 'private, no-store' } })
+  const explained = await explanationsFor(data.map((q) => q.id as string))
+  return NextResponse.json({ questions: data.map((q) => ({ ...q, explanation: explained[q.id as string] })) }, { headers: { 'Cache-Control': 'private, no-store' } })
 }

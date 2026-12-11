@@ -42,8 +42,8 @@ export const adminStudents = (days = 14): StudentWithStats[] => [
   student(RAHEEM, 'Abdurraheem', 'abdurraheem@example.com', raheemAttempts, '2027-04-15', days),
 ]
 
-export function adminAttemptFixture(): { a: AdminAttempt; who: { id: string; name: string }; questions: AttemptQuestion[] } {
+export async function adminAttemptFixture(): Promise<{ a: AdminAttempt; who: { id: string; name: string }; questions: AttemptQuestion[] }> {
   const a = rahmahAttempts[0]
-  const questions = reviewFixture().map((q, i) => ({ ...q, position: i, isCorrect: q.chosen === q.answer }))
+  const questions = (await reviewFixture()).map((q, i) => ({ ...q, position: i, isCorrect: q.chosen === q.answer }))
   return { a, who: { id: RAHMAH, name: 'Rahmah' }, questions }
 }

@@ -43,7 +43,7 @@ describe('offline tests', () => {
   })
 
   it('counts questions per subject on the phone', () => {
-    expect(bankCounts(bank).physics).toBe(100)
+    expect(bankCounts(bank).physics).toBe(raw.physics!.length)
     expect(bankCounts(null).physics).toBe(0)
   })
 

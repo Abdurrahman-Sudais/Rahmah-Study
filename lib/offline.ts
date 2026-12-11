@@ -2,10 +2,11 @@
 // results wait in a queue until the server can save them (it re-marks them with its own key).
 import { scoreAttempt } from './scoring'
 import { selectQuestions, type Rng } from './selection'
-import { orderSubjects, SUBJECTS, type Choice, type PublicQuestion, type Subject, type TestSubject } from './types'
+import { orderSubjects, SUBJECTS, type Choice, type Explanation, type PublicQuestion, type Subject, type TestSubject } from './types'
 
 export interface BankQuestion extends PublicQuestion {
   answer: Choice
+  explanation?: Explanation | undefined
 }
 export interface Bank {
   savedAt: number
@@ -33,11 +34,13 @@ export interface LocalResult {
   syncError?: string
 }
 
-const BANK_KEY = 'rpr-bank-v1'
 const RESULTS_KEY = 'rpr-offline-results-v1'
 const KEEP_SYNCED = 20 // synced results kept on the phone for viewing; unsynced ones are never dropped
 const BANK_MAX_AGE_MS = 6 * 60 * 60 * 1000
 
+// Small things (results waiting to sync) live in localStorage. The question bank, about 3 MB with its
+// explanations, is too big for localStorage's ~5 MB limit (which counts every character twice), so it
+// lives in IndexedDB.
 function read<T>(key: string): T | null {
   try {
     const raw = localStorage.getItem(key)
@@ -55,16 +58,73 @@ function write(key: string, value: unknown) {
   }
 }
 
-// ───────────── question bank ─────────────
+const IDB_NAME = 'rpr-offline'
+const IDB_STORE = 'kv'
+const BANK_KEY = 'bank-v3'
+const OLD_BANK_KEYS = ['rpr-bank-v1', 'rpr-bank-v2'] // the bank used to live in localStorage
 
-export function loadBank(): Bank | null {
-  const b = read<Bank>(BANK_KEY)
-  return b && Array.isArray(b.questions) && b.questions.length ? b : null
+let dbPromise: Promise<IDBDatabase | null> | null = null
+function openDb(): Promise<IDBDatabase | null> {
+  if (typeof indexedDB === 'undefined') return Promise.resolve(null)
+  dbPromise ??= new Promise<IDBDatabase | null>((resolve) => {
+    try {
+      const req = indexedDB.open(IDB_NAME, 1)
+      req.onupgradeneeded = () => req.result.createObjectStore(IDB_STORE)
+      req.onsuccess = () => resolve(req.result)
+      req.onerror = () => resolve(null)
+      req.onblocked = () => resolve(null)
+    } catch {
+      resolve(null)
+    }
+  }).then((db) => {
+    if (!db) dbPromise = null // try again next time (e.g. private mode was switched off)
+    return db
+  })
+  return dbPromise
 }
 
+function idb<T>(mode: IDBTransactionMode, run: (store: IDBObjectStore) => IDBRequest): Promise<T | null> {
+  return openDb().then(
+    (db) =>
+      new Promise<T | null>((resolve) => {
+        if (!db) return resolve(null)
+        try {
+          const tx = db.transaction(IDB_STORE, mode)
+          const req = run(tx.objectStore(IDB_STORE))
+          tx.oncomplete = () => resolve(mode === 'readonly' ? ((req.result as T | undefined) ?? null) : (true as T))
+          tx.onerror = tx.onabort = () => resolve(null)
+        } catch {
+          resolve(null)
+        }
+      }),
+  )
+}
+
+// ───────────── question bank ─────────────
+
+let bankMemo: Bank | null = null
+
+/** The bank saved on this phone, or null if there isn't one yet. */
+export async function loadBank(): Promise<Bank | null> {
+  if (bankMemo) return bankMemo
+  const b = await idb<Bank>('readonly', (s) => s.get(BANK_KEY))
+  bankMemo = b && Array.isArray(b.questions) && b.questions.length ? b : null
+  return bankMemo
+}
+
+let refreshing: Promise<boolean> | null = null
+
 /** Downloads the bank if it's missing or older than 6 hours. Quietly does nothing offline or signed out. */
-export async function refreshBank(force = false): Promise<boolean> {
-  const have = loadBank()
+export function refreshBank(force = false): Promise<boolean> {
+  refreshing ??= doRefresh(force).finally(() => (refreshing = null))
+  return refreshing
+}
+
+async function doRefresh(force: boolean): Promise<boolean> {
+  try {
+    for (const k of OLD_BANK_KEYS) localStorage.removeItem(k)
+  } catch {}
+  const have = await loadBank()
   if (!force && have && Date.now() - have.savedAt < BANK_MAX_AGE_MS) return true
   if (typeof navigator !== 'undefined' && !navigator.onLine) return Boolean(have)
   try {
@@ -72,7 +132,10 @@ export async function refreshBank(force = false): Promise<boolean> {
     if (!res.ok) return Boolean(have)
     const data = (await res.json()) as { questions?: BankQuestion[] }
     if (!data.questions?.length) return Boolean(have)
-    return write(BANK_KEY, { savedAt: Date.now(), questions: data.questions } satisfies Bank)
+    const bank: Bank = { savedAt: Date.now(), questions: data.questions }
+    const saved = await idb<boolean>('readwrite', (s) => s.put(bank, BANK_KEY))
+    if (saved) bankMemo = bank
+    return Boolean(saved) || Boolean(have)
   } catch {
     return Boolean(have)
   }
@@ -94,7 +157,7 @@ export function buildOfflineTest(bank: Bank, opts: { subjects: readonly Subject[
   const ids = selectQuestions(bank.questions, { subjects, count: opts.count, shuffle: opts.shuffle, rng: opts.rng })
   if (!ids.length) return null
   const questions: PublicQuestion[] = ids.map((id) => {
-    const { answer: _answer, ...q } = byId.get(id)!
+    const { answer: _answer, explanation: _explanation, ...q } = byId.get(id)!
     return q
   })
   const subject: TestSubject = subjects.length === 1 ? subjects[0] : 'mix'

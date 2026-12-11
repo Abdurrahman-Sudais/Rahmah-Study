@@ -6,6 +6,8 @@ export const MIX_SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as co
 export type TestSubject = Subject | 'mix'
 export const CHOICES = ['A', 'B', 'C', 'D'] as const
 export type Choice = (typeof CHOICES)[number]
+/** Why the answer is right (`why`), plus a note on each wrong option, keyed by its letter. */
+export type Explanation = { why: string } & Partial<Record<Choice, string>>
 
 export const SUBJECT_LABEL: Record<TestSubject, string> = {
   biology: 'Biology',

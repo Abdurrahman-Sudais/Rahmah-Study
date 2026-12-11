@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
+import { selectAll } from '@/lib/supabase/select-all'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { selectQuestions, type BankItem } from '@/lib/selection'
 import { signTestToken } from '@/lib/test-token'
@@ -26,7 +27,7 @@ export async function POST(req: Request) {
   const testSubject: TestSubject = subjects.length === 1 ? subjects[0] : 'mix'
 
   const admin = createAdminClient()
-  const { data: bank, error } = await admin.from('questions').select('id, subject').in('subject', subjects)
+  const { data: bank, error } = await selectAll((from, to) => admin.from('questions').select('id, subject').in('subject', subjects).order('id').range(from, to))
   if (error) return NextResponse.json({ error: 'Could not load questions.' }, { status: 500 })
   if (!bank?.length) return NextResponse.json({ error: 'There are no questions for that subject yet.' }, { status: 404 })
 

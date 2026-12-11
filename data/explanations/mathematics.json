@@ -1,0 +1,3056 @@
+{
+ "math-001": {
+  "why": "Divide first, then integrate. (2x³ + 2x) ÷ x = 2x² + 2. Integrate each term by adding 1 to the power and dividing by the new power: ∫2x² dx = 2x³/3 and ∫2 dx = 2x. Answer: 2x³/3 + 2x + k.",
+  "A": "The sign of 2x should be plus, not minus.",
+  "B": "x³ comes from forgetting to divide by 3 after raising the power.",
+  "D": "x³ is wrong, and the sign of 2x is wrong."
+ },
+ "math-002": {
+  "why": "Students who take at least one subject = 150 − 20 = 130. Using n(F ∪ A) = n(F) + n(A) − n(both): 130 = 80 + 60 − both, so both = 140 − 130 = 10.",
+  "A": "45 does not follow from the formula.",
+  "C": "35 does not follow from the formula.",
+  "D": "30 does not follow from the formula."
+ },
+ "math-003": {
+  "why": "In a G.P., the nth term is arⁿ⁻¹. So ar = 8/9 and ar⁵ = 9/2. Dividing: r⁴ = (9/2) ÷ (8/9) = 81/16. Taking the fourth root: r = 3/2.",
+  "A": "2⁴ = 16, not 81/16.",
+  "C": "2/3 is the reciprocal. It would make the terms get smaller, but the 6th term is bigger than the 2nd.",
+  "D": "3⁴ = 81, not 81/16."
+ },
+ "math-004": {
+  "why": "∫cos(ax) dx = (1/a) sin(ax) and ∫sin(ax) dx = −(1/a) cos(ax). So ∫cos 4x dx = ¼ sin 4x and ∫sin 3x dx = −⅓ cos 3x. Answer: ¼ sin 4x − ⅓ cos 3x + k.",
+  "A": "This forgets to divide by 4 and 3.",
+  "B": "This forgets to divide, and the sign of the cos term is wrong.",
+  "D": "The integral of sin gives −cos, so the sign must be minus."
+ },
+ "math-005": {
+  "why": "Perimeter of a sector = 2 radii + arc. Arc = (θ/360) × 2πr = (60/360) × 2π × 12 = 4π. Perimeter = 12 + 12 + 4π = (24 + 4π) cm.",
+  "A": "This counts only one radius.",
+  "C": "6π is the wrong arc length, and only one radius is counted.",
+  "D": "6π is the wrong arc length."
+ },
+ "math-006": {
+  "why": "U = {1, 2, ..., 14}. P = the even numbers {2, 4, ..., 14}. P′ (the complement) is everything in U not in P: the odd numbers {1, 3, 5, 7, 9, 11, 13}.",
+  "A": "15 is not in U, because U only goes up to 14.",
+  "B": "2 is even, so it is in P, not P′. And 1 is missing.",
+  "D": "2 is in P, 15 is not in U, and several odd numbers are missing."
+ },
+ "math-007": {
+  "why": "Write 4/x as 4x⁻¹. Differentiate each term: d/dx(⅔x³) = 2x², and d/dx(−4x⁻¹) = +4x⁻² = 4/x². So dy/dx = 2x² + 4/x².",
+  "A": "⅔ × 3 = 2, so the first term is 2x², and −4/x does not differentiate to itself.",
+  "C": "⅔ × 3 = 2, not 3.",
+  "D": "−4/x differentiates to +4/x², not −4/x."
+ },
+ "math-008": {
+  "why": "Numerator: 0.8 × 0.43 × 0.031 = 0.010664. Denominator: 0.05 × 0.72 × 0.021 = 0.000756. Divide: 0.010664 ÷ 0.000756 = 14.1058... To 4 significant figures, that is 14.11.",
+  "A": "14.09 is a miscalculation.",
+  "B": "14.1 has only 3 significant figures.",
+  "C": "14.12 rounds the wrong way. The next digit is 5, but 14.1058 rounds to 14.11."
+ },
+ "math-009": {
+  "why": "Change to improper fractions. 2⅔ = 8/3, 1½ = 3/2 and 4⅘ = 24/5. (8/3 × 3/2) = 4. Then 4 ÷ 24/5 = 4 × 5/24 = 20/24 = 5/6.",
+  "A": "1¼ is a miscalculation.",
+  "B": "1⅙ is a miscalculation.",
+  "D": "⅘ is a miscalculation."
+ },
+ "math-010": {
+  "why": "Education = 15% of 3,500 = 525. Total spent = 525 + 1,950 = 2,475. Left = 3,500 − 2,475 = N1,025.",
+  "A": "N525 is the education cost, not what is left.",
+  "C": "N1,950 is the food cost.",
+  "D": "N2,975 forgets to subtract the food cost."
+ },
+ "math-011": {
+  "why": "Write everything as powers of 3. 27 = 3³ and 9 = 3². So 3³⁽ˣ⁺²⁾ ÷ 3²⁽ˣ⁺¹⁾ = 3³ˣ⁺⁶⁻²ˣ⁻² = 3ˣ⁺⁴. Set equal to 3²ˣ: x + 4 = 2x, so x = 4.",
+  "A": "x = 3 does not satisfy x + 4 = 2x.",
+  "C": "x = 5 does not satisfy x + 4 = 2x.",
+  "D": "x = 6 does not satisfy x + 4 = 2x."
+ },
+ "math-012": {
+  "why": "log₃ x² = −8 means x² = 3⁻⁸. Take the square root: x = 3⁻⁴ = 1/81.",
+  "A": "1/3 = 3⁻¹.",
+  "B": "1/9 = 3⁻².",
+  "C": "1/27 = 3⁻³."
+ },
+ "math-013": {
+  "why": "Use a² − b² = (a + b)(a − b). Here a = √6 + 2 and b = √6 − 2. a + b = 2√6 and a − b = 4. Product = 8√6.",
+  "A": "2√6 is only a + b.",
+  "B": "4√6 is half the answer.",
+  "D": "16√6 is double the answer."
+ },
+ "math-014": {
+  "why": "Prime factors of 30: P = {2, 3, 5}. Factors of 18 below 10: Q = {1, 2, 3, 6, 9}. Common elements: P ∩ Q = {2, 3}.",
+  "A": "2 is also in both sets.",
+  "C": "5 is not a factor of 18.",
+  "D": "1 is not prime, so it is not in P."
+ },
+ "math-015": {
+  "why": "Students who play at least one game = 22 + 26 − 3 = 45. Neither = 46 − 45 = 1.",
+  "B": "2 is a miscalculation.",
+  "C": "3 is the number who play both.",
+  "D": "4 is a miscalculation."
+ },
+ "math-016": {
+  "why": "Cross-multiply: w(1 − cn) = v(2 + cn). Expand: w − wcn = 2v + vcn. Collect n terms on one side: w − 2v = vcn + wcn = cn(v + w). So n = (w − 2v) ÷ [c(v + w)].",
+  "B": "The bracket should be (v + w), not (v − w).",
+  "C": "The top should be w − 2v, and the bracket v + w.",
+  "D": "The top should be w − 2v, not w + 2v."
+ },
+ "math-017": {
+  "why": "Move terms: pq/b² = mn/a² − 1 = (mn − a²)/a². Multiply both sides by b²/p: q = b²(mn − a²) ÷ (a²p).",
+  "B": "This squares the wrong letters.",
+  "C": "This mixes up a and b.",
+  "D": "This mixes up the letters."
+ },
+ "math-018": {
+  "why": "Use tan: tan 78° = height ÷ 60. Height = 60 × tan 78° = 60 × 4.705 ≈ 282 m.",
+  "A": "148 m is a miscalculation.",
+  "B": "382 m is a miscalculation.",
+  "D": "248 m is a miscalculation."
+ },
+ "math-019": {
+  "why": "Work out the bracket first. 2 ⊗ 4 = (2 × 4) + 2 − 4 = 6. Then 3 ⊗ 6 = (3 × 6) + 3 − 6 = 15.",
+  "A": "6 is only the bracket.",
+  "B": "25 is a miscalculation.",
+  "D": "18 forgets to add m and subtract n."
+ },
+ "math-020": {
+  "why": "Every student offered at least one subject, so n(P ∪ B) = 50. 50 = 40 + 30 − both, so both = 20.",
+  "A": "42 is a miscalculation.",
+  "C": "70 is 40 + 30, without subtracting the overlap.",
+  "D": "54 is a miscalculation."
+ },
+ "math-021": {
+  "why": "Multiply top and bottom by (√2 + √3). Top: (√2 + √3)² = 2 + 2√6 + 3 = 5 + 2√6. Bottom: (√2)² − (√3)² = 2 − 3 = −1. Answer: −(5 + 2√6) = −5 − 2√6.",
+  "B": "This has the wrong surd.",
+  "C": "This has the wrong sign and surd.",
+  "D": "This forgets that the bottom is −1, which flips the sign."
+ },
+ "math-022": {
+  "why": "sin θ = cos(90° − θ). So sin 58° = cos 32°, and p = 32.",
+  "A": "48 is a miscalculation.",
+  "B": "sin 58° does not equal cos 58°.",
+  "D": "52 is a miscalculation."
+ },
+ "math-023": {
+  "why": "Top: ⅔ ÷ ⅘ = ⅔ × 5/4 = 5/6. Bottom: ¼ + ⅗ − ⅓ = 15/60 + 36/60 − 20/60 = 31/60. So (5/6) ÷ (31/60) = 5/6 × 60/31 = 50/31.",
+  "A": "31/50 is the reciprocal.",
+  "B": "20/31 is a miscalculation.",
+  "C": "31/20 is a miscalculation."
+ },
+ "math-024": {
+  "why": "Difference of two cubes: a³ − b³ = (a − b)(a² + ab + b²). Here 27x³ − 8y³ = (3x)³ − (2y)³ = (3x − 2y)(9x² + 6xy + 4y²). The other factor is 3x − 2y.",
+  "A": "2y + 3x would be for a sum of cubes.",
+  "B": "2y − 3x has the wrong sign.",
+  "C": "3x + 2y would be for a sum of cubes."
+ },
+ "math-025": {
+  "why": "Top: x(x² + 3x − 10) = x(x + 5)(x − 2). Bottom: 2(x² − 4) = 2(x + 2)(x − 2). Cancel (x − 2): x(x + 5) ÷ 2(x + 2).",
+  "A": "The top factor is (x + 5), not (x − 5).",
+  "C": "The top factor is (x + 5), and the bottom keeps (x + 2).",
+  "D": "This is not factorised correctly."
+ },
+ "math-026": {
+  "why": "y = k√x. When x = 16, y = 3: 3 = k × 4, so k = ¾. When x = 64: y = ¾ × 8 = 6.",
+  "B": "12 forgets the square root.",
+  "C": "3 is the old value of y.",
+  "D": "5 is a miscalculation."
+ },
+ "math-027": {
+  "why": "Inverse proportion: xy = constant. 2½ × 2 = 5. When y = 4: x = 5 ÷ 4 = 1¼.",
+  "A": "4 is the value of y.",
+  "B": "5 is the constant.",
+  "D": "2¼ is a miscalculation."
+ },
+ "math-028": {
+  "why": "Collect x terms: ½x − ⅓x > ½ − ¼. That is x/6 > ¼. Multiply by 6: x > 3/2.",
+  "A": "The inequality sign is the wrong way.",
+  "C": "The value and sign are wrong.",
+  "D": "The value should be positive 3/2."
+ },
+ "math-029": {
+  "why": "Split into two parts. Left: −6 ≤ 4 − 2x gives 2x ≤ 10, so x ≤ 5. Right: 4 − 2x < 5 − x gives −1 < x. Together: −1 < x ≤ 5.",
+  "A": "x can equal 5, so it should be ≤.",
+  "C": "6 is wrong, and x cannot equal −1.",
+  "D": "6 is wrong."
+ },
+ "math-030": {
+  "why": "It is a G.P. with a = 0.5 and r = 0.1. Sum to infinity = a ÷ (1 − r) = 0.5 ÷ 0.9 = 5/9.",
+  "A": "5/8 is a miscalculation.",
+  "B": "5/7 is a miscalculation.",
+  "C": "5/11 uses 1 + r instead of 1 − r."
+ },
+ "math-031": {
+  "why": "A 2 × 2 determinant |a b; c d| = ad − bc. So 7x − 6 = 15, which gives 7x = 21 and x = 3.",
+  "A": "x = 4 gives 22.",
+  "B": "x = 5 gives 29.",
+  "C": "x = 2 gives 8."
+ },
+ "math-032": {
+  "why": "Convert to base 10 to check: 110111₂ = 55 and 10100₂ = 20. Sum = 75. 75 in binary = 1001011₂.",
+  "A": "1101011₂ = 107.",
+  "B": "1001001₂ = 73.",
+  "D": "1001111₂ = 79."
+ },
+ "math-033": {
+  "why": "0.00043 × 2000 = 0.86. In standard form (a number between 1 and 10 times a power of 10): 8.6 × 10⁻¹.",
+  "A": "8.6 × 10⁻³ = 0.0086.",
+  "B": "8.3 is the wrong number.",
+  "D": "8.6 × 10 = 86."
+ },
+ "math-034": {
+  "why": "10% of income = 4,500. So 100% = 4,500 × 10 = N45,000.",
+  "A": "N40,500 subtracts the donation.",
+  "C": "N52,500 is a miscalculation.",
+  "D": "N62,000 is a miscalculation."
+ },
+ "math-035": {
+  "why": "log 75 = log 7.5 + 1 = 1.8751, and log 750 = 2.8751. So 2 × 1.8751 + 2.8751 = 3.7502 + 2.8751 = 6.6253.",
+  "A": "6.6252 is a rounding error.",
+  "C": "66.252 puts the decimal point in the wrong place.",
+  "D": "66.253 puts the decimal point in the wrong place."
+ },
+ "math-036": {
+  "why": "log₂ 8 = 3 (since 2³ = 8), log₂ 16 = 4 and log₂ 4 = 2. So 3 + 4 − 2 = 5.",
+  "A": "3 is only log₂ 8.",
+  "B": "4 is only log₂ 16.",
+  "D": "6 is a miscalculation."
+ },
+ "math-037": {
+  "why": "gt² − k − w = 0, so gt² = k + w. Divide by t²: g = (k + w) ÷ t².",
+  "B": "The sign should be plus.",
+  "C": "You must divide by t², not t.",
+  "D": "Both the sign and the power are wrong."
+ },
+ "math-038": {
+  "why": "Check each value. For r = 1: 2/1 − 5/3 = 1/3, and 1/(1 + 2) = 1/3. Both sides match. For r = −5/2: 2/(−6) − 5/3 = −2, and 1/(−1/2) = −2. Both sides match. So r = 1 or −5/2.",
+  "A": "r = −1 gives −7/3 on the left and 1 on the right.",
+  "C": "r = 5/2 does not satisfy the equation.",
+  "D": "r = 2 does not satisfy the equation."
+ },
+ "math-039": {
+  "why": "Order does not matter, so use combinations: ⁵C₂ = 5! ÷ (2! × 3!) = (5 × 4) ÷ 2 = 10.",
+  "A": "20 is ⁵P₂, which counts order.",
+  "C": "15 is a miscalculation.",
+  "D": "25 is 5²."
+ },
+ "math-040": {
+  "why": "Volume of a hemisphere V = ⅔πr³. dV/dr = 2πr². At r = 2: 2π × 4 = 8π.",
+  "B": "2π forgets r².",
+  "C": "16π doubles the answer.",
+  "D": "4π is a miscalculation."
+ },
+ "math-041": {
+  "why": "Area of a trapezium = ½(a + b)h. 91 = ½(5 + 9)h = 7h, so h = 13 cm.",
+  "B": "12 cm is a miscalculation.",
+  "C": "8 cm is a miscalculation.",
+  "D": "9 cm is one of the parallel sides."
+ },
+ "math-042": {
+  "why": "Rewrite 2y + 8x − 17 = 0 as y = −4x + 17/2, so the gradient is −4. Parallel lines have equal gradients. Gradient through the points = (2 − (−p)) ÷ (−2 − (−1)) = (2 + p) ÷ (−1). Set (2 + p) ÷ (−1) = −4, so 2 + p = 4 and p = 2.",
+  "A": "This is a miscalculation.",
+  "B": "This is a miscalculation.",
+  "C": "This is a miscalculation."
+ },
+ "math-043": {
+  "why": "Expand first: y = 4x³ − 2x². dy/dx = 12x² − 4x. At x = −1: 12(1) − 4(−1) = 12 + 4 = 16.",
+  "A": "−4 is a sign error.",
+  "C": "18 is a miscalculation.",
+  "D": "−8 is a sign error."
+ },
+ "math-044": {
+  "why": "Mean = (1 + 2 + 3 + 4) ÷ 4 = 2.5. Distances from the mean: 1.5, 0.5, 0.5, 1.5. Mean deviation = (1.5 + 0.5 + 0.5 + 1.5) ÷ 4 = 4 ÷ 4 = 1.0.",
+  "B": "1.5 is the largest single deviation.",
+  "C": "2.0 is a miscalculation.",
+  "D": "2.5 is the mean, not the mean deviation."
+ },
+ "math-045": {
+  "why": "The biggest share is 5 parts = 40, so 1 part = 8. The smallest share is 2 parts = 16.",
+  "A": "36 is a miscalculation.",
+  "B": "24 is the middle share (3 parts).",
+  "D": "38 is a miscalculation."
+ },
+ "math-046": {
+  "why": "Simple interest I = PRT ÷ 100. 600 = 3,000 × 8 × T ÷ 100 = 240T. So T = 600 ÷ 240 = 2½ years.",
+  "B": "3 years gives N720.",
+  "C": "3½ years gives N840.",
+  "D": "1½ years gives N360."
+ },
+ "math-047": {
+  "why": "Write everything as powers of 3. 9¹⁻ⁿ = 3²⁻²ⁿ and 27ⁿ⁺¹ = 3³ⁿ⁺³. Add and subtract the powers: −5n − (2 − 2n) + (3n + 3) = −5n − 2 + 2n + 3n + 3 = 1. Answer: 3¹ = 3.",
+  "A": "3² is a sign error.",
+  "B": "3³ is a miscalculation.",
+  "C": "3⁵ is a miscalculation."
+ },
+ "math-048": {
+  "why": "log(4^(1/3)) = ⅓ × log 4 = 0.6021 ÷ 3 = 0.2007.",
+  "A": "0.3011 divides by 2.",
+  "B": "0.9021 is a miscalculation.",
+  "C": "1.8063 multiplies by 3."
+ },
+ "math-049": {
+  "why": "√147 = 7√3 and √12 = 2√3, so the bracket = 5√3. Then √5 × 5√3 = 5√15. Divide by √15: 5.",
+  "B": "1/5 is the reciprocal.",
+  "C": "1/9 is a miscalculation.",
+  "D": "9 is a miscalculation."
+ },
+ "math-050": {
+  "why": "P = odd numbers from 1 to 19. Q = primes up to 25. The odd primes up to 19 are in both: {3, 5, 7, 11, 13, 17, 19}.",
+  "A": "13 is missing.",
+  "B": "7 is missing.",
+  "D": "2 is even, so it is not in P."
+ },
+ "math-051": {
+  "why": "t² − 4t + 4 = (t − 2)². So S = √((t − 2)²) = t − 2, since t ≥ 2. Then t = S + 2.",
+  "A": "There is no need to square S.",
+  "C": "The sign should be plus.",
+  "D": "There is no need to square S."
+ },
+ "math-052": {
+  "why": "If x − 4 is a factor, then x = 4 makes the expression zero (factor theorem). 16 − 4 − k = 0, so k = 12.",
+  "A": "k = 4 gives 8, not 0.",
+  "C": "k = 20 gives −8.",
+  "D": "k = 2 gives 10."
+ },
+ "math-053": {
+  "why": "The terms go up by 5 each time, so it is an A.P. with a = 3 and d = 5. Tₙ = a + (n − 1)d = 3 + 5n − 5 = 5n − 2.",
+  "B": "5n + 2 gives 7 as the first term.",
+  "C": "5 is just the common difference.",
+  "D": "5n gives 5 as the first term."
+ },
+ "math-054": {
+  "why": "P(white) = ½ × P(red), so there are half as many white balls: 4. Total = 12. P(red first) = 8/12. Without replacement, 11 balls remain, 4 white: P(white) = 4/11. Product: 8/12 × 4/11 = 32/132 = 8/33.",
+  "A": "1/3 is just P(white) on one draw.",
+  "B": "2/9 forgets that one ball is removed.",
+  "C": "2/3 is just P(red) on one draw."
+ },
+ "math-055": {
+  "why": "Move the log: log₂(6 − x) + log₂ x = 3, so log₂[x(6 − x)] = 3. Then x(6 − x) = 8, so x² − 6x + 8 = 0, which factorises as (x − 2)(x − 4) = 0. x = 2 or 4.",
+  "B": "Logs of negative numbers are not defined.",
+  "C": "x = −4 is not valid for logs.",
+  "D": "x = −2 is not valid for logs."
+ },
+ "math-056": {
+  "why": "A = [2 −1; 1 0] × M⁻¹, where M = [0 1; 2 −1]. det M = (0)(−1) − (1)(2) = −2. M⁻¹ = [½ ½; 1 0]. Multiplying: [2 −1; 1 0] × [½ ½; 1 0] = [0 1; ½ ½].",
+  "A": "This is a multiplication error.",
+  "C": "This is a multiplication error.",
+  "D": "This is a multiplication error."
+ },
+ "math-057": {
+  "why": "From P, R is 8 km north and 6 km west. The angle west of north is tan⁻¹(6/8) ≈ 37°. Bearings are measured clockwise from north, so 360° − 37° = 323°.",
+  "A": "217° points south-west.",
+  "C": "037° points north-east.",
+  "D": "053° points north-east."
+ },
+ "math-058": {
+  "why": "Cost price = 230 ÷ 1.15 = 200. Selling at 180 loses 20. Loss % = 20 ÷ 200 × 100% = 10% loss.",
+  "A": "It is a loss, not a gain.",
+  "C": "12% is a miscalculation.",
+  "D": "It is a loss, not a gain."
+ },
+ "math-059": {
+  "why": "SYLLABUS has 8 letters, with S twice and L twice. The arrangements are 8! ÷ (2! × 2!).",
+  "A": "(8 − 1)! is for circular arrangements.",
+  "B": "This only allows for one repeated letter.",
+  "D": "8! counts repeated letters as different."
+ },
+ "math-060": {
+  "why": "Amount = 15,700 × 1.08² = 15,700 × 1.1664 = 18,312.48. Interest = 18,312.48 − 15,700 = N2,612.48.",
+  "A": "N6,212.48 is a miscalculation.",
+  "B": "N2,834.48 is a miscalculation.",
+  "C": "N18,312.48 is the amount, not the interest."
+ },
+ "math-061": {
+  "why": "Write each in base 10. 23ₓ = 2x + 3, 101ₓ = x² + 1 and 130ₓ = x² + 3x. So 2x + 3 + x² + 1 = x² + 3x, which gives x = 4.",
+  "A": "x = 7 does not satisfy the equation.",
+  "B": "x = 6 does not satisfy the equation.",
+  "C": "x = 5 does not satisfy the equation."
+ },
+ "math-062": {
+  "why": "¾ − ⅔ = 9/12 − 8/12 = 1/12. Then 1/12 × 6/5 = 6/60 = 1/10.",
+  "A": "1/60 forgets the 1⅕.",
+  "B": "5/72 divides instead of multiplying.",
+  "D": "1 7/10 is a miscalculation."
+ },
+ "math-063": {
+  "why": "10√3 ÷ √5 = 10√15 ÷ 5 = 2√15. Then 2√15 − √15 = √15. Squared: 15.",
+  "A": "75 is a miscalculation.",
+  "C": "8.66 is a decimal approximation of a different value.",
+  "D": "3.87 is √15, which has not been squared."
+ },
+ "math-064": {
+  "why": "d = kt². 45 = k × 9, so k = 5. When t = 6: d = 5 × 36 = 180 cm.",
+  "A": "90 cm assumes d is proportional to t, not t².",
+  "B": "135 cm is a miscalculation.",
+  "D": "225 cm is a miscalculation."
+ },
+ "math-065": {
+  "why": "Write as powers of 3: 3ⁿ⁻¹ × 3³ⁿ⁺³ ÷ 3⁴ⁿ. Powers: (n − 1) + (3n + 3) − 4n = 2. So 3² = 9.",
+  "A": "The n terms cancel completely.",
+  "C": "The n terms cancel completely.",
+  "D": "The n terms cancel completely."
+ },
+ "math-066": {
+  "why": "Amount = P + PRT/100 = P(1 + 0.06 × 5) = 1.3P. 1.3P = 10,400, so P = D8,000.",
+  "B": "D10,000 gives D13,000.",
+  "C": "D12,000 is more than the amount.",
+  "D": "D16,000 is more than the amount."
+ },
+ "math-067": {
+  "why": "Sum of roots = 4/3 − 3/7 = 19/21. Product = −12/21. The equation is x² − (sum)x + product = 0. Multiply by 21: 21x² − 19x − 12 = 0.",
+  "B": "This has the wrong middle term.",
+  "C": "This has the wrong signs.",
+  "D": "This has the wrong numbers."
+ },
+ "math-068": {
+  "why": "A fraction is undefined when the denominator is 0. y² + 4y − 21 = (y + 7)(y − 3) = 0. So y = 3 or −7.",
+  "A": "6 makes the numerator zero, not the denominator.",
+  "B": "3 is correct but −6 is not.",
+  "D": "−3 is not a root of the denominator."
+ },
+ "math-069": {
+  "why": "Use a common denominator of 15. 10⅖ = 156/15, 6⅔ = 100/15 and 3 = 45/15. 156 − 100 + 45 = 101, and 101/15 = 6 11/15.",
+  "A": "6 4/15 is a subtraction error.",
+  "C": "7 4/15 is a miscalculation.",
+  "D": "7 11/15 is a miscalculation."
+ },
+ "math-070": {
+  "why": "32₅ = 3 × 5 + 2 = 17. 23ₓ = 2x + 3. So 2x + 3 = 17, giving x = 7.",
+  "B": "x = 6 gives 15.",
+  "C": "x = 5 gives 13.",
+  "D": "x = 4 gives 11."
+ },
+ "math-071": {
+  "why": "√12 × √48 = √576 = 24, and √12 × √3 = √36 = 6. So 24 − 6 = 18.",
+  "B": "16 is a miscalculation.",
+  "C": "14 is a miscalculation.",
+  "D": "12 is a miscalculation."
+ },
+ "math-072": {
+  "why": "y > 3 is given, so i is true. x > y > 3 means x is greater than 3, so ii is false. iii combines the two facts, so it is true. Answer: i and iii.",
+  "A": "iii is also true.",
+  "B": "ii is false.",
+  "D": "ii is false."
+ },
+ "math-073": {
+  "why": "U = {0, 1, 2, 3, 4, 5, 6}. Y′ = {0, 5, 6}. Y′ ∪ Z = {0, 1, 3, 5, 6}. Intersect with X = {0, 2, 4, 6}: {0, 6}.",
+  "A": "2 is in Y, so it is not in Y′.",
+  "B": "1 and 3 are not in X.",
+  "D": "9 is not in U."
+ },
+ "math-074": {
+  "why": "x² = 6x + 27, so x² − 6x − 27 = 0. Factorise: (x − 9)(x + 3) = 0. x = 9 or −3.",
+  "A": "x = 3 does not work.",
+  "B": "x = −9 does not work.",
+  "C": "Both signs are reversed."
+ },
+ "math-075": {
+  "why": "Distance = √[(4 − 2)² + (3 − (−1))²] = √(4 + 16) = √20 = 2√5.",
+  "A": "10√2 is a miscalculation.",
+  "B": "4√5 doubles the answer.",
+  "C": "5√2 is a miscalculation."
+ },
+ "math-076": {
+  "why": "Simplify each surd. √108 = 6√3, √125 = 5√5 and √75 = 5√3. Then 6√3 − 5√3 = √3, leaving √3 + 5√5.",
+  "B": "The √3 terms must be combined.",
+  "C": "√2 does not appear.",
+  "D": "√2 does not appear."
+ },
+ "math-077": {
+  "why": "64^(1/2) = 8 and 125^(1/3) = 5. (8 + 5)² = 13² = 169.",
+  "A": "121 = 11².",
+  "B": "144 = 12².",
+  "D": "196 = 14²."
+ },
+ "math-078": {
+  "why": "y = k ÷ x², so yx² = k. Using x = 3, y = 100: k = 100 × 9 = 900. Equation: yx² = 900.",
+  "A": "300 forgets to square x.",
+  "C": "This is direct variation, not inverse.",
+  "D": "This is direct variation, not inverse."
+ },
+ "math-079": {
+  "why": "32₄ = 3 × 4 + 2 = 14. 22ₓ = 2x + 2. So 2x + 2 = 14, giving x = 6.",
+  "A": "Base 3 cannot use the digit 3.",
+  "B": "x = 5 gives 12.",
+  "D": "x = 7 gives 16."
+ },
+ "math-080": {
+  "why": "Boys: 60% of 250 = 150. Girls: 40% of 150 = 60. Total = 210 out of 400. 210 ÷ 400 = 52.5%.",
+  "A": "40% is only the girls' rate.",
+  "B": "42.2% is a miscalculation.",
+  "C": "50% averages the two percentages without weighting."
+ },
+ "math-081": {
+  "why": "log(6x − 4) − log 2 = log[(6x − 4) ÷ 2] = 1. So (6x − 4) ÷ 2 = 10, giving 6x − 4 = 20 and x = 4.",
+  "A": "x = 2 gives log 4.",
+  "B": "x = 3 gives log 7.",
+  "D": "x = 5 gives log 13."
+ },
+ "math-082": {
+  "why": "Subtract the second equation from the first: 5x = 5, so x = 1. Then y = 4 − 2 = 2. x + y = 3.",
+  "B": "2 is the value of y alone.",
+  "C": "1 is the value of x alone.",
+  "D": "−1 is a sign error."
+ },
+ "math-083": {
+  "why": "Let x = 3, y = 3 and z = 4. (9 × 3 + 3 × 3) ÷ (6 × 3 − 2 × 3) = 36 ÷ 12 = 3.",
+  "A": "1½ is a miscalculation.",
+  "B": "2 is a miscalculation.",
+  "C": "2½ is a miscalculation."
+ },
+ "math-084": {
+  "why": "2 − 18m² = 2(1 − 9m²) = 2(1 − 3m)(1 + 3m). Cancel (1 + 3m): 2(1 − 3m).",
+  "A": "The sign is wrong.",
+  "B": "This is not factorised correctly.",
+  "D": "This is not factorised correctly."
+ },
+ "math-085": {
+  "why": "Divide by 2 repeatedly and read the remainders from bottom to top. 35 = 32 + 2 + 1 = 100011₂.",
+  "A": "1011₂ = 11.",
+  "B": "10011₂ = 19.",
+  "D": "11001₂ = 25."
+ },
+ "math-086": {
+  "why": "Speed = 720 km ÷ 8 h = 90 km/h. To convert km/h to m/s, multiply by 1000/3600, which is the same as dividing by 3.6. 90 ÷ 3.6 = 25 m/s.",
+  "B": "150 m/s is a conversion error.",
+  "C": "250 m/s is a conversion error.",
+  "D": "500 m/s is a conversion error."
+ },
+ "math-087": {
+  "why": "1/x + 2/(3x) = 3/(3x) + 2/(3x) = 5/(3x). So 5/(3x) = 1/3, giving 3x = 15 and x = 5.",
+  "B": "x = 4 gives 5/12.",
+  "C": "x = 3 gives 5/9.",
+  "D": "x = 1 gives 5/3."
+ },
+ "math-088": {
+  "why": "q − s/2 = 3p/r. Multiply both sides by r: r(q − s/2) = 3p. So p = r(2q − s) ÷ 6 = (2qr − rs) ÷ 6.",
+  "A": "r is missing from the first term.",
+  "B": "This is not rearranged correctly.",
+  "C": "s should also be multiplied by r."
+ },
+ "math-089": {
+  "why": "4πr² = 616, so r² = 616 ÷ (4 × 3.142) ≈ 49 and r = 7. Volume = (4/3)πr³ = (4/3) × 3.142 × 343 ≈ 1,437. To 2 significant figures: 1,400 m³.",
+  "A": "14 m³ is 100 times too small.",
+  "B": "210 m³ is a miscalculation.",
+  "D": "2,100 m³ is a miscalculation."
+ },
+ "math-090": {
+  "why": "Neither purple nor white = 51 − 21 − 9 = 21. Probability = 21 ÷ 51 = 7/17.",
+  "A": "10/17 is the probability of purple or white.",
+  "C": "20/51 is a miscalculation.",
+  "D": "3/17 is the probability of white."
+ },
+ "math-091": {
+  "why": "s = 4πr² and v = (4/3)πr³. s ÷ v = 3 ÷ r = 3 ÷ 21 = 1/7. So s : v = 1 : 7.",
+  "A": "1 : 3 forgets the radius.",
+  "C": "3 : 1 is a miscalculation.",
+  "D": "3 : 7 is a miscalculation."
+ },
+ "math-092": {
+  "why": "Selling price = 115% of cost price. Cost = 4,600 ÷ 1.15 = N4,000.",
+  "A": "N3,450 is a miscalculation.",
+  "B": "N3,910 subtracts 15% of the selling price, which is wrong.",
+  "D": "N5,290 adds 15%."
+ },
+ "math-093": {
+  "why": "Tₙ = arⁿ⁻¹. T₄ = 7 × 3³ = 7 × 27 = 189.",
+  "A": "280 is a miscalculation.",
+  "C": "63 is the 3rd term.",
+  "D": "21 is the 2nd term."
+ },
+ "math-094": {
+  "why": "Factorise: (x − 5)(x + 2) = 0. So x = 5 or −2.",
+  "A": "The signs are wrong.",
+  "B": "These are coefficients, not roots.",
+  "D": "2 should be −2."
+ },
+ "math-095": {
+  "why": "Loss = 200,000 − 170,000 = 30,000. Loss % = 30,000 ÷ 200,000 × 100% = 15%.",
+  "A": "11.60% is a miscalculation.",
+  "B": "7.60% is a miscalculation.",
+  "D": "17.65% divides by the selling price instead of the cost price."
+ },
+ "math-096": {
+  "why": "a = 5/6 and d = 3/6 = ½. T₁₉ = a + 18d = 5/6 + 9 = 9⅚.",
+  "A": "7½ is a miscalculation.",
+  "B": "9 forgets the first term.",
+  "C": "9½ is a miscalculation."
+ },
+ "math-097": {
+  "why": "Back bearing = bearing ± 180°. 150° + 180° = 330°.",
+  "B": "150° is the original bearing.",
+  "C": "120° is a miscalculation.",
+  "D": "30° is a miscalculation."
+ },
+ "math-098": {
+  "why": "The total = mean × count = 11 × 6 = 66. The known numbers add to 3 + 5 + 8 + 14 + 17 = 47. k = 66 − 47 = 19.",
+  "A": "58 is a miscalculation.",
+  "B": "38 is a miscalculation.",
+  "D": "11 is the mean."
+ },
+ "math-099": {
+  "why": "The height difference between the top of the building and the mango = 20 × tan 68° ≈ 49.5 m. Add the mango's 4.5 m height: 49.5 + 4.5 = 54 m.",
+  "A": "55 m is a rounding error.",
+  "C": "50 m forgets the mango's height.",
+  "D": "49 m forgets the mango's height."
+ },
+ "math-100": {
+  "why": "Put y = 2: (3 − 2) ÷ 2x = (12 + 7) ÷ (4x − 5). So 1 ÷ 2x = 19 ÷ (4x − 5). Cross-multiply: 4x − 5 = 38x, so −34x = 5 and x = −5/34.",
+  "A": "6 does not satisfy the equation.",
+  "B": "5/34 has the wrong sign.",
+  "D": "−64/5 does not satisfy the equation."
+ },
+ "math-101": {
+  "why": "In base m, 13 = m + 3, 24 = 2m + 4 and 41 = 4m + 1. So 3m + 7 = 4m + 1, which gives m = 6.",
+  "A": "With m = 8, 13 + 24 = 37 in base 8, not 41.",
+  "C": "With m = 5 the left side is 3(5) + 7 = 22, but 41 in base 5 is 21, so it does not balance.",
+  "D": "Base 2 cannot use the digits 3 and 4 at all."
+ },
+ "math-102": {
+  "why": "2⅓ × 1¼ = 7/3 × 5/4 = 35/12. Then 7/2 - 35/12 + 3/5 = 7/12 + 3/5 = 35/60 + 36/60 = 71/60 = 1 11/60.",
+  "A": "This is one whole number too large, likely from a slip when changing 3½ to twelfths.",
+  "B": "The fractional part is wrong: 7/12 + 3/5 is 71/60, not 61/60.",
+  "D": "This drops the whole number 1 from 71/60."
+ },
+ "math-103": {
+  "why": "Rate: 4.50 = 150 × R × 2.5 ÷ 100, so R = 1.2%. Interest on ₦250 for ½ year = 250 × 1.2 × 0.5 ÷ 100 = ₦1.50.",
+  "B": "This uses 2½ years instead of 6 months.",
+  "C": "This does not match the rate of 1.2% for half a year.",
+  "D": "This uses a much larger rate or time than the question gives."
+ },
+ "math-104": {
+  "why": "81^(3/4) = 27 and 27^(1/3) = 3, so the top is 24. The bottom is 3 × 8 = 24, so the answer is 24 ÷ 24 = 1.",
+  "A": "This may come from taking 81^(3/4) as 81 or a similar slip in the powers.",
+  "C": "The top and bottom are equal (24 each), so the result is 1, not ⅓.",
+  "D": "This divides by 8 only and forgets the rest of the working."
+ },
+ "math-105": {
+  "why": "4.5 = 9/2, so log 4.5 = 2 log 3 - log 2 = 0.9542 - 0.3010 = 0.6532.",
+  "A": "This is log 9 only; it forgets to subtract log 2.",
+  "C": "This is just log 3.",
+  "D": "This is just log 2."
+ },
+ "math-106": {
+  "why": "√12 = 2√3, so the fraction is (2√3 - √3)/(2√3 + √3) = √3/(3√3) = ⅓.",
+  "A": "The top is √3, not 0, because √12 is not equal to √3.",
+  "C": "This does not follow from writing √12 as 2√3.",
+  "D": "The top and bottom are not equal, so the answer is not 1."
+ },
+ "math-107": {
+  "why": "p + q + r = -3 + 7 + 2.5 = 6.5, and 3 × 6.5 = 19.50.",
+  "B": "This is a decimal slip: 3 × 6.5 is 19.5, not 19.15.",
+  "C": "This is close but wrong; check the sum -3 + 7 + 2.5 = 6.5.",
+  "D": "This is not 3 × 6.5."
+ },
+ "math-108": {
+  "why": "(x + 2)(x + 1)(x - 3) = (x² + 3x + 2)(x - 3) = x³ - 7x - 6.",
+  "A": "This has the wrong sign on the constant; it has zeros 1, 2 and -3.",
+  "B": "The signs of the x term and constant are wrong.",
+  "C": "The x term should be -7x, not +7x."
+ },
+ "math-109": {
+  "why": "Men × days is constant: 30 × 6 = 180, so men needed = 180 ÷ 4 = 45.",
+  "A": "This treats it as direct proportion (fewer days, fewer men).",
+  "B": "This just adds 5 men; it is not 180 ÷ 4.",
+  "D": "This doubles 30 instead of using 180 ÷ 4."
+ },
+ "math-110": {
+  "why": "7x - 3x > 25 + 3, so 4x > 28 and x > 7.",
+  "B": "The inequality sign should not flip, since we divide by positive 4.",
+  "C": "The sign of 7 is wrong; 28 ÷ 4 = +7.",
+  "D": "Both the sign of 7 and the direction are wrong."
+ },
+ "math-111": {
+  "why": "a + 6d = 2(a + 2d) gives a = 2d. Then S₄ = 4a + 6d = 14d = 42, so d = 3.",
+  "A": "This is the first term a = 2d, not d.",
+  "C": "This does not satisfy 14d = 42.",
+  "D": "With d = 1, S₄ would be 14, not 42."
+ },
+ "math-112": {
+  "why": "a ∗ e = ae + 2a + 2e + 2 = a, so e(a + 2) = -(a + 2) and e = -1.",
+  "A": "Check: a ∗ 2 = 4a + 6, which is not a.",
+  "B": "Check: a ∗ 1 = 3a + 4, which is not a.",
+  "D": "Check: a ∗ (-2) = -2, which is not a."
+ },
+ "math-113": {
+  "why": "(n - 2) × 180 = 1800 gives n = 12, so each exterior angle is 360 ÷ 12 = 30°.",
+  "B": "This uses 15 sides instead of 12.",
+  "C": "This uses 20 sides instead of 12.",
+  "D": "This uses 30 sides, perhaps from 1800 ÷ 60."
+ },
+ "math-114": {
+  "why": "θ/360 × 22/7 × 10² = 55, so θ = 55 × 360 × 7 ÷ 2200 = 63°.",
+  "A": "A 45° sector has area about 39.3 cm², not 55.",
+  "C": "A 75° sector has area about 65.5 cm².",
+  "D": "A 90° sector has area about 78.6 cm²."
+ },
+ "math-115": {
+  "why": "r = 5 and h = 12, so the slant height l = √(25 + 144) = 13. Curved area = πrl = 65π cm².",
+  "A": "This is the base area πr², not the curved surface.",
+  "C": "This uses the diameter 10 with height 12 instead of r and the slant height.",
+  "D": "This uses the diameter and slant height, 12 × 13, wrongly."
+ },
+ "math-116": {
+  "why": "y = -2x + 5 has gradient -2, so the perpendicular gradient is ½. y - 3 = ½(x - 4) gives 2y - x = 2.",
+  "A": "This has gradient ½ but does not pass through (4, 3).",
+  "B": "This is parallel to the given line, not perpendicular.",
+  "C": "This is the given line itself."
+ },
+ "math-117": {
+  "why": "The two radii and the chord form an equilateral triangle (60° at the centre, equal sides), so the chord is 14 cm.",
+  "A": "This is half the radius.",
+  "C": "This does not match the equilateral triangle.",
+  "D": "This is the diameter, which subtends 180°."
+ },
+ "math-118": {
+  "why": "sin θ is negative in the 3rd and 4th quadrants: θ = 180 + 30 = 210° and 360 - 30 = 330°.",
+  "A": "These give sin θ = +½.",
+  "B": "sin 150° is +½, not -½.",
+  "D": "sin 150° is +½, not -½."
+ },
+ "math-119": {
+  "why": "Chain rule: dy/dx = cos(2x³ + 3x - 4) × (6x² + 3).",
+  "A": "This forgets to multiply by the derivative of the inside.",
+  "B": "The derivative of sin is +cos, and the inside derivative is missing.",
+  "D": "The minus sign is wrong; the derivative of sin is +cos."
+ },
+ "math-120": {
+  "why": "A = πr², so dA/dt = 2πr × dr/dt = 2π × 6 × 0.5 = 6π cm²/s.",
+  "A": "This is the area at r = 6, not the rate of change.",
+  "B": "This uses 1.5 instead of 0.5 for dr/dt.",
+  "D": "This halves the answer, perhaps forgetting the 2 in 2πr."
+ },
+ "math-121": {
+  "why": "f'(x) = 1 - 2x = 0 at x = ½. f(½) = 2 + ½ - ¼ = 9/4.",
+  "B": "This subtracts ½ instead of adding at x = ½.",
+  "C": "This forgets to subtract ¼.",
+  "D": "This is the x-value of the maximum, not the maximum value."
+ },
+ "math-122": {
+  "why": "∫ sin 2x dx = -½ cos 2x. From 0 to π/2: (-½)(-1) - (-½)(1) = ½ + ½ = 1.",
+  "B": "This forgets that cos π = -1, not 1.",
+  "C": "This uses only one limit.",
+  "D": "The sign is wrong; the integral of sin 2x is -½ cos 2x."
+ },
+ "math-123": {
+  "why": "The mode is 1.35 (it appears 4 times). The range is 1.50 - 1.20 = 0.30. So m + 2r = 1.35 + 0.60 = 1.95.",
+  "A": "This is just the mode, forgetting 2r.",
+  "B": "This adds r only once, not 2r.",
+  "D": "This is not 1.35 + 2(0.30)."
+ },
+ "math-124": {
+  "why": "The mean is 4t and deviations are -2t, -t, 0, t, 2t. Variance = 10t² ÷ 5 = 2t², so SD = √2 t = √2, giving t = 1.",
+  "B": "With t = 2 the SD would be 2√2.",
+  "C": "With t = 3 the SD would be 3√2.",
+  "D": "With t = 4 the SD would be 4√2."
+ },
+ "math-125": {
+  "why": "Arrangements = 6! ÷ 2! = 720 ÷ 2 = 360.",
+  "A": "This divides by 12 instead of 2.",
+  "B": "This is 5!, not 6!/2!.",
+  "C": "This divides by 3 instead of 2."
+ },
+ "math-126": {
+  "why": "For n people round a table there are (n - 1)! ways: 6! = 720.",
+  "A": "This is 6!/2, used only when clockwise and anticlockwise count as the same.",
+  "C": "This is 7!/2, which is not the round-table formula.",
+  "D": "This is 7!, which treats the table as a straight line."
+ },
+ "math-127": {
+  "why": "P(both blue) = (½)² = ¼ and P(both red) = (3/10)² = 9/100. Total = 25/100 + 9/100 = 34/100 = 17/50.",
+  "B": "This multiplies the blue and red results instead of adding them.",
+  "C": "This is not ¼ + 9/100.",
+  "D": "This multiplies probabilities that should be added."
+ },
+ "math-128": {
+  "why": "Divisible by 2 and 3 means divisible by 6: 6, 12, 18. So the probability is 3/20.",
+  "A": "There are 3 such numbers, not 1.",
+  "B": "This is the probability of a multiple of 3 only (about 6/20 rounded).",
+  "D": "This counts numbers divisible by 2 or 3, not both."
+ },
+ "math-129": {
+  "why": "Multiply first: 1.6324 × 0.43 = 0.701932. Then 21.05347 - 0.701932 = 20.351538, which is 20.352 to 3 d.p.",
+  "A": "This subtracts before multiplying, breaking the order of operations.",
+  "B": "This is truncated instead of rounded; the 4th decimal is 5, so round up.",
+  "C": "This subtracts before multiplying, breaking the order of operations."
+ },
+ "math-130": {
+  "why": "p² - q² = (p + q)(p - q) = 2 × 2√2 = 4√2, and pq = 1 - 2 = -1. So 4√2 ÷ (-2) = -2√2.",
+  "A": "This does not use p² - q² = (p + q)(p - q).",
+  "B": "This does not use p² - q² = (p + q)(p - q).",
+  "C": "This forgets that pq = -1 is negative."
+ },
+ "math-131": {
+  "why": "Total cost = 250,000 + 70,000 = ₦320,000. Gain = ₦80,000, and 80,000 ÷ 320,000 × 100 = 25%.",
+  "A": "This ignores the refurbishing cost: 150,000 ÷ 250,000.",
+  "B": "This divides the gain by ₦250,000 instead of the full cost.",
+  "D": "This divides the gain by the selling price."
+ },
+ "math-132": {
+  "why": "x/y = ½, so the top is ⅛ + ½ = 5/8 and the bottom is ½ - ¼ = ¼. Then 5/8 ÷ ¼ = 5/2.",
+  "A": "This is just the top, 5/8, not divided by ¼.",
+  "C": "This divides by ½ instead of ¼.",
+  "D": "This multiplies by ½ instead of dividing by ¼."
+ },
+ "math-133": {
+  "why": "Amount = P(1 + 0.02 × 5) = 1.1P = 5,500, so P = ₦5,000.",
+  "A": "This is not 5,500 ÷ 1.1.",
+  "C": "This is not 5,500 ÷ 1.1.",
+  "D": "This is not 5,500 ÷ 1.1."
+ },
+ "math-134": {
+  "why": "At x = 2, y = 2(4) - 1 = 7. So 4p + q = 7 and p = (7 - q)/4.",
+  "A": "This does not come from 4p + q = 7.",
+  "C": "This uses 8 instead of 7, forgetting the -1.",
+  "D": "The sign of q is wrong and the divisor should be 4."
+ },
+ "math-135": {
+  "why": "x ≥ 1 and y is 1 or 2. Testing 5x + 3y ≤ 15: (1, 1) gives 8, (1, 2) gives 11, (2, 1) gives 13, all fine; (2, 2) gives 16, too big.",
+  "A": "(1, 3) fails because y must be less than 3.",
+  "B": "(1, 3) fails because y must be less than 3.",
+  "C": "(3, 1) gives 18 and (2, 2) gives 16, both over 15."
+ },
+ "math-136": {
+  "why": "n = 7 - m, so m² + (7 - m)² = 29, giving m² - 7m + 10 = 0, m = 2 or 5. The pairs are (2, 5) and (5, 2).",
+  "A": "(2, 3) and (3, 5) do not add up to 7.",
+  "C": "(5, 3) adds to 8, not 7.",
+  "D": "(5, 3) gives 34, not 29."
+ },
+ "math-137": {
+  "why": "2 ∗ b = 2 + b + 1 = -1 (the identity), so b = -4.",
+  "A": "2 ∗ 4 = 7, not -1.",
+  "B": "2 ∗ 0 = 3, not -1.",
+  "C": "2 ∗ (-2) = 1, not -1."
+ },
+ "math-138": {
+  "why": "a + 5d = ½(a + 11d), so 2a + 10d = a + 11d and a = d.",
+  "A": "a = 0 only if d = 0.",
+  "B": "The working gives a = d, not a = ½d.",
+  "C": "The working gives a = d, not a = 2d."
+ },
+ "math-139": {
+  "why": "Group as (4x² + 20x + 25) - 9y² = (2x + 5)² - (3y)² = (2x + 5 - 3y)(2x + 5 + 3y).",
+  "A": "This would need the y terms to have the same sign in both brackets, which is wrong.",
+  "B": "This ignores the 20x + 25 terms.",
+  "D": "This does not expand back to the expression."
+ },
+ "math-140": {
+  "why": "Arc length becomes the base circumference: 300/360 × 2π(7.2) = 2πr, so r = 7.2 × 5/6 = 6 cm.",
+  "A": "This is larger than the sector radius, which is impossible.",
+  "C": "This is larger than the sector radius, which is impossible.",
+  "D": "This does not equal 7.2 × 5/6."
+ },
+ "math-141": {
+  "why": "PQ = PR = 8, so the triangle is isosceles with base angles 30°. QR = 2 × 8 cos 30° = 8√3 cm.",
+  "A": "This is only half of QR.",
+  "B": "This takes QR equal to PR.",
+  "D": "This is 8 sin 30°, the height, not QR."
+ },
+ "math-142": {
+  "why": "Gradient = tan 30° = 1/√3, so y = x/√3 + 5. Multiply by √3: √3y = x + 5√3.",
+  "A": "The gradient is 1/√3, not 1/10.",
+  "B": "Gradient 1 means 45°, not 30°.",
+  "C": "This has a negative gradient, making 150° with the x-axis."
+ },
+ "math-143": {
+  "why": "Cosine rule: 3t² = t² + t² - 2t² cos θ, so cos θ = -½ and θ = 120°.",
+  "A": "cos 100° is not -½.",
+  "C": "30° is a base angle, not the angle opposite the third side.",
+  "D": "cos 60° is +½; the sign is wrong."
+ },
+ "math-144": {
+  "why": "Interior + exterior = 180 and interior = 2 × exterior, so exterior = 60° and n = 360 ÷ 60 = 6.",
+  "B": "A polygon cannot have 2 sides.",
+  "C": "A triangle has exterior 120°, which is twice the interior 60°, the wrong way round.",
+  "D": "An octagon has exterior 45° and interior 135°, which is 3 times."
+ },
+ "math-145": {
+  "why": "L = k/W, so k = L × W = 1.5 × 20 = 30.",
+  "A": "This doubles the product.",
+  "C": "This is the weight, not k.",
+  "D": "This halves the product."
+ },
+ "math-146": {
+  "why": "Check x = 5, y = 4: 15 - 20 + 5 = 0 and 20 - 28 + 8 = 0. Both work.",
+  "A": "These values do not satisfy 3x - 5y + 5 = 0.",
+  "B": "Negative values do not satisfy the equations.",
+  "C": "This swaps x and y: 12 - 25 + 5 = -8, not 0."
+ },
+ "math-147": {
+  "why": "n² = (n - 2)(n + 3) = n² + n - 6, so n = 6. The terms are 4, 6, 9, and the ratio is 6/4 = 3/2.",
+  "A": "This does not come from the terms 4, 6, 9.",
+  "B": "This does not come from the terms 4, 6, 9.",
+  "C": "This is the ratio upside down: 4/6."
+ },
+ "math-148": {
+  "why": "Take out 2x: 2x(2ab - ay - 6b² + 3by) = 2x[a(2b - y) - 3b(2b - y)] = 2x(a - 3b)(2b - y).",
+  "B": "(3b - a) has the wrong sign; it gives the negative of the expression.",
+  "C": "(y - 2b) has the wrong sign; it gives the negative of the expression.",
+  "D": "This does not expand back to the expression."
+ },
+ "math-149": {
+  "why": "S = n/2 × (first + last), so 252 = n/2 × (-16 + 72) = 28n, giving n = 9.",
+  "A": "28 × 6 = 168, not 252.",
+  "B": "28 × 7 = 196, not 252.",
+  "C": "28 × 8 = 224, not 252."
+ },
+ "math-150": {
+  "why": "Area = ½(5 + 9) × h = 7h = 21, so h = 3 cm.",
+  "B": "7 × 4 = 28, not 21.",
+  "C": "This forgets the ½ in the formula.",
+  "D": "This is half the sum of the sides, not the height."
+ },
+ "math-151": {
+  "why": "An angle of 90° in a semicircle means P lies on the circle with diameter XY. On one side only, that is a semicircle.",
+  "A": "A full circle would include points on both sides of XY.",
+  "C": "Any arc works for a fixed angle, but 90° specifically gives a semicircle.",
+  "D": "Points on the perpendicular bisector do not keep the angle at 90°."
+ },
+ "math-152": {
+  "why": "dy/dx = 3 cos(-4x) × (-4) = -12 cos(-4x).",
+  "A": "There is no x outside the cosine, and the sign is wrong.",
+  "B": "There is no extra x multiplying the cosine.",
+  "D": "Differentiating sin gives cos, not sin."
+ },
+ "math-153": {
+  "why": "dy/dx = 6x - 3x² = 0 at x = 0 or 2. At x = 2, y = 12 - 8 = 4, the maximum.",
+  "A": "y = 0 at x = 0 is the minimum.",
+  "B": "This is the x-value of the maximum, not y.",
+  "D": "No turning point gives 6."
+ },
+ "math-154": {
+  "why": "Mean = 259 ÷ 6 = 43.17. Sorted: 30, 31, 43, 44, 55, 56, so the median = 43.5. Difference = 0.33.",
+  "A": "This does not match 43.5 - 43.17.",
+  "B": "This does not match 43.5 - 43.17.",
+  "D": "This halves the true difference."
+ },
+ "math-155": {
+  "why": "Range = largest - smallest = 27 - 3 = 24.",
+  "A": "This does not use 27 and 3.",
+  "B": "This uses the last number 21 or another wrong pair.",
+  "C": "This uses 23 as the largest instead of 27."
+ },
+ "math-156": {
+  "why": "The smallest sector is 45° for ₦28, so 1° = ₦28/45. The largest is 135° = 3 × 45°, so ₦84.",
+  "A": "This does not fit 3 × ₦28.",
+  "C": "This does not fit 3 × ₦28.",
+  "D": "This is for 67.5°, not 135°."
+ },
+ "math-157": {
+  "why": "n(n - 1)(n - 2) = 6 × n(n - 1)(n - 2)(n - 3)/24, so 1 = (n - 3)/4 and n = 7.",
+  "A": "n = 5 gives 60 - 30 = 30, not 0.",
+  "B": "n = 6 gives 120 - 90 = 30, not 0.",
+  "D": "n = 8 gives 336 - 420, not 0."
+ },
+ "math-158": {
+  "why": "⁴C₂ × ³C₁ = 6 × 3 = 18.",
+  "A": "This counts only the choices of the woman.",
+  "B": "This counts only the pairs of men.",
+  "D": "This uses 4 × 3 × 2, which overcounts."
+ },
+ "math-159": {
+  "why": "P(black then red) + P(red then black) = 5/8 × 3/7 + 3/8 × 5/7 = 30/56 = 15/28.",
+  "B": "This is 1 - 15/28, the chance of two of the same colour.",
+  "C": "This is only black then red (multiplied wrongly) or one order only.",
+  "D": "This is one order only, 15/56 approximately."
+ },
+ "math-160": {
+  "why": "P is south of Q and R is east of Q, with QP = QR. From R, P lies south-west, a bearing of 225°.",
+  "A": "090° is due east, which points away from P.",
+  "B": "135° is south-east, but P is west of R.",
+  "D": "270° is due west, but P is also south of R."
+ },
+ "math-161": {
+  "why": "30° at the circumference means 60° at the centre. Arc = 60/360 × 2 × 22/7 × 21 = 22 cm.",
+  "A": "This uses 30° at the centre, forgetting to double.",
+  "C": "This uses 120° at the centre.",
+  "D": "This uses 180°."
+ },
+ "math-162": {
+  "why": "x² + y² = (x - 2)² + (y - 1)² gives 0 = -4x - 2y + 5, so 4x + 2y = 5.",
+  "B": "The sign of the y term is wrong.",
+  "C": "The coefficient of x should be 4.",
+  "D": "This halves the x and y terms but not the constant."
+ },
+ "math-163": {
+  "why": "PQ: ((-1 - 3)/2, (6 - 4)/2) = (-2, 1). QR: ((-3 + 1)/2, (-4 - 4)/2) = (-1, -4).",
+  "A": "(0, -2) is not the midpoint of PQ.",
+  "B": "Neither point is correct.",
+  "C": "(0, 1) is not the midpoint of QR."
+ },
+ "math-164": {
+  "why": "343^(1/3) = 7, (0.14)⁻¹ = 50/7, 25^(-½) = 1/5. So 7 × 50/7 × 1/5 = 10.",
+  "B": "This does not equal 7 × 50/7 × 1/5.",
+  "C": "This does not equal 7 × 50/7 × 1/5.",
+  "D": "This is just 343^(1/3)."
+ },
+ "math-165": {
+  "why": "Both = 125 + 110 - 220 = 15. Biology only = 125 - 15 = 110.",
+  "A": "This does not subtract the overlap 15 correctly.",
+  "B": "This does not subtract the overlap 15 correctly.",
+  "C": "This is all Biology students, including those who also take Maths."
+ },
+ "math-166": {
+  "why": "5.7 + 3.45 + 1.75 = 10.9, and 52.4 - 10.9 = 41.5.",
+  "A": "This is a slip in adding the decimals.",
+  "C": "This is a slip in adding the decimals.",
+  "D": "This is a slip in adding the decimals."
+ },
+ "math-167": {
+  "why": "(a + b)² = a² + 2ab + b² = 0.7 + 2√49 + 70 = 0.7 + 14 + 70 = 84.7.",
+  "B": "This forgets the middle term 2ab = 14.",
+  "C": "This does not equal 0.7 + 14 + 70.",
+  "D": "This uses a wrong middle term."
+ },
+ "math-168": {
+  "why": "Top = 0.21 × 0.072 × 0.00054 = 0.0000081648. Bottom = 0.006 × 1.68 × 0.063 = 0.00063504. Ratio = 0.012857, which is 0.01286.",
+  "B": "This truncates instead of rounding up.",
+  "C": "The decimal point is in the wrong place.",
+  "D": "The decimal point is wrong and it is truncated."
+ },
+ "math-169": {
+  "why": "Selling at 75% of cost: cost = 180,000 ÷ 0.75 = ₦240,000. Number of goats = 240,000 ÷ 4,000 = 60.",
+  "B": "This does not use 180,000 ÷ 0.75.",
+  "C": "This divides the selling price by 4,000 instead of the cost.",
+  "D": "This does not use 180,000 ÷ 0.75."
+ },
+ "math-170": {
+  "why": "y = x² - 3x + c, and y = 3 when x = 0 gives c = 3. So y = x² - 3x + 3.",
+  "A": "This forgets to halve 2x when integrating and leaves out c.",
+  "B": "This leaves out the constant c = 3.",
+  "C": "The constant should be +3, not -3."
+ },
+ "math-171": {
+  "why": "Chain rule: dy/dx = 2 sin 5x × cos 5x × 5 = 10 sin 5x cos 5x.",
+  "B": "This forgets the 2 from the power.",
+  "C": "This forgets the 5 from the inside.",
+  "D": "This uses 3 in place of 2."
+ },
+ "math-172": {
+  "why": "dy/dx = 6x - 2, and at x = 1 this is 4.",
+  "B": "This is not 6(1) - 2.",
+  "C": "This is the y-value, not the slope.",
+  "D": "This is not 6(1) - 2."
+ },
+ "math-173": {
+  "why": "∫ sin 3x dx = -(1/3) cos 3x + c.",
+  "A": "The sign and the factor are both wrong.",
+  "B": "The sign is wrong; the integral of sin is -cos.",
+  "D": "The factor should be 1/3, not 2/3."
+ },
+ "math-174": {
+  "why": "With x = -2: -4 + 1 - 3c = 2c - 6 - 7, so -3 - 3c = 2c - 13, giving 5c = 10 and c = 2.",
+  "A": "c = 4 does not balance the equation.",
+  "B": "c = 3 does not balance the equation.",
+  "D": "c = 1 does not balance the equation."
+ },
+ "math-175": {
+  "why": "y = x² - x⁻¹, so dy/dx = 2x + x⁻² = 2x + 1/x².",
+  "A": "The sign is wrong: the derivative of -x⁻¹ is +x⁻².",
+  "B": "This writes x² instead of 1/x².",
+  "C": "Both the power and the sign are wrong."
+ },
+ "math-176": {
+  "why": "x²(x - 5) - (x - 5) = (x - 5)(x - 1)(x + 1), so x = 1, -1 or 5.",
+  "B": "1 is not a double root, and -5 is not a root.",
+  "C": "-5 is not a root; the sign is wrong.",
+  "D": "1 is not a double root; -1 is missing."
+ },
+ "math-177": {
+  "why": "Men × days = 45 × 5 = 225, so 25 men take 225 ÷ 25 = 9 days.",
+  "A": "This does not equal 225 ÷ 25.",
+  "B": "This does not equal 225 ÷ 25.",
+  "C": "Fewer men need more days, not the same."
+ },
+ "math-178": {
+  "why": "Multiply by 12: 3x + 6 - 8x + 12 < 48, so -5x < 30 and x > -6.",
+  "B": "This does not follow from -5x < 30.",
+  "C": "This does not follow from -5x < 30.",
+  "D": "This does not follow from -5x < 30."
+ },
+ "math-179": {
+  "why": "dy/dx = -2 - 6x = 0 at x = -1/3. y = 1 + 2/3 - 1/3 = 4/3.",
+  "A": "This does not come from x = -1/3.",
+  "B": "This adds instead of subtracting 3x² = 1/3.",
+  "C": "This does not come from x = -1/3."
+ },
+ "math-180": {
+  "why": "a + 8d = 5(a + 4d) gives -4a = 12d, so a + 3d = 0.",
+  "A": "This does not follow from a + 8d = 5a + 20d.",
+  "B": "This does not follow from a + 8d = 5a + 20d.",
+  "D": "This does not follow from a + 8d = 5a + 20d."
+ },
+ "math-181": {
+  "why": "xr = a(r + a) = ar + a², so r(x - a) = a² and r = a²/(x - a).",
+  "B": "The sign in the bottom is wrong.",
+  "C": "The top should be a², not a.",
+  "D": "The top and the sign are both wrong."
+ },
+ "math-182": {
+  "why": "y = 3x + 4 gives x = (y - 4)/3, so f⁻¹(x) = (x - 4)/3.",
+  "B": "This does not reverse 3x + 4.",
+  "C": "This swaps the 3 and 4 wrongly.",
+  "D": "The sign should be minus, since we undo +4."
+ },
+ "math-183": {
+  "why": "r = 7, so circumference = 44 cm. 22 cm is half, so the angle is 180°. 3x = 180 gives x = 60.",
+  "B": "This takes 120 as x.",
+  "C": "180 is the angle 3x, not x.",
+  "D": "This uses 90° as the angle."
+ },
+ "math-184": {
+  "why": "(β - 1)² + (1 - α)² = 9, so α² + β² - 2(α + β) + 2 = 9. With α + β = 2, α² + β² = 11.",
+  "A": "This adds 4 and forgets the +2 correctly.",
+  "B": "This is the distance, not α² + β².",
+  "C": "This forgets the -2(α + β) term."
+ },
+ "math-185": {
+  "why": "A pentagon's interior angles add to 540°, so 6x + 6y = 540 and y = 90 - x.",
+  "B": "This uses 900°, a heptagon's sum.",
+  "C": "This uses 360°, a quadrilateral's sum.",
+  "D": "This uses 720°, a hexagon's sum."
+ },
+ "math-186": {
+  "why": "Midpoint = ((-3 + 5)/2, (5 - 3)/2) = (1, 1).",
+  "B": "This forgets to divide by 2.",
+  "C": "This subtracts instead of adding the coordinates.",
+  "D": "This subtracts the coordinates instead of averaging."
+ },
+ "math-187": {
+  "why": "Points equidistant from PQ and QR lie on the bisector of angle Q, which is the diagonal QS.",
+  "B": "This is equidistant from P and Q, not from the two sides.",
+  "C": "PR bisects the angles at P and R, not Q.",
+  "D": "Points on SR are not equidistant from PQ and QR in general."
+ },
+ "math-188": {
+  "why": "Points 5 cm from LM lie on two lines parallel to LM, one on each side, each 5 cm away.",
+  "A": "The distance should be 5 cm, not 10 cm.",
+  "C": "This misses the second line on the other side.",
+  "D": "The two lines are on opposite sides, not the same side."
+ },
+ "math-189": {
+  "why": "dy/dx = -sin(x/3). At x = 3π/2, x/3 = π/2, so dy/dx = -sin(π/2) = -1.",
+  "A": "The sign is wrong; the derivative of cos is -sin.",
+  "B": "This forgets the factor 1/3 that cancels the 3.",
+  "C": "No step gives 2."
+ },
+ "math-190": {
+  "why": "Expand: 2 + x - 3x². Then d/dx = 1 - 6x.",
+  "A": "The answer depends on x; it is not a constant.",
+  "B": "This is only the product of the x coefficients.",
+  "D": "The signs are reversed."
+ },
+ "math-191": {
+  "why": "V = (2/3)πr³, so dV/dr = 2πr² = 2π(4) = 8π.",
+  "B": "This uses the full sphere 4πr².",
+  "C": "This forgets to square r.",
+  "D": "This uses 2πr or forgets a factor."
+ },
+ "math-192": {
+  "why": "y = 4x³ - 2x², dy/dx = 12x² - 4x. At x = -1: 12 + 4 = 16.",
+  "A": "This does not equal 12(1) + 4.",
+  "C": "This gets the sign of -4x wrong at x = -1.",
+  "D": "This is the value of y, not the derivative."
+ },
+ "math-193": {
+  "why": "[x³/3 - x] from 1 to 3 = (9 - 3) - (⅓ - 1) = 6 + ⅔ = 6⅔.",
+  "A": "This is only part of the working.",
+  "B": "This is only part of the working, with the wrong sign.",
+  "C": "The sign is wrong."
+ },
+ "math-194": {
+  "why": "w/(w + 28) = 3/7, so 7w = 3w + 84 and w = 21.",
+  "A": "This gives 12/40 = 3/10, not 3/7.",
+  "C": "This gives 28/56 = ½.",
+  "D": "This gives 32/60, not 3/7."
+ },
+ "math-195": {
+  "why": "⁵C₂ = 5 × 4 ÷ 2 = 10.",
+  "A": "This is 5², which allows repeats and order.",
+  "C": "This does not equal ⁵C₂.",
+  "D": "This is ⁵P₂, which counts order."
+ },
+ "math-196": {
+  "why": "15n + 45 = 18(n + 1), so 3n = 27 and n = 9.",
+  "B": "This does not satisfy 15n + 45 = 18(n + 1).",
+  "C": "This does not satisfy 15n + 45 = 18(n + 1).",
+  "D": "This is the old mean, not the number of students."
+ },
+ "math-197": {
+  "why": "⁶C₄ = 15.",
+  "B": "This is ⁶C₃.",
+  "C": "This doubles ⁶C₄.",
+  "D": "This does not equal ⁶C₄."
+ },
+ "math-198": {
+  "why": "The middle number is the mean 30, so the numbers are 28, 29, 30, 31, 32. The largest is 32.",
+  "A": "This is the smallest.",
+  "B": "This is the middle number.",
+  "D": "This treats them as consecutive even numbers."
+ },
+ "math-199": {
+  "why": "x/(9 + x) = 2/5, so 5x = 18 + 2x and x = 6.",
+  "A": "8/17 is not 2/5.",
+  "B": "10/19 is not 2/5.",
+  "C": "4/13 is not 2/5."
+ },
+ "math-200": {
+  "why": "The mean is 2x, and the deviations are 0, -1 and 1. Variance = (0 + 1 + 1)/3 = ⅔.",
+  "B": "This forgets to divide by 3.",
+  "C": "This is the standard deviation, not the variance.",
+  "D": "This divides by 2 instead of 3."
+ },
+ "math-201": {
+  "why": "ⁿ⁺¹C₃ ÷ ⁿC₃ = (n + 1)/(n - 2) = 4, so n + 1 = 4n - 8 and n = 3.",
+  "A": "This gives 7/4, not 4.",
+  "B": "This gives 2, not 4.",
+  "C": "This gives 5/2, not 4."
+ },
+ "math-202": {
+  "why": "y = x² + 7x + c, and 0 = 4 + 14 + c gives c = -18.",
+  "A": "The constant should be -18.",
+  "C": "The sign of the constant is wrong.",
+  "D": "The x term should be 7x, not 14x."
+ },
+ "math-203": {
+  "why": "∫ (x + cos x) dx = x²/2 + sin x + c.",
+  "A": "x² should be halved, and the sign of sin x is wrong.",
+  "B": "x² should be halved.",
+  "C": "The integral of cos x is +sin x."
+ },
+ "math-204": {
+  "why": "(cos θ - sin θ)² = 1 - sin 2θ, so the derivative is -2 cos 2θ.",
+  "B": "Differentiating sin 2θ gives cos 2θ, not sin.",
+  "C": "The constant 1 differentiates to 0.",
+  "D": "This is the expression itself, not its derivative."
+ },
+ "math-205": {
+  "why": "[x - x²] from -4 to 0 = 0 - (-4 - 16) = 20.",
+  "A": "This uses only part of the expression.",
+  "B": "The sign is wrong; subtract the lower limit value.",
+  "D": "This halves the answer."
+ },
+ "math-206": {
+  "why": "Top = 7/9 - 6/9 = 1/9. Bottom = ⅓ + ½ = 5/6. So 1/9 × 6/5 = 2/15.",
+  "A": "This does not equal 1/9 ÷ 5/6.",
+  "B": "This is just the bottom.",
+  "C": "This does not equal 1/9 ÷ 5/6."
+ },
+ "math-207": {
+  "why": "(m² - n²)/(m + n)² = (m - n)/(m + n) = 2/24 = 1/12.",
+  "A": "This uses 11 instead of 24 ÷ 2.",
+  "B": "This uses 13 instead of 24 ÷ 2.",
+  "C": "This does not equal 2/24."
+ },
+ "math-208": {
+  "why": "3⁻⁴ × 3⁴ × 3⁻⁴ = 3⁻⁴ = 9⁻², so the log base 9 is -2.",
+  "A": "The sign is wrong.",
+  "B": "The powers do not cancel to zero.",
+  "D": "This is the power of 3, not of 9."
+ },
+ "math-209": {
+  "why": "Both = 350 + 200 - 500 = 50, and 50 ÷ 500 = 10%.",
+  "A": "This does not equal 50/500.",
+  "C": "This does not equal 50/500.",
+  "D": "This does not equal 50/500."
+ },
+ "math-210": {
+  "why": "Tax = 5 × ₦50 + 5 × ₦55 = ₦250 + ₦275 = ₦525.",
+  "A": "This uses ₦50 for all ₦10,000.",
+  "B": "This does not equal 250 + 275.",
+  "C": "This mixes the digits of 525."
+ },
+ "math-211": {
+  "why": "(√3 - 1/√3)/(√3 + 1/√3) = (2/√3)/(4/√3) = ½.",
+  "A": "The top and bottom are not equal.",
+  "C": "This does not follow from the working.",
+  "D": "This is only the top part."
+ },
+ "math-212": {
+  "why": "The mode is 6 (frequency 4). The ordered list of 10 is 2, 5, 5, 5, 6, 6, 6, 6, 8, 8, so the median = 6. Product = 36.",
+  "A": "This uses 5 × 8.",
+  "B": "This uses the median as 5.",
+  "C": "This uses 6 × 8."
+ },
+ "math-213": {
+  "why": "¹⁰C₆ = ¹⁰C₄ = 210.",
+  "A": "This is a slip in working out ¹⁰C₆.",
+  "C": "This is a slip in working out ¹⁰C₆.",
+  "D": "This is a slip in working out ¹⁰C₆."
+ },
+ "math-214": {
+  "why": "There are 30 fruits, and 6 + 11 = 17 are grapes or bananas. P = 17/30.",
+  "A": "This is a wrong count.",
+  "B": "This counts grapes only.",
+  "C": "This counts bananas only."
+ },
+ "math-215": {
+  "why": "Order matters: ⁷P₄ = 7 × 6 × 5 × 4 = 840.",
+  "B": "This is 6! or 7 × 6 × 5 × 4 miscalculated.",
+  "C": "This is a slip in 7 × 6 × 5 × 4.",
+  "D": "This is a slip in 7 × 6 × 5 × 4."
+ },
+ "math-216": {
+  "why": "The mean is 60 ÷ 6 = 10. Deviations: 7, 5, 2, 1, 2, 11, total 28. 28 ÷ 6 = 4.7.",
+  "A": "This does not divide by 6 or uses wrong deviations.",
+  "B": "This is the total, not the mean deviation.",
+  "C": "This is the mean, not the mean deviation."
+ },
+ "math-217": {
+  "why": "W = kL², 6 = 16k so k = 3/8. W = 3/8 × 17 = 51/8 = 6⅜.",
+  "B": "This does not come from 3/8 × 17.",
+  "C": "This does not come from 3/8 × 17.",
+  "D": "This does not come from 3/8 × 17."
+ },
+ "math-218": {
+  "why": "7 + b + 1 = -1, so b = -9.",
+  "A": "This is the identity, not the inverse.",
+  "B": "7 Δ 5 = 13, not -1.",
+  "C": "7 Δ (-7) = 1, not -1."
+ },
+ "math-219": {
+  "why": "-3x + 6 < -2x - 6 gives -x < -12, so x > 12.",
+  "A": "The sign of 12 is wrong.",
+  "C": "Both the sign and the direction are wrong.",
+  "D": "This forgets to flip the sign when dividing by -1."
+ },
+ "math-220": {
+  "why": "(t + 3)(2t - 5) = 2t² - 5t + 6t - 15 = 2t² + t - 15.",
+  "B": "This gives 2t² - 7t - 15.",
+  "C": "This gives 2t² + 7t - 15.",
+  "D": "This gives t² - 2t - 15."
+ },
+ "math-221": {
+  "why": "(-¾)(6) + (-¾) + 6 = -4.5 - 0.75 + 6 = ¾.",
+  "A": "The sign is wrong.",
+  "B": "This does not equal -4.5 - 0.75 + 6.",
+  "C": "This does not equal -4.5 - 0.75 + 6."
+ },
+ "math-222": {
+  "why": "(x + 4)(x - 3) ≥ 0, so x ≤ -4 or x ≥ 3.",
+  "A": "x ≥ -4 includes values between -4 and 3 that fail.",
+  "B": "x ≤ 3 includes values between -4 and 3 that fail.",
+  "D": "The roots are 3 and -4, not -3 and 4."
+ },
+ "math-223": {
+  "why": "13 + 23 + 7 = 43 in base ten, which is 101011₂.",
+  "A": "111011₂ is 59.",
+  "B": "110110₂ is 54.",
+  "D": "101010₂ is 42, one less."
+ },
+ "math-224": {
+  "why": "Increase = 25, and 25 ÷ 60 × 100 = 41.7%, which rounds to 42%.",
+  "B": "This truncates instead of rounding.",
+  "C": "This does not equal 25/60.",
+  "D": "This divides by 100 instead of 60."
+ },
+ "math-225": {
+  "why": "16^(-½) = ¼, 4^(-½) = ½, 27^(1/3) = 3. So ¼ × ½ × 3 = ⅜.",
+  "B": "This does not equal ¼ × ½ × 3.",
+  "C": "This forgets the factor ½.",
+  "D": "This forgets the factor ¼."
+ },
+ "math-226": {
+  "why": "(√x)³ = 64, so √x = 4 and x = 16.",
+  "A": "This is √x, not x.",
+  "C": "This does not satisfy (√x)³ = 64.",
+  "D": "This is the number 64, not x."
+ },
+ "math-227": {
+  "why": "Multiply by (1 + √2)/(1 + √2): (1 + √2)²/(1 - 2) = (3 + 2√2)/(-1) = -3 - 2√2.",
+  "B": "This does not come from rationalising.",
+  "C": "This forgets the minus sign from 1 - 2 = -1.",
+  "D": "This does not come from rationalising."
+ },
+ "math-228": {
+  "why": "X = {1, 5, 10} and Y = {3, 4, 6}. They share nothing, so X ∩ Y = ∅.",
+  "A": "1 is not in Y and 3 is not in X.",
+  "B": "These are not both in Y.",
+  "D": "These are not in X."
+ },
+ "math-229": {
+  "why": "Total = 30 + 20 - 10 = 40.",
+  "A": "This counts only Mathematics buyers.",
+  "C": "This forgets to subtract those who buy both.",
+  "D": "This adds the 10 instead of subtracting."
+ },
+ "math-230": {
+  "why": "Remainder theorem: 2(16) - 4k - 12 = 0, so 4k = 20 and k = 5.",
+  "A": "This gives a remainder of 4.",
+  "C": "This gives a remainder of -4.",
+  "D": "This gives a remainder of -8."
+ },
+ "math-231": {
+  "why": "Difference of squares: (4x + 3y - 3x + 2y)(4x + 3y + 3x - 2y) = (x + 5y)(7x + y).",
+  "B": "The y term in the second bracket should be +y.",
+  "C": "The first bracket should have +5y.",
+  "D": "Both y signs are wrong."
+ },
+ "math-232": {
+  "why": "x - 3 = ky². 2 = 4k gives k = ½. At y = 6, x - 3 = 18, so x = 21.",
+  "A": "This does not follow from k = ½.",
+  "C": "This does not follow from k = ½.",
+  "D": "This does not follow from k = ½."
+ },
+ "math-233": {
+  "why": "p = k/q², so k = 8 × 16 = 128. Then q² = 128 ÷ 32 = 4 and q = ±2.",
+  "A": "This does not follow from q² = 4.",
+  "B": "This does not follow from q² = 4.",
+  "C": "This is q², not q."
+ },
+ "math-234": {
+  "why": "4x - 7 ≤ 3x gives x ≤ 7. 3x - 4 ≤ 4x gives x ≥ -4. So -4 ≤ x ≤ 7.",
+  "B": "The numbers are swapped.",
+  "C": "This does not match either inequality.",
+  "D": "This does not match either inequality."
+ },
+ "math-235": {
+  "why": "(x - 2)(x - 3) ≥ 0, so x ≤ 2 or x ≥ 3.",
+  "B": "This includes all numbers, so it is not a real restriction.",
+  "C": "The roots are 2 and 3, not -2 and -3.",
+  "D": "The roots are 2 and 3, not -3 and 2."
+ },
+ "math-236": {
+  "why": "6d = 96 - 24 = 72, so d = 12. a = 24 - 4(12) = -24.",
+  "A": "This does not follow from a = 24 - 48.",
+  "B": "This does not follow from a = 24 - 48.",
+  "C": "This subtracts 3d instead of 4d."
+ },
+ "math-237": {
+  "why": "1 ∗ 2 = 2 - 6 + 2 = -2 is not positive, so it is not closed. 1 ∗ 2 = -2 but 2 ∗ 1 = 3, so it is not commutative.",
+  "A": "It is neither commutative nor closed.",
+  "C": "It is not commutative, since 1 ∗ 2 ≠ 2 ∗ 1.",
+  "D": "It is not closed, since 1 ∗ 2 = -2."
+ },
+ "math-238": {
+  "why": "(5x + 5) + (5x + 2) = 77, so 10x = 70 and x = 7.",
+  "A": "Base 5 cannot use the digit 5.",
+  "B": "10(6) + 7 = 67, not 77.",
+  "D": "55 + 52 = 107 in base ten."
+ },
+ "math-239": {
+  "why": "85/12 - 57/12 + 30/12 = 58/12 = 4 5/6.",
+  "A": "This forgets the fractional part.",
+  "B": "This does not equal 58/12.",
+  "D": "This does not equal 58/12."
+ },
+ "math-240": {
+  "why": "181.25 ÷ 56.25 = 3.222..., which is 3.22 to 3 s.f.",
+  "A": "This does not equal 181.25 ÷ 56.25.",
+  "C": "This does not equal 181.25 ÷ 56.25.",
+  "D": "This does not equal 181.25 ÷ 56.25."
+ },
+ "math-241": {
+  "why": "Total cost = ₦36,000. Selling price = 36,000 × 1.15 = ₦41,400.",
+  "A": "This does not equal 36,000 × 1.15.",
+  "B": "This uses ₦34,000 or a slip in the sum.",
+  "D": "This adds an extra ₦1,000."
+ },
+ "math-242": {
+  "why": "Remainder after books = ⅘. Half goes on food, so he keeps ½ × ⅘ = ⅖.",
+  "A": "This does not equal ½ × ⅘.",
+  "B": "This does not equal ½ × ⅘.",
+  "D": "This is the remainder before food."
+ },
+ "math-243": {
+  "why": "280 = 2² × 7 × 10, so log 280 = 0.6020 + 0.8451 + 1 = 2.4471.",
+  "A": "The characteristic should be 2, not 3.",
+  "C": "The characteristic should be 2, not 1.",
+  "D": "The characteristic and decimal part are both wrong."
+ },
+ "math-244": {
+  "why": "Multiply by (3 - √7): (5 + √7)(3 - √7)/(9 - 7) = (8 - 2√7)/2 = 4 - √7.",
+  "A": "This forgets to divide by 2.",
+  "C": "This does not come from rationalising.",
+  "D": "This does not come from rationalising."
+ },
+ "math-245": {
+  "why": "X = {2, 5, 10, 17, 26} and Y = {5, 10, 15, 20, 25}. Common: {5, 10}.",
+  "B": "15 is not in X.",
+  "C": "2 is not in Y.",
+  "D": "15 and 20 are not in X."
+ },
+ "math-246": {
+  "why": "Top = 11/3 × 5/6 × 2/3 = 55/27. Bottom = 11/15 × 3/4 × 2/27 = 11/270. 55/27 × 270/11 = 50.",
+  "A": "This does not equal 55/27 ÷ 11/270.",
+  "B": "This does not equal 55/27 ÷ 11/270.",
+  "C": "This does not equal 55/27 ÷ 11/270."
+ },
+ "math-247": {
+  "why": "I = 5,000 × 4 × 0.75 ÷ 100 = ₦150.",
+  "B": "This does not use ¾ of a year correctly.",
+  "C": "This does not equal 5,000 × 0.04 × 0.75.",
+  "D": "This does not equal 5,000 × 0.04 × 0.75."
+ },
+ "math-248": {
+  "why": "(2 × 4 - 3)/5 = 5/5 = 1.",
+  "A": "This does not equal 5/5.",
+  "B": "This does not equal 5/5.",
+  "D": "This does not equal 5/5."
+ },
+ "math-249": {
+  "why": "(16/81)^(¼) = 2/3 and (9/16)^(-½) = 4/3. So 2/3 ÷ 4/3 = ½.",
+  "A": "This forgets the division.",
+  "C": "This multiplies instead of dividing.",
+  "D": "This does not equal 2/3 ÷ 4/3."
+ },
+ "math-250": {
+  "why": "log₃(18 × 3 ÷ x) = 3, so 54/x = 27 and x = 2.",
+  "A": "54/1 = 54, not 27.",
+  "C": "log of 0 is undefined.",
+  "D": "54/3 = 18, not 27."
+ },
+ "math-251": {
+  "why": "Multiply top and bottom by (3 + √5). Top: (2 - √5)(3 + √5) = 6 + 2√5 - 3√5 - 5 = 1 - √5. Bottom: 9 - 5 = 4. So the answer is (1 - √5)/4.",
+  "A": "This divides by 2 instead of 4. The bottom is 9 - 5 = 4.",
+  "C": "This has the wrong sign on top and the wrong denominator. The top is 1 - √5 and the bottom is 4.",
+  "D": "This gets the sign of √5 wrong. 2√5 - 3√5 = -√5, so the top is 1 - √5."
+ },
+ "math-252": {
+  "why": "This is (a + b)(a - b) = a² - b². So (√2)² - (1/√3)² = 2 - 1/3 = 5/3.",
+  "A": "This adds 1/3 instead of subtracting it: 2 + 1/3 = 7/3.",
+  "C": "This does not follow from 2 - 1/3. The square of 1/√3 is 1/3, not 1/2.",
+  "D": "This uses 2 - 1/2. The square of 1/√3 is 1/3."
+ },
+ "math-253": {
+  "why": "Slant height l = √(3² + 4²) = 5 cm. Curved surface area = πrl = 3.14 × 3 × 5 = 47.1 cm².",
+  "A": "This does not match πrl. Use the slant height 5 cm, not the height.",
+  "B": "This does not match πrl = 3.14 × 3 × 5.",
+  "D": "This is not πrl. The correct value is 3.14 × 15 = 47.1 cm²."
+ },
+ "math-254": {
+  "why": "Area = πr² = 3.142 × 4² = 3.142 × 16 = 50.3 cm².",
+  "A": "This does not come from πr². Remember to square the radius: 4² = 16.",
+  "B": "This does not match πr² = 3.142 × 16.",
+  "D": "This does not match πr². The answer is 3.142 × 16 = 50.3 cm²."
+ },
+ "math-255": {
+  "why": "Area = πab, where a and b are half the axes. a = 14 ÷ 2 = 7, so (22/7) × 7 × b = 132, 22b = 132 and b = 6. The minor axis is 2 × 6 = 12 cm.",
+  "A": "This does not satisfy πab = 132 with a = 7.",
+  "B": "This does not satisfy πab = 132. The semi-minor axis is 6.",
+  "C": "This does not satisfy πab = 132. b = 6, so the minor axis is 12 cm."
+ },
+ "math-256": {
+  "why": "V = (1/3)πr²h = (1/3) × 3.14 × 25 × 6 = 3.14 × 50 = 157 cm³.",
+  "B": "Close, but (1/3) × 3.14 × 25 × 6 is exactly 157.",
+  "C": "This swaps digits. The correct value is 157 cm³.",
+  "D": "This is too small. 3.14 × 50 = 157."
+ },
+ "math-257": {
+  "why": "A set with n elements has 2ⁿ subsets. Z has 4 elements, so the power set has 2⁴ = 16 elements.",
+  "B": "This uses 2³. Z has 4 elements, so it is 2⁴.",
+  "C": "This is not a power of 2. The number of subsets is 2⁴ = 16.",
+  "D": "This is not a power of 2. The number of subsets is 2⁴ = 16."
+ },
+ "math-258": {
+  "why": "Write in base 3: 3^(3x) ÷ 3^(4x + 8y) = 3², so 3x - 4x - 8y = 2, giving -x - 8y = 2. With x = -4y: 4y - 8y = 2, so y = -½ and x = 2.",
+  "A": "y has the wrong sign. With y = ½, x + 4y = 0 would need x = -2.",
+  "C": "x = 0, y = 1 does not satisfy x + 4y = 0.",
+  "D": "x = 2, y = -1 gives x + 4y = -2, not 0."
+ },
+ "math-259": {
+  "why": "Students taking at least one subject = 40 - 4 = 36. Then 32 + 24 - both = 36, so both = 20.",
+  "A": "This is the number taking neither, not both.",
+  "B": "This is the difference 32 - 24, which is not the overlap.",
+  "C": "This does not satisfy 32 + 24 - both = 36."
+ },
+ "math-260": {
+  "why": "P = 10x - x². dP/dx = 10 - 2x = 0 gives x = 5. (Profit is then 25.)",
+  "A": "At x = 7 profit is 21, less than at x = 5.",
+  "B": "At x = 6 profit is 24, less than 25 at x = 5.",
+  "D": "At x = 4 profit is 24, less than 25 at x = 5."
+ },
+ "math-261": {
+  "why": "23₅ = 2 × 5 + 3 = 13 and 101₃ = 9 + 0 + 1 = 10. y = 23 = 16 + 4 + 2 + 1 = 10111₂.",
+  "A": "1110₂ = 14, not 23.",
+  "C": "11101₂ = 29, not 23.",
+  "D": "111100₂ = 60, not 23."
+ },
+ "math-262": {
+  "why": "Multiply by 12: 9t + 4(21 - t) = 132, so 5t + 84 = 132, 5t = 48 and t = 9⅗.",
+  "A": "This comes from mishandling the fractions. Multiply every term by 12 first.",
+  "B": "This comes from mishandling the fractions. 5t = 48, so t = 48/5.",
+  "C": "t = 5 gives 3.75 + 5.33, which is not 11."
+ },
+ "math-263": {
+  "why": "P - Q is the elements of P not in Q: {1, x}. Of these only x is in R, so (P - Q) ∩ R = {x}.",
+  "A": "This is P - Q. You still need to intersect with R, and 1 is not in R.",
+  "B": "y is not in P, so it cannot be in P - Q.",
+  "D": "x is in both P - Q and R, so the intersection is not empty."
+ },
+ "math-264": {
+  "why": "Two years of 2% growth: 240,000 × 1.02² = 240,000 × 1.0404 = 249,696.",
+  "A": "This doubles the population instead of adding 2% a year.",
+  "C": "This uses simple growth (4% of 240,000). The growth is compound.",
+  "D": "This adds only one year of 2% growth."
+ },
+ "math-265": {
+  "why": "Multiply top and bottom by (√3 - 2√2). Top: 6 - 4√6 - √6 + 4 = 10 - 5√6. Bottom: 3 - 8 = -5. Result: -2 + √6, so m = -2, n = 1.",
+  "A": "This swaps m and n.",
+  "C": "This mishandles the division by -5. (10 - 5√6) ÷ -5 = -2 + √6.",
+  "D": "The signs and values are wrong. The result is -2 + √6."
+ },
+ "math-266": {
+  "why": "Let neither = n and both = 3n. 60 + 50 - 3n + n = 94, so 110 - 2n = 94 and n = 8, both = 24. Only one type = 94 - 24 - 8 = 62.",
+  "A": "This is the number who like neither.",
+  "B": "This is the number who like both.",
+  "D": "This forgets to remove those who like neither: 94 - 8 = 86."
+ },
+ "math-267": {
+  "why": "P × 1.25³ = 150,000. 1.25³ = 1.953125, so P = 150,000 ÷ 1.953125 = ₦76,800.",
+  "A": "This does not come from dividing by 1.25³.",
+  "B": "This divides by 1.25 only once, which is one year.",
+  "C": "This uses simple interest: 150,000 ÷ 1.75. The interest is compound."
+ },
+ "math-268": {
+  "why": "From the 3rd to the 9th term is 6 steps: 6d = (10x - 8y) - (4x - 2y) = 6x - 6y, so d = x - y.",
+  "A": "This adds the terms instead of subtracting them.",
+  "B": "This does not divide the difference by 6 correctly.",
+  "D": "This forgets the y terms: -8y - (-2y) = -6y."
+ },
+ "math-269": {
+  "why": "The inverse q satisfies p + q - pq = 0, so q(1 - p) = -p and q = p/(p - 1).",
+  "A": "p ∗ p = 2p - p², which is not 0 in general.",
+  "B": "p ∗ (p - 1) is not 0 in general.",
+  "D": "The denominator sign is wrong. q = -p/(1 - p) = p/(p - 1)."
+ },
+ "math-270": {
+  "why": "f(1) = a + b + c - 1 = 0 and f(-1) = -a + b - c - 1 = 0. Adding gives b = 1 and a + c = 0. f(2) = 8a + 4 + 2c - 1 = 0, so 8a + 2c = -3; with c = -a, 6a = -3, a = -½, c = ½.",
+  "B": "a = ½ and c = ½ gives a + c = 1, but a + c must be 0.",
+  "C": "The signs of a and c are swapped. Check f(2) = 0.",
+  "D": "b = -1 fails f(1) + f(-1) = 2b - 2 = 0."
+ },
+ "math-271": {
+  "why": "Rearrange: x² + x - 2 < 0, so (x + 2)(x - 1) < 0. This holds between the roots: -2 < x < 1.",
+  "A": "This gives where the expression is positive, the opposite region.",
+  "B": "These roots come from factorising wrongly. The roots are -2 and 1.",
+  "C": "The roots have the wrong signs. The roots are -2 and 1."
+ },
+ "math-272": {
+  "why": "1/α + 1/β = (α + β)/(αβ). α + β = -5/3 and αβ = -2/3, so the answer is (-5/3) ÷ (-2/3) = 5/2.",
+  "A": "This is only α + β. You must divide by αβ.",
+  "B": "This is only αβ.",
+  "C": "This does not come from (α + β)/(αβ)."
+ },
+ "math-273": {
+  "why": "By similar shapes, h/(h - 6) = 5/2. So 2h = 5h - 30 and h = 10 m.",
+  "A": "This does not satisfy h/(h - 6) = 5/2.",
+  "B": "This does not satisfy h/(h - 6) = 5/2.",
+  "C": "This does not satisfy h/(h - 6) = 5/2."
+ },
+ "math-274": {
+  "why": "The two legs are at 90° to each other. East: 50 sin 50° + 50 sin 40° ≈ 70.4 km. North: 50 cos 40° - 50 cos 50° ≈ 6.2 km. tan⁻¹(70.4/6.2) ≈ 85°, so the bearing is N85°E.",
+  "A": "S90°E would mean due east. The ship ends slightly north of east.",
+  "B": "This is just the bearing of the second leg.",
+  "C": "The ship ends north of its start, not south."
+ },
+ "math-275": {
+  "why": "T = {2, 4, 6, 8, 10, 12}. The common factors of 6, 8 and 12 are {1, 2}. So T ∩ N = {2}.",
+  "A": "3 is not even and is not a factor of 8.",
+  "B": "3 and 4 are not common factors of 6, 8 and 12.",
+  "C": "3, 4 and 6 are not common factors of all three numbers."
+ },
+ "math-276": {
+  "why": "Each term is half the one before. ¼ × ½ = ⅛.",
+  "A": "This is not half of ¼.",
+  "B": "2/8 = ¼, which just repeats the last term.",
+  "C": "This does not follow the halving pattern."
+ },
+ "math-277": {
+  "why": "2πrh = 110, so 2 × (22/7) × r × 5 = 110, (220/7)r = 110 and r = 3.5 cm.",
+  "A": "This does not satisfy 2πrh = 110.",
+  "C": "This does not satisfy 2πrh = 110.",
+  "D": "This is the diameter, not the radius."
+ },
+ "math-278": {
+  "why": "Product rule: dy/dx = sin x + x cos x. At x = π/2: 1 + (π/2)(0) = 1.",
+  "A": "This has the wrong sign and keeps the x cos x term, which is 0 here.",
+  "B": "The sign is wrong. sin(π/2) = 1.",
+  "D": "This uses x instead of sin x for the first term."
+ },
+ "math-279": {
+  "why": "t = kh with k = 20/50 = 0.4. When h = 60, t = 0.4 × 60 = 24°C.",
+  "B": "This is the original temperature. t must rise as h rises.",
+  "C": "This does not use t = 0.4h.",
+  "D": "This does not use t = 0.4h."
+ },
+ "math-280": {
+  "why": "In base ten: 212₃ = 23, 121₃ = 16, 222₃ = 26. 23 - 16 + 26 = 33 = 27 + 6 = 1020₃.",
+  "A": "3 is not a valid digit in base three.",
+  "B": "1000₃ = 27, not 33.",
+  "D": "1222₃ = 53, not 33."
+ },
+ "math-281": {
+  "why": "Difference of two squares: [(4a + 3) - (3a - 2)][(4a + 3) + (3a - 2)] = (a + 5)(7a + 1).",
+  "A": "The second bracket should be 7a + 1.",
+  "B": "The signs in both brackets are wrong.",
+  "D": "The first bracket is a + 5, not a."
+ },
+ "math-282": {
+  "why": "In order: 89, 100, 108, 119, 120, 130, 131, 131, 141, 161. The middle two are 120 and 130, so the median is 125.",
+  "A": "This is the mode, not the median.",
+  "C": "This does not use the middle two values 120 and 130.",
+  "D": "This takes only one middle value. With 10 numbers you average the 5th and 6th."
+ },
+ "math-283": {
+  "why": "Multiply by 15: 5(x + 1) - 15 > 3(x + 4), so 5x - 10 > 3x + 12, 2x > 22 and x > 11.",
+  "A": "The inequality sign is reversed. You do not divide by a negative here.",
+  "B": "This does not come from 2x > 22.",
+  "C": "This does not come from 2x > 22."
+ },
+ "math-284": {
+  "why": "To 2 s.f.: 0.022 × 1.2 ÷ 0.024 = 0.0264 ÷ 0.024 = 1.1.",
+  "A": "The value is clearly not zero.",
+  "B": "This does not follow from 0.0264 ÷ 0.024.",
+  "D": "This is the unrounded answer rounded. You must round each number first."
+ },
+ "math-285": {
+  "why": "A boy does 5/4 of a girl's work, so 4 boys = 5 girls, and the group equals 15 girls. Work = 15 × 5 = 75 girl-hours = 60 boy-hours. In 3 hours: 60 ÷ 3 = 20 boys.",
+  "A": "This multiplies instead of dividing by the time.",
+  "B": "This is the total boy-hours, not the number of boys.",
+  "C": "This uses girl-hours (75 ÷ 3) without converting to boys."
+ },
+ "math-286": {
+  "why": "Floor diagonal = √(12² + 9²) = 15. Room diagonal = √(15² + 8²) = 17. cos θ = 15/17.",
+  "B": "This is sin θ, the height over the diagonal.",
+  "C": "This is tan θ.",
+  "D": "This uses the room length instead of the floor diagonal."
+ },
+ "math-287": {
+  "why": "Number = (12/360) × 150 = 5.",
+  "A": "This does not use 12/360 × 150.",
+  "B": "This does not use 12/360 × 150.",
+  "C": "This does not use 12/360 × 150."
+ },
+ "math-288": {
+  "why": "Any non-zero number to the power 0 is 1, so k + 2 = 0 and k = -2.",
+  "A": "The sign is wrong. k + 2 = 0 gives k = -2.",
+  "B": "This does not make the power zero.",
+  "D": "This does not make the power zero."
+ },
+ "math-289": {
+  "why": "101₂ = 5. 5³ = 125 = 64 + 32 + 16 + 8 + 4 + 1 = 1111101₂.",
+  "A": "111101₂ = 61, not 125.",
+  "B": "11111101₂ = 253, not 125.",
+  "D": "11001₂ = 25, which is 5², not 5³."
+ },
+ "math-290": {
+  "why": "P(no heads) = ½ × ½ = ¼, so P(at least one head) = 1 - ¼ = 0.75.",
+  "A": "This is the chance of no heads, or of two heads.",
+  "C": "This is the chance of exactly one head.",
+  "D": "This treats the outcomes as 3 equally likely cases. There are 4."
+ },
+ "math-291": {
+  "why": "Sum = 6 × 6 = 36. 2 + 5 + x + 1 + x + 2 + 7 + 9 = 26 + 2x = 36, so x = 5. Data: 2, 5, 6, 7, 7, 9. Median = (6 + 7)/2 = 6.5.",
+  "A": "This does not use the sorted data 2, 5, 6, 7, 7, 9.",
+  "B": "This is the value of x, not the median.",
+  "D": "This is the mean, not the median."
+ },
+ "math-292": {
+  "why": "cos² θ = 1 - 9/25 = 16/25, so cos θ = ±⅘. In the third quadrant cosine is negative, so cos θ = -⅘.",
+  "A": "Cosine is negative in the third quadrant.",
+  "B": "This is 1/cos θ, the secant.",
+  "C": "This is the secant with the wrong sign."
+ },
+ "math-293": {
+  "why": "Multiply by (3 + √2): (3 + √2)/(9 - 2) = 3/7 + √2/7.",
+  "A": "This is not in the right form and the values are wrong.",
+  "B": "This is not in the right form. The answer is 3/7 + √2/7.",
+  "C": "The sign of the √2 term is wrong."
+ },
+ "math-294": {
+  "why": "Half chord = √(5² - 3²) = 4 cm, so the chord is 8 cm.",
+  "B": "This does not come from √(25 - 9).",
+  "C": "This does not come from √(25 - 9).",
+  "D": "This does not come from √(25 - 9)."
+ },
+ "math-295": {
+  "why": "Angle = 28% of 360° = 0.28 × 360 = 100.8°.",
+  "A": "This does not equal 0.28 × 360.",
+  "C": "This does not equal 0.28 × 360.",
+  "D": "This does not equal 0.28 × 360."
+ },
+ "math-296": {
+  "why": "V = (1/3) × base area × height = (1/3) × 24 × 7.5 = 60 cm³.",
+  "A": "This does not equal (1/3) × 24 × 7.5.",
+  "B": "This does not equal (1/3) × 24 × 7.5.",
+  "C": "This does not equal (1/3) × 24 × 7.5."
+ },
+ "math-297": {
+  "why": "LEADER has 6 letters with E twice. 6!/2! = 720/2 = 360.",
+  "A": "This divides by too much. Only E repeats, twice.",
+  "B": "This divides by too much. Only E repeats, twice.",
+  "D": "This forgets that E appears twice."
+ },
+ "math-298": {
+  "why": "Base area = (22/7) × 7² = 154 m². Depth = 3080 ÷ 154 = 20 m.",
+  "A": "This does not equal 3080 ÷ 154.",
+  "B": "This does not equal 3080 ÷ 154.",
+  "D": "This does not equal 3080 ÷ 154."
+ },
+ "math-299": {
+  "why": "Surface area = 2(12×10 + 12×8 + 10×8) = 2(120 + 96 + 80) = 592 cm².",
+  "A": "This is the volume, 12 × 10 × 8.",
+  "C": "This forgets to double: each face appears twice.",
+  "D": "This is half of 296. All six faces must be counted."
+ },
+ "math-300": {
+  "why": "y/b = 1 - x/(a + 1) = (a + 1 - x)/(a + 1), so y = b(a + 1 - x)/(a + 1).",
+  "B": "This is the reciprocal of the right answer.",
+  "C": "This swaps a and b.",
+  "D": "This mixes up a and b and inverts the answer."
+ },
+ "math-301": {
+  "why": "Square both sides: P² = rs³/t, so r = P²t/s³.",
+  "B": "Squaring √ gives P², not P³.",
+  "C": "Squaring gives P², and the s term is s³.",
+  "D": "This forgets to square P to remove the square root."
+ },
+ "math-302": {
+  "why": "Sum = 4/3 - 3/5 = 11/15, product = -4/5. x² - (11/15)x - 4/5 = 0, times 15: 15x² - 11x - 12 = 0.",
+  "B": "The x term should be minus the sum of the roots.",
+  "C": "The coefficients do not match sum 11/15 and product -4/5.",
+  "D": "The coefficients do not match sum 11/15 and product -4/5."
+ },
+ "math-303": {
+  "why": "W = kU with k = 5/3. 2/7 = (5/3)U, so U = (2/7) × (3/5) = 6/35.",
+  "B": "This multiplies by 5/3 instead of dividing.",
+  "C": "This is the reciprocal of 10/21.",
+  "D": "This is the reciprocal of the right answer."
+ },
+ "math-304": {
+  "why": "(x - 1)(x + 1) > 0 holds outside the roots: x < -1 or x > 1.",
+  "B": "This is where x² - 1 < 0.",
+  "C": "x = 0.5 gives 0.25 - 1 < 0, so this fails.",
+  "D": "This leaves out x > 1."
+ },
+ "math-305": {
+  "why": "3x - 7 ≤ 0 gives x ≤ 7/3. x + 5 > 0 gives x > -5. Together: -5 < x ≤ 7/3.",
+  "A": "7/3 itself works, since 3(7/3) - 7 = 0 ≤ 0.",
+  "B": "x = -5 fails, since -5 + 5 = 0 is not > 0.",
+  "D": "The ends are the wrong way round: -5 is excluded and 7/3 is included."
+ },
+ "math-306": {
+  "why": "a = 5, d = 6. Sₙ = (n/2)[10 + 6(n - 1)] = (n/2)(6n + 4) = n(3n + 2).",
+  "A": "Check n = 1: this gives 2.5, not 5.",
+  "C": "Check n = 1: this gives 5.5, not 5.",
+  "D": "Check n = 1: this gives 8, not 5."
+ },
+ "math-307": {
+  "why": "a = 1, r = 9/10. S∞ = a/(1 - r) = 1/(1/10) = 10.",
+  "B": "This uses a = 9/10 instead of 1.",
+  "C": "This divides by r instead of 1 - r.",
+  "D": "This is just r."
+ },
+ "math-308": {
+  "why": "m = 3, n = -5: 3 ∗ (-5) = -5 - (3 + 2) = -5 - 5 = -10.",
+  "A": "This does not follow n - (m + 2).",
+  "B": "This forgets the +2: -5 - 3 = -8.",
+  "D": "This does not follow n - (m + 2)."
+ },
+ "math-309": {
+  "why": "x³ - 2x² + 3x - 3 = (x² + 1)(x - 2) + (2x - 1), since (x² + 1)(x - 2) = x³ - 2x² + x - 2.",
+  "B": "The remainder is found by subtracting (x² + 1)(x - 2). It is 2x - 1.",
+  "C": "The constant sign is wrong: -3 - (-2) = -1.",
+  "D": "This does not match the division."
+ },
+ "math-310": {
+  "why": "Difference of two squares: (3y)² - (4x)² = (3y - 4x)(3y + 4x).",
+  "A": "√(16x²) is 4x, not 2x.",
+  "B": "(3y + 4x)² has a middle term and +16x².",
+  "C": "√(16x²) is 4x, not 2x."
+ },
+ "math-311": {
+  "why": "From x + 3y = 0, x = -3y. Then 6y - 5y = 3, so y = 3 and x = -9.",
+  "A": "x = -3, y = -9 does not satisfy x + 3y = 0.",
+  "B": "The signs are swapped.",
+  "D": "This gives the values in the wrong order and sign."
+ },
+ "math-312": {
+  "why": "x = k√y: 81 = 3k, so k = 27. y = 16/9, √y = 4/3, so x = 27 × 4/3 = 36.",
+  "A": "This divides by 4 instead of multiplying by 4/3.",
+  "B": "This is k, the constant, not x.",
+  "C": "This does not come from 27 × 4/3."
+ },
+ "math-313": {
+  "why": "T = k/R³: k = (2/81) × 27 = 2/3. When R = 2, T = (2/3) ÷ 8 = 1/12.",
+  "A": "This does not come from (2/3) ÷ 8.",
+  "C": "This does not come from (2/3) ÷ 8.",
+  "D": "This does not come from (2/3) ÷ 8."
+ },
+ "math-314": {
+  "why": "-6x - 18 ≤ 4x - 8, so -10 ≤ 10x and x ≥ -1.",
+  "A": "This comes from a sign slip when collecting terms.",
+  "C": "This does not come from -10 ≤ 10x.",
+  "D": "The inequality is reversed. You divide by +10, so it stays the same way."
+ },
+ "math-315": {
+  "why": "x² + 2x - 15 > 0, so (x + 5)(x - 3) > 0, true when x > 3 or x < -5.",
+  "A": "The roots have the wrong signs.",
+  "B": "This is where the expression is negative.",
+  "C": "These are not the roots of x² + 2x - 15."
+ },
+ "math-316": {
+  "why": "a = 3, d = 3, last term = 54. S = (18/2)(3 + 54) = 9 × 57 = 513.",
+  "A": "This does not equal 9 × 57.",
+  "C": "This does not equal 9 × 57.",
+  "D": "This does not equal 9 × 57."
+ },
+ "math-317": {
+  "why": "ar = 4 and ar³ = 16, so r² = 4, r = 2 and a = 2. S₅ = 2(2⁵ - 1)/(2 - 1) = 62.",
+  "A": "This does not equal 2(32 - 1).",
+  "C": "This does not equal 2(32 - 1).",
+  "D": "This forgets the -1: 2 × 32 = 64."
+ },
+ "math-318": {
+  "why": "3 ⊕ (-⅔) = 3(-⅔) + 3 - ⅔ = -2 + 3 - ⅔ = ⅓.",
+  "A": "This does not follow xy + x + y.",
+  "C": "This leaves out the x + y part or gets a sign wrong.",
+  "D": "This does not follow xy + x + y."
+ },
+ "math-319": {
+  "why": "m Δ e = m gives m + e + me = m, so e(1 + m) = 0 and e = 0.",
+  "A": "m Δ 1 = 2m + 1, which is not m.",
+  "C": "m Δ (-½) = m/2 - ½, which is not m.",
+  "D": "-1 is excluded and m Δ (-1) = -1, not m."
+ },
+ "math-320": {
+  "why": "Exterior angles add to 360°. 360 ÷ 12 = 30°.",
+  "A": "This uses the number of sides as the angle.",
+  "B": "This does not equal 360 ÷ 12.",
+  "C": "This does not equal 360 ÷ 12."
+ },
+ "math-321": {
+  "why": "The two radii and the chord are all equal, so they make an equilateral triangle. The angle at the centre is 60°.",
+  "A": "This is half the correct angle.",
+  "B": "This would need a chord of r√(2 - √2).",
+  "D": "A 90° angle gives a chord of r√2, longer than r."
+ },
+ "math-322": {
+  "why": "V = πr²h = (22/7) × 1 × 14 = 44 m³. 1 m³ = 1000 litres, so 44,000 litres.",
+  "B": "This uses 100 litres per m³ instead of 1000.",
+  "C": "This uses 10 litres per m³ instead of 1000.",
+  "D": "This forgets to convert m³ to litres."
+ },
+ "math-323": {
+  "why": "The locus is the perpendicular bisector of PR, the line x = 5. (5, 2) lies on it.",
+  "A": "x = 2 is not on the line x = 5.",
+  "C": "x = 1 is not on the line x = 5.",
+  "D": "x = 0 is not on the line x = 5."
+ },
+ "math-324": {
+  "why": "2y = -3x - 1, so the gradient is -3/2. The perpendicular gradient is the negative reciprocal: ⅔.",
+  "A": "This forgets to take the reciprocal.",
+  "C": "This takes the reciprocal but forgets to change the sign.",
+  "D": "This is the gradient of the line itself."
+ },
+ "math-325": {
+  "why": "Opposite 3, hypotenuse 5, so adjacent = 4. tan θ = 3/4.",
+  "B": "This is sin θ.",
+  "C": "This does not use opposite over adjacent.",
+  "D": "This does not use opposite over adjacent."
+ },
+ "math-326": {
+  "why": "x = [4 ± √(16 + 60)]/6 = (4 ± 8.718)/6, so x = 2.12 or -0.79.",
+  "A": "These do not satisfy the equation. Check the discriminant: 16 + 60 = 76.",
+  "C": "These do not satisfy the equation.",
+  "D": "These do not satisfy the equation."
+ },
+ "math-327": {
+  "why": "Order the scores: 2 (six times), 3 (twice), 5 (four times), 6 (three times). There are 15 scores, so the median is the 8th, which is 3.",
+  "B": "This does not arrange the scores in order first.",
+  "C": "This uses the middle of the listed values, not the 8th score.",
+  "D": "6 is the largest score, not the middle one."
+ },
+ "math-328": {
+  "why": "Arc length = (30/360) × 2π × 12 = (1/12) × 24π = 2π cm.",
+  "A": "This does not equal (30/360) × 24π.",
+  "C": "This does not equal (30/360) × 24π.",
+  "D": "This does not equal (30/360) × 24π."
+ },
+ "math-329": {
+  "why": "Parallel lines have equal gradients. The first gradient is 5, so w = 5.",
+  "A": "This does not match the gradient 5.",
+  "B": "This uses the intercept 3 instead of the gradient.",
+  "C": "This does not match the gradient 5."
+ },
+ "math-330": {
+  "why": "3 log 2 = log 8. log 1.5 + log 8 - log 0.3 = log(1.5 × 8 ÷ 0.3) = log 40.",
+  "A": "This does not equal log(12 ÷ 0.3).",
+  "C": "This multiplies by 0.3 instead of dividing, or misplaces the decimal.",
+  "D": "The decimal is misplaced: 12 ÷ 0.3 = 40."
+ },
+ "math-331": {
+  "why": "(n - 2) × 180 = 1080, so n - 2 = 6 and n = 8.",
+  "A": "A pentagon has angle sum 540°.",
+  "B": "A 7-sided polygon has angle sum 900°.",
+  "C": "This forgets to add 2 after dividing by 180."
+ },
+ "math-332": {
+  "why": "9d = 32 - 3/2 = 61/2, so d = 61/18. T₄ = 3/2 + 3d = 3/2 + 61/6 = 70/6 = 35/3.",
+  "B": "This doubles the 10th term, which is not a valid method.",
+  "C": "This does not follow a + 3d.",
+  "D": "This does not follow a + 3d with d = 61/18."
+ },
+ "math-333": {
+  "why": "Sine is negative in the third and fourth quadrants. Tangent is positive in the first and third. Both hold only in the third.",
+  "B": "Tangent is negative in the fourth quadrant.",
+  "C": "Sine is positive in the first quadrant.",
+  "D": "Sine is positive and tangent negative in the second quadrant."
+ },
+ "math-334": {
+  "why": "ZOOLOGY has 7 letters with O three times. 7!/3! = 5040/6 = 840.",
+  "A": "This divides by 7 instead of 3!.",
+  "B": "This divides by too much.",
+  "D": "This does not equal 7!/3!."
+ },
+ "math-335": {
+  "why": "∫(2x + 1)³ dx = (2x + 1)⁴/(4 × 2) + C = (2x + 1)⁴/8 + C.",
+  "A": "The power should go up by 1 to 4.",
+  "C": "This forgets to divide by 2, the derivative of 2x + 1.",
+  "D": "This lowers the power instead of raising it."
+ },
+ "math-336": {
+  "why": "Row 1: (2·3 + 1·4, 2·2 + 1·2) = (10, 6). Row 2: (2·3 + 3·4, 2·2 + 3·2) = (18, 10). Row 3: (1·3 + 2·4, 1·2 + 2·2) = (11, 6).",
+  "A": "Row 1 should be 10, 6 and row 3 should be 11, 6.",
+  "B": "Row 2 should be 18, 10 and row 3 should be 11, 6.",
+  "C": "Row 2, first entry is 6 + 12 = 18."
+ },
+ "math-337": {
+  "why": "Square: r² = 3v/(πh), so 3v = πr²h and v = πr²h/3.",
+  "A": "This multiplies by 3 instead of dividing.",
+  "B": "This forgets to square r.",
+  "D": "This forgets to square r and multiplies by 3."
+ },
+ "math-338": {
+  "why": "det = 2 × 3 - 3 × 1 = 6 - 3 = 3.",
+  "A": "This does not equal 6 - 3.",
+  "B": "This does not equal 6 - 3.",
+  "C": "This does not equal 6 - 3."
+ },
+ "math-339": {
+  "why": "8√2 = 2³ × 2^½ = 2^3.5, so log₂ = 3.5.",
+  "A": "This is log₂ 8 only. √2 adds ½.",
+  "B": "This does not equal 3 + ½.",
+  "D": "This subtracts ½ instead of adding it."
+ },
+ "math-340": {
+  "why": "All points a fixed distance from one point form a circle.",
+  "B": "This is the locus equidistant from two intersecting lines.",
+  "C": "A straight line is the locus equidistant from two points.",
+  "D": "A bisector relates to two points or two lines, not one point."
+ },
+ "math-341": {
+  "why": "New numerator = 96 × 0.625 = 60. New denominator = 50 × 0.8 = 40. 60/40 = 1.5.",
+  "B": "This does not equal 60/40.",
+  "C": "This changes only the denominator, by the wrong amount.",
+  "D": "This divides the wrong way round."
+ },
+ "math-342": {
+  "why": "The first significant digit is 4. 0.04945 to 2 s.f. is 0.049, since the next digit is 4.",
+  "A": "This rounds to only 1 significant figure and wrongly.",
+  "C": "The next digit is 4, so you round down, not up.",
+  "D": "The decimal point is in the wrong place."
+ },
+ "math-343": {
+  "why": "5/√3 = 5√3/3 = 10√3/6 and 3/√2 = 3√2/2 = 9√2/6. Difference = (1/6)(10√3 - 9√2).",
+  "A": "This forgets to scale to the common denominator 6.",
+  "B": "The coefficients are wrong. 5√3/3 = 10√3/6.",
+  "C": "This does not follow from rationalising each term."
+ },
+ "math-344": {
+  "why": "log(18 × 16 ÷ 2.88) = log(288 ÷ 2.88) = log 100 = 2.",
+  "A": "This is not a log value of 100.",
+  "B": "This is not a log value of 100.",
+  "D": "log 100 is 2, not 1."
+ },
+ "math-345": {
+  "why": "(x - 2)(x + 7/2) = 0, times 2: (x - 2)(2x + 7) = 2x² + 3x - 14 = 0.",
+  "A": "The constant should be negative because the roots have opposite signs.",
+  "B": "This does not expand from (x - 2)(2x + 7).",
+  "C": "This does not expand from (x - 2)(2x + 7)."
+ },
+ "math-346": {
+  "why": "Cost = ₦5x = 500x kobo. Sales = 220 × 3x = 660x kobo. Gain = 160x kobo = 800 kobo, so x = 5.",
+  "A": "With x = 2 the gain is 320 kobo, not 800.",
+  "C": "With x = 6 the gain is 960 kobo.",
+  "D": "With x = 10 the gain is 1600 kobo."
+ },
+ "math-347": {
+  "why": "PR = √(5² + 12²) = √169 = 13 km.",
+  "A": "This is only the westward distance.",
+  "B": "This is only the southward distance.",
+  "D": "This adds the distances instead of using Pythagoras."
+ },
+ "math-348": {
+  "why": "Avoiding 5 and 2 leaves 4 outcomes out of 6: 4/6 = ⅔.",
+  "A": "This removes only one of the two numbers.",
+  "C": "This does not equal 4/6.",
+  "D": "This is the chance of one particular number."
+ },
+ "math-349": {
+  "why": "101101₂ = 32 + 8 + 4 + 1 = 45.",
+  "A": "This does not match the place values.",
+  "B": "This adds 1 too many.",
+  "D": "This forgets the last 1."
+ },
+ "math-350": {
+  "why": "8 = 2³, so 2⁷ = 2^(15 - 3x). 7 = 15 - 3x, so 3x = 8 and x = 8/3.",
+  "A": "This does not come from 7 = 15 - 3x.",
+  "C": "This does not come from 7 = 15 - 3x.",
+  "D": "This does not come from 7 = 15 - 3x."
+ },
+ "math-351": {
+  "why": "2x² - 10xy - 3xy + 15y² = 2x² - 13xy + 15y².",
+  "A": "The xy term and y² term have the wrong signs.",
+  "B": "(-3y)(-5y) = +15y², not negative.",
+  "C": "The xy term should be negative."
+ },
+ "math-352": {
+  "why": "ft = v - u, so f = (v - u)/t.",
+  "B": "This subtracts the wrong way round.",
+  "C": "This multiplies by t and adds instead.",
+  "D": "This does not follow the steps of rearranging."
+ },
+ "math-353": {
+  "why": "x² + (x - 1)² = 13, so 2x² - 2x - 12 = 0, x² - x - 6 = 0, (x - 3)(x + 2) = 0, x = 3.",
+  "A": "2² + 1² = 5, not 13.",
+  "C": "4² + 3² = 25, not 13.",
+  "D": "5² + 4² = 41, not 13."
+ },
+ "math-354": {
+  "why": "P(John fails) = ¼, P(James fails) = ⅖. Both fail: ¼ × ⅖ = 1/10.",
+  "B": "This does not equal ¼ × ⅖.",
+  "C": "This is the chance both pass.",
+  "D": "This is 1 minus the chance both pass."
+ },
+ "math-355": {
+  "why": "r² = 77 × 7/22 = 24.5 = 49/2, so r = 7/√2 and d = 2r = 14/√2 = 7√2 cm.",
+  "A": "This does not follow from r² = 49/2.",
+  "B": "This does not follow from r² = 49/2.",
+  "C": "This forgets the √2 factor."
+ },
+ "math-356": {
+  "why": "215 × 28 = 6020, so the product is 6.02 × 10³ × 10⁻¹² = 6.02 × 10⁻⁹.",
+  "A": "The power must be negative for small numbers, and the digits are 6.02.",
+  "B": "The power must be negative for small numbers.",
+  "C": "215 × 28 = 6020, so the digits are 6.02."
+ },
+ "math-357": {
+  "why": "(x + y) - a(x + y) = (x + y)(1 - a).",
+  "A": "The first bracket should be x + y.",
+  "B": "The second bracket should be 1 - a.",
+  "D": "Both brackets have the wrong sign."
+ },
+ "math-358": {
+  "why": "Litres = 900 ÷ 63 = 100/7. Distance = (100/7) × 14 = 200 km.",
+  "A": "This does not equal (900 ÷ 63) × 14.",
+  "B": "This does not equal (900 ÷ 63) × 14.",
+  "C": "This does not equal (900 ÷ 63) × 14."
+ },
+ "math-359": {
+  "why": "The significant figures are 2, 4, 7, 3. Keep three: 0.00247, since the next digit 3 rounds down.",
+  "A": "This is only 1 significant figure.",
+  "B": "This truncates to 2 figures and wrongly.",
+  "D": "This is 2 significant figures."
+ },
+ "math-360": {
+  "why": "Multiply first: 2⅓ × ¾ = 7/3 × 3/4 = 7/4. Then 3/2 + 7/4 - 1/2 = 1 + 7/4 = 2¾.",
+  "A": "This does not follow the order of operations.",
+  "B": "This does not follow the order of operations.",
+  "C": "This does not equal 1 + 7/4."
+ },
+ "math-361": {
+  "why": "Try 2, 3: sum 5, product 6, and ⅚ × 6 = 5. This works.",
+  "A": "Sum 7, ⅚ × 12 = 10, not 7.",
+  "B": "Sum 3, ⅚ × 2 = 5/3, not 3.",
+  "D": "Sum 1, ⅚ × 0 = 0, not 1."
+ },
+ "math-362": {
+  "why": "Copper is 100% - 65% = 35%. Total = 147 ÷ 0.35 = 420 g.",
+  "A": "This does not equal 147 ÷ 0.35.",
+  "C": "This does not equal 147 ÷ 0.35.",
+  "D": "This does not equal 147 ÷ 0.35."
+ },
+ "math-363": {
+  "why": "6 + x/3 = 2x + 1. So 5 = 2x - x/3 = 5x/3 and x = 3.",
+  "A": "6 + 7/3 is not equal to 15.",
+  "B": "6 + 5/3 is not equal to 11.",
+  "D": "6 + 2/3 is not equal to 5."
+ },
+ "math-364": {
+  "why": "T = {-1, 0, 1, ..., 9}. That is 11 integers.",
+  "A": "This leaves out -1 and 0.",
+  "B": "This leaves out one value, maybe 0 or -1.",
+  "D": "-2 is not included because the inequality is strict."
+ },
+ "math-365": {
+  "why": "180 litres = 180,000 cm³. Base area = 250 × 120 = 30,000 cm². Height = 6 cm.",
+  "B": "This does not equal 180,000 ÷ 30,000.",
+  "C": "This does not equal 180,000 ÷ 30,000.",
+  "D": "This does not equal 180,000 ÷ 30,000."
+ },
+ "math-366": {
+  "why": "More than one pet: 5 + 10 + 3 = 18. Probability = 18/30 = ⅗.",
+  "A": "This does not equal 18/30.",
+  "B": "This does not equal 18/30.",
+  "D": "This includes those with one pet."
+ },
+ "math-367": {
+  "why": "6/√3 = 2√3 and 3/√27 = 3/(3√3) = 1/√3 = ⅓√3. So 2√3 - 2√3 + ⅓√3 = ⅓√3.",
+  "A": "1/√3 is not 1.",
+  "C": "6/√3 should be rationalised to 2√3.",
+  "D": "This does not simplify the surds correctly."
+ },
+ "math-368": {
+  "why": "cos 2y = sin(90° - 2y), so 3y = 90° - 2y, 5y = 90° and y = 18°.",
+  "B": "sin 108° is not equal to cos 72°.",
+  "C": "sin 162° is not equal to cos 108°.",
+  "D": "y = 90° is outside the range 0° < y < 90°, and 3y + 2y = 90° gives 18°."
+ },
+ "math-369": {
+  "why": "2[x + (x - 1)] = 16, so 4x - 2 = 16 and x = 4½ cm.",
+  "A": "Gives perimeter 12, not 16.",
+  "B": "Gives perimeter 14, not 16.",
+  "D": "Gives perimeter 18, not 16."
+ },
+ "math-370": {
+  "why": "tan x = 1 gives x = 45°. 1 - sin² x = cos² x, so the expression is cos x = √2/2.",
+  "A": "This does not follow from cos² x ÷ cos x.",
+  "B": "This is 1/cos 45°, the reciprocal.",
+  "D": "This is cos² 45°, not cos 45°."
+ },
+ "math-371": {
+  "why": "l + w = 16 and lw = 39. The numbers are 13 and 3, so the length is 13 cm.",
+  "A": "This does not add with w to 16.",
+  "B": "18 is more than half the perimeter.",
+  "D": "9 × 7 = 63, not 39."
+ },
+ "math-372": {
+  "why": "Common denominator (2 + x)(2 - x) = 4 - x². Top: 2(2 - x) + 2(2 + x) = 8. Answer 8/(4 - x²).",
+  "A": "The denominator is 4 - x², not 4 - x³.",
+  "C": "The x terms cancel on top, leaving 8.",
+  "D": "The x terms cancel: -2x + 2x = 0."
+ },
+ "math-373": {
+  "why": "Double the first and triple the second: 4x - 6y = 44 and 9x + 6y = 21. Add: 13x = 65, x = 5. Then 3(5) + 2y = 7, so y = -4.",
+  "A": "y = -5 does not satisfy 3x + 2y = 7 with x = 5.",
+  "C": "The sign of y is wrong.",
+  "D": "This is the value of x, not y."
+ },
+ "math-374": {
+  "why": "Multiply by 12: 4(2y - 1) - 3(3y - 1) = 12, so 8y - 4 - 9y + 3 = 12, -y = 13 and y = -13.",
+  "A": "This mishandles the minus sign in front of the second fraction.",
+  "C": "The sign is wrong: -y = 13 means y = -13.",
+  "D": "This mishandles the constants."
+ },
+ "math-375": {
+  "why": "x = 9^1.5 = (√9)³ = 3³ = 27.",
+  "A": "This does not equal 9^1.5.",
+  "C": "This does not equal 9^1.5.",
+  "D": "This multiplies 9 × 1.5 instead of using a power."
+ },
+ "math-376": {
+  "why": "The nth term is 2½n. 2½n = 25 gives n = 10.",
+  "A": "The 9th term is 22½.",
+  "C": "The 12th term is 30.",
+  "D": "The 15th term is 37½."
+ },
+ "math-377": {
+  "why": "Put x = 2: 8 + 2(k + 2) + k = 0, so 12 + 3k = 0 and k = -4.",
+  "B": "k = -2 gives 8 + 0 - 2 = 6, not 0.",
+  "C": "k = -1 gives 8 + 2 - 1 = 9, not 0.",
+  "D": "This does not satisfy 12 + 3k = 0."
+ },
+ "math-378": {
+  "why": "Sum = 1 + 3 + 4 + 8 + 8 + 4 + 7 = 35. Mean = 35 ÷ 7 = 5.",
+  "A": "This is the median or a mode, not the mean.",
+  "C": "This does not equal 35 ÷ 7.",
+  "D": "This does not equal 35 ÷ 7."
+ },
+ "math-379": {
+  "why": "r = 3.5. Ends: 2πr² = 2 × (22/7) × 12.25 = 77. Side: 2πrh = 2 × (22/7) × 3.5 × 10 = 220. Total 297 cm².",
+  "A": "This is only the two ends.",
+  "B": "This does not add 77 and 220.",
+  "D": "This uses the diameter in place of the radius somewhere."
+ },
+ "math-380": {
+  "why": "Arc = (300/360) × 2 × (22/7) × 14 = 73.33 cm. Perimeter = arc + 2 radii = 73.33 + 28 = 101.33 cm.",
+  "A": "This is the arc of the minor 60° sector only.",
+  "B": "This is the 60° arc plus the two radii.",
+  "D": "This is close to the sector area, not the perimeter."
+ },
+ "math-381": {
+  "why": "Points equidistant from two intersecting lines lie on the bisectors of the angles between them.",
+  "B": "The intersection point is only one point of the locus.",
+  "C": "A locus in a plane cannot be a cone.",
+  "D": "A circle is the locus equidistant from one point."
+ },
+ "math-382": {
+  "why": "P′ = {1, 7, 15} and Q′ = {1, 11, 13}. P′ ∩ Q′ = {1}.",
+  "A": "This is P ∩ Q, not P′ ∩ Q′.",
+  "B": "5 is not in the universal set and 9 is in both P and Q.",
+  "D": "11 is in P, so it is not in P′."
+ },
+ "math-383": {
+  "why": "Exterior sum is 360°, so interior sum is 720°. (n - 2) × 180 = 720 gives n = 6.",
+  "B": "An octagon has interior sum 1080°.",
+  "C": "A 9-gon has interior sum 1260°.",
+  "D": "A 12-gon has interior sum 1800°."
+ },
+ "math-384": {
+  "why": "Each term is multiplied by -2, starting at -2. So Tₙ = (-2)ⁿ.",
+  "A": "2n gives 2, 4, 6, ..., not alternating powers.",
+  "C": "-2n gives -2, -4, -6, ...",
+  "D": "n gives 1, 2, 3, ..."
+ },
+ "math-385": {
+  "why": "One lap = π × 100 ≈ 314.2 m. 1000 ÷ 314.2 ≈ 3.18, which is 3 to the nearest whole number.",
+  "B": "4 laps would be about 1257 m.",
+  "C": "This uses the wrong circumference.",
+  "D": "This uses the radius times π, not the diameter."
+ },
+ "math-386": {
+  "why": "Total age = 50R. (50R - 118)/(R - 2) = 49, so 50R - 118 = 49R - 98 and R = 20.",
+  "A": "This does not satisfy 50R - 118 = 49(R - 2).",
+  "C": "This does not satisfy 50R - 118 = 49(R - 2).",
+  "D": "This does not satisfy 50R - 118 = 49(R - 2)."
+ },
+ "math-387": {
+  "why": "Gradient = (2 - 1)/(2 - 0) = ½ and c = 1 from (0, 1). So y = ½x + 1.",
+  "A": "(0, 1) does not lie on y = 2x.",
+  "B": "(2, 2) does not lie on y = x + 1.",
+  "C": "(0, 1) does not lie on y = x."
+ },
+ "math-388": {
+  "why": "111₂ = 7, 7² = 49 = 32 + 16 + 1 = 110001₂.",
+  "A": "111001₂ = 57, not 49.",
+  "C": "101001₂ = 41, not 49.",
+  "D": "10010₂ = 18, not 49."
+ },
+ "math-389": {
+  "why": "The LCM takes the highest power of each prime: 2³, 3³ and 5². So 2³ × 3³ × 5².",
+  "A": "The power of 2 should be 3.",
+  "B": "The power of 5 should be 2.",
+  "C": "The powers of 2 and 3 should be 3."
+ },
+ "math-390": {
+  "why": "0.3 ÷ 0.4 = 0.75 and 10⁵ ÷ 10⁷ = 10⁻². 0.75 × 10⁻² = 7.5 × 10⁻³.",
+  "A": "The power is one too small.",
+  "C": "This forgets to adjust the power when writing 0.75 as 7.5.",
+  "D": "The power is wrong. 10⁵ ÷ 10⁷ = 10⁻²."
+ },
+ "math-391": {
+  "why": "p = k/q means q = k/p, so q varies inversely as p.",
+  "A": "Inverse variation is not the same as direct variation with q².",
+  "B": "p varies inversely as q, not q².",
+  "C": "There is no square root relationship."
+ },
+ "math-392": {
+  "why": "3√45 = 9√5, 12√5 stays, 16√20 = 32√5. 9 - 12 + 32 = 29, so 29√5.",
+  "B": "√45 and √20 simplify to multiples of √5, not √15.",
+  "C": "√45 and √20 simplify to multiples of √5, not √15.",
+  "D": "16√20 = 32√5, not a smaller amount."
+ },
+ "math-393": {
+  "why": "(3x)³ = 27x³, so 3x³/27x³ = 1/9.",
+  "A": "This forgets to cube the 3.",
+  "B": "This cubes x but not the 3.",
+  "D": "This forgets the 3 on top."
+ },
+ "math-394": {
+  "why": "Let Uche = u, Kayode = 2u, Abu = 4u. 7u = 140,000, u = 20,000, so Kayode gets ₦40,000.",
+  "A": "This is Abu's share.",
+  "C": "This is Uche's share.",
+  "D": "This does not come from 7u = 140,000."
+ },
+ "math-395": {
+  "why": "The fraction is undefined when the denominator is zero: x + 3 = 0, so x = -3.",
+  "A": "The sign is wrong. x + 3 = 0 gives x = -3.",
+  "B": "x = 2 makes neither part zero.",
+  "C": "x = ½ makes the numerator zero, which is allowed."
+ },
+ "math-396": {
+  "why": "3(3²) - 2(2) + 4 = 27 - 4 + 4 = 27.",
+  "A": "This squares 3x as 9 x 1 or slips a sign.",
+  "C": "This adds 2y instead of subtracting.",
+  "D": "This squares 3x as (3 × 3)² = 81."
+ },
+ "math-397": {
+  "why": "Double the first: 2x + 2y = 4. Add to 3x - 2y = 1: 5x = 5, x = 1, so y = 1.",
+  "A": "2 + 1 = 3, not 2.",
+  "C": "3(1) - 2(2) = -1, not 1.",
+  "D": "3(-1) - 2(1) = -5, not 1."
+ },
+ "math-398": {
+  "why": "8^(x + 1) = 2^(3x + 3) and ¼ = 2⁻². So 3x + 3 = -2 and x = -5/3.",
+  "B": "8⁰ = 1, not ¼.",
+  "C": "This forgets the +3 or mixes up signs.",
+  "D": "A positive power gives a number above 1."
+ },
+ "math-399": {
+  "why": "Half the chord is 3 cm. Distance = √(5² - 3²) = √16 = 4 cm.",
+  "A": "This does not come from √(25 - 9).",
+  "B": "This is half the chord, not the distance.",
+  "C": "This does not come from √(25 - 9)."
+ },
+ "math-400": {
+  "why": "Arc length = (60/360) × 2π × 14 becomes the base circumference 2πr. So r = 14 × 60/360 = 14/6 = 2⅓ cm.",
+  "A": "This does not equal 14 × 1/6.",
+  "B": "This doubles the correct answer.",
+  "C": "This uses 14 ÷ 4 instead of 14 ÷ 6."
+ },
+ "math-401": {
+  "why": "2.7 × 6.3 = 17.01 and 10⁻⁴ × 10⁶ = 10², so the product is 17.01 × 10² = 1.701 × 10³.",
+  "A": "This rounds the answer to 2 significant figures, but the exact product 1.701 × 10³ was asked for.",
+  "B": "This rounds to 3 significant figures and drops the final 1.",
+  "D": "17.01 × 10³ is not in standard form, and it is also 10 times too big. The working gives 17.01 × 10², not × 10³."
+ },
+ "math-402": {
+  "why": "9^(2 - x) = 3^(4 - 2x) = 3¹, so 4 - 2x = 1, giving 2x = 3 and x = 3/2.",
+  "A": "With x = 1, 9¹ = 9, not 3.",
+  "C": "With x = 2, 9⁰ = 1, not 3.",
+  "D": "With x = 5/2, 9^(-1/2) = 1/3, not 3. This gets the sign wrong."
+ },
+ "math-403": {
+  "why": "In base seven: 465 = 243, 24 = 18 and 225 = 117 in base ten. Their sum is 378, and 1050 in base seven is 343 + 35 = 378.",
+  "A": "In base ten, 465 + 24 + 225 = 714, not 1050.",
+  "B": "In base nine the sum is 725 (base nine), not 1050.",
+  "C": "In base eight the sum is 736 (base eight), not 1050."
+ },
+ "math-404": {
+  "why": "1⅞ × 2⅖ = 15/8 × 12/5 = 9/2, and 6¾ ÷ ¾ = 27/4 × 4/3 = 9. So 9/2 ÷ 9 = ½.",
+  "A": "9 is only the value of the second bracket, 6¾ ÷ ¾.",
+  "B": "4½ is only the value of the first bracket. It has not yet been divided by 9.",
+  "C": "This comes from a slip in the working. The correct result is 9/2 ÷ 9 = ½."
+ },
+ "math-405": {
+  "why": "U₅ = 5(25 + 1) = 130 and U₄ = 4(16 + 1) = 68, so U₅ - U₄ = 130 - 68 = 62.",
+  "A": "18 does not follow. U₅ = 130 and U₄ = 68, which differ by 62.",
+  "B": "56 does not match. Check: 130 - 68 = 62.",
+  "D": "80 is wrong. U₅ = 130 and U₄ = 68, which differ by 62."
+ },
+ "math-406": {
+  "why": "√50 = 5√2, √8 = 2√2 and 2/√2 = √2. So 5√2 - 2K√2 = √2, giving 5 - 2K = 1 and K = 2.",
+  "A": "With K = -2 the left side is 9√2, not √2. The sign is wrong.",
+  "B": "With K = -1 the left side is 7√2, not √2.",
+  "C": "With K = 1 the left side is 3√2, not √2."
+ },
+ "math-407": {
+  "why": "Multiply by 2: 2x - 5 < 4 - 2x, so 4x < 9 and x < 9/4 = 2¼.",
+  "A": "x > 0 does not follow from the working, and the inequality sign is reversed.",
+  "B": "This divides 9 by the wrong number. 4x < 9 gives x < 9/4, not ¼.",
+  "C": "This reverses the inequality sign and uses the wrong value."
+ },
+ "math-408": {
+  "why": "x^(½) = √64 = 8 and y^(⅓) = ∛27 = 3, so the top is 5. x^(⅔) = 16, so the bottom is 27 - 16 = 11. The value is 5/11.",
+  "A": "2⅕ = 11/5 turns the fraction upside down.",
+  "B": "1 would need the top and bottom to be equal, but they are 5 and 11.",
+  "D": "11/43 uses 64 - 21 or a similar wrong power on the bottom. x^(⅔) = 16."
+ },
+ "math-409": {
+  "why": "The perpendicular from the centre bisects the chord. Half the chord = √(5² - 2²) = √21, so the chord is 2√21 cm.",
+  "B": "√42 is not twice √21. Doubling √21 gives 2√21, not √42.",
+  "C": "2√19 uses 25 - 6 instead of 25 - 4. The distance 2 must be squared to get 4.",
+  "D": "√21 is only half of the chord. Remember to double it."
+ },
+ "math-410": {
+  "why": "Using a 5, 12, 13 triangle, cos x = 12/13 and tan x = 5/12. So 12/13 - 5/12 = (144 - 65)/156 = 79/156.",
+  "A": "7/13 is 12/13 - 5/13, which uses sin x instead of tan x.",
+  "B": "12/13 is only cos x. It forgets to subtract tan x.",
+  "D": "209/156 adds tan x instead of subtracting it."
+ },
+ "math-411": {
+  "why": "The angle of elevation from the object is 50°, so tan 50° = h/6 and h = 6 × 1.1918 = 7.15 m.",
+  "A": "8.60 m does not match 6 tan 50°. It comes from using a wrong ratio.",
+  "B": "7.51 m is a slip in the multiplication. 6 × 1.1918 = 7.15.",
+  "D": "1.19 m is just tan 50°. It forgets to multiply by 6."
+ },
+ "math-412": {
+  "why": "Both bearings are 060°, so X, Y and Z lie on one straight line going 060°. The bearing of X from Z is the back bearing 060° + 180° = 240°.",
+  "A": "300° is 360° - 60°, which is not how a back bearing works. Add 180° instead.",
+  "C": "180° is the amount added, not the bearing.",
+  "D": "120° adds the two bearings 60° + 60°, which is wrong."
+ },
+ "math-413": {
+  "why": "A probability must lie between 0 and 1, and 1.01 is greater than 1, so it cannot be a probability.",
+  "A": "0.15 is between 0 and 1, so it can be a probability.",
+  "B": "0.57 is between 0 and 1, so it can be a probability.",
+  "C": "0.94 is between 0 and 1, so it can be a probability."
+ },
+ "math-414": {
+  "why": "logₓ(27/8) = 3, so x³ = 27/8 and x = 3/2.",
+  "B": "(4/3)³ = 64/27, not 27/8.",
+  "C": "(2/3)³ = 8/27, which is the reciprocal. The fraction is upside down.",
+  "D": "(½)³ = 1/8, not 27/8."
+ },
+ "math-415": {
+  "why": "3½ + 4⅓ = 47/6 and 5/6 - ⅔ = 1/6. So 47/6 ÷ 1/6 = 47.",
+  "A": "1¼ comes from a wrong working. 47/6 ÷ 1/6 = 47.",
+  "B": "8½ does not follow. The top bracket is 7⅚.",
+  "C": "35 is wrong. Dividing by 1/6 means multiplying 47/6 by 6, which gives 47."
+ },
+ "math-416": {
+  "why": "1 dollar = 1122 ÷ 8 = ₦140.25, so 36 dollars = 36 × 140.25 = ₦5049.",
+  "A": "₦8976 is 1122 × 8, which multiplies instead of dividing.",
+  "C": "₦140.25 is the value of only one dollar.",
+  "D": "₦31.17 is 1122 ÷ 36, which divides by the wrong number."
+ },
+ "math-417": {
+  "why": "22₃ = 8, 34₅ = 19 and 21₆ = 13 in base ten. Largest first: 34₅, 21₆, 22₃.",
+  "A": "This order is not descending. 34₅ = 19 is the largest.",
+  "B": "This puts 21₆ = 13 ahead of 34₅ = 19.",
+  "C": "This is the ascending order, smallest first."
+ },
+ "math-418": {
+  "why": "Interest = 3000 × 6 × 5/100 = ₦900, so the amount is 3000 + 900 = ₦3,900.00.",
+  "B": "₦3,750 uses only 25% interest instead of 30%.",
+  "C": "₦3,600 uses 4 years or 20% instead of 30%.",
+  "D": "₦3,300 uses only 10% interest."
+ },
+ "math-419": {
+  "why": "√0.000144 = 0.012, because 0.012² = 0.000144. In standard form this is 1.2 × 10⁻².",
+  "A": "1.2 × 10⁻⁴ = 0.00012, which squared is far too small.",
+  "B": "1.2 × 10⁻³ = 0.0012, whose square is 0.00000144.",
+  "D": "1.2 × 10⁻¹ = 0.12, whose square is 0.0144."
+ },
+ "math-420": {
+  "why": "Disjoint sets have no elements in common, so their intersection is the empty set.",
+  "A": "Sets do not need to be empty to be disjoint, for example {1} and {2}.",
+  "B": "The union is empty only if both sets are empty. That is not the definition.",
+  "D": "If one is a subset of the other, they usually share elements, so they are not disjoint."
+ },
+ "math-421": {
+  "why": "3/(2x) - 2/(3x) = (9 - 4)/(6x) = 5/(6x). So 5/(6x) = 4, giving 24x = 5 and x = 5/24.",
+  "A": "⅘ comes from 4/5 instead of 5/24, mixing up the division.",
+  "B": "4/13 adds 9 + 4 instead of subtracting.",
+  "D": "13/24 adds 9 + 4 = 13 instead of subtracting."
+ },
+ "math-422": {
+  "why": "125 = 5³, so 2x + 3 = 5, giving 2x = 2 and x = 1.",
+  "B": "With x = 2, (7)³ = 343, not 125.",
+  "C": "With x = 3, (9)³ = 729.",
+  "D": "With x = 4, (11)³ = 1331."
+ },
+ "math-423": {
+  "why": "Circumference = πd = 22/7 × 42 = 132 cm. In 16 revolutions it travels 16 × 132 = 2112 cm.",
+  "A": "672 cm is 16 × 42, which uses the diameter instead of the circumference.",
+  "B": "1056 cm uses the radius, πr, instead of πd.",
+  "D": "4224 cm doubles the correct answer, using 2πd."
+ },
+ "math-424": {
+  "why": "The angles of a pentagon add up to 540°. The sum is 8x + 20 = 540, so 8x = 520 and x = 65.",
+  "A": "x = 80 gives a sum of 660°, too big.",
+  "B": "x = 70 gives a sum of 580°, too big.",
+  "D": "x = 40 gives a sum of 340°, too small."
+ },
+ "math-425": {
+  "why": "Points equidistant from two fixed points lie on the perpendicular bisector of the line joining them.",
+  "A": "Being equal in length to MN says nothing about equal distance from M and N.",
+  "B": "A line parallel to MN is generally closer to one point than the other.",
+  "D": "P is the moving point, so it cannot be the centre of the locus."
+ },
+ "math-426": {
+  "why": "(1 - √3/2)/(1 + ½) = ((2 - √3)/2)/(3/2) = (2 - √3)/3.",
+  "A": "This adds √3 instead of subtracting it.",
+  "B": "This uses 1 - √3 on top, forgetting to write 1 as 2/2.",
+  "C": "This uses 1 + √3, with the wrong sign and forgetting 2/2."
+ },
+ "math-427": {
+  "why": "The total is 3 × 55 = 165. So x + 50 + 70 = 165, giving x = 45.",
+  "A": "x = 40 gives a mean of 53⅓%.",
+  "C": "x = 55 assumes the score equals the mean, giving a mean of 58⅓%.",
+  "D": "x = 60 gives a mean of 60%."
+ },
+ "math-428": {
+  "why": "There are 6 numbers, so the median is the mean of the 3rd and 4th: (41 + 63)/2 = 52.",
+  "A": "82 is the largest value, not the middle.",
+  "C": "49 is not the middle value. Average 41 and 63.",
+  "D": "22 is the smallest value, not the middle."
+ },
+ "math-429": {
+  "why": "2.7864 × 10⁻³ = 0.0027864. To 2 significant figures this is 0.0028, since the next digit 8 rounds up.",
+  "A": "0.28 moves the decimal point only one place instead of three.",
+  "B": "0.27 moves the point one place and also truncates instead of rounding.",
+  "D": "0.0027 truncates instead of rounding up."
+ },
+ "math-430": {
+  "why": "9^(2x) = 3^(4x) and ⅓(27ˣ) = 3^(3x - 1). So 4x = 3x - 1 and x = -1.",
+  "A": "x = 2 does not satisfy 4x = 3x - 1.",
+  "B": "x = 1 has the sign wrong.",
+  "D": "x = -2 does not satisfy 4x = 3x - 1."
+ },
+ "math-431": {
+  "why": "0.85x = 3230, so x = 3230 ÷ 0.85 = ₦3800.",
+  "A": "₦2745.50 is 85% of 3230, which multiplies instead of dividing.",
+  "B": "₦3714.50 adds 15% of 3230 to 3230, which is not the same.",
+  "D": "₦4845 does not satisfy 0.85x = 3230."
+ },
+ "math-432": {
+  "why": "1,800 litres = 1,800,000 cm³. Height = 1,800,000 ÷ (600 × 150) = 1,800,000 ÷ 90,000 = 20 cm.",
+  "A": "2 cm is 10 times too small, a slip in converting litres to cm³.",
+  "C": "200 cm is 10 times too big.",
+  "D": "2000 cm is 100 times too big."
+ },
+ "math-433": {
+  "why": "D1.00 = 112 ÷ 14.95 = ₦7.49.",
+  "A": "₦0.13 is 14.95 ÷ 112, which divides the wrong way.",
+  "C": "₦8.00 rounds 14.95 to 14, which is too rough.",
+  "D": "₦13.00 does not follow from the given rate."
+ },
+ "math-434": {
+  "why": "Multiply by 20: 12(2x - 1) = 5(5x - 3), so 24x - 12 = 25x - 15 and x = 3.",
+  "A": "x = 0 gives -⅗ = -¾, which is false.",
+  "B": "x = 1 gives ⅗ = ½, which is false.",
+  "C": "x = 2 gives 9/5 = 7/4, which is false."
+ },
+ "math-435": {
+  "why": "Adjacent = 1 and hypotenuse = r, so opposite = √(r² - 1). tan x = opposite/adjacent = √(r² - 1).",
+  "A": "1/√r has no basis in Pythagoras' theorem.",
+  "B": "√r forgets to square r and subtract 1.",
+  "C": "√(r² + 1) adds instead of subtracting. The hypotenuse is the longest side."
+ },
+ "math-436": {
+  "why": "Add the equations: 4x = 4, so x = 1. Then 1 + 2y = -3, so y = -2.",
+  "B": "y = 3 gives 3 - 6 = -3 ≠ 7 in the first equation.",
+  "C": "x = -2, y = -1 gives -6 + 2 = -4 ≠ 7.",
+  "D": "x = 4, y = -3 gives 12 + 6 = 18 ≠ 7."
+ },
+ "math-437": {
+  "why": "Volume = 22/7 × 14² × 18 = 11,088 cm³ = 11.088 litres, which is 11 litres to the nearest litre.",
+  "B": "14 litres does not match 11,088 cm³.",
+  "C": "16 litres does not match 11,088 cm³.",
+  "D": "18 litres uses the height as the answer."
+ },
+ "math-438": {
+  "why": "Exterior angles add up to 360°, so n = 360 ÷ 45 = 8.",
+  "A": "6 sides gives exterior angles of 60°.",
+  "C": "12 sides gives exterior angles of 30°.",
+  "D": "15 sides gives exterior angles of 24°."
+ },
+ "math-439": {
+  "why": "S20°W is the bearing 200°. Turning 90° clockwise gives 290°, which is 70° west of north: N70°W.",
+  "B": "S70°W is 250°, a turn of only 50°.",
+  "C": "N20°W is 340°, a turn of 140°.",
+  "D": "S20°E is 160°, an anticlockwise turn."
+ },
+ "math-440": {
+  "why": "Two triangular ends: 2 × ½ × 3 × 4 = 12 cm². Three rectangles: (3 + 4 + 5) × 10 = 120 cm². Total 132 cm².",
+  "A": "142 cm² adds an extra 10 cm².",
+  "C": "122 cm² counts only one triangular end, minus a little more.",
+  "D": "112 cm² leaves out some faces."
+ },
+ "math-441": {
+  "why": "7 + x ≡ 4 (mod 9) means x ≡ -3 ≡ 6 (mod 9). In the range 2 to 19 that gives 6 and 15, so the highest is 15.",
+  "A": "7 + 2 = 9 ≡ 0, not 4.",
+  "B": "7 + 5 = 12 ≡ 3, not 4.",
+  "D": "7 + 18 = 25 ≡ 7, not 4."
+ },
+ "math-442": {
+  "why": "₦1 = 0.075 dollars, so the cost is 15,000 ÷ 0.075 = ₦200,000.",
+  "A": "₦250,000 uses a wrong rate.",
+  "C": "₦150,000 does not divide by 0.075 correctly.",
+  "D": "₦100,000 does not divide by 0.075 correctly."
+ },
+ "math-443": {
+  "why": "Write all in base 3: 3^(3x) × 3^(1 - x) ÷ 3^(4x) = 3^(1 - 2x) = 3⁰. So 1 - 2x = 0 and x = ½.",
+  "A": "x = 1 gives 3⁻¹, not 1.",
+  "C": "x = -½ gives 3², which has the sign wrong.",
+  "D": "x = -1 gives 3³, not 1."
+ },
+ "math-444": {
+  "why": "2^(2 + n/3) = 2² × (2ⁿ)^(⅓) = 4y^(⅓).",
+  "B": "This turns the power ⅓ into -3, which is wrong.",
+  "C": "This forgets that 2² = 4.",
+  "D": "This uses 2 instead of 4 and the wrong power of y."
+ },
+ "math-445": {
+  "why": "Group: 6ax - 9ay + 8bx - 12by = 3a(2x - 3y) + 4b(2x - 3y) = (3a + 4b)(2x - 3y).",
+  "A": "Expanding gives 8ax, not 6ax.",
+  "C": "Expanding gives -8bx, which has the wrong sign.",
+  "D": "Expanding gives 8ax, not 6ax."
+ },
+ "math-446": {
+  "why": "(x - ¾)(x + 4) = 0, so (4x - 3)(x + 4) = 4x² + 13x - 12 = 0.",
+  "A": "This has roots 3/2 and 4/3, from the wrong signs.",
+  "B": "This has roots 4 and -¾, with both signs flipped.",
+  "D": "This has roots -¾ and -4, with the wrong sign on ¾."
+ },
+ "math-447": {
+  "why": "The first significant figure is 4, so two significant figures give 0.000041 (the next digit 7 rounds the 0 up to 1).",
+  "A": "0.0 loses every significant figure.",
+  "B": "0.00004 gives only 1 significant figure.",
+  "D": "0.0000407 gives 3 significant figures."
+ },
+ "math-448": {
+  "why": "x = k/y and y = cz, so x = k/(cz). x varies inversely as z.",
+  "A": "Direct variation would need x to grow with z, but it shrinks.",
+  "C": "Nothing in the working involves z².",
+  "D": "z is not squared. x varies inversely as z, not z²."
+ },
+ "math-449": {
+  "why": "3¼ × 1⅗ = 13/4 × 8/5 = 26/5, and 11⅓ - 5⅓ = 6. So 26/5 ÷ 6 = 26/30 = 13/15.",
+  "A": "14/15 comes from a slip in the multiplication.",
+  "C": "⅘ = 12/15 is not the result of 26/30.",
+  "D": "11/15 does not follow from the working."
+ },
+ "math-450": {
+  "why": "T : O = 1 : 2 = 2 : 4 and O : M = 4 : 5, so T : O : M = 2 : 4 : 5. Then T : M = 2 : 5.",
+  "A": "1 : 4 multiplies the first terms only, 1 × 1 and 2 × 2.",
+  "B": "1 : 5 forgets to scale the first ratio to match Ola's 4.",
+  "D": "5 : 2 is the ratio upside down."
+ },
+ "math-451": {
+  "why": "M stops before 8 and N starts after 8, so 8 is in neither set. They have no common element, so only M ∩ N = ∅ is true.",
+  "B": "8 is in neither M nor N, so (i) and (ii) are false.",
+  "C": "(ii) is false because 8 is not in M or N.",
+  "D": "(i) and (ii) are false because 8 is in neither set."
+ },
+ "math-452": {
+  "why": "35 = 7 × 10 ÷ 2, so log 35 = log 7 + log 10 - log 2 = a + 1 - b.",
+  "A": "This adds log 2 instead of subtracting it.",
+  "B": "Logs of a product are added, not multiplied.",
+  "D": "This swaps a and b."
+ },
+ "math-453": {
+  "why": "xy = ⅔ × -6 = -4 and y/x = -6 ÷ ⅔ = -9. So -4 - (-9) = 5.",
+  "A": "0 comes from a sign error.",
+  "C": "8 does not follow from the working.",
+  "D": "9 is only y/x without the sign and without xy."
+ },
+ "math-454": {
+  "why": "1/(5x) + 5/(5x) = 6/(5x) = 3, so 15x = 6 and x = ⅖.",
+  "A": "x = ⅕ gives 1 + 5 = 6, not 3.",
+  "C": "x = ⅗ gives 2, not 3.",
+  "D": "x = ⅘ gives 1.5, not 3."
+ },
+ "math-455": {
+  "why": "Let a girl get g. Then 4g + 5(g + 20) = 18,100, so 9g = 18,000 and g = 2000. A boy gets ₦2,020.",
+  "A": "₦1,820 subtracts 20 from a share wrongly.",
+  "B": "₦2,000 is a girl's share.",
+  "D": "₦2,040 adds 20 twice."
+ },
+ "math-456": {
+  "why": "7x² + 33x - 10 = (7x - 2)(x + 5), so 7x - 2 is a factor.",
+  "A": "7x + 5 would give a constant multiple of 5 that does not work.",
+  "B": "x = 2 gives 28 + 66 - 10 = 84, not 0.",
+  "D": "x = 5 gives 175 + 165 - 10, not 0. The factor is x + 5."
+ },
+ "math-457": {
+  "why": "Half the base diagonal is 2√2. Height² = (2√3)² - (2√2)² = 12 - 8 = 4, so height = 2. Volume = ⅓ × 16 × 2 = 10⅔ cm³.",
+  "A": "5⅓ uses half the height or half the base.",
+  "C": "16 is the base area only.",
+  "D": "32 forgets to multiply by ⅓."
+ },
+ "math-458": {
+  "why": "Slant height l = √(3² + 4²) = 5. Curved area = πrl = π × 3 × 5 = 15π cm².",
+  "A": "9π is πr², the base area.",
+  "C": "16π does not match πrl.",
+  "D": "20π uses the wrong lengths."
+ },
+ "math-459": {
+  "why": "1⅔ - ½ = 7/6. 5¼ ÷ 7/6 = 21/4 × 6/7 = 9/2 = 4½.",
+  "A": "1¾ comes from a wrong division.",
+  "B": "3½ does not follow from the working.",
+  "D": "8½ does not follow from the working."
+ },
+ "math-460": {
+  "why": "2.6 - 0.35 = 5x - 0.5x, so 2.25 = 4.5x and x = 0.5.",
+  "B": "x = 2 gives 3.6 on the left and 10.35 on the right.",
+  "C": "2.6 is a number from the question, not the solution.",
+  "D": "5 is the coefficient, not the solution."
+ },
+ "math-461": {
+  "why": "1001011₂ = 64 + 8 + 2 + 1 = 75, so M5 = 75 and M = 7.",
+  "A": "55 is not equal to 75.",
+  "B": "65 is not equal to 75.",
+  "D": "85 is not equal to 75."
+ },
+ "math-462": {
+  "why": "6k² - 5k - 6 = 0 factorises as (3k + 2)(2k - 3) = 0, so k = -⅔ or 3/2.",
+  "A": "Both roots negative is wrong. The product of the roots is negative.",
+  "C": "This has both signs flipped.",
+  "D": "Both roots positive is wrong."
+ },
+ "math-463": {
+  "why": "y = k√(x + 1): 6 = 2k so k = 3. Then 9 = 3√(x + 1), √(x + 1) = 3, x + 1 = 9, x = 8.",
+  "B": "x = 7 forgets to take away the 1 correctly.",
+  "C": "x = 6 does not satisfy the equation.",
+  "D": "x = 5 does not satisfy the equation."
+ },
+ "math-464": {
+  "why": "Put x = 2, y = 0: 0 = 4 + 4 + k, so k = -8.",
+  "A": "k = 0 gives y = 8 at x = 2.",
+  "B": "k = -2 gives y = 6 at x = 2.",
+  "C": "k = -4 counts only one of the 4s."
+ },
+ "math-465": {
+  "why": "Points that see a fixed segment PM at a constant angle lie on an arc of a circle with PM as a chord (angles in the same segment are equal).",
+  "A": "The perpendicular bisector is the locus of points equally far from P and M.",
+  "C": "An angle bisector is not a locus of points X here.",
+  "D": "X moves, so it cannot be the centre."
+ },
+ "math-466": {
+  "why": "2(x - 2) - (x + 3) = x - 7, and (x + 3)(x - 2) = x² + x - 6. So the answer is (x - 7)/(x² + x - 6).",
+  "B": "This adds 3 instead of subtracting it.",
+  "C": "This forgets to multiply the -2 by 2.",
+  "D": "This makes an arithmetic slip in the numerator."
+ },
+ "math-467": {
+  "why": "Interior + exterior = 180°, so 6e = 180° and e = 30°. n = 360 ÷ 30 = 12.",
+  "A": "15 sides gives exterior angles of 24°.",
+  "C": "9 sides gives exterior angles of 40°.",
+  "D": "6 sides gives interior 120° and exterior 60°, a ratio of 2, not 5."
+ },
+ "math-468": {
+  "why": "Q - P = 2x - 1 - x² - 4x + 2 = -x² - 2x + 1 = 2, so x² + 2x + 1 = 0, (x + 1)² = 0 and x = -1.",
+  "A": "x = -2 gives Q - P = 1.",
+  "C": "x = 1 gives Q - P = -2.",
+  "D": "x = 2 gives Q - P = -7."
+ },
+ "math-469": {
+  "why": "Volume = ⅓ × base area × height = ⅓ × 12 × 8 × 14 = 448 m³.",
+  "A": "322 m³ does not match ⅓ × 96 × 14.",
+  "C": "632 m³ does not match ⅓ × 96 × 14.",
+  "D": "840 m³ does not match ⅓ × 96 × 14."
+ },
+ "math-470": {
+  "why": "3x - p + x - r + p = 4x - r.",
+  "A": "This subtracts x instead of adding it. -(p - x) = -p + x.",
+  "B": "This gets the signs of x and r wrong.",
+  "D": "This forgets that -(r - p) gives +p, which cancels -p."
+ },
+ "math-471": {
+  "why": "θ in radians = arc ÷ radius = 1. In degrees, θ = 180/π = 180 × 7/22 ≈ 57°.",
+  "A": "29° is half the correct angle.",
+  "C": "65° does not match 1 radian.",
+  "D": "115° is double the correct angle."
+ },
+ "math-472": {
+  "why": "In 4 seconds the volume is 160π cm³. Height = 160π ÷ (π × 4²) = 160 ÷ 16 = 10 cm.",
+  "B": "14 cm does not match 160π ÷ 16π.",
+  "C": "16 cm is the base area divided by π.",
+  "D": "20 cm uses 8π as the base area, with 2πr instead of πr²."
+ },
+ "math-473": {
+  "why": "Full volume = 13 × 10 × 70 = 9100 cm³. Half is 4550 cm³ = 4.55 litres.",
+  "B": "7.50 litres does not match the dimensions.",
+  "C": "8.10 litres does not match the dimensions.",
+  "D": "9.55 litres is close to the full tank, not half."
+ },
+ "math-474": {
+  "why": "Total surface area = 3πr² and volume = ⅔πr³. Setting them equal: 3 = ⅔r, so r = 4.5 cm.",
+  "A": "r = 3 uses only the curved area 2πr².",
+  "C": "r = 5 does not satisfy 3πr² = ⅔πr³.",
+  "D": "r = 9 uses the formulas for a full sphere."
+ },
+ "math-475": {
+  "why": "In a parallelogram, opposite angles are equal.",
+  "A": "It is adjacent angles that are supplementary, not opposite angles.",
+  "B": "Complementary angles add up to 90°, which does not apply.",
+  "D": "Angles inside a parallelogram are less than 180°, so none are reflex."
+ },
+ "math-476": {
+  "why": "Gradient = (-2 - 1)/(2 - (-1)) = -3/3 = -1.",
+  "B": "-½ uses a wrong difference in x.",
+  "C": "½ gets both the size and sign wrong.",
+  "D": "1 gets the sign wrong."
+ },
+ "math-477": {
+  "why": "Both points have x = 2, so PQ = 5 - 3 = 2 units.",
+  "A": "6 units multiplies or adds the coordinates.",
+  "B": "5 units is just the y-value of Q.",
+  "C": "4 units adds the x-values."
+ },
+ "math-478": {
+  "why": "320° is 360° - 320° = 40° west of north, so N40°W.",
+  "A": "N50°W uses 320° - 270°, measured from west, not north.",
+  "C": "N50°E is in the wrong quarter.",
+  "D": "N40°E is on the east side, not west."
+ },
+ "math-479": {
+  "why": "x + 42 = x², so x² - x - 42 = 0, (x - 7)(x + 6) = 0. The positive number is 7.",
+  "A": "14 + 42 = 56, but 14² = 196.",
+  "B": "13 + 42 = 55, but 13² = 169.",
+  "D": "6 + 42 = 48, but 6² = 36. -6 is a root but it is negative."
+ },
+ "math-480": {
+  "why": "Setting the graphs equal: x² - x - 2 = 2x - 1, so x² - 3x - 1 = 0.",
+  "A": "This forgets to subtract 2x.",
+  "C": "This adds -1 instead of moving it across correctly.",
+  "D": "This gets the sign of 3x wrong."
+ },
+ "math-481": {
+  "why": "⅓ × 22/7 × r² × 3 = 22/7 × r² = 77/2. So r² = 49/4 and r = 3.5 cm.",
+  "A": "r = 3 gives a volume of about 28.3 cm³.",
+  "C": "r = 4 gives a volume of about 50.3 cm³.",
+  "D": "r = 4.5 gives a volume of about 63.6 cm³."
+ },
+ "math-482": {
+  "why": "(x - ½)(x + ⅔) = 0, so (2x - 1)(3x + 2) = 6x² + x - 2 = 0.",
+  "A": "This gets the signs of x and the constant wrong.",
+  "B": "This has roots -½ and ⅔, with the signs flipped.",
+  "C": "This gives a positive constant, so the roots would not have opposite signs."
+ },
+ "math-483": {
+  "why": "log √27 = 3/2 log 3 and log √81 = 2 log 3. So the ratio is (3/2) ÷ 2 = ¾.",
+  "A": "3 is just the power in 27 = 3³.",
+  "B": "2 is just the power of 3 in √81 = 3².",
+  "C": "3/2 forgets to divide by log √81 = 2 log 3."
+ },
+ "math-484": {
+  "why": "135° = 90° + 45°, and both 90° and 45° can be constructed by bisecting.",
+  "A": "115° cannot be made from 60°, 90° and their bisections.",
+  "B": "125° cannot be made from 60°, 90° and their bisections.",
+  "D": "145° cannot be made from 60°, 90° and their bisections."
+ },
+ "math-485": {
+  "why": "Perimeter = 2r + arc = 8 + arc, so the arc = π. Then θ/360 × 2π × 4 = π, giving θ = 45°.",
+  "B": "60° gives an arc of 4π/3.",
+  "C": "75° gives an arc of 5π/3.",
+  "D": "90° gives an arc of 2π."
+ },
+ "math-486": {
+  "why": "Error = 0.05 m. Percentage error = 0.05 ÷ 1.75 × 100 = 20/7 %.",
+  "A": "28/7 % = 4% is too big.",
+  "B": "29/7 % is too big.",
+  "C": "5% uses the error 0.05 as if it were a percentage."
+ },
+ "math-487": {
+  "why": "In 42.7531, 7 is tenths, 5 is hundredths and 3 is thousandths, so the value is 3/1000.",
+  "A": "3/10000 is the place of the 1.",
+  "C": "3/100 is the place of the 5.",
+  "D": "1/10 is not the value of the 3."
+ },
+ "math-488": {
+  "why": "am - an - bm + bn = a(m - n) - b(m - n) = (a - b)(m - n).",
+  "A": "Expanding gives +an, not -an.",
+  "C": "Expanding gives +bm, not -bm.",
+  "D": "Expanding gives +an and +bm, both wrong."
+ },
+ "math-489": {
+  "why": "x/100 × 240 = 12, so x = 1200 ÷ 240 = 5.",
+  "A": "1% of 240 is 2.4.",
+  "B": "3% of 240 is 7.2.",
+  "D": "7% of 240 is 16.8."
+ },
+ "math-490": {
+  "why": "√50 = 5√2 and 10/√2 = 10√2/2 = 5√2. The total is 10√2.",
+  "A": "10 forgets the √2.",
+  "C": "20 adds the numbers wrongly.",
+  "D": "20√2 doubles the answer."
+ },
+ "math-491": {
+  "why": "P × r × 4/100 = 0.36P, so 4r = 36 and r = 9.",
+  "A": "1⅑ uses 36 ÷ 4 upside down or similar.",
+  "B": "1⅘ does not satisfy 4r = 36.",
+  "D": "11 does not satisfy 4r = 36."
+ },
+ "math-492": {
+  "why": "p = 2. Then 2 - 2g + 1 = g + 6, so -3 = 3g and g = -1.",
+  "A": "g = -2 gives 7 = 4, which is false.",
+  "C": "g = 1 gives 1 = 7, which is false.",
+  "D": "g = 2 gives -1 = 8, which is false."
+ },
+ "math-493": {
+  "why": "1/x + 1/y = (x + y)/(xy). Dividing by (x + y) leaves 1/(xy).",
+  "A": "1/(x + y) does not combine the fractions first.",
+  "C": "x + y multiplies instead of dividing.",
+  "D": "xy is the reciprocal of the right answer."
+ },
+ "math-494": {
+  "why": "∛27 = 3, ∛x³ = x and ∛y⁹ = y³. So the answer is 3xy³.",
+  "A": "9xy³ takes the square root of 81 style, not the cube root of 27.",
+  "B": "y⁶ subtracts 3 from 9 instead of dividing by 3.",
+  "D": "9y³ loses x and uses the wrong root of 27."
+ },
+ "math-495": {
+  "why": "x²y = 4 × -¼ = -1 and 2xy = 2 × 2 × -¼ = -1. So (-1 - (-1)) ÷ 5 = 0.",
+  "B": "⅕ makes a sign error.",
+  "C": "1 makes a sign error and forgets to divide by 5.",
+  "D": "2 makes a sign error."
+ },
+ "math-496": {
+  "why": "(y + a)(5y - 3a) = 5y² - 3ay + 5ay - 3a² = 5y² + 2ay - 3a².",
+  "A": "Expanding gives -5y², which has the wrong sign.",
+  "B": "Expanding gives -8ay, not +2ay.",
+  "C": "Expanding gives -2ay, the wrong sign."
+ },
+ "math-497": {
+  "why": "¾ - ⅓ = 5/12. 5/12 × 13/3 = 65/36. 65/36 ÷ 13/4 = 65/36 × 4/13 = 5/9.",
+  "B": "5/16 comes from a slip in the division.",
+  "C": "8/13 does not follow from the working.",
+  "D": "16/5 does not follow from the working."
+ },
+ "math-498": {
+  "why": "3n + p = 35 and 2n + 2p = 30, so n + p = 15. Subtract: 2n = 20, n = 10, and p = 5. A pen costs ₦5.",
+  "B": "₦7.50 is half of 15, assuming notebook and pen cost the same.",
+  "C": "₦10 is the cost of a notebook.",
+  "D": "₦15 is the cost of one notebook and one pen together."
+ },
+ "math-499": {
+  "why": "4√18 = 12√2 and √8 = 2√2. So 12√2 ÷ 2√2 = 6.",
+  "A": "2 forgets the 4 in front.",
+  "B": "3 forgets the 4 in front and divides wrongly.",
+  "D": "12 forgets to divide by the 2 in 2√2."
+ },
+ "math-500": {
+  "why": "Bedu's 3 parts = ₦150, so 1 part = ₦50. ₦500 is 10 parts, so 3 + 2 + x = 10 and x = 5.",
+  "A": "x = 1 makes only 6 parts, ₦300.",
+  "B": "x = 4 makes 9 parts, ₦450.",
+  "D": "x = 6 makes 11 parts, ₦550."
+ },
+ "math-501": {
+  "why": "7 ÷ 19 = 0.36842, so 36.842% ≈ 36.8%.",
+  "A": "2.7% is 19 ÷ 7 with the decimal misplaced.",
+  "B": "3.7% puts the decimal point in the wrong place.",
+  "C": "27.1% is 19 ÷ 7 = 2.71, which divides the wrong way."
+ },
+ "math-502": {
+  "why": "The first three significant figures are 398, and the next digit 7 rounds up, giving 399000.",
+  "A": "398000 truncates instead of rounding up.",
+  "B": "398700 keeps 4 significant figures and truncates.",
+  "C": "398800 keeps 4 significant figures."
+ },
+ "math-503": {
+  "why": "√32 = 4√2. 10/(4√2) = 10√2/8 = (5/4)√2.",
+  "B": "(4/5)√2 is upside down.",
+  "C": "(5/16)√2 divides by 32 instead of 8.",
+  "D": "(16/5)√2 is upside down and uses 32."
+ },
+ "math-504": {
+  "why": "2⅙ + 2 7/12 = 26/12 + 31/12 = 57/12 = 4¾. 4¾ - 3¼ = 1½.",
+  "A": "⅓ does not match 4¾ - 3¼.",
+  "B": "½ forgets the whole number 1.",
+  "C": "1⅙ makes a slip in adding the fractions."
+ },
+ "math-505": {
+  "why": "(16/81)^(-¾) = (81/16)^(¾) = (3/2)³ = 27/8, and √(100/81) = 10/9. So 27/8 × 10/9 = 15/4.",
+  "A": "80/243 forgets to flip the fraction for the negative power.",
+  "B": "1/64 does not follow from the working.",
+  "C": "25/6 makes a slip in the powers."
+ },
+ "math-506": {
+  "why": "1728 = 12³, so it is a perfect cube.",
+  "A": "350 lies between 7³ = 343 and 8³ = 512.",
+  "B": "504 lies between 7³ = 343 and 8³ = 512.",
+  "C": "950 lies between 9³ = 729 and 10³ = 1000."
+ },
+ "math-507": {
+  "why": "104 in base x = x² + 4 = 68, so x² = 64 and x = 8.",
+  "A": "In base 5, 104 = 29.",
+  "B": "In base 7, 104 = 53.",
+  "D": "In base 9, 104 = 85."
+ },
+ "math-508": {
+  "why": "Oldest minus youngest is 5 - 3 = 2 parts = 18 years, so 1 part = 9. The sum is 12 parts = 108 years.",
+  "A": "45 years uses the wrong part size.",
+  "B": "72 years uses a part of 6.",
+  "D": "216 years doubles the correct answer."
+ },
+ "math-509": {
+  "why": "log₄ x = -3 means x = 4⁻³ = 1/64.",
+  "A": "1/81 uses base 3 instead of 4.",
+  "C": "64 forgets the negative sign.",
+  "D": "81 uses base 3 and forgets the negative sign."
+ }
+}

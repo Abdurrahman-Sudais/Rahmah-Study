@@ -14,7 +14,7 @@ export function SubjectBars({ rows }: { rows: { subject: Subject; percent: numbe
             role="img"
             aria-label={`${SUBJECT_LABEL[r.subject]}: ${r.percent} percent`}
           >
-            <div className="h-full rounded-full bg-primary" style={{ width: `${r.percent}%` }} />
+            <div className="h-full rounded-full bg-primary animate-grow-x" style={{ width: `${r.percent}%` }} />
           </div>
         </li>
       ))}

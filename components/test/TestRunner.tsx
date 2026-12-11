@@ -46,7 +46,7 @@ export function TestRunner({ name }: { name: string }) {
     setPhase('submitting')
     if (t.offline) {
       // Taken offline: mark it on the phone now, queue it for the server, show the result straight away.
-      const bank = loadBank()
+      const bank = await loadBank()
       const ids = t.questions.map((q) => q.id)
       const score = bank ? markOffline(bank, ids, t.answers) : null
       if (!score || score.total === 0) {
@@ -269,7 +269,7 @@ export function TestRunner({ name }: { name: string }) {
 
       <main id="main" className="mx-auto grid max-w-[1440px] gap-6 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
         <div className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
-          <article className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 lg:p-8" aria-labelledby="q-heading">
+          <article key={q.id} className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 animate-slide-in lg:p-8" aria-labelledby="q-heading">
             <div className="flex items-center justify-between gap-2">
               <SourceTag source={q.source} />
               <h2 id="q-heading" ref={headingRef} tabIndex={-1} className="text-label text-muted outline-none">
@@ -279,7 +279,7 @@ export function TestRunner({ name }: { name: string }) {
             <p className="whitespace-pre-line text-body-lg text-ink lg:text-h3 lg:font-normal">{q.question}</p>
           </article>
 
-          <div role="group" aria-label={`Options for question ${test.current + 1}`} className="flex flex-col gap-3">
+          <div key={`o-${q.id}`} role="group" aria-label={`Options for question ${test.current + 1}`} className="flex flex-col gap-3 animate-slide-in [animation-delay:50ms]">
             {CHOICES.map((c) => (
               <OptionTile key={c} letter={c} text={q.options[c]} state={chosen === c ? 'selected' : 'default'} onSelect={() => choose(c)} />
             ))}

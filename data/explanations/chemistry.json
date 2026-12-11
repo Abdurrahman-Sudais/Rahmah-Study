@@ -1,0 +1,3002 @@
+{
+ "chem-001": {
+  "why": "In a compound, the elements are chemically bonded in fixed proportions and can only be separated by chemical means. In a mixture, the parts are just mixed and can be separated physically.",
+  "A": "This is reversed. A compound's properties differ from its elements, while a mixture keeps its parts' properties.",
+  "B": "Mixtures can be homogeneous or heterogeneous.",
+  "D": "This is reversed. Compounds have formulas, mixtures do not."
+ },
+ "chem-002": {
+  "why": "Molar mass of SO₂ = 32 + (2 × 16) = 64. Percentage of S = 32 ÷ 64 × 100% = 50%.",
+  "A": "66% does not follow from the masses.",
+  "B": "25% is 16 ÷ 64, the share of a single oxygen atom.",
+  "C": "40% has no basis."
+ },
+ "chem-003": {
+  "why": "Graham's law: rate ∝ 1 ÷ √M. If X is twice as fast, √(M_Y ÷ M_X) = 2, so M_Y = 4 × M_X = 4 × 32 = 128.",
+  "B": "8 is 32 ÷ 4, which assumes Y is faster.",
+  "C": "16 is 32 ÷ 2, which ignores the square root.",
+  "D": "64 is 32 × 2, which ignores the square root."
+ },
+ "chem-004": {
+  "why": "Use the general gas law P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂, with temperatures in kelvin (298 K and 348 K). P₂ = 700 × 200 × 348 ÷ (350 × 298) ≈ 467.11 mmHg.",
+  "A": "342.53 mmHg is a miscalculation.",
+  "B": "1430.54 mmHg inverts the volume ratio.",
+  "D": "400 mmHg ignores the temperature change."
+ },
+ "chem-005": {
+  "why": "The outer shell (n = 3) has 3s² 3p⁵ = 7 electrons, so X is in Group VII. Group VII elements are the halogens. This is chlorine.",
+  "A": "3p⁵ is one electron short of full.",
+  "B": "It has 7 outer electrons (2 + 5), not 5.",
+  "C": "Group II elements have 2 outer electrons."
+ },
+ "chem-006": {
+  "why": "Beryllium (Group II, Period 2) and aluminium (Group III, Period 3) sit diagonally on the periodic table. Diagonal elements have similar size and charge density, so they behave alike.",
+  "A": "Many metals are unlike each other, so being metals does not explain it.",
+  "B": "They are in different groups.",
+  "C": "They are in different periods."
+ },
+ "chem-007": {
+  "why": "A large electronegativity difference (above about 1.7) means one atom pulls the electrons right off the other. That forms ions and an ionic bond.",
+  "A": "Metallic bonds form between metal atoms.",
+  "B": "Covalent bonds form when the difference is small.",
+  "C": "Co-ordinate bonds involve sharing a lone pair."
+ },
+ "chem-008": {
+  "why": "The bottom number (27) is the number of protons. A neutral atom has the same number of electrons (27). Neutrons = mass number − protons = 60 − 27 = 33.",
+  "A": "Electrons must equal protons (27), not 33.",
+  "B": "This mixes up protons and neutrons.",
+  "D": "60 is the mass number, not the number of protons."
+ },
+ "chem-009": {
+  "why": "Relative atomic mass is the weighted average: (0.92 × 28) + (0.05 × 29) + (0.03 × 30) = 25.76 + 1.45 + 0.90 = 28.11.",
+  "A": "14 is the atomic number of silicon.",
+  "B": "29 is just one of the isotopes.",
+  "D": "28 ignores the heavier isotopes."
+ },
+ "chem-010": {
+  "why": "Blood is a mixture of plasma, cells, proteins, salts and dissolved gases, all physically mixed and in varying amounts.",
+  "A": "Common salt (NaCl) is a compound.",
+  "C": "Sand is mainly the compound silicon dioxide.",
+  "D": "Washing soda is the compound sodium carbonate."
+ },
+ "chem-011": {
+  "why": "Molar mass of Ca(NO₃)₂ = 40 + 2(14 + 48) = 164. Mass of nitrogen = 28. Percentage = 28 ÷ 164 × 100% ≈ 17.1%.",
+  "A": "8.5% counts only one nitrogen.",
+  "B": "13.1% has no basis.",
+  "D": "27.6% has no basis."
+ },
+ "chem-012": {
+  "why": "The cold bottle cools the air touching it. Water vapour in that air loses energy and condenses into liquid droplets on the outside.",
+  "A": "The vapour loses energy. It does not gain it.",
+  "B": "The milk actually warms up as it takes heat from the room.",
+  "C": "Vapour pressure of milk is not the cause."
+ },
+ "chem-013": {
+  "why": "Boyle's law: P × V is constant at constant temperature. If pressure halves, volume doubles, so the new volume is 2V.",
+  "A": "4V would need the pressure to fall to a quarter.",
+  "C": "V/2 would happen if pressure doubled.",
+  "D": "Volume does change when pressure changes."
+ },
+ "chem-014": {
+  "why": "Across a period, protons are added to the nucleus but electrons go into the same shell. The stronger nuclear charge holds outer electrons more tightly, so more energy is needed to remove them.",
+  "A": "Nuclear charge increases, not decreases.",
+  "C": "Screening stays roughly the same across a period.",
+  "D": "An increase in screening would lower ionisation energy."
+ },
+ "chem-015": {
+  "why": "Nitrogen is 1s² 2s² 2p³. By Hund's rule, the three 2p electrons go into separate p orbitals, one each, so there are 3 unpaired electrons.",
+  "B": "2 would be the case for carbon or oxygen.",
+  "C": "1 would be the case for boron or fluorine.",
+  "D": "Nitrogen definitely has unpaired electrons."
+ },
+ "chem-016": {
+  "why": "Noble gases have full outer shells: a duplet (2 electrons) for helium and an octet (8) for the others. A full shell is very stable, so they rarely react.",
+  "A": "They have full outer shells, not empty ones.",
+  "C": "Being in group zero describes where they are, not why they are stable.",
+  "D": "Volatility does not explain stability."
+ },
+ "chem-017": {
+  "why": "The L shell is n = 2. Maximum electrons = 2n² = 2 × 2² = 8.",
+  "A": "2 is the K shell (n = 1).",
+  "C": "18 is the M shell (n = 3).",
+  "D": "32 is the N shell (n = 4)."
+ },
+ "chem-018": {
+  "why": "A period is a horizontal row. All elements in the same period have the same number of electron shells. For example, all Period 3 elements have 3 shells.",
+  "B": "Every element has a different atomic number.",
+  "C": "Elements in the same group, not period, have similar chemistry.",
+  "D": "Physical properties change across a period."
+ },
+ "chem-019": {
+  "why": "Two light hydrogen nuclei (deuterium and tritium) join to form a heavier helium nucleus and release energy. This is nuclear fusion.",
+  "A": "Alpha decay is when a nucleus emits an alpha particle.",
+  "B": "Artificial transmutation is bombarding a nucleus to change it into another element.",
+  "D": "Fission is the splitting of a heavy nucleus."
+ },
+ "chem-020": {
+  "why": "In chromatography, different substances move at different speeds through the column, depending on how strongly they stick to the column material. This separates them.",
+  "A": "The parts do not react with the solvent.",
+  "B": "The parts do not react with each other.",
+  "C": "Dissolving in each other would mix them, not separate them."
+ },
+ "chem-021": {
+  "why": "Ammonium chloride sublimes: when heated, it turns straight from solid to gas and back to solid on cooling. Common salt does not, so the two separate.",
+  "A": "Distillation separates liquids by boiling point.",
+  "B": "Evaporation recovers a dissolved solid from a solution.",
+  "C": "Decantation pours a liquid off a settled solid."
+ },
+ "chem-022": {
+  "why": "Catenation is the ability of an element to form long chains of its own atoms. Carbon does this better than any other element.",
+  "A": "Alkylation is adding an alkyl group.",
+  "B": "Acylation is adding an acyl group.",
+  "C": "Carbonation is adding carbon dioxide."
+ },
+ "chem-023": {
+  "why": "In the Bosch process, water gas (CO + H₂) is mixed with steam over a catalyst. CO becomes CO₂, which is removed, leaving hydrogen.",
+  "B": "The Contact process makes sulphuric acid.",
+  "C": "The Haber process makes ammonia.",
+  "D": "The Bayer process purifies bauxite for aluminium."
+ },
+ "chem-024": {
+  "why": "Relative atomic mass = (0.90 × 7) + (0.10 × 6) = 6.3 + 0.6 = 6.9.",
+  "A": "6.2 gives too much weight to lithium-6.",
+  "B": "6.8 is a miscalculation.",
+  "C": "7.1 is higher than the heaviest isotope."
+ },
+ "chem-025": {
+  "why": "Litmus turns blue in alkalis and red in acids. A memory aid: bases turn it blue (B for B).",
+  "A": "Red is the colour in acids.",
+  "B": "Yellow is methyl orange in alkali.",
+  "C": "Pink is phenolphthalein in alkali."
+ },
+ "chem-026": {
+  "why": "Molar mass of NaOH = 23 + 16 + 1 = 40. Moles = 2 ÷ 40 = 0.05 mol. Volume = 100 cm³ = 0.1 dm³. Concentration = 0.05 ÷ 0.1 = 0.5 mol dm⁻³.",
+  "A": "0.05 is the number of moles, not divided by volume.",
+  "B": "0.30 has no basis.",
+  "D": "0.40 has no basis."
+ },
+ "chem-027": {
+  "why": "Oxidising a secondary alkanol (OH on a carbon joined to two other carbons) gives an alkanone (ketone). For example, propan-2-ol gives propanone.",
+  "B": "Alkynes are hydrocarbons, not oxidation products of alcohols.",
+  "C": "Alkanoic acids come from primary alkanols.",
+  "D": "Alkanals come from primary alkanols."
+ },
+ "chem-028": {
+  "why": "Ammoniacal copper(I) chloride gives a red precipitate only with terminal alkynes, which have a hydrogen on a triple-bonded carbon (C≡C-H). But-1-yne is terminal.",
+  "A": "But-2-ene is an alkene, with no triple bond.",
+  "B": "But-1-ene is an alkene.",
+  "C": "But-2-yne has its triple bond in the middle, with no C≡C-H."
+ },
+ "chem-029": {
+  "why": "In an ester RCOOR', the part from the alcohol is named first and the acid part second. CH₃CH₂COO- comes from propanoic acid, and -CH₂CH₃ from ethanol. So it is ethyl propanoate.",
+  "A": "The alcohol part has two carbons (ethyl), not one.",
+  "B": "The acid part has three carbons (propanoate), not two.",
+  "D": "Both parts are wrong."
+ },
+ "chem-030": {
+  "why": "Moles CO₂ = 89.6 ÷ 22.4 = 4, so 4 carbon atoms. Moles H₂O = 54 ÷ 18 = 3, which contain 6 H atoms. The formula is C₄H₆.",
+  "A": "C₆H₆ has 6 carbons.",
+  "B": "C₄H₁₀ has 10 hydrogens.",
+  "C": "C₅H₁₀ has 5 carbons."
+ },
+ "chem-031": {
+  "why": "Isomers have the same molecular formula but different structures. 2-methylprop-1-ene is C₄H₈, and so is but-2-ene.",
+  "A": "3-methylbut-1-ene is C₅H₁₀.",
+  "B": "2-methylbut-1-ene is C₅H₁₀.",
+  "D": "Pent-2-ene is C₅H₁₀."
+ },
+ "chem-032": {
+  "why": "Ammoniacal silver nitrate reacts with terminal alkynes. Alkynes have the general formula CₙH₂ₙ₋₂.",
+  "A": "CₙH₂ₙ is for alkenes.",
+  "B": "CₙH₂ₙ₊₂ is for alkanes.",
+  "D": "CₙH₂ₙ₊₁OH is for alkanols."
+ },
+ "chem-033": {
+  "why": "Number the chain to give the lowest locants, then list substituents in alphabetical order: bromo, chloro, fluoro. The name is 2-bromo-2-chloro-1,1,1-trifluoroethane (halothane).",
+  "A": "Chloro is listed before bromo, which breaks alphabetical order.",
+  "C": "This numbering is not the accepted IUPAC choice for this compound.",
+  "D": "Fluoro is listed first, which breaks alphabetical order."
+ },
+ "chem-034": {
+  "why": "X-rays have wavelengths about the same as the spacing of atoms in crystals. They diffract off the layers, revealing the crystal structure (X-ray crystallography).",
+  "A": "Alpha particles cannot pass through crystals.",
+  "B": "Beta particles are not used for this.",
+  "C": "Gamma rays are not used for this."
+ },
+ "chem-035": {
+  "why": "Air's composition varies with place, and its parts can be separated physically (fractional distillation of liquid air). Both are features of mixtures. Containing noble gases does not prove anything about mixtures.",
+  "B": "Statement III does not show air is a mixture.",
+  "C": "Statement III does not show air is a mixture.",
+  "D": "Statement III does not show air is a mixture."
+ },
+ "chem-036": {
+  "why": "Hardness comes from dissolved Ca²⁺ and Mg²⁺ ions. Adding soluble washing soda (Na₂CO₃) makes them form insoluble carbonates that settle out.",
+  "A": "The softener must be soluble to work.",
+  "B": "The calcium and magnesium must be removed as precipitates, not kept in solution.",
+  "D": "Precipitates are the result, not what you add."
+ },
+ "chem-037": {
+  "why": "Chlorine kills bacteria and other germs, making water safe to drink.",
+  "A": "Chlorine does not remove colour.",
+  "C": "Chlorine often makes water taste worse.",
+  "D": "Chlorine does not remove odour. It may add one."
+ },
+ "chem-038": {
+  "why": "A strong acid (HCl) with a weak base (Mg(OH)₂) gives a salt that makes the solution slightly acidic (pH below 7) at the equivalence point.",
+  "A": "Strong acid and strong base give pH 7.",
+  "B": "Strong acid and strong base give pH 7.",
+  "D": "Strong acid and strong base give pH 7."
+ },
+ "chem-039": {
+  "why": "Volume = moles × molar volume = 0.05 × 22.4 = 1.12 dm³.",
+  "A": "22.4 dm³ is one whole mole.",
+  "B": "11.2 dm³ is half a mole.",
+  "C": "2.24 dm³ is 0.1 mol."
+ },
+ "chem-040": {
+  "why": "Q has 11 electrons (sodium, which loses 1). S has 17 electrons (chlorine, which gains 1). A metal and a non-metal swapping electrons form an electrovalent (ionic) bond, NaCl.",
+  "A": "P is carbon and R is phosphorus, both non-metals, so they would bond covalently.",
+  "B": "Sodium and chlorine form ionic bonds, not covalent.",
+  "C": "Phosphorus and chlorine are both non-metals, so they bond covalently."
+ },
+ "chem-041": {
+  "why": "Molar mass of CaCO₃ = 40 + 12 + 48 = 100. Mass of oxygen = 48. Percentage = 48%.",
+  "A": "16% counts only one oxygen.",
+  "C": "40% is the percentage of calcium.",
+  "D": "12% is the percentage of carbon."
+ },
+ "chem-042": {
+  "why": "Bronze is an alloy of copper and tin.",
+  "A": "Solder is tin and lead.",
+  "B": "Steel is iron and carbon.",
+  "C": "Permalloy is nickel and iron."
+ },
+ "chem-043": {
+  "why": "Vapour density = relative molecular mass ÷ 2 = 98 ÷ 2 = 49.",
+  "A": "196 multiplies instead of dividing.",
+  "C": "106 has no basis.",
+  "D": "82 has no basis."
+ },
+ "chem-044": {
+  "why": "(CH₃)₂CH- is the isopropyl shape. With an extra CH₂ attached to Br, the group is isobutyl. So it is isobutyl bromide.",
+  "B": "Methyl bromide is CH₃Br, with one carbon.",
+  "C": "Propyl bromide has three carbons.",
+  "D": "Butyl bromide is the straight-chain isomer."
+ },
+ "chem-045": {
+  "why": "Zymase, an enzyme in yeast, ferments glucose into ethanol and carbon dioxide.",
+  "A": "Maltase turns maltose into glucose.",
+  "C": "Diastase turns starch into maltose.",
+  "D": "Invertase turns sucrose into glucose and fructose."
+ },
+ "chem-046": {
+  "why": "Einstein's equation E = mc² shows that mass can be converted into energy.",
+  "A": "Boyle studied gas pressure and volume.",
+  "B": "Lavoisier stated conservation of mass.",
+  "C": "Avogadro studied gas volumes and moles."
+ },
+ "chem-047": {
+  "why": "In CuCO₃, the carbonate ion is CO₃²⁻, so copper must be Cu²⁺. Its name is copper(II) trioxocarbonate(IV).",
+  "A": "Copper would need a 3+ charge.",
+  "C": "Copper(I) would need Cu₂CO₃.",
+  "D": "Copper alone is the element, not the compound."
+ },
+ "chem-048": {
+  "why": "Orange acidified potassium dichromate turns green when it oxidises ethanol in the breath. The colour change shows alcohol.",
+  "A": "Turmeric tests for alkalis.",
+  "B": "Silica gel with silver nitrate is not used for alcohol.",
+  "C": "Potassium permanganate is not used in breath tests."
+ },
+ "chem-049": {
+  "why": "Mercury is a pure element, not a mixture.",
+  "A": "Air is a mixture of gases.",
+  "C": "Milk is a mixture of water, fat, protein and more.",
+  "D": "Cement is a mixture of compounds."
+ },
+ "chem-050": {
+  "why": "Bromine is the only non-metal that is a liquid at room temperature. Mercury is the liquid metal.",
+  "A": "Chlorine is a gas.",
+  "B": "Phosphorus is a solid.",
+  "D": "Helium is a gas."
+ },
+ "chem-051": {
+  "why": "Cooking and digestion both produce new substances and cannot be reversed easily, so they are chemical changes. Freezing and heating water only change its state, which are physical changes.",
+  "B": "Freezing is physical.",
+  "C": "Both are physical changes.",
+  "D": "Freezing and heating are physical."
+ },
+ "chem-052": {
+  "why": "Impurities disrupt the regular arrangement of particles in a solid, so it melts at a lower temperature and over a range. This is used to test purity.",
+  "A": "Melting point does not drop to zero.",
+  "C": "Impurities lower melting point and raise boiling point.",
+  "D": "Impurities do change the melting point."
+ },
+ "chem-053": {
+  "why": "2C + O₂ → 2CO. One volume of oxygen gives two volumes of carbon(II) oxide (Gay-Lussac's law). 10 dm³ of O₂ gives 20 dm³ of CO.",
+  "A": "5 dm³ halves instead of doubling.",
+  "C": "15 dm³ has no basis.",
+  "D": "10 dm³ ignores the 1 : 2 ratio."
+ },
+ "chem-054": {
+  "why": "Cobalt-60 gives strong gamma rays that pass through metal. They show cracks in welds and castings on film.",
+  "A": "Carbon-14 is used in carbon dating.",
+  "B": "Phosphorus-32 is used in plant and medical studies.",
+  "D": "Iodine-131 is used for the thyroid gland."
+ },
+ "chem-055": {
+  "why": "In CO₂ (O=C=O), carbon has two double bonds and no lone pairs. The two groups spread out at 180°, making a straight (linear) molecule.",
+  "A": "Pyramidal is the shape of NH₃.",
+  "C": "Angular (bent) is the shape of H₂O.",
+  "D": "Tetrahedral is the shape of CH₄."
+ },
+ "chem-056": {
+  "why": "Hydrogen bonds form when hydrogen is attached to a very electronegative atom: fluorine, oxygen or nitrogen. HF has strong hydrogen bonds between its molecules.",
+  "A": "In CH₄, carbon is not electronegative enough.",
+  "B": "Bromine is not electronegative enough.",
+  "C": "H₂SO₄ has some hydrogen bonding, but HF is the classic example."
+ },
+ "chem-057": {
+  "why": "The first element (2, 8, 2) is magnesium, a metal that loses 2 electrons. The second (2, 6) is oxygen, a non-metal that gains 2. They form an ionic bond, MgO.",
+  "A": "Metallic bonds form between metal atoms only.",
+  "B": "Covalent bonds form between non-metals.",
+  "C": "Dative bonds share a donated pair."
+ },
+ "chem-058": {
+  "why": "Nitrogen makes up about 78% of air and is unreactive. It dilutes the oxygen and slows down burning and rusting.",
+  "B": "Carbon dioxide is only about 0.03%.",
+  "C": "Noble gases are less than 1%.",
+  "D": "Oxygen is the active gas, not the diluent."
+ },
+ "chem-059": {
+  "why": "Anhydrous cobalt(II) chloride is blue. Water turns it pink. This is a test for water.",
+  "A": "It starts blue, not white.",
+  "B": "It does not turn white.",
+  "D": "White to blue is the test using anhydrous copper(II) sulphate."
+ },
+ "chem-060": {
+  "why": "In steam, molecules move freely and are far apart. Disorder (entropy) increases sharply when a liquid boils.",
+  "A": "Temperature stays at 100 °C while water boils.",
+  "C": "The number of molecules stays the same.",
+  "D": "Activation energy relates to reactions, not boiling."
+ },
+ "chem-061": {
+  "why": "Acid plus a hydrogencarbonate gives salt, water and carbon dioxide. The gas fizzes out.",
+  "A": "Hydrogen comes from acid and metal.",
+  "B": "Oxygen is not produced.",
+  "D": "Sulphur(VI) oxide is not produced."
+ },
+ "chem-062": {
+  "why": "pH 2 is strongly acidic. Acids react with magnesium to give hydrogen gas, which bubbles out (effervescence).",
+  "A": "Low pH suggests a strong acid, not a weak electrolyte.",
+  "B": "pH 2 means [H⁺] = 10⁻² = 0.01 mol dm⁻³, not 0.2.",
+  "C": "Each pH step is a factor of 10, so pH 1 is ten times more acidic."
+ },
+ "chem-063": {
+  "why": "Potassium carbonate does not decompose on heating. Group I carbonates (except lithium) are very stable.",
+  "B": "Ammonium salts decompose on heating.",
+  "C": "Sodium hydrogencarbonate breaks down to give CO₂.",
+  "D": "Silver nitrate decomposes to silver, NO₂ and O₂."
+ },
+ "chem-064": {
+  "why": "Potassium oxide is a metal oxide. It reacts with water to give potassium hydroxide, a strong alkali.",
+  "A": "Ammonium chloride gives a slightly acidic solution.",
+  "B": "Sodium chloride gives a neutral solution.",
+  "C": "Sulphur dioxide gives an acidic solution."
+ },
+ "chem-065": {
+  "why": "Ionic compounds have strong forces between oppositely charged ions in a lattice. A lot of energy is needed to break them, so they have high melting points.",
+  "A": "Ionic compounds usually do not dissolve in ethanol.",
+  "B": "Molar mass is not a defining feature.",
+  "D": "Ionic compounds are not generally oxidising agents."
+ },
+ "chem-066": {
+  "why": "Potassium is a metal that gives away electrons, and oxygen is a non-metal that takes them. This electron transfer forms an ionic bond.",
+  "B": "Metallic bonds are between metal atoms.",
+  "C": "Covalent bonds are between non-metals.",
+  "D": "Dative bonds involve a shared donated pair."
+ },
+ "chem-067": {
+  "why": "In NH₄⁺, nitrogen's lone pair is given to an H⁺ ion, which has no electrons of its own. A bond where one atom donates both electrons is a co-ordinate (dative) bond.",
+  "A": "HCl has a normal covalent bond.",
+  "B": "CH₄ has only normal covalent bonds.",
+  "D": "NaCl is ionic."
+ },
+ "chem-068": {
+  "why": "Fluoride is the smallest halide ion, so its centre is closest to the sodium ion. A smaller distance means a stronger attraction.",
+  "A": "Chloride is larger than fluoride.",
+  "B": "Bromide is larger still.",
+  "D": "Iodide is the largest, so it has the weakest attraction."
+ },
+ "chem-069": {
+  "why": "Chlorine is very electronegative and easily gains an electron. It reacts readily with most metals to form chlorides.",
+  "A": "Nitrogen is quite unreactive.",
+  "C": "Sulphur reacts, but less readily.",
+  "D": "Carbon reacts with few metals."
+ },
+ "chem-070": {
+  "why": "Lead absorbs radiation well. A lead-lined box keeps the radiation inside and protects people.",
+  "A": "Paraffin oil is for storing reactive metals like sodium.",
+  "B": "Ultraviolet light does nothing to radioactivity.",
+  "C": "A cupboard does not block radiation."
+ },
+ "chem-071": {
+  "why": "In CCl₄, carbon forms four bonds and has no lone pairs. The four bonds spread out evenly to 109.5°, giving a tetrahedral shape.",
+  "A": "Pyramidal shapes have a lone pair, like NH₃.",
+  "C": "Trigonal planar has three groups, like BF₃.",
+  "D": "Linear has two groups, like CO₂."
+ },
+ "chem-072": {
+  "why": "Atomic number 10 is neon, with a full outer shell (2, 8). It is a noble gas and unreactive.",
+  "A": "20 is calcium, a reactive metal.",
+  "B": "16 is sulphur, a reactive non-metal.",
+  "D": "8 is oxygen, very reactive."
+ },
+ "chem-073": {
+  "why": "Chlorine has 7 outer electrons. It gains one electron to get a full octet, becoming the negative ion Cl⁻.",
+  "A": "Losing an electron would make a positive ion.",
+  "B": "Sharing makes a covalent bond, not an ion.",
+  "C": "Donating a lone pair forms a dative bond."
+ },
+ "chem-074": {
+  "why": "Neon (2, 8) has 8 outer electrons, the most possible in that shell.",
+  "A": "Oxygen (2, 6) has 6.",
+  "C": "Phosphorus (2, 8, 5) has 5.",
+  "D": "Potassium (2, 8, 8, 1) has 1."
+ },
+ "chem-075": {
+  "why": "Atomic number 9 means 9 electrons: 1s² 2s² 2p⁵. This is fluorine.",
+  "B": "This skips the 2p level.",
+  "C": "2p must fill before 3s.",
+  "D": "This is potassium, with 19 electrons. 19 is the mass number, not the atomic number."
+ },
+ "chem-076": {
+  "why": "The Pauli Exclusion Principle says no two electrons in an atom can have the same set of four quantum numbers. So an orbital can hold at most two electrons with opposite spins.",
+  "B": "Equilibrium is about Le Chatelier's principle.",
+  "C": "Electronegativity is a separate property.",
+  "D": "Collision theory explains reaction rates."
+ },
+ "chem-077": {
+  "why": "Within the same shell, energy increases in the order s < p < d < f. So 4s has the lowest energy.",
+  "A": "4f has the highest energy.",
+  "B": "4p is higher than 4s.",
+  "C": "4d is higher than 4s and 4p."
+ },
+ "chem-078": {
+  "why": "Half-life is the time for half of a sample to decay. A longer half-life (S: 20 hours) means slower decay, so S is more stable than Q.",
+  "A": "S decays slower, not faster.",
+  "B": "Q has the shorter half-life, so it is less stable.",
+  "C": "Q decays faster, so it emits particles more quickly."
+ },
+ "chem-079": {
+  "why": "Calcium (2, 8, 8, 2) loses its two outer electrons to form Ca²⁺ with a stable octet.",
+  "A": "Metals lose electrons. They do not gain them.",
+  "C": "Sharing forms covalent bonds, not ions.",
+  "D": "Ionisation never changes the number of protons."
+ },
+ "chem-080": {
+  "why": "Going down a group, each element has an extra electron shell, so the atoms get bigger. Atomic radius increases.",
+  "B": "Electronegativity decreases down a group.",
+  "C": "Electron affinity generally decreases down a group.",
+  "D": "Ionisation energy decreases down a group."
+ },
+ "chem-081": {
+  "why": "Group IA (alkali metals) have only one outer electron, which is far from the nucleus and easily lost.",
+  "B": "Group IIA must lose two electrons, which needs more energy.",
+  "C": "Group IIIA must lose three electrons.",
+  "D": "Group VIIA elements gain electrons."
+ },
+ "chem-082": {
+  "why": "A more reactive halogen can push out a less reactive one. Fluorine is more reactive than chlorine, so chlorine cannot displace fluorine from NaF.",
+  "A": "Chlorine is more reactive than iodine, so it can displace it.",
+  "C": "Zinc is above copper in reactivity, so it can displace copper.",
+  "D": "Zinc is above silver in reactivity, so it can displace silver."
+ },
+ "chem-083": {
+  "why": "A low melting point and solubility in benzene (a non-polar solvent) are typical of covalent molecular substances with weak forces between molecules.",
+  "A": "Strong electrostatic forces give high melting points.",
+  "B": "Molten conduction is a feature of ionic compounds.",
+  "C": "Covalent substances that dissolve in benzene usually do not dissolve in water."
+ },
+ "chem-084": {
+  "why": "Molar mass of Cu₂O = (2 × 64) + 16 = 144. Copper's share = 128 ÷ 144 × 100% ≈ 88.9%.",
+  "B": "80% would be for CuO.",
+  "C": "66.7% has no basis.",
+  "D": "20% has no basis."
+ },
+ "chem-085": {
+  "why": "A weak acid only partly splits into ions in water. Most of its molecules stay whole, so it gives fewer H⁺ ions.",
+  "A": "Some weak acids are still corrosive.",
+  "C": "Weak acids do form salts with alkalis.",
+  "D": "Weak acids do conduct, just poorly."
+ },
+ "chem-086": {
+  "why": "In water, acids give H⁺ ions, which join water molecules to form hydronium ions, H₃O⁺. These are always present in acidic water.",
+  "A": "NH₄⁺ is only present if ammonium salts are added.",
+  "B": "O²⁻ ions do not exist freely in water.",
+  "C": "HCl is a specific acid and is not always present."
+ },
+ "chem-087": {
+  "why": "The brown ring test identifies the nitrate ion, NO₃⁻. A brown ring forms where concentrated sulphuric acid meets the iron(II) sulphate solution.",
+  "B": "Fe³⁺ is tested with sodium hydroxide or thiocyanate.",
+  "C": "Sulphite is tested by releasing SO₂.",
+  "D": "Copper ions are tested by colour and with ammonia."
+ },
+ "chem-088": {
+  "why": "YO gains oxygen to become YO₂, so YO is oxidised. Whatever is oxidised is the reducing agent. It also takes oxygen from XO, reducing it to X.",
+  "A": "Acid-base behaviour is not involved.",
+  "B": "Acid-base behaviour is not involved.",
+  "D": "Acid-base behaviour is not involved."
+ },
+ "chem-089": {
+  "why": "Alums, like potash alum K₂SO₄·Al₂(SO₄)₃·24H₂O, contain two different metal ions with the same anion. Such salts are called double salts.",
+  "A": "A simple salt has one metal ion.",
+  "B": "An acid salt contains replaceable hydrogen.",
+  "C": "Alums contain water of crystallisation, so they are hydrated."
+ },
+ "chem-090": {
+  "why": "Alkanones (ketones) have a C=O group joined to two carbon groups. The general formula is R₂CO.",
+  "A": "RCHO is for alkanals (aldehydes).",
+  "C": "RCOOH is for alkanoic acids.",
+  "D": "RCOOR is for esters."
+ },
+ "chem-091": {
+  "why": "Maximum electrons in a shell = 2n². For n = 3: 2 × 3² = 18.",
+  "A": "3 is just the value of n.",
+  "B": "9 is n² without multiplying by 2.",
+  "C": "10 has no basis."
+ },
+ "chem-092": {
+  "why": "Adding water dilutes the hydrogen peroxide, which lowers its concentration and slows the reaction.",
+  "A": "Heating speeds up reactions.",
+  "B": "Manganese(IV) oxide is a catalyst that speeds up the reaction.",
+  "C": "Higher concentration speeds up the reaction."
+ },
+ "chem-093": {
+  "why": "Use P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂. V₂ = 205.2 × 2.12 × 273 ÷ (101.3 × 298) ≈ 3.93 dm³.",
+  "A": "39.3 dm³ is ten times too big.",
+  "B": "22.4 dm³ is one mole at s.t.p.",
+  "C": "4.93 dm³ is a miscalculation."
+ },
+ "chem-094": {
+  "why": "Ethanedioic acid (oxalic acid, HOOC-COOH) has two replaceable hydrogens, so it is dibasic, not monobasic.",
+  "A": "Methanoic acid (HCOOH) is monobasic.",
+  "B": "Nitrous acid (HNO₂) is monobasic.",
+  "D": "Hypochlorous acid (HOCl) is monobasic."
+ },
+ "chem-095": {
+  "why": "Ethyne has a triple bond, which is unsaturated. It mainly reacts by adding atoms across the triple bond (addition reactions).",
+  "A": "Substitution is typical of alkanes.",
+  "C": "Polymerisation of ethyne is possible but not its main reaction type.",
+  "D": "Hydrogenation is one example of addition, not the general description."
+ },
+ "chem-096": {
+  "why": "Silver bromide is sensitive to light. It breaks down to silver, forming the image on photographic film.",
+  "A": "Ammonium chloride is not light sensitive.",
+  "B": "Calcium chloride is a drying agent.",
+  "D": "Sodium bromide is not light sensitive."
+ },
+ "chem-097": {
+  "why": "Polyatomic means a molecule has more than two atoms of the same element. Sulphur exists as S₈ rings.",
+  "B": "CO₂ is a compound, not an element.",
+  "C": "Noble gases are monatomic (single atoms).",
+  "D": "Oxygen is diatomic (O₂)."
+ },
+ "chem-098": {
+  "why": "Hydroxide ions are discharged at the anode: 4OH⁻ → 2H₂O + O₂ + 4e⁻. So oxygen is given off at the anode.",
+  "A": "Sodium is never formed from aqueous solution. Hydrogen forms instead, and at the cathode.",
+  "B": "Sodium amalgam only forms with a mercury cathode.",
+  "D": "Graphite is inert in this electrolysis."
+ },
+ "chem-099": {
+  "why": "At constant pressure, V ÷ T is constant (Charles's law). Use kelvin: V₂ = 27.3 × 283 ÷ 273 = 28.3 cm³.",
+  "A": "2.73 cm³ is ten times smaller.",
+  "C": "37.3 cm³ adds 10 directly to the volume.",
+  "D": "273 cm³ is ten times bigger."
+ },
+ "chem-100": {
+  "why": "Al³⁺ + 3e⁻ → Al. One mole of aluminium (27 g) needs 3 faradays. 9 g is ⅓ mol, so it needs ⅓ × 3 = 1 faraday.",
+  "A": "0.1 F has no basis.",
+  "B": "0.3 F forgets the 3+ charge.",
+  "D": "2.7 F has no basis."
+ },
+ "chem-101": {
+  "why": "Avogadro's law: equal volumes of all gases at the same temperature and pressure contain the same number of molecules. So 25 cm³ of Y also contains Z molecules.",
+  "A": "Y is the name of the gas, not a number of molecules.",
+  "B": "There is no reason for double; the volumes and conditions are equal.",
+  "D": "Y is the gas's label, not a count."
+ },
+ "chem-102": {
+  "why": "2H₂ + O₂ → 2H₂O. 8.0 g of hydrogen is 8 ÷ 2 = 4 mol H₂, which gives 4 mol H₂O. Mass = 4 × 18 = 72 g.",
+  "A": "36 g treats 8 g of H₂ as 2 mol.",
+  "B": "8 g is just the hydrogen's mass.",
+  "D": "16 g does not follow."
+ },
+ "chem-103": {
+  "why": "9 protons (+9) and 10 electrons (−10) give an overall charge of −1. It is a negative ion (this is F⁻).",
+  "B": "A positive ion has fewer electrons than protons.",
+  "C": "A neutral atom has equal protons and electrons.",
+  "D": "A neutral atom has equal protons and electrons."
+ },
+ "chem-104": {
+  "why": "Relative molecular mass = 2 × vapour density = 64. XO₂ = X + 32 = 64, so X = 32 (sulphur).",
+  "B": "20 does not fit X + 32 = 64.",
+  "C": "14 does not fit.",
+  "D": "12 does not fit."
+ },
+ "chem-105": {
+  "why": "Millikan balanced charged oil drops in an electric field and found the charge on a single electron.",
+  "B": "Positive rays were studied by Goldstein and others.",
+  "C": "The charge-to-mass ratio was found by J. J. Thomson.",
+  "D": "Cathode rays were studied by Thomson and others."
+ },
+ "chem-106": {
+  "why": "0.9 × 16 + 0.1 × m = 16.2. So 14.4 + 0.1m = 16.2, giving 0.1m = 1.8 and m = 18.",
+  "A": "m = 16 would make the average exactly 16.",
+  "C": "m = 12 would make the average below 16.",
+  "D": "m = 14 would make the average below 16."
+ },
+ "chem-107": {
+  "why": "The average kinetic energy of gas molecules depends only on temperature (in kelvin). It increases as temperature increases.",
+  "A": "Pressure alone does not change it if the temperature is constant.",
+  "B": "At constant temperature it stays the same.",
+  "D": "Volume alone does not change it."
+ },
+ "chem-108": {
+  "why": "Detergents break oil into tiny droplets (emulsify it) that spread out in the water and are broken down by bacteria.",
+  "B": "Ships passing through only spread the oil.",
+  "C": "Organic solvents add more pollution.",
+  "D": "Much of the oil does not evaporate, and waiting harms wildlife."
+ },
+ "chem-109": {
+  "why": "Deliquescent substances, such as calcium chloride, absorb so much water from the air that they dissolve in it. This makes them good drying agents.",
+  "A": "They are not used for cooling.",
+  "B": "They remove water; they do not wet things.",
+  "C": "They are not used for melting."
+ },
+ "chem-110": {
+  "why": "Distillation boils a liquid and condenses the vapour, leaving dissolved substances behind. That gives the pure solvent.",
+  "B": "Condensation is only one step of distillation.",
+  "C": "Extraction pulls a substance out with a solvent; it does not purify the solvent.",
+  "D": "Evaporation loses the solvent and keeps the solute."
+ },
+ "chem-111": {
+  "why": "Alkaline pyrogallol absorbs oxygen, which is about 21% of air. 21% of 30.00 cm³ = 6.30 cm³.",
+  "A": "15.00 cm³ would be half the air.",
+  "C": "0.63 cm³ is ten times too small.",
+  "D": "0.06 cm³ is far too small."
+ },
+ "chem-112": {
+  "why": "Aluminium sulphate (alum) makes tiny suspended particles clump together (coagulate) so they settle out.",
+  "B": "Copper sulphate is used to kill algae, not to coagulate.",
+  "C": "Sodium sulphate does not coagulate.",
+  "D": "Calcium sulphate causes permanent hardness."
+ },
+ "chem-113": {
+  "why": "White phosphorus catches fire spontaneously in air at about 30 °C. Keeping it under water keeps air away.",
+  "A": "It is not a hydrate that could lose water.",
+  "B": "Water does not stop it from becoming inert.",
+  "C": "The danger is fire, not smell."
+ },
+ "chem-114": {
+  "why": "Reduction is gain of electrons. 2H⁺ + 2e⁻ → H₂ shows hydrogen ions gaining electrons.",
+  "A": "Fe²⁺ losing an electron is oxidation.",
+  "B": "O²⁻ giving up electrons is oxidation.",
+  "C": "Cr losing electrons is oxidation."
+ },
+ "chem-115": {
+  "why": "Removing the product S shifts the equilibrium forward (Le Chatelier), making more R.",
+  "A": "A larger vessel lowers pressure, which favours the side with more gas moles: the left (2 moles) over the right (1 mole of gas).",
+  "B": "The forward reaction is exothermic, so heating favours the backward reaction.",
+  "D": "A catalyst speeds both directions and does not change the yield."
+ },
+ "chem-116": {
+  "why": "A metal displaces another from its salt only if it is more reactive (more electropositive). So M is more electropositive than zinc.",
+  "A": "Displacing a metal shows electropositivity, not electronegativity.",
+  "B": "That is true but does not follow from this result.",
+  "D": "Electrons flow from M to the zinc ions, not from zinc to M."
+ },
+ "chem-117": {
+  "why": "O = 100 − 31.91 − 28.93 = 39.16%. Moles: K = 31.91 ÷ 39 = 0.818, Cl = 28.93 ÷ 35.5 = 0.815, O = 39.16 ÷ 16 = 2.45. Ratio 1 : 1 : 3, so KClO₃.",
+  "A": "KClO₄ needs four O for each K.",
+  "B": "KClO needs only one O.",
+  "C": "KClO₂ needs two O."
+ },
+ "chem-118": {
+  "why": "Ethanoic acid is C₂H₄O₂. Its simplest whole-number ratio is CH₂O, the empirical formula.",
+  "A": "The molecular formula is C₂H₄O₂.",
+  "B": "The general formula of alkanoic acids is CₙH₂ₙ₊₁COOH.",
+  "D": "The structural formula is CH₃COOH."
+ },
+ "chem-119": {
+  "why": "In paper chromatography, each dye moves up the paper at its own speed, depending on how strongly it sticks to the paper and dissolves in the solvent. So the colours separate.",
+  "A": "The components do not react with the solvent.",
+  "B": "They do not react with each other.",
+  "C": "Dissolving in each other would not separate them."
+ },
+ "chem-120": {
+  "why": "Reducing a reactant (E) makes the system replace it, so the backward reaction is favoured.",
+  "A": "Adding a reactant favours the forward reaction.",
+  "B": "Adding a reactant favours the forward reaction.",
+  "D": "Removing a product favours the forward reaction."
+ },
+ "chem-121": {
+  "why": "At equilibrium there is no driving force in either direction, so the free-energy change is zero: ΔG = 0.",
+  "A": "ΔG < 0 means a reaction is spontaneous (forward).",
+  "B": "This is the definition of ΔG, true for any reaction.",
+  "C": "ΔG > 0 means it is not spontaneous."
+ },
+ "chem-122": {
+  "why": "Lowering pressure favours the side with more gas molecules. The right side has 2 moles of gas, the left has 1, so more PCl₃ forms.",
+  "A": "Pressure shifts the position; it is not about speed here.",
+  "C": "This is the opposite.",
+  "D": "Pressure shifts the position; it is not about speed here."
+ },
+ "chem-123": {
+  "why": "Dissolving sodium hydroxide gives out a lot of heat, so the solution gets hot: it is exothermic.",
+  "A": "Endothermic dissolving gets cold, like ammonium chloride.",
+  "C": "Speed is not what is asked.",
+  "D": "Speed is not what is asked."
+ },
+ "chem-124": {
+  "why": "In Cu₂S, sulphur is −2, so each Cu is +1. In the product, copper metal is 0. So copper goes from +1 to 0 (it is reduced).",
+  "B": "Copper does not end at +2.",
+  "C": "Copper starts at +1, not +2.",
+  "D": "Copper starts at +1 and ends at 0."
+ },
+ "chem-125": {
+  "why": "Electrolysing dilute sodium hydroxide decomposes water: hydrogen forms at the cathode and oxygen at the anode.",
+  "B": "Water is used up, not produced as a product.",
+  "C": "Sodium is not discharged from aqueous solution.",
+  "D": "Sodium is not discharged from aqueous solution."
+ },
+ "chem-126": {
+  "why": "3.40 g ÷ 101 = 0.0337 mol in 0.25 dm³, so 0.135 mol dm⁻³. That is less than the solubility (0.34), so the solution is unsaturated.",
+  "A": "The salt dissolves, so it is not a suspension.",
+  "B": "Saturated would need 0.34 mol dm⁻³.",
+  "D": "Supersaturated would need more than 0.34 mol dm⁻³."
+ },
+ "chem-127": {
+  "why": "Concentrated sulphuric acid is a strong dehydrating agent. It pulls water out of skin tissue and chars it.",
+  "A": "Hydrolysis is breaking bonds with water.",
+  "B": "Hydration is adding water.",
+  "C": "It does release heat, but the burning is mainly dehydration."
+ },
+ "chem-128": {
+  "why": "Efflorescence is when a crystal loses its water of crystallisation to the air and becomes powdery.",
+  "B": "Deliquescence is absorbing water until it dissolves.",
+  "C": "Effervescence is fizzing as gas is given off.",
+  "D": "Fluorescence is giving off light."
+ },
+ "chem-129": {
+  "why": "Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂. Moles Na₂CO₃ = 0.2 × 0.025 = 0.005. HCl needed = 0.010 mol in 0.020 dm³, so concentration = 0.5 mol dm⁻³.",
+  "B": "0.6 does not follow.",
+  "C": "0.2 ignores the 1 : 2 ratio.",
+  "D": "0.4 does not follow."
+ },
+ "chem-130": {
+  "why": "Silicate minerals (sand, clay, rock) are natural and largely harmless. Lead compounds, organophosphorus pesticides and uranium are serious pollutants.",
+  "A": "Lead compounds are toxic pollutants.",
+  "B": "Organophosphorus pesticides are toxic pollutants.",
+  "D": "Uranium is radioactive and toxic."
+ },
+ "chem-131": {
+  "why": "Calcium hydrogencarbonate in temporary hard water decomposes on boiling into calcium carbonate, which forms the scale (fur) in kettles.",
+  "A": "Calcium sulphate causes permanent hardness and does not form fur on boiling.",
+  "C": "Calcium hydroxide is not the usual cause.",
+  "D": "Calcium carbonate is the fur itself, formed from the hydrogencarbonate."
+ },
+ "chem-132": {
+  "why": "2KClO₃ → 2KCl + 3O₂. 2 mol KClO₃ give 3 mol O₂ = 3 × 22.4 = 67.2 dm³.",
+  "A": "22.4 dm³ is only 1 mol of O₂.",
+  "B": "33.6 dm³ is 1.5 mol.",
+  "C": "44.8 dm³ is 2 mol."
+ },
+ "chem-133": {
+  "why": "Freezing ice cream only changes its state; no new substance forms. It is a physical change.",
+  "A": "Burning makes new substances.",
+  "C": "Phosphorus reacts with oxygen.",
+  "D": "Calcium reacts with water to form new substances."
+ },
+ "chem-134": {
+  "why": "Molar mass = 2(27) + 3(32) + 12(16) + 2(18) = 54 + 96 + 192 + 36 = 378. Oxygen = 12(16) + 2(16) = 224. 224 ÷ 378 × 100 ≈ 59.26%.",
+  "A": "14.29% does not follow.",
+  "B": "25.39% does not follow.",
+  "C": "50.79% leaves out the oxygen in the water."
+ },
+ "chem-135": {
+  "why": "Nicotine and tar stick to the surface of the filter fibres (adsorption).",
+  "A": "The filter does not burn the nicotine.",
+  "C": "Evaporation does not remove nicotine.",
+  "D": "Absorption would mean soaking into the filter, while the filter traps on its surface."
+ },
+ "chem-136": {
+  "why": "Neon has 10 electrons. Mg (12) loses 2 to become Mg²⁺, leaving 10.",
+  "A": "O²⁺ would have 6 electrons (and is not a real ion).",
+  "B": "Ca²⁺ has 18.",
+  "C": "K⁺ has 18."
+ },
+ "chem-137": {
+  "why": "Noble gases have a full outer shell (an octet; a duplet for helium), so they have no tendency to gain, lose or share electrons.",
+  "B": "Atoms have no cyclic shape.",
+  "C": "Atoms have no hexagonal shape.",
+  "D": "'Obtuse configuration' is not a chemical term."
+ },
+ "chem-138": {
+  "why": "Temperature measures the average kinetic energy of particles, so a rise in temperature increases it.",
+  "A": "It increases.",
+  "C": "It changes with temperature.",
+  "D": "Particles always move above absolute zero."
+ },
+ "chem-139": {
+  "why": "Gas molecules constantly hit the walls of the container. The force of these collisions on the walls is the pressure.",
+  "A": "Different speeds do not cause pressure.",
+  "B": "Collisions between molecules do not push on the walls.",
+  "C": "Mass alone does not cause pressure; the collisions do."
+ },
+ "chem-140": {
+  "why": "Sublimation is a solid changing straight into a gas without melting, as with iodine or ammonium chloride.",
+  "A": "Evaporation is liquid to gas.",
+  "B": "Distillation is a separation method.",
+  "C": "Crystallisation forms crystals from a solution."
+ },
+ "chem-141": {
+  "why": "A chemical reaction always forms new substances.",
+  "A": "'Increase in composition' is not meaningful.",
+  "B": "Volume may not change.",
+  "C": "New substances form; 'change in nature' is vague."
+ },
+ "chem-142": {
+  "why": "CuO + H₂SO₄ → CuSO₄ + H₂O. Moles H₂SO₄ = 4.9 ÷ 98 = 0.05, so CuO = 0.05 × 80 = 4.0 g.",
+  "A": "0.8 g does not follow.",
+  "C": "40 g is ten times too much.",
+  "D": "80 g is the molar mass of CuO."
+ },
+ "chem-143": {
+  "why": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Moles CaCO₃ = 2 ÷ 100 = 0.02, giving 0.02 mol CO₂ = 0.02 × 22 400 = 448 cm³.",
+  "A": "112 cm³ is a quarter.",
+  "B": "224 cm³ is half.",
+  "D": "2240 cm³ is five times too much."
+ },
+ "chem-144": {
+  "why": "Extending Charles's law shows gas volume would reach zero at −273 °C, which is absolute zero (0 K).",
+  "A": "At 0 °C gas still has volume.",
+  "B": "At −100 °C gas still has volume.",
+  "D": "−373 °C is below absolute zero, which is impossible."
+ },
+ "chem-145": {
+  "why": "Diffusion time ∝ √(molar mass). t(SO₂) = 20 × √(64 ÷ 16) = 20 × 2 = 40 s.",
+  "A": "5 s would mean SO₂ is faster, but it is heavier.",
+  "B": "20 s ignores the difference in mass.",
+  "D": "60 s does not follow."
+ },
+ "chem-146": {
+  "why": "A halogen atom has 7 outer electrons. Gaining one to form a halide ion (such as Cl⁻) gives 8.",
+  "A": "2 is too few.",
+  "B": "3 is too few.",
+  "C": "7 is the halogen atom, not the ion."
+ },
+ "chem-147": {
+  "why": "s-orbitals are spherical, the same in every direction around the nucleus.",
+  "B": "No orbital is elliptical.",
+  "C": "No orbital is spiral.",
+  "D": "A sphere is three-dimensional, not a flat circle."
+ },
+ "chem-148": {
+  "why": "Mass numbers must balance: 226 = x + 4, so x = 222.",
+  "A": "220 does not balance.",
+  "C": "226 forgets the helium.",
+  "D": "227 does not balance."
+ },
+ "chem-149": {
+  "why": "NaOH is a strong base that fully ionises, so at the same concentration it gives the highest pH.",
+  "A": "Ethanoic acid is acidic, with low pH.",
+  "C": "HCl is strongly acidic, with very low pH.",
+  "D": "NH₄OH is a weak base, with lower pH than NaOH."
+ },
+ "chem-150": {
+  "why": "Charge needed = moles × charge on the ion. Cl⁻: 4 F. Na⁺: 3 F. Cu²⁺: 5 F. Al³⁺: 2 × 3 = 6 F, the largest.",
+  "A": "4 F.",
+  "B": "3 F.",
+  "C": "5 F."
+ },
+ "chem-151": {
+  "why": "Phenolphthalein is colourless in acids (and neutral solutions) and pink in alkalis.",
+  "A": "It is pink-red only in alkali.",
+  "B": "Orange is a colour of methyl orange, not phenolphthalein.",
+  "D": "Yellow is a colour of methyl orange in alkali."
+ },
+ "chem-152": {
+  "why": "Rusting happens on its own (spontaneously), and spontaneous reactions have a negative ΔG.",
+  "A": "'Neutral' is not a value of ΔG.",
+  "B": "ΔG = 0 means equilibrium.",
+  "C": "A positive ΔG means the reaction would not happen on its own."
+ },
+ "chem-153": {
+  "why": "12 g of H₂ is 6 mol. The equation shows 2 mol H₂ releasing 571 kJ, so 6 mol releases 3 × 571 = 1713 kJ (ΔH = −1713 kJ).",
+  "A": "−1142 kJ is for 4 mol.",
+  "B": "−571 kJ is for 2 mol.",
+  "C": "The sign is wrong; burning releases heat."
+ },
+ "chem-154": {
+  "why": "At the cathode, the ion lowest in the electrochemical series is discharged first. Cu²⁺ is easier to discharge than H⁺, so copper is deposited.",
+  "B": "Cl⁻ is an anion and goes to the anode.",
+  "C": "H⁺ is discharged only after Cu²⁺.",
+  "D": "OH⁻ is an anion and goes to the anode."
+ },
+ "chem-155": {
+  "why": "First SO₂ + 2NaOH gives Na₂SO₃. With excess SO₂ this turns into sodium hydrogensulphite: Na₂SO₃ + SO₂ + H₂O → 2NaHSO₃.",
+  "A": "NaHSO₄ is a hydrogensulphate (S at +6); SO₂ gives sulphites.",
+  "B": "Na₂SO₃ forms first, but excess SO₂ changes it to NaHSO₃.",
+  "D": "Na₂SO₄ is a sulphate, which needs oxidation."
+ },
+ "chem-156": {
+  "why": "Limestone (calcium carbonate, CaCO₃) is added to the blast furnace. It forms CaO, which removes sandy impurities as slag.",
+  "A": "Calcium sulphate is not used.",
+  "C": "Copper sulphate is not used.",
+  "D": "Zinc nitrate is not used."
+ },
+ "chem-157": {
+  "why": "Silver nitrate decomposes all the way to silver metal: 2AgNO₃ → 2Ag + 2NO₂ + O₂.",
+  "A": "Calcium nitrate gives calcium oxide, NO₂ and O₂.",
+  "B": "Copper nitrate gives copper(II) oxide, NO₂ and O₂.",
+  "D": "Sodium nitrate gives sodium nitrite and O₂ only."
+ },
+ "chem-158": {
+  "why": "Group I metals react very readily with air and water, so in nature they exist only in compounds.",
+  "B": "Malleability does not explain why they are combined.",
+  "C": "They have low melting points, and this is not the reason.",
+  "D": "Conductivity is not the reason."
+ },
+ "chem-159": {
+  "why": "Reactions on a solid catalyst happen at its surface, so a larger surface area (a finer powder) makes it work better.",
+  "B": "A solid catalyst does not dissolve.",
+  "C": "Concentration applies to solutions, not solid catalysts.",
+  "D": "A little catalyst with a large surface works well; the amount is not the key."
+ },
+ "chem-160": {
+  "why": "In dynamic equilibrium the forward and reverse reactions continue at the same rate, so the amounts stay constant.",
+  "A": "A reversible reaction can give back reactants without being at equilibrium.",
+  "B": "The amounts are constant but not usually equal.",
+  "D": "Conversion alone does not describe equilibrium."
+ },
+ "chem-161": {
+  "why": "Zn(OH)₂ is amphoteric: a white precipitate that dissolves in excess sodium hydroxide to form zincate.",
+  "A": "Ca(OH)₂ is white but does not dissolve in excess NaOH.",
+  "B": "Mg(OH)₂ is white but does not dissolve in excess NaOH.",
+  "D": "Cu(OH)₂ is blue and does not dissolve in excess NaOH."
+ },
+ "chem-162": {
+  "why": "SO₂ can be oxidised further to SO₃, and NO to NO₂. Both can form higher oxides.",
+  "A": "CO₂ and H₂O are already fully oxidised.",
+  "B": "H₂O does not react further with oxygen.",
+  "C": "CO₂ is already fully oxidised."
+ },
+ "chem-163": {
+  "why": "Copper compounds give a green (or blue-green) flame.",
+  "A": "Lilac is potassium.",
+  "C": "Yellow is sodium.",
+  "D": "Brick-red is calcium."
+ },
+ "chem-164": {
+  "why": "CO₂ is much more soluble in water under pressure than hydrogen is, so the gas mixture is washed with water under pressure to remove CO₂.",
+  "B": "P₂O₅ removes water, not CO₂.",
+  "C": "Lime water tests for CO₂; it is not used industrially to remove it.",
+  "D": "Ammoniacal copper(I) chloride removes CO, not CO₂."
+ },
+ "chem-165": {
+  "why": "Chlorophyll is a mixture of pigments that move at different speeds in a solvent, so chromatography separates them.",
+  "A": "Crystallisation cannot separate the pigments.",
+  "B": "Hydrolysis would break them down.",
+  "D": "Sublimation does not apply."
+ },
+ "chem-166": {
+  "why": "Salt lowers the freezing (melting) point of water, so ice melts even when it is slightly below 0 °C.",
+  "B": "It does not change the density of ice in a useful way.",
+  "C": "Impurity is the cause, but the point is that it lowers the melting point.",
+  "D": "It lowers the melting point, not raises it."
+ },
+ "chem-167": {
+  "why": "2Na + 2H₂O → 2NaOH + H₂. 2.3 g Na is 0.1 mol, which gives 0.1 mol NaOH = 0.1 × 40 = 4.0 g.",
+  "A": "0.40 g is ten times too small.",
+  "B": "0.80 g does not follow.",
+  "D": "8.00 g is double."
+ },
+ "chem-168": {
+  "why": "2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. 16.8 ÷ 84 = 0.2 mol NaHCO₃, giving 0.1 mol CO₂ = 2.24 dm³.",
+  "A": "22.4 dm³ is 1 mol.",
+  "B": "11.2 dm³ is 0.5 mol.",
+  "D": "1.12 dm³ is 0.05 mol."
+ },
+ "chem-169": {
+  "why": "Boyle's law: P₁V₁ = P₂V₂. V₂ = 300 × 800 ÷ 650 ≈ 369.23 cm³.",
+  "A": "243.75 cm³ uses the inverse ratio.",
+  "C": "738.46 cm³ is double.",
+  "D": "1733.36 cm³ does not follow."
+ },
+ "chem-170": {
+  "why": "Particles in a solid have less kinetic energy and are held in fixed positions, so they move from place to place very little and diffusion is slowest.",
+  "A": "They have less energy, not more.",
+  "C": "Their movement is more restricted, not less.",
+  "D": "Solid particles are close together with strong forces."
+ },
+ "chem-171": {
+  "why": "Rutherford's gold foil experiment showed that most of an atom is empty space with a tiny, dense, positive nucleus.",
+  "A": "Moseley worked on atomic number from X-ray spectra.",
+  "C": "Millikan measured the electron's charge.",
+  "D": "Dalton proposed atomic theory."
+ },
+ "chem-172": {
+  "why": "Across a period elements change from metals to non-metals, so conductivity falls. Down a group metallic character increases, so conductivity rises.",
+  "B": "This is the reverse.",
+  "C": "Conductivity rises, not falls, down a group.",
+  "D": "Conductivity falls, not rises, across a period."
+ },
+ "chem-173": {
+  "why": "Sugar dissolves in water and sulphur does not. Dissolve, filter off the sulphur, then evaporate the filtrate to get the sugar.",
+  "A": "Evaporating before filtering would leave both solids mixed.",
+  "B": "You must dissolve before you can filter.",
+  "D": "Evaporating first does nothing useful."
+ },
+ "chem-174": {
+  "why": "Molar mass = 65 + 32 + 64 + 7 × 18 = 287. Water = 126. 126 ÷ 287 × 100 ≈ 44%.",
+  "A": "33% does not follow.",
+  "C": "55% does not follow.",
+  "D": "87% does not follow."
+ },
+ "chem-175": {
+  "why": "CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. 0.0075 mol CaCO₃ gives 0.0075 mol CO₂ = 0.0075 × 22 400 = 168 cm³.",
+  "A": "224 cm³ is 0.01 mol.",
+  "C": "112 cm³ is 0.005 mol.",
+  "D": "100 cm³ does not follow."
+ },
+ "chem-176": {
+  "why": "In perfectly elastic collisions no kinetic energy is lost, so the molecules never slow down and keep moving indefinitely.",
+  "A": "That is not what elastic collisions imply.",
+  "B": "Filling space comes from free random motion, not elasticity.",
+  "D": "Compressibility comes from the space between molecules."
+ },
+ "chem-177": {
+  "why": "Atomic number 11 means 11 protons: this is sodium, an alkali metal in Group I.",
+  "A": "It has 11 protons; 12 is the number of neutrons.",
+  "B": "Sodium forms an ionic chloride, NaCl.",
+  "C": "23 is the mass number, not the atomic number."
+ },
+ "chem-178": {
+  "why": "A sharp shadow forms only if the rays travel in straight lines and are blocked by the object.",
+  "A": "A shadow says nothing about charge.",
+  "B": "Charge is shown by deflection in fields, not by shadows.",
+  "C": "Mass is shown by the paddle-wheel experiment."
+ },
+ "chem-179": {
+  "why": "Each NH₃ donates its lone pair of electrons to Cu²⁺, forming coordinate (dative) bonds in the complex ion.",
+  "B": "There is no transfer of electrons as in ionic bonds.",
+  "C": "Metallic bonding is in metals.",
+  "D": "Both electrons come from NH₃, so the bonds are specifically coordinate (dative)."
+ },
+ "chem-180": {
+  "why": "Hard water contains dissolved calcium (and magnesium) compounds: hydrogencarbonate gives temporary hardness and sulphate gives permanent hardness. Of the options, B names calcium compounds of these types.",
+  "A": "Hydroxides are not the usual cause.",
+  "C": "Sodium compounds do not cause hardness.",
+  "D": "Sodium chloride does not cause hardness."
+ },
+ "chem-181": {
+  "why": "Argon makes up about 0.93% of air, by far the most abundant noble gas.",
+  "A": "Xenon is very rare.",
+  "B": "Neon is rare.",
+  "C": "Helium is rare in air."
+ },
+ "chem-182": {
+  "why": "The forward reaction is endothermic. Raising the temperature favours it, so more NO₂ forms and the equilibrium constant increases.",
+  "B": "K decreases on heating only for exothermic reactions.",
+  "C": "Heating reduces the reactant N₂O₄.",
+  "D": "Heating shifts it to the right."
+ },
+ "chem-183": {
+  "why": "CH₃COOH gives up H⁺ to become CH₃COO⁻, so CH₃COO⁻ is its conjugate base.",
+  "B": "CH₃COO⁻ cannot donate a proton here.",
+  "C": "It is a base, but the precise term is conjugate base.",
+  "D": "The conjugate acid of OH⁻ is H₂O."
+ },
+ "chem-184": {
+  "why": "Potash alum, KAl(SO₄)₂·12H₂O, gives two kinds of cation in solution: K⁺ and Al³⁺.",
+  "A": "Only two cations are present.",
+  "B": "Only two cations are present.",
+  "C": "There are two, not one."
+ },
+ "chem-185": {
+  "why": "Warm water holds less dissolved oxygen, so fish and other water life suffer.",
+  "A": "Warming does not noticeably reduce the volume of water.",
+  "B": "Thermal pollution is heat, not chemicals.",
+  "C": "It does not add nitrogen oxides."
+ },
+ "chem-186": {
+  "why": "Calcium chloride absorbs water from the air until it dissolves. It is deliquescent and used as a drying agent.",
+  "A": "Anhydrous sodium carbonate is hygroscopic, not deliquescent.",
+  "C": "Copper(II) oxide does not absorb water.",
+  "D": "Washing soda crystals lose water (efflorescent)."
+ },
+ "chem-187": {
+  "why": "If more energy is released when ions are hydrated than is needed to break the lattice, the dissolving releases heat overall: it is exothermic.",
+  "A": "Spontaneity depends on ΔG, not just these energies.",
+  "B": "Endothermic would need the lattice energy to be greater.",
+  "D": "Reversibility is a different idea."
+ },
+ "chem-188": {
+  "why": "Drugs must be very pure, and crystallisation is a main method of purifying solid medicines.",
+  "B": "Cement is not made by crystallisation.",
+  "C": "Paint is a mixture, not crystallised.",
+  "D": "Perfumes are made by distillation and extraction."
+ },
+ "chem-189": {
+  "why": "Galvanising coats iron with zinc. The zinc corrodes first (sacrificial protection), so the iron does not rust.",
+  "A": "Galvanising does not change malleability.",
+  "B": "It does not remove impurities.",
+  "D": "Passivity means making a metal unreactive with an oxide film, as with concentrated nitric acid; galvanising works by sacrificial zinc."
+ },
+ "chem-190": {
+  "why": "The ozone layer absorbs most of the sun's harmful ultraviolet radiation.",
+  "A": "Chlorine compounds destroy ozone.",
+  "C": "CO₂ traps heat but does not block UV.",
+  "D": "H₂S is a toxic gas."
+ },
+ "chem-191": {
+  "why": "Dilute sulphuric acid makes water conduct, and its sulphate ions are not discharged, so pure hydrogen and oxygen are produced.",
+  "A": "Nitric acid is oxidising and can give other products.",
+  "B": "Ethanoic acid is a weak electrolyte and conducts poorly.",
+  "D": "Concentrated chloride would give chlorine at the anode."
+ },
+ "chem-192": {
+  "why": "Ammonium chloride turns straight into vapour on heating and back into solid on the cooler glass: sublimation.",
+  "A": "Distillation involves a liquid.",
+  "C": "Precipitation is a solid forming in a solution.",
+  "D": "Evaporation is a liquid becoming vapour."
+ },
+ "chem-193": {
+  "why": "Ozone is O₃, with three atoms per molecule, so its atomicity is 3.",
+  "A": "1 would be a monatomic gas such as neon.",
+  "B": "2 is oxygen, O₂.",
+  "D": "4 is phosphorus, P₄."
+ },
+ "chem-194": {
+  "why": "Cathode rays are electrons, so they give the electrometer a negative charge.",
+  "B": "They carry negative, not positive, charge.",
+  "C": "It gains charge, so it is not neutral.",
+  "D": "'Bipolar' is not the result."
+ },
+ "chem-195": {
+  "why": "Van der Waals forces are weak attractions between molecules, much weaker than ionic or covalent bonds.",
+  "A": "Ionic bonds are strong.",
+  "B": "Covalent bonds are strong.",
+  "C": "Coordinate covalent bonds are strong."
+ },
+ "chem-196": {
+  "why": "Global warming melts ice and raises sea levels, and brings heavier rains, causing flooding.",
+  "A": "Air pollution is a cause, not a consequence.",
+  "B": "Water pollution is not a direct consequence.",
+  "C": "Humidity may rise, but the standard answer is flooding."
+ },
+ "chem-197": {
+  "why": "Detergents contain the sulphonate group (−SO₃⁻Na⁺). They dissolve easily and do not form scum with hard water.",
+  "B": "−COO⁻Na⁺ is the carboxylate group of soap.",
+  "C": "−SO₄⁻Na⁺ is a sulphate group, not the usual detergent group.",
+  "D": "−COO⁻K⁺ is soft (potassium) soap."
+ },
+ "chem-198": {
+  "why": "Moles = 0.020 × 0.250 = 0.005. Mass = 0.005 × 194.2 = 0.97 g.",
+  "B": "9.70 g is ten times too much.",
+  "C": "19.42 g is a hundred times too much.",
+  "D": "97.10 g does not follow."
+ },
+ "chem-199": {
+  "why": "Aerobic bacteria break down oil into harmless substances (bioremediation).",
+  "A": "Acids would harm the soil.",
+  "C": "Water just spreads the oil.",
+  "D": "Burning damages the soil and pollutes the air."
+ },
+ "chem-200": {
+  "why": "10 g ÷ 40 g/mol = 0.25 mol in 1 dm³, so about 0.25 mol dm⁻³.",
+  "A": "0.01 does not follow.",
+  "B": "0.10 does not follow.",
+  "D": "0.50 is double."
+ },
+ "chem-201": {
+  "why": "A saturated solution in contact with excess solid is an equilibrium between the dissolved solute and the undissolved solid. Changing the temperature changes the solubility, which disturbs this balance.",
+  "A": "The solvent and dissolved solute are not two sides of an equilibrium.",
+  "B": "The solvent does not exchange with the undissolved solid.",
+  "D": "The dissolved solute is part of the solution, so they are not two separate sides."
+ },
+ "chem-202": {
+  "why": "Chlorine is much more electronegative than hydrogen, so in HCl it pulls the shared electrons towards itself, making the bond polar (partly ionic). In Cl₂ both atoms pull equally.",
+  "A": "Electrovalency is the charge on an ion, not the cause here.",
+  "B": "Electron affinity concerns gaining a free electron, not sharing in a bond.",
+  "C": "Chlorine is electronegative, not electropositive."
+ },
+ "chem-203": {
+  "why": "Let x% be ³⁷Cl: 37x + 35(100 − x) = 3550. So 2x = 50 and x = 25%.",
+  "A": "20% gives 35.4.",
+  "C": "60% gives 36.2.",
+  "D": "75% gives 36.5 (that is the share of chlorine-35, swapped)."
+ },
+ "chem-204": {
+  "why": "Hydrogen is flammable, so a mixture containing hydrogen (with neon) can burn. Neon, nitrogen and helium do not burn.",
+  "B": "Neither nitrogen nor helium burns.",
+  "C": "Noble gases do not burn.",
+  "D": "Neither neon nor nitrogen burns."
+ },
+ "chem-205": {
+  "why": "Hard water contains dissolved calcium (Ca²⁺) and magnesium (Mg²⁺) ions, which form scum with soap.",
+  "A": "Silver ions do not cause hardness.",
+  "C": "Sodium and potassium do not cause hardness.",
+  "D": "Sodium does not cause hardness."
+ },
+ "chem-206": {
+  "why": "Breathing asbestos dust can cause lung cancer, so it is carcinogenic.",
+  "B": "Sawdust irritates but is not a classic carcinogen.",
+  "C": "Nitrogen(II) oxide is a pollutant, not mainly a carcinogen.",
+  "D": "Carbon(II) oxide is poisonous but not carcinogenic."
+ },
+ "chem-207": {
+  "why": "CuSO₄ = 64 + 32 + 64 = 160. 20 g = 0.125 mol in 100 g (about 0.1 dm³) of water. Solubility = 0.125 ÷ 0.1 = 1.25 mol dm⁻³.",
+  "A": "0.13 forgets to convert 100 g to 0.1 dm³.",
+  "B": "0.25 does not follow.",
+  "D": "2.00 does not follow."
+ },
+ "chem-208": {
+  "why": "A normal salt has all the acid's replaceable hydrogen replaced by a metal. Na₂CO₃ has no H left.",
+  "A": "NaHS still has replaceable hydrogen (acid salt).",
+  "B": "NaHSO₄ is an acid salt.",
+  "C": "NaHCO₃ is an acid salt."
+ },
+ "chem-209": {
+  "why": "H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Moles NaOH = 0.1 × 0.02 = 0.002, so H₂SO₄ = 0.001 mol. Volume = 0.001 ÷ 0.5 = 0.002 dm³ = 2.0 cm³.",
+  "B": "5.0 cm³ does not follow.",
+  "C": "6.8 cm³ does not follow.",
+  "D": "8.3 cm³ does not follow."
+ },
+ "chem-210": {
+  "why": "Copper(II) sulphide is very insoluble and does not dissolve in dilute HCl. FeS and ZnS do (giving H₂S), and Na₂S is soluble anyway.",
+  "A": "FeS dissolves in dilute HCl.",
+  "C": "ZnS dissolves in dilute HCl.",
+  "D": "Na₂S is soluble."
+ },
+ "chem-211": {
+  "why": "Light breaks down silver halides into silver metal. This light-driven reaction is the basis of photographic film.",
+  "A": "Hydrogen and oxygen react by sparking or heating.",
+  "B": "N₂O₄ turning to NO₂ is driven by heat.",
+  "C": "This is thermal decomposition."
+ },
+ "chem-212": {
+  "why": "'Light' crude has low density and, importantly, a low sulphur content (sweet crude). That makes it cleaner and more valuable.",
+  "B": "Natural gas content is not what 'light' means.",
+  "C": "Octane number applies to petrol, not crude.",
+  "D": "It is rich in light hydrocarbons, not low in them."
+ },
+ "chem-213": {
+  "why": "Propene (C₃H₆) is an open-chain (aliphatic) hydrocarbon with a C=C double bond, so it is unsaturated.",
+  "A": "Pentane is saturated (single bonds only).",
+  "B": "Butanol contains oxygen, so it is not a hydrocarbon.",
+  "D": "Benzene is aromatic, not aliphatic."
+ },
+ "chem-214": {
+  "why": "C₄H₁₀ can be arranged as butane or as 2-methylpropane, so it has an isomer.",
+  "A": "C₆H₆ as benzene has no common structural isomer at this level.",
+  "B": "C₂H₆ (ethane) has only one structure.",
+  "D": "C₂H₄ (ethene) has only one structure."
+ },
+ "chem-215": {
+  "why": "The CH₃ and CH₂ carbons have only single bonds (sp³). The two carbons in the triple bond are sp hybridised.",
+  "A": "There is no double bond, so no sp² carbon.",
+  "B": "Not all carbons are sp.",
+  "C": "There is no sp² carbon."
+ },
+ "chem-216": {
+  "why": "Molar mass = 2 × 20 = 40. 36 g of carbon = 3 C atoms, leaving 4 g = 4 H. C₃H₄ is propyne, CH₃C≡CH.",
+  "B": "Propene is C₃H₆ (mass 42).",
+  "C": "Butyne is C₄H₆ (mass 54).",
+  "D": "Propane is C₃H₈ (mass 44)."
+ },
+ "chem-217": {
+  "why": "An emulsion is droplets of one liquid spread through another. Shaking palm oil with detergent solution spreads the oil as tiny droplets in the water.",
+  "A": "Palm wine mixes with water to form a solution.",
+  "B": "Ethanoic acid dissolves in water.",
+  "D": "Water just dilutes the detergent."
+ },
+ "chem-218": {
+  "why": "Candle wax is a hydrocarbon. When burnt completely it gives carbon(IV) oxide and water.",
+  "A": "Hydrogen is not a product of burning.",
+  "B": "Oxygen is used up, not produced.",
+  "D": "Carbon(II) oxide forms only in incomplete burning."
+ },
+ "chem-219": {
+  "why": "A stable nucleus is changed by bombarding it with a neutron to make a new isotope. Man-made nuclear change like this is artificial transmutation.",
+  "A": "Fission splits a heavy nucleus into two.",
+  "B": "Fusion joins light nuclei.",
+  "D": "Beta decay releases an electron; here a neutron is absorbed."
+ },
+ "chem-220": {
+  "why": "Oxygen and carbon(IV) oxide are more soluble in water than nitrogen, so dissolved air is richer in them than atmospheric air.",
+  "A": "Nitrogen is less soluble, so dissolved air has relatively less nitrogen.",
+  "C": "Noble gases are not especially enriched.",
+  "D": "Noble gases are not especially enriched."
+ },
+ "chem-221": {
+  "why": "Anhydrous cobalt(II) chloride is blue and turns pink when it takes up water. This is a test for water.",
+  "A": "White is the anhydrous copper sulphate colour.",
+  "C": "It turns pink, not red.",
+  "D": "It starts blue."
+ },
+ "chem-222": {
+  "why": "NaCl = 58.5. 117 ÷ 58.5 = 2 mol in 1 dm³ = 2.0 mol dm⁻³.",
+  "A": "1.0 is half.",
+  "C": "3.0 does not follow.",
+  "D": "4.0 is double."
+ },
+ "chem-223": {
+  "why": "Leaded petrol exhaust can deposit lead (Pb) on uncovered food near busy roads.",
+  "B": "Copper is not a typical exhaust pollutant.",
+  "C": "Silver is not an exhaust pollutant.",
+  "D": "Sodium is not an exhaust pollutant."
+ },
+ "chem-224": {
+  "why": "[OH⁻] = 10⁻³, so pOH = 3 and pH = 14 − 3 = 11.",
+  "A": "14 would need [OH⁻] = 1 mol dm⁻³.",
+  "B": "13 would need 0.1 mol dm⁻³.",
+  "C": "12 would need 0.01 mol dm⁻³."
+ },
+ "chem-225": {
+  "why": "Basicity is the number of replaceable H⁺ ions per molecule. In CH₃COOH only the H of COOH is replaceable, so the basicity is 1.",
+  "B": "Only one hydrogen is acidic.",
+  "C": "The CH₃ hydrogens are not replaceable.",
+  "D": "The four hydrogens are not all acidic."
+ },
+ "chem-226": {
+  "why": "NaOH + HCl react 1 : 1. Moles HCl = 0.05 × 0.032 = 0.0016. [NaOH] = 0.0016 ÷ 0.025 = 0.064 mol dm⁻³.",
+  "A": "0.016 does not follow.",
+  "B": "0.032 does not follow.",
+  "C": "0.039 uses the volumes the wrong way round."
+ },
+ "chem-227": {
+  "why": "Washing soda crystals lose water of crystallisation to the air and turn powdery: efflorescence.",
+  "A": "Deliquescence is taking up water until dissolving.",
+  "C": "Hygroscopy is absorbing water without dissolving.",
+  "D": "Effervescence is fizzing."
+ },
+ "chem-228": {
+  "why": "Burning hydrogen gives only water: 2H₂ + O₂ → 2H₂O.",
+  "A": "Burning hydrocarbons also gives CO₂.",
+  "B": "Neutralisation also gives a salt.",
+  "D": "Electrolysis of brine gives chlorine, hydrogen and NaOH."
+ },
+ "chem-229": {
+  "why": "Pb(NO₃)₂ = 207 + 2(14 + 48) = 331. 10.5 ÷ 331 = 0.0317 mol in 0.020 dm³, so 1.59 ≈ 1.60 mol dm⁻³.",
+  "B": "5.25 is in g per 10 cm³, not mol dm⁻³.",
+  "C": "16.00 is ten times too large.",
+  "D": "525 is in g dm⁻³."
+ },
+ "chem-230": {
+  "why": "Solubility depends on the solvent, so a solute has different saturated concentrations in different solvents, even at the same temperature.",
+  "A": "Solubility varies with the solvent.",
+  "C": "Solubility also varies with temperature.",
+  "D": "It is not constant."
+ },
+ "chem-231": {
+  "why": "Burning fuels in engines and power stations makes nitrogen and oxygen in the air combine into nitrogen oxides.",
+  "A": "Coal is a fuel, but the expected answer is fuels in general (especially vehicle fuel).",
+  "B": "Wood burning produces relatively little.",
+  "D": "CFCs are not burned; they destroy ozone."
+ },
+ "chem-232": {
+  "why": "Volume = moles ÷ concentration = 0.045 ÷ 1.5 = 0.030 dm³ = 30 cm³.",
+  "A": "67.5 cm³ multiplies instead of dividing.",
+  "C": "6.75 cm³ does not follow.",
+  "D": "3.00 cm³ is a decimal slip."
+ },
+ "chem-233": {
+  "why": "Citric acid is a weak acid and NaOH a strong base. Their salt hydrolyses in water to give a basic (alkaline) solution.",
+  "A": "Strong acid with weak base gives an acidic salt.",
+  "C": "It is a simple salt, not a complex.",
+  "D": "Strong acid with strong base gives a neutral salt."
+ },
+ "chem-234": {
+  "why": "Reducing agents reduce orange dichromate (Cr⁶⁺) to green Cr³⁺, so the colour changes from orange to green.",
+  "A": "Purple belongs to permanganate.",
+  "C": "This is the reverse.",
+  "D": "Permanganate goes from purple to colourless."
+ },
+ "chem-235": {
+  "why": "In a galvanic (Daniell) cell zinc is the more reactive metal. It is oxidised and gives up electrons to the external circuit: it is the negative electrode.",
+  "A": "Zinc is oxidised, not reduced.",
+  "B": "Zinc is the negative electrode.",
+  "D": "It gives out electrons; the copper consumes them."
+ },
+ "chem-236": {
+  "why": "Chlorination of methane is a photochemical reaction: light (especially UV) splits chlorine into reactive atoms to start it.",
+  "A": "No catalyst is needed.",
+  "B": "Heat helps, but light is the key factor.",
+  "C": "Concentration matters less than light here."
+ },
+ "chem-237": {
+  "why": "Iron rusts only when both water and oxygen are present.",
+  "A": "Oxygen is also needed; CO₂ is not.",
+  "B": "CO₂ is not required, though it can speed rusting.",
+  "C": "Water is also needed."
+ },
+ "chem-238": {
+  "why": "Balance oxygen: 4 O in MnO₄⁻ make 4 H₂O, needing 8 H. So Y = 8H⁺. (Charge check: −1 + 8 + 10 = +17 = +2 + 15.)",
+  "A": "5H⁺ does not balance the hydrogens.",
+  "B": "4H⁺ gives only 2 H₂O.",
+  "C": "10H⁺ gives too much hydrogen."
+ },
+ "chem-239": {
+  "why": "Faraday's first law: mass deposited is proportional to charge, M = EQ, where E is the mass deposited per coulomb.",
+  "A": "This divides instead of multiplying.",
+  "C": "This is upside down.",
+  "D": "There is no factor of 2."
+ },
+ "chem-240": {
+  "why": "HCl is very soluble in water while chlorine is only slightly soluble, so bubbling the gas through water removes the HCl.",
+  "B": "Ammonia would react with the chlorine.",
+  "C": "Concentrated H₂SO₄ is used afterwards to dry the gas.",
+  "D": "HCl is the impurity itself."
+ },
+ "chem-241": {
+  "why": "Impurities such as carbon and sulphur lower the melting point of iron (as in cast iron) and make it brittle.",
+  "A": "Impurities make it brittle, not strong.",
+  "B": "Impurities make it less malleable.",
+  "C": "They lower the melting point."
+ },
+ "chem-242": {
+  "why": "Chlorine bleaches only when wet: it reacts with water to form HOCl (oxochlorate(I) acid), which releases oxygen that bleaches.",
+  "A": "HCl does not bleach.",
+  "C": "Dry chlorine in air does not bleach.",
+  "D": "The oxygen comes from HOCl, which needs water."
+ },
+ "chem-243": {
+  "why": "Helium's two electrons are very close to the nucleus with nothing shielding them, so it has the highest first ionisation energy of all elements.",
+  "B": "Xenon's outer electrons are far from the nucleus.",
+  "C": "Argon's are farther than helium's.",
+  "D": "Radon's are farthest."
+ },
+ "chem-244": {
+  "why": "Sulphur (with phosphorus compounds) is used in match heads.",
+  "A": "Nitrogen is not used in matches.",
+  "B": "Aluminium is not used in matches.",
+  "C": "Copper is not used in matches."
+ },
+ "chem-245": {
+  "why": "In an electrolyte, current is carried by moving ions: cations to the cathode and anions to the anode.",
+  "A": "Electrons carry current in metals.",
+  "B": "Holes and electrons are carriers in semiconductors.",
+  "D": "'Charges' is vague; in electrolytes the carriers are ions."
+ },
+ "chem-246": {
+  "why": "Ethanoic acid fizzes with sodium hydrogencarbonate, giving CO₂. Ethanol does not.",
+  "A": "Neither decolourises bromine water.",
+  "B": "Neither gives a red precipitate with Fehling's.",
+  "D": "Neither gives a silver mirror."
+ },
+ "chem-247": {
+  "why": "Calcium gives a brick-red flame.",
+  "A": "Lead gives a blue-white flame.",
+  "C": "Sodium gives yellow.",
+  "D": "Magnesium burns with a dazzling white light."
+ },
+ "chem-248": {
+  "why": "Adding salt makes the soap less soluble so it separates out (salting out) and can be collected.",
+  "A": "Salt decreases solubility.",
+  "C": "Saponification happens earlier, with the alkali.",
+  "D": "Salt does not emulsify."
+ },
+ "chem-249": {
+  "why": "Copper and silver are low in the reactivity series, so they do not easily oxidise or corrode. Coins made of them last.",
+  "A": "Lustre is nice but is not the main reason.",
+  "C": "They resist oxidation.",
+  "D": "Coinage metals are not chosen for resisting reduction."
+ },
+ "chem-250": {
+  "why": "Haematite (Fe₂O₃) is a major iron ore.",
+  "A": "Zinc comes from zinc blende.",
+  "B": "Lead comes from galena.",
+  "D": "Copper comes from copper pyrites or malachite."
+ },
+ "chem-251": {
+  "why": "Natural rubber is a polymer of isoprene (2-methylbuta-1,3-diene) units.",
+  "A": "Alkyne is a family of hydrocarbons, not rubber's unit.",
+  "C": "Propene is the monomer of polypropene.",
+  "D": "Neoprene is a synthetic rubber, not natural rubber's unit."
+ },
+ "chem-252": {
+  "why": "Tetrachloromethane (CCl₄) dissolves grease well and was widely used as a degreasing and dry-cleaning solvent.",
+  "B": "Chloromethane is a gas.",
+  "C": "Trichloromethane (chloroform) was mainly an anaesthetic and solvent, not the classic degreaser.",
+  "D": "Dichloromethane is used as a paint stripper, but the standard answer is tetrachloromethane."
+ },
+ "chem-253": {
+  "why": "Calcium carbide reacts with water to give ethyne (acetylene): CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂.",
+  "B": "Ethene is made by dehydrating ethanol.",
+  "C": "Ethane is not formed.",
+  "D": "Ethanal is made by oxidising ethanol."
+ },
+ "chem-254": {
+  "why": "Oxidising a secondary alkanol gives an alkanone (ketone), such as propan-2-ol giving propanone.",
+  "A": "Primary alkanols give alkanals and then alkanoic acids.",
+  "C": "Tertiary alkanols resist oxidation.",
+  "D": "Alkanoic acids are already highly oxidised."
+ },
+ "chem-255": {
+  "why": "Sucrose is a disaccharide made of one glucose unit and one fructose unit.",
+  "A": "Glucose + glucose is maltose.",
+  "C": "Fructose + fructose is not sucrose.",
+  "D": "Galactose + glucose is lactose."
+ },
+ "chem-256": {
+  "why": "A sieve lets small particles through and holds back large ones, so it separates solids of different sizes.",
+  "A": "If all were small they would all pass through.",
+  "B": "If all were large they would all be held back.",
+  "D": "Particles of the same size cannot be separated by sieving."
+ },
+ "chem-257": {
+  "why": "Clay is mainly hydrated aluminium silicate, so it contains Al, Si, O and H.",
+  "A": "Epsom salt is magnesium sulphate.",
+  "B": "Limestone is calcium carbonate.",
+  "D": "Urea is CO(NH₂)₂."
+ },
+ "chem-258": {
+  "why": "Oxygen in the air = 20% of 150 = 30 cm³. 2CO + O₂ → 2CO₂, so 50 cm³ of CO needs only 25 cm³ of O₂. 5 cm³ of oxygen is left over: oxygen is in excess.",
+  "A": "All the CO is used up.",
+  "B": "CO₂ is a product, not a reactant.",
+  "D": "Nitrogen does not react."
+ },
+ "chem-259": {
+  "why": "K₂Cr₂O₇ + 14HCl → 2KCl + 2CrCl₃ + 7H₂O + 3Cl₂. 14 mol of HCl give 3 mol of Cl₂.",
+  "B": "12 does not balance the equation.",
+  "C": "11 does not balance.",
+  "D": "10 does not balance."
+ },
+ "chem-260": {
+  "why": "Boyle's law: V₂ = V₁ × P₁ ÷ P₂ = 300 × 1 ÷ 1.5 = 200 cm³.",
+  "A": "120 cm³ does not follow.",
+  "C": "450 cm³ multiplies instead of dividing.",
+  "D": "750 cm³ does not follow."
+ },
+ "chem-261": {
+  "why": "Mole fraction = partial pressure ÷ total pressure = 452 ÷ 780 = 0.579.",
+  "A": "0.203 does not follow.",
+  "C": "2.030 is greater than 1, impossible for a mole fraction.",
+  "D": "5.790 is greater than 1."
+ },
+ "chem-262": {
+  "why": "The −OH group of an alcohol forms hydrogen bonds with water molecules, so small alcohols mix with water.",
+  "A": "Boiling points do not cause solubility.",
+  "C": "Alcohols are covalent, not ionic.",
+  "D": "Being covalent alone would make them insoluble; hydrogen bonding is the reason."
+ },
+ "chem-263": {
+  "why": "In the brown ring test, NO (nitrogen(II) oxide) forms and combines with Fe²⁺ to give the brown complex [Fe(NO)]²⁺.",
+  "B": "CO₂ is not involved.",
+  "C": "NO₂ is a brown gas, but the ring comes from NO bonding to iron(II).",
+  "D": "CO is not involved."
+ },
+ "chem-264": {
+  "why": "Yeast ferments sugar from starch into ethanol. This is the usual way to make it.",
+  "B": "Distillation separates ethanol but does not make it from starch.",
+  "C": "Oxidising methane gives methanol, not ethanol.",
+  "D": "Destructive distillation of wood gives methanol."
+ },
+ "chem-265": {
+  "why": "Al³⁺ ions give a white precipitate of Al(OH)₃ with NaOH, which dissolves in excess.",
+  "B": "NH₄Cl gives off ammonia gas, not a precipitate.",
+  "C": "Sodium ethanoate does not react.",
+  "D": "Sodium carbonate does not react."
+ },
+ "chem-266": {
+  "why": "Catenation is atoms bonding to each other to form long chains. Carbon does this best, which is why there are so many organic compounds.",
+  "A": "Bromine forms only Br₂.",
+  "B": "Nitrogen forms only short chains.",
+  "C": "Chlorine forms only Cl₂."
+ },
+ "chem-267": {
+  "why": "Hydrogen adds across the C=C double bond of an alkene (with a nickel catalyst) to give an alkane: an addition reaction (hydrogenation).",
+  "A": "Substitution replaces atoms; here atoms are added.",
+  "B": "Adding hydrogen is reduction, not oxidation.",
+  "C": "'Nucleophilic' describes a mechanism, not this reaction type."
+ },
+ "chem-268": {
+  "why": "C₆H₁₄ (hexane) has 5 structural isomers: hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane and 2,3-dimethylbutane.",
+  "A": "There is one more than 4.",
+  "C": "There are more than 2.",
+  "D": "There are more than 3."
+ },
+ "chem-269": {
+  "why": "Ordinary soda-lime glass is made by melting sand (silica), limestone (CaCO₃) and soda ash (Na₂CO₃).",
+  "B": "K₂CO₃ is used for special glasses.",
+  "C": "K₂SO₄ is not used.",
+  "D": "NaHCO₃ is not used."
+ },
+ "chem-270": {
+  "why": "ΔH > 0 means the forward reaction is endothermic. Raising the temperature favours it.",
+  "B": "Temperature does matter.",
+  "C": "Low temperature favours the exothermic (backward) reaction.",
+  "D": "Low temperatures favour the backward reaction."
+ },
+ "chem-271": {
+  "why": "At the anode, ions or the electrode lose electrons, so oxidation always occurs there.",
+  "A": "Electrons are given up at the anode, not consumed.",
+  "C": "Reduction happens at the cathode.",
+  "D": "The anode dissolves only sometimes, as with a copper anode."
+ },
+ "chem-272": {
+  "why": "A catalyst provides a pathway with a lower activation energy. The energies of the reactants and products, and ΔH, stay the same.",
+  "B": "Reactant energy is not changed.",
+  "C": "ΔH is not changed.",
+  "D": "Product energy is not changed."
+ },
+ "chem-273": {
+  "why": "An oxidising agent takes electrons from the reducing agent, so the oxidising agent itself is reduced (its oxidation number falls).",
+  "A": "Its oxidation number decreases.",
+  "C": "Redox is about electrons, not protons.",
+  "D": "Redox is about electrons, not protons."
+ },
+ "chem-274": {
+  "why": "Higher pressure favours the side with fewer gas molecules. 2H₂ + O₂ (3 molecules) → 2H₂O (2 molecules), so it shifts right.",
+  "A": "This goes from 2 to 3 molecules, so pressure shifts it left.",
+  "B": "This goes from 2 to 3 molecules, so it shifts left.",
+  "D": "2 to 2 molecules: no effect."
+ },
+ "chem-275": {
+  "why": "In concentrated brine, H⁺ (from water) is discharged at the cathode as hydrogen, and Cl⁻ at the anode as chlorine, because of its high concentration.",
+  "A": "Na⁺ is not discharged from aqueous solution.",
+  "B": "Na⁺ is not discharged, and Cl⁻, not OH⁻, is discharged at the anode.",
+  "C": "Cl⁻ wins over OH⁻ because of its concentration."
+ },
+ "chem-276": {
+  "why": "ΔH = sum of products − sum of reactants = (−394 + 0) − (−110 + −242) = −394 + 352 = −42 kJ mol⁻¹.",
+  "A": "−262 does not follow.",
+  "C": "The sign is wrong.",
+  "D": "+262 does not follow."
+ },
+ "chem-277": {
+  "why": "Sodium ethanoate solution contains free-moving ions, so it conducts and is decomposed: it is an electrolyte.",
+  "A": "Alcohol is covalent and does not conduct.",
+  "C": "Solid KOH has ions locked in place, so it does not conduct until melted or dissolved.",
+  "D": "Mercury conducts but is a metal, not an electrolyte."
+ },
+ "chem-278": {
+  "why": "H is +1 and each O is −2: +1 + x + 4(−2) = 0, so x = +7.",
+  "A": "−5 does not balance.",
+  "B": "−1 is chlorine in chlorides.",
+  "C": "+1 is chlorine in HOCl."
+ },
+ "chem-279": {
+  "why": "Zinc goes from +2 in ZnO to 0 in zinc metal, so it gains electrons: it is reduced.",
+  "A": "ZnO is reduced by CO; it does not decompose on its own.",
+  "B": "This is reduction, not displacement.",
+  "C": "Its oxidation number falls, so it is reduced."
+ },
+ "chem-280": {
+  "why": "In SO₂, sulphur is +4, in the middle of its range (−2 to +6). It can be oxidised to +6 (acting as a reducing agent) or reduced (acting as an oxidising agent).",
+  "A": "H₂ is generally only a reducing agent.",
+  "C": "H₂S (S at −2) is only a reducing agent.",
+  "D": "CO₂ (C at +4, its highest) is not a reducing agent."
+ },
+ "chem-281": {
+  "why": "Chlorine attacks most metals, so carbon (graphite) or titanium anodes are used in brine electrolysis.",
+  "A": "Platinum works but is too expensive industrially.",
+  "B": "Copper would be attacked by chlorine.",
+  "C": "Zinc would be attacked by chlorine."
+ },
+ "chem-282": {
+  "why": "Charge = 10 × 4830 = 48 300 C = 0.5 F. Ag⁺ + e⁻ → Ag, so 0.5 mol Ag = 0.5 × 108 = 54 g.",
+  "A": "108 g needs 1 F.",
+  "C": "27 g is a quarter of a mole.",
+  "D": "13.5 g does not follow."
+ },
+ "chem-283": {
+  "why": "The forward reaction makes more gas molecules (1 → 2). Decreasing the pressure favours the side with more molecules, giving more NO₂.",
+  "A": "Constant volume does not shift the equilibrium.",
+  "B": "Increasing pressure favours N₂O₄.",
+  "D": "Decreasing volume raises pressure and favours N₂O₄."
+ },
+ "chem-284": {
+  "why": "In H₂ + I₂ ⇌ 2HI there are 2 gas molecules on each side, so changing the volume (pressure) has no effect on the equilibrium.",
+  "B": "2 → 1 molecules: pressure shifts it.",
+  "C": "1 → 2 molecules: pressure shifts it.",
+  "D": "2 → 3 molecules: pressure shifts it."
+ },
+ "chem-285": {
+  "why": "Activated charcoal adsorbs coloured impurities from sugar solution.",
+  "A": "Graphite is not porous enough.",
+  "B": "Soot is impure and not used.",
+  "D": "Lampblack is used for inks, not decolourising."
+ },
+ "chem-286": {
+  "why": "34.2 g ÷ 342 = 0.1 mol in 50 cm³ = 0.05 dm³. Solubility = 0.1 ÷ 0.05 = 2.0 mol dm⁻³.",
+  "B": "3.5 does not follow.",
+  "C": "7.0 does not follow.",
+  "D": "10.0 does not follow."
+ },
+ "chem-287": {
+  "why": "Sulphur oxides (and nitrogen oxides) dissolve in rain to form acids, giving acid rain.",
+  "A": "Lead oxides are toxic but do not form acid rain.",
+  "B": "Particles cause smog, not acid rain.",
+  "D": "Hydrocarbons cause smog."
+ },
+ "chem-288": {
+  "why": "Water is polar: the oxygen end is slightly negative and the hydrogen end slightly positive. This lets it attract and dissolve ions and polar molecules.",
+  "A": "Neither end is neutral.",
+  "C": "It has one negative and one positive end.",
+  "D": "It has one negative and one positive end."
+ },
+ "chem-289": {
+  "why": "A saturated solution holds the maximum solute, so an added crystal neither dissolves nor grows.",
+  "A": "In a supersaturated solution the crystal would trigger crystallisation.",
+  "B": "'Concentrated' is not precise; it could still dissolve more.",
+  "C": "In an unsaturated solution the crystal would dissolve."
+ },
+ "chem-290": {
+  "why": "11 protons is sodium. With 10 electrons it has a +1 charge: Na⁺, a metallic ion.",
+  "A": "It is charged, so not neutral.",
+  "C": "Sodium is a metal.",
+  "D": "It is not neutral; electrons and protons are unequal."
+ },
+ "chem-291": {
+  "why": "A chemical change always produces a new substance. A physical change does not.",
+  "A": "Many chemical changes involve no oxygen.",
+  "B": "Heat can be involved in either type.",
+  "C": "Physical changes are usually the reversible ones."
+ },
+ "chem-292": {
+  "why": "Volume = 2.5 × 22.4 = 56.0 dm³.",
+  "A": "50 dm³ uses 20 dm³ per mole.",
+  "B": "84 dm³ does not follow.",
+  "C": "28 dm³ is half."
+ },
+ "chem-293": {
+  "why": "In fission a heavy nucleus such as uranium-235 splits into two nuclei of roughly similar (not exactly equal) mass, releasing a lot of energy and radiation.",
+  "B": "The fragments are not exactly equal, and radiation is also released.",
+  "C": "The fragments are not exactly equal.",
+  "D": "Fission releases a great deal of energy."
+ },
+ "chem-294": {
+  "why": "Molar mass = mass ÷ moles = 25.0 ÷ 0.4 = 62.5 g/mol.",
+  "B": "40 does not follow.",
+  "C": "6.3 does not follow.",
+  "D": "2.5 does not follow."
+ },
+ "chem-295": {
+  "why": "1s² 2s² 2p³ has 7 electrons, so the atomic number is 7: nitrogen.",
+  "A": "Calcium has 20 electrons.",
+  "B": "Chlorine has 17.",
+  "C": "Oxygen has 8 (2p⁴)."
+ },
+ "chem-296": {
+  "why": "Insoluble salts are made by precipitation (double decomposition): mix two soluble solutions, one with the metal ion and one with the acid radical, and filter off the solid.",
+  "A": "Titration makes soluble salts.",
+  "B": "An acid with a carbonate makes soluble salts.",
+  "C": "Direct combination works only for some salts such as chlorides."
+ },
+ "chem-297": {
+  "why": "In HCOOH: 2(+1) + C + 2(−2) = 0, so C = +2.",
+  "A": "−1 does not balance.",
+  "C": "+3 does not balance.",
+  "D": "Zero does not balance."
+ },
+ "chem-298": {
+  "why": "NaClO contains the ClO⁻ ion with chlorine at +1, named oxochlorate(I). So NaClO is sodium oxochlorate(I).",
+  "B": "This is not the IUPAC style for oxyanions.",
+  "C": "Chlorine is +1, not +2.",
+  "D": "This is not the IUPAC style."
+ },
+ "chem-299": {
+  "why": "While recharging, the cathode (negative plate) is where reduction happens: lead(II) ions gain electrons to form lead, Pb²⁺ + 2e⁻ → Pb.",
+  "A": "This forms lead sulphate, which happens during discharge.",
+  "C": "This is oxidation at the anode during charging.",
+  "D": "This is oxidation, not a cathode reaction."
+ },
+ "chem-300": {
+  "why": "Two gases combine into one solid, so the particles become much more ordered: the entropy change is negative.",
+  "A": "Positive would mean more disorder.",
+  "B": "Disorder clearly decreases.",
+  "D": "It can be judged: gas to solid lowers entropy."
+ },
+ "chem-301": {
+  "why": "Passing steam over red-hot carbon to make water gas takes in heat: it is endothermic, so the carbon must be kept very hot.",
+  "A": "Burning carbon gives out heat.",
+  "B": "Slaking lime gives out a lot of heat.",
+  "D": "Neutralisation gives out heat."
+ },
+ "chem-302": {
+  "why": "A catalyst offers an alternative route with a lower activation energy, so more particle collisions have enough energy to react.",
+  "A": "A catalyst is not used up; taking part is not why it speeds the reaction.",
+  "B": "It lowers, not raises, the activation energy.",
+  "D": "It does not change the heat content (ΔH)."
+ },
+ "chem-303": {
+  "why": "Fewer particles in the same volume collide less often, so the reaction is slower.",
+  "A": "Kinetic energy depends on temperature, not concentration.",
+  "B": "Temperature is unchanged.",
+  "C": "Particle speed depends on temperature."
+ },
+ "chem-304": {
+  "why": "Oxygen is blown through molten pig iron (as in the basic oxygen process) to burn off carbon, sulphur and phosphorus as oxides.",
+  "B": "Chlorine is not used.",
+  "C": "Nitrogen is unreactive.",
+  "D": "Hydrogen would not oxidise the impurities."
+ },
+ "chem-305": {
+  "why": "K is +1 and O is −2: 2(+1) + 2x + 7(−2) = 0. So 2x = 12 and x = +6.",
+  "A": "+7 is manganese in KMnO₄.",
+  "C": "+5 does not balance.",
+  "D": "+4 does not balance."
+ },
+ "chem-306": {
+  "why": "Copper is purified by electrolysis: impure copper is the anode, pure copper builds up on the cathode, in copper(II) sulphate solution.",
+  "A": "Zinc is mainly purified by distillation.",
+  "B": "Iron is purified in furnaces.",
+  "C": "Tin is mainly refined by heating."
+ },
+ "chem-307": {
+  "why": "3.25 g ÷ 65 = 0.05 mol Zn. Zn²⁺ needs 2 F per mole, so 0.1 F = 9650 C. I = Q ÷ t = 9650 ÷ 7200 ≈ 1.34 A.",
+  "A": "3.25 A confuses grams with amperes.",
+  "B": "2.00 A does not follow.",
+  "D": "0.67 A forgets the 2 electrons per Zn²⁺."
+ },
+ "chem-308": {
+  "why": "A negative ΔG means the reaction can happen on its own (is feasible) at that temperature.",
+  "A": "Not feasible would need ΔG positive.",
+  "B": "Equilibrium would need ΔG = 0.",
+  "D": "ΔG does not tell you whether it is exothermic; this reaction is actually endothermic."
+ },
+ "chem-309": {
+  "why": "The two gases spread into each other and mix. Mixing increases disorder, so entropy increases.",
+  "A": "Mixing changes the entropy.",
+  "C": "Mixing increases disorder.",
+  "D": "Entropy of gases is never zero."
+ },
+ "chem-310": {
+  "why": "A catalyst gives an alternative pathway with a lower activation energy.",
+  "A": "That would slow the reaction.",
+  "B": "A catalyst does not raise the temperature.",
+  "D": "A catalyst does not change concentration."
+ },
+ "chem-311": {
+  "why": "The only gas is H₂ on the left. Raising the pressure favours the side with fewer gas molecules: the right, which has none.",
+  "A": "It shifts right, not left.",
+  "C": "Pressure does affect gas-containing equilibria.",
+  "D": "H₂ is used up, not produced."
+ },
+ "chem-312": {
+  "why": "To reverse an endothermic reaction, lower the temperature. To reverse a reaction that increases volume, raise the pressure. Do both.",
+  "A": "Both of these favour the forward reaction.",
+  "B": "Raising the temperature favours the forward reaction.",
+  "D": "Lowering the pressure favours the forward reaction."
+ },
+ "chem-313": {
+  "why": "Collecting over water would make the gas wet again, so dry gases are collected over mercury (or by air displacement).",
+  "A": "Oxygen would bubble through the acid and pick up moisture.",
+  "C": "Calcium chloride is a drying agent, not a collecting liquid.",
+  "D": "Concentrated sulphuric acid dries gases; it is not a collecting liquid."
+ },
+ "chem-314": {
+  "why": "Bronze (copper and tin) is harder and stronger than pure copper and resists wear and corrosion, so medals last.",
+  "B": "Low temperatures are not the issue.",
+  "C": "Bronze is not lighter than copper.",
+  "D": "It has high, not low, strength."
+ },
+ "chem-315": {
+  "why": "Baking powder contains sodium hydrogencarbonate. When heated or mixed with acid it releases CO₂ bubbles, which make dough rise.",
+  "B": "NaOH is caustic and not used in food.",
+  "C": "Na₂CO₃ does not release CO₂ on heating.",
+  "D": "Salt only adds flavour."
+ },
+ "chem-316": {
+  "why": "Catenation is an element's ability to bond to itself in chains. Carbon catenates very readily.",
+  "A": "Alkylation adds an alkyl group.",
+  "B": "Acylation adds an acyl group.",
+  "D": "Carbonation is dissolving or reacting with CO₂."
+ },
+ "chem-317": {
+  "why": "Ethene (C₂H₄) has a C=C double bond, so many molecules can join into polythene: addition polymerisation.",
+  "B": "Propanoic acid has no C=C bond.",
+  "C": "Ethane is saturated.",
+  "D": "Ethanol has no C=C bond."
+ },
+ "chem-318": {
+  "why": "Molar mass = 2 × 45 = 90. CH₂O = 30, so n = 3, giving C₃H₆O₃.",
+  "A": "Propanol (60) does not fit CH₂O.",
+  "B": "Ethanol (46) does not fit.",
+  "D": "C₂H₄O₂ has mass 60."
+ },
+ "chem-319": {
+  "why": "Yeast's zymase turns glucose into ethanol and CO₂. This fermentation is used to make ethanol.",
+  "A": "Propanol is not made this way.",
+  "B": "Butanol is not made this way.",
+  "C": "Methanol is not made by fermentation."
+ },
+ "chem-320": {
+  "why": "C₄H₁₀ has two isomers: butane and 2-methylpropane.",
+  "A": "There are only two.",
+  "B": "There are only two.",
+  "C": "There are two, not one."
+ },
+ "chem-321": {
+  "why": "Fats are non-polar, so they dissolve in non-polar solvents such as kerosene.",
+  "A": "Hydrochloric acid does not dissolve fat.",
+  "B": "Calcium hydroxide solution does not dissolve fat.",
+  "D": "Water does not dissolve fat."
+ },
+ "chem-322": {
+  "why": "Tartaric acid is mixed with sodium hydrogencarbonate in baking powder. When wet, they react to release CO₂.",
+  "B": "It can add sourness, but its main industrial use here is baking powder.",
+  "C": "Rust removal uses other acids.",
+  "D": "It is not a drying agent."
+ },
+ "chem-323": {
+  "why": "Boyle's law: at constant temperature, pressure × volume is constant: P₁V₁ = P₂V₂.",
+  "A": "Charles's law relates volume and temperature.",
+  "C": "Graham's law is about diffusion rates.",
+  "D": "Avogadro's law relates volume and number of molecules."
+ },
+ "chem-324": {
+  "why": "Charles's law with kelvin: V₂ = 92 × (291 ÷ 276) ≈ 97.0 cm³.",
+  "A": "15.3 cm³ uses °C and divides wrongly.",
+  "B": "87.3 cm³ uses the inverse ratio.",
+  "C": "2.0 cm³ does not follow."
+ },
+ "chem-325": {
+  "why": "Charge = moles × ion charge. Q³⁺: 2 × 3 = 6 F. R²⁺: 5 F. T⁻: 3 F. Y⁻: 4 F. Q³⁺ needs the most.",
+  "B": "5 F is less than 6.",
+  "C": "3 F is less than 6.",
+  "D": "4 F is less than 6."
+ },
+ "chem-326": {
+  "why": "Primary alkanols oxidise to alkanals and then alkanoic acids. Secondary ones give alkanones, and tertiary ones resist oxidation.",
+  "A": "Secondary and tertiary do not give acids.",
+  "B": "Secondary ones give ketones, not acids.",
+  "C": "Tertiary alkanols are not easily oxidised."
+ },
+ "chem-327": {
+  "why": "Uranium (especially uranium-235) is the main fuel in nuclear reactors.",
+  "B": "Palladium is not a nuclear fuel.",
+  "C": "Actinium is not a common fuel.",
+  "D": "Thorium can be used but is far less common."
+ },
+ "chem-328": {
+  "why": "Matter is built from atoms, molecules and ions. Salt is a compound made of ions, not a basic particle.",
+  "B": "The atom is a basic particle.",
+  "C": "The ion is a basic particle.",
+  "D": "The molecule is a basic particle."
+ },
+ "chem-329": {
+  "why": "Ratio: C 40 ÷ 12 = 3.33, H 6.7 ÷ 1 = 6.7, O 53.3 ÷ 16 = 3.33, so 1 : 2 : 1 = CH₂O (mass 30). 180 ÷ 30 = 6, giving C₆H₁₂O₆.",
+  "A": "CH₂O is the empirical, not molecular, formula.",
+  "B": "C₃H₆O₃ has mass 90.",
+  "D": "C₆H₁₂O₃ does not fit the ratio."
+ },
+ "chem-330": {
+  "why": "Fehling's solution gives a brick-red precipitate with alkanals (aldehydes), which are reducing agents. Alkanones do not react.",
+  "A": "Alkanols do not reduce Fehling's.",
+  "B": "Alkanes do not react.",
+  "D": "Alkanones (ketones) do not react."
+ },
+ "chem-331": {
+  "why": "Both are C₄H₁₀ alkanes, so they belong to the same homologous series (the alkanes). They are isomers.",
+  "B": "The branched isomer boils at a lower temperature.",
+  "C": "Both have 4 carbon atoms.",
+  "D": "Their chemical properties are similar but not identical."
+ },
+ "chem-332": {
+  "why": "An alkanoic acid and an alkanol react (with concentrated H₂SO₄ as catalyst) to form an ester and water: esterification.",
+  "B": "It is a condensation in general terms, but its specific name is esterification.",
+  "C": "Saponification is making soap from fats and alkali.",
+  "D": "Neutralisation is acid with base."
+ },
+ "chem-333": {
+  "why": "Each substance travels down the column at its own speed, so they come out at different times and are separated.",
+  "B": "They do not dissolve in each other to separate.",
+  "C": "They should not react.",
+  "D": "They do not react with each other."
+ },
+ "chem-334": {
+  "why": "Random motion decreases, not increases, going from gas to solid. Solid particles only vibrate in place.",
+  "A": "True: kinetic energy rises from solid to gas.",
+  "B": "True: random motion increases from liquid to gas.",
+  "C": "True: particles become more ordered from gas to liquid."
+ },
+ "chem-335": {
+  "why": "Cassiterite (SnO₂) is the main ore of tin.",
+  "A": "Calcium comes from limestone.",
+  "B": "Copper comes from copper pyrites.",
+  "D": "Sodium comes from rock salt."
+ },
+ "chem-336": {
+  "why": "Sodium carbonate dissolves in water and calcium carbonate does not. Dissolve, filter off the CaCO₃, then evaporate to get Na₂CO₃.",
+  "A": "Both are solids.",
+  "B": "Separating by melting point is impractical here.",
+  "C": "Rf values are for chromatography."
+ },
+ "chem-337": {
+  "why": "Hot copper reacts with oxygen in the air to form black copper(II) oxide, removing the oxygen.",
+  "A": "CO₂ does not react with copper.",
+  "B": "Nitrogen does not react.",
+  "D": "Water vapour does not react."
+ },
+ "chem-338": {
+  "why": "Moles = mass ÷ molar mass = 5.3 ÷ 106 = 0.05 mol.",
+  "B": "0.10 is double.",
+  "C": "0.20 does not follow.",
+  "D": "0.50 is ten times too much."
+ },
+ "chem-339": {
+  "why": "Liquid turning into gas gives the biggest increase in disorder, so the largest positive entropy change.",
+  "B": "Solid to liquid increases entropy, but less than liquid to gas.",
+  "C": "A gas is used up here, which lowers entropy.",
+  "D": "Water is locked into crystals, which lowers entropy."
+ },
+ "chem-340": {
+  "why": "Sulphur forms two acidic oxides: SO₂ (giving H₂SO₃) and SO₃ (giving H₂SO₄).",
+  "A": "Water is neutral.",
+  "C": "Carbon forms one acidic oxide (CO₂); CO is neutral.",
+  "D": "Aluminium oxide is amphoteric."
+ },
+ "chem-341": {
+  "why": "H₂SO₄ adds across the C=C double bond, giving one product with no atoms lost: an addition reaction.",
+  "A": "Nothing is replaced.",
+  "B": "This is not oxidation.",
+  "C": "This is not reduction."
+ },
+ "chem-342": {
+  "why": "Brass is an alloy of copper and zinc.",
+  "A": "Copper with iron is not a common alloy.",
+  "B": "Chromium is used in stainless steel.",
+  "D": "Copper and tin make bronze."
+ },
+ "chem-343": {
+  "why": "CH₂(COOH)₂ (propanedioic acid) has two −COOH groups, so it is dicarboxylic.",
+  "A": "This has one −COOH group.",
+  "B": "This has no −COOH groups.",
+  "C": "This has one −COOH group."
+ },
+ "chem-344": {
+  "why": "In dilute NaCl solution the water is electrolysed: hydrogen forms at the cathode and oxygen at the anode, since Cl⁻ is too dilute to be discharged.",
+  "B": "Chlorine forms only from concentrated solution.",
+  "C": "Water is used, not produced.",
+  "D": "Sodium amalgam needs a mercury cathode."
+ },
+ "chem-345": {
+  "why": "Particles in a solid only vibrate about fixed positions; they do not move from place to place.",
+  "A": "Solid particles do not move randomly.",
+  "B": "Solid particles do not translate (move around).",
+  "C": "Solid particles neither translate nor move randomly."
+ },
+ "chem-346": {
+  "why": "Halogens have high ionisation energies because they hold their electrons tightly and tend to gain electrons. So 'relatively low ionisation potentials' is not correct.",
+  "A": "True: they exist as X₂.",
+  "B": "True: they take electrons readily.",
+  "C": "True: they are very electronegative."
+ },
+ "chem-347": {
+  "why": "Sulphur (a molecular solid) melts lowest, sodium chloride (ionic) higher, and diamond (giant covalent) highest.",
+  "A": "Sulphur melts lower than NaCl.",
+  "B": "Diamond is highest, not lowest.",
+  "D": "Diamond is highest."
+ },
+ "chem-348": {
+  "why": "Methanoic acid (HCOOH) is an acid. It reacts with sodium hydrogencarbonate to release CO₂.",
+  "A": "Ethanol is not acidic.",
+  "B": "C₃H₄ is a hydrocarbon.",
+  "D": "Hydrogen peroxide is not acidic enough."
+ },
+ "chem-349": {
+  "why": "This is the heat given out when one mole of methane burns completely in oxygen: the heat of combustion.",
+  "A": "Heat of formation is for making a compound from its elements.",
+  "C": "Heat of solution is for dissolving.",
+  "D": "Activation energy is the energy barrier."
+ },
+ "chem-350": {
+  "why": "2NaNO₃ → 2NaNO₂ + O₂. 8.5 ÷ 85 = 0.1 mol NaNO₃, giving 0.05 mol O₂ = 1.12 dm³.",
+  "B": "2.24 dm³ is 0.1 mol of O₂.",
+  "C": "4.48 dm³ is 0.2 mol.",
+  "D": "11.2 dm³ is 0.5 mol."
+ },
+ "chem-351": {
+  "why": "Starch is a long chain of glucose units. Complete hydrolysis breaks every link and gives glucose.",
+  "A": "Maltose is an intermediate from partial hydrolysis.",
+  "B": "Lactose is milk sugar, not from starch.",
+  "C": "Fructose is not a unit of starch."
+ },
+ "chem-352": {
+  "why": "Sulphurous acid (H₂SO₃) is unstable and slowly breaks down into SO₂ and water, so it is not stored for long.",
+  "A": "Being a weak dibasic acid does not stop storage.",
+  "B": "Bleaching does not prevent storage.",
+  "D": "The smell comes from its decomposition, which is the real reason."
+ },
+ "chem-353": {
+  "why": "Alkanes such as methane, propane, butane, petrol and kerosene are mainly burned as fuels.",
+  "A": "Plastics come mainly from alkenes.",
+  "C": "Textiles use other chemicals.",
+  "D": "Oils are hydrogenated with hydrogen gas, not alkanes."
+ },
+ "chem-354": {
+  "why": "Isotopes are atoms of the same element with different numbers of neutrons. Deuterium (²H) is an isotope of hydrogen (¹H).",
+  "A": "These are structural isomers.",
+  "B": "These differ in nuclear spin, not neutron number.",
+  "C": "These are allotropes."
+ },
+ "chem-355": {
+  "why": "pH is defined as −log₁₀[H⁺]. It measures how acidic a solution is.",
+  "A": "ΔH is an energy change.",
+  "B": "K is a ratio of concentrations.",
+  "C": "The solubility product is a product of ion concentrations."
+ },
+ "chem-356": {
+  "why": "Sulphur burns to give SO₂, which dissolves in water to form an acid. It is an acidic oxide.",
+  "B": "Basic oxides come from metals.",
+  "C": "Amphoteric oxides include ZnO and Al₂O₃.",
+  "D": "Neutral oxides include CO and N₂O."
+ },
+ "chem-357": {
+  "why": "Mass number = protons + neutrons, the particles in the nucleus.",
+  "A": "Electrons are too light to count.",
+  "B": "Electrons are not counted; neutrons are.",
+  "D": "Electrons are not counted."
+ },
+ "chem-358": {
+  "why": "1s² 2s² 2p⁶ (neon) has every orbital filled with a pair of electrons, so there are no unpaired electrons.",
+  "B": "There is no half-filled orbital.",
+  "C": "The p subshell is full.",
+  "D": "6 is the total of p electrons, all paired."
+ },
+ "chem-359": {
+  "why": "Radon is radioactive, so its radiation can be tracked. That makes it useful as a tracer.",
+  "A": "Being monatomic is not why it is a tracer.",
+  "C": "Other noble gases are not tracers.",
+  "D": "A full shell does not make it a tracer."
+ },
+ "chem-360": {
+  "why": "Soft, silvery metals that react violently with water are the alkali metals, Group 1 (Na, K).",
+  "A": "Group 0 are unreactive gases.",
+  "C": "Group 4 has carbon and silicon.",
+  "D": "Group 6 has oxygen and sulphur."
+ },
+ "chem-361": {
+  "why": "Forming Na⁺ only removes an electron. The nucleus (protons and neutrons) is unchanged, so the number of neutrons stays the same.",
+  "B": "The ion has one fewer electron.",
+  "C": "The atom is neutral; the ion is +1.",
+  "D": "The ion has a different electron arrangement (2,8 instead of 2,8,1)."
+ },
+ "chem-362": {
+  "why": "X with atomic number 11 is sodium (valency 1). Nitrogen in nitrides has valency 3. The formula is X₃N, like Na₃N.",
+  "B": "This reverses the valencies.",
+  "C": "X₃N₂ would need X to have valency 2.",
+  "D": "This does not balance."
+ },
+ "chem-363": {
+  "why": "Boyle's law: at constant temperature, increasing the pressure decreases the volume.",
+  "A": "Mass is fixed.",
+  "B": "Vapour density depends on molar mass, not pressure.",
+  "D": "Temperature is held constant."
+ },
+ "chem-364": {
+  "why": "Acids turn blue litmus red.",
+  "A": "Acids have a low pH.",
+  "B": "Strong alkalis are also corrosive.",
+  "D": "A bitter taste is typical of bases."
+ },
+ "chem-365": {
+  "why": "Nitrates do not fizz with sodium carbonate solution. Fizzing would need an acid.",
+  "A": "True: nitrates give the brown ring test.",
+  "B": "True: all nitrates are soluble in water.",
+  "C": "True: nitrates decompose when heated strongly."
+ },
+ "chem-366": {
+  "why": "Double decomposition (precipitation) mixes two soluble salt solutions to form an insoluble salt.",
+  "A": "An acid with a metal makes soluble salts.",
+  "C": "Neutralisation by titration makes soluble salts.",
+  "D": "An acid with a carbonate makes soluble salts."
+ },
+ "chem-367": {
+  "why": "Sulphur in SO₂ goes from +4 to 0, so SO₂ is reduced. It oxidises the H₂S, so it acts as an oxidising agent.",
+  "A": "It does not remove water.",
+  "C": "No bleaching happens here.",
+  "D": "Its role here is redox, not acid."
+ },
+ "chem-368": {
+  "why": "Electrolysing dilute NaCl solution splits water into hydrogen at the cathode and oxygen at the anode.",
+  "A": "Glucose solution does not conduct.",
+  "B": "This gives copper and oxygen.",
+  "D": "Concentrated HCl gives hydrogen and chlorine."
+ },
+ "chem-369": {
+  "why": "Charge = 1.0 × 965 = 965 C = 0.01 F. Cu²⁺ needs 2 F per mole, so 0.005 mol Cu = 0.005 × 63.5 ≈ 0.318 g.",
+  "B": "0.635 g forgets the 2 electrons.",
+  "C": "18 g does not follow.",
+  "D": "6.35 g is ten times too much."
+ },
+ "chem-370": {
+  "why": "Hygroscopic substances absorb water from the air but do not dissolve in it.",
+  "A": "Anhydrous means without water of crystallisation.",
+  "C": "Insoluble does not describe absorbing water.",
+  "D": "Hydrated means already containing water of crystallisation."
+ },
+ "chem-371": {
+  "why": "Chlorine kills harmful bacteria in drinking water.",
+  "A": "Chlorine does not improve taste.",
+  "B": "Chlorine does not remove hardness.",
+  "C": "Alum coagulates sediments."
+ },
+ "chem-372": {
+  "why": "Ethene is the main raw material for plastics such as polythene and PVC.",
+  "A": "Ethanol is not the main raw material.",
+  "B": "Sulphur is not used for plastics.",
+  "C": "Methyl ethanoate is a solvent."
+ },
+ "chem-373": {
+  "why": "Zinc reacts steadily with dilute hydrochloric acid to give hydrogen, a safe laboratory method.",
+  "A": "Carbon with steam is an industrial method at high temperature.",
+  "B": "Sodium with water is too violent.",
+  "D": "Copper does not react with water."
+ },
+ "chem-374": {
+  "why": "Cracking breaks large hydrocarbon molecules into smaller, more useful ones such as petrol and alkenes.",
+  "A": "That is polymerisation.",
+  "C": "That is rating fuel quality.",
+  "D": "That describes chain shape, not cracking."
+ },
+ "chem-375": {
+  "why": "2H₂ + O₂ → 2H₂O. At 110 °C water is steam, so volumes follow the ratio: 120 cm³ H₂ gives 120 cm³ of steam.",
+  "A": "30 cm³ does not follow.",
+  "B": "60 cm³ is the oxygen volume.",
+  "C": "90 cm³ does not follow."
+ },
+ "chem-376": {
+  "why": "Calcium oxide reacts with silica (sand, the earthy impurity) to form calcium silicate slag, which is run off: SiO₂ + CaO → CaSiO₃.",
+  "A": "This makes the reducing agent CO.",
+  "B": "This reduces the iron ore.",
+  "D": "This decomposes limestone into CaO; the next step removes the impurity."
+ },
+ "chem-377": {
+  "why": "Petrol contains hydrocarbons of about C₅ to C₁₀. C₁₄H₃₀ is too large and belongs to kerosene or diesel.",
+  "B": "C₁₀ is within the petrol range.",
+  "C": "C₉ is within the petrol range.",
+  "D": "C₇ is within the petrol range."
+ },
+ "chem-378": {
+  "why": "Filtration lets the liquid pass through and holds back the insoluble solid.",
+  "A": "Evaporation loses the liquid.",
+  "C": "Magnetisation works only for magnetic solids.",
+  "D": "Sublimation works only for subliming solids."
+ },
+ "chem-379": {
+  "why": "Ethyl ethanoate (an ester) does not mix with water and forms a separate layer.",
+  "B": "Methanol mixes with water.",
+  "C": "Ethanoic acid mixes with water.",
+  "D": "Methanoic acid mixes with water."
+ },
+ "chem-380": {
+  "why": "Moles = 200 ÷ 22 400 = 0.00893. Molar mass = 0.268 ÷ 0.00893 ≈ 30 g mol⁻¹.",
+  "A": "300 is ten times too large.",
+  "B": "200 does not follow.",
+  "C": "150 does not follow."
+ },
+ "chem-381": {
+  "why": "Benzene (C₆H₆) has a ring of 6 carbon atoms.",
+  "A": "4 is cyclobutane.",
+  "B": "5 is cyclopentane.",
+  "D": "7 is not benzene."
+ },
+ "chem-382": {
+  "why": "Adding hydrogen to unsaturated vegetable oils (with nickel) hardens them into solid fats such as margarine, a butter substitute.",
+  "A": "Soap needs an alkali.",
+  "B": "Detergents are made differently.",
+  "C": "The products are solid fats, not simple alkanes."
+ },
+ "chem-383": {
+  "why": "Chromatography separates the different dyes in a mixture, so it can reveal a yellow dye in juice.",
+  "A": "Decantation separates a liquid from settled solid.",
+  "C": "Distillation would not identify a dye.",
+  "D": "Filtration removes solids, not dissolved dyes."
+ },
+ "chem-384": {
+  "why": "2,8,8 is argon's configuration: a full outer shell, so it is a noble gas.",
+  "B": "Group II ends in s².",
+  "C": "Group III ends in s² p¹.",
+  "D": "Group V ends in s² p³."
+ },
+ "chem-385": {
+  "why": "The heat to turn a liquid into vapour is the heat (latent heat) of vaporisation.",
+  "A": "Heat of solution is for dissolving.",
+  "B": "Heat of neutralisation is for acid with base.",
+  "D": "Sublimation is solid to vapour."
+ },
+ "chem-386": {
+  "why": "Aluminium quickly forms a thin, tough layer of aluminium oxide that seals the surface and stops further corrosion. Rust on iron flakes off.",
+  "A": "Density does not affect corrosion.",
+  "B": "Conductivity does not affect corrosion.",
+  "C": "It does react; the oxide layer then protects it."
+ },
+ "chem-387": {
+  "why": "Ethyne has a C≡C triple bond, so it undergoes addition reactions.",
+  "B": "Butane is saturated.",
+  "C": "Pentane is saturated.",
+  "D": "Tetrachloromethane is saturated."
+ },
+ "chem-388": {
+  "why": "Allotropy is when an element exists in different forms in the same state, such as diamond and graphite.",
+  "A": "Isotopy concerns neutron numbers.",
+  "B": "Isomerism concerns compounds.",
+  "D": "Hygroscopy concerns absorbing water."
+ },
+ "chem-389": {
+  "why": "Electrolytic refining: the impure copper anode dissolves and pure copper deposits on the cathode from copper(II) sulphate solution.",
+  "A": "Roasting does not give pure copper.",
+  "B": "Heating with coke gives impure copper.",
+  "D": "Converting to the nitrate does not purify the metal."
+ },
+ "chem-390": {
+  "why": "Wood ash contains potassium carbonate (potash), so soap made with it is potassium soap, which is soft.",
+  "A": "Sodium soaps are hard.",
+  "C": "Lithium is not in wood ash in useful amounts.",
+  "D": "Calcium soaps are insoluble scum."
+ },
+ "chem-391": {
+  "why": "Adding a salt such as potassium fluoride (or calcium chloride) lowers the very high melting point of sodium chloride, saving energy.",
+  "A": "Molten NaCl already conducts.",
+  "B": "This is not the purpose.",
+  "C": "Molten NaCl conducts well already."
+ },
+ "chem-392": {
+  "why": "Powder has a much larger surface area than granules, so more acid particles hit the zinc each second and the reaction speeds up.",
+  "B": "Dilute acid slows it.",
+  "C": "Cooling slows it.",
+  "D": "An alloy does not necessarily speed it up."
+ },
+ "chem-393": {
+  "why": "Branched alkanes burn more smoothly and have high octane numbers. 2,4-dimethylpentane is the most branched here.",
+  "A": "Heptane has an octane number of 0 by definition.",
+  "B": "Straight-chain octane knocks badly.",
+  "C": "2-methylpentane is less branched."
+ },
+ "chem-394": {
+  "why": "1.12 dm³ ÷ 22.4 = 0.05 mol Cl₂. 2Cl⁻ → Cl₂ + 2e⁻, so 0.05 × 2 = 0.10 mol of electrons.",
+  "A": "1.00 is ten times too much.",
+  "B": "0.40 does not follow.",
+  "C": "0.20 is double."
+ },
+ "chem-395": {
+  "why": "N₂ = 28 g/mol, so 14 g = 0.5 mol. Molecules = 0.5 × 6.0 × 10²³ = 3.0 × 10²³.",
+  "A": "1.2 × 10²³ does not follow.",
+  "C": "6.0 × 10²³ treats 14 g as 1 mol of N₂.",
+  "D": "1.2 × 10²⁴ counts atoms of 1 mol."
+ },
+ "chem-396": {
+  "why": "Entropy measures disorder; systems naturally tend towards greater disorder.",
+  "B": "That relationship is ΔG = ΔH − TΔS, not the definition of entropy.",
+  "C": "Spontaneity depends on ΔG, not entropy alone.",
+  "D": "Entropy is not enthalpy."
+ },
+ "chem-397": {
+  "why": "Hot concentrated sulphuric acid acts as an oxidising agent and is reduced to sulphur dioxide.",
+  "A": "H₂S forms with more reactive metals or under different conditions.",
+  "C": "There is no chlorine present.",
+  "D": "SO₃ is not formed."
+ },
+ "chem-398": {
+  "why": "Copper(II) sulphate pentahydrate (blue vitriol) is used in electroplating, dyeing and printing, and as a fungicide and wood preservative.",
+  "A": "Copper hydroxide is not used this widely.",
+  "B": "Copper nitrate is not used this widely.",
+  "D": "Copper oxide is not used this widely."
+ },
+ "chem-399": {
+  "why": "CH₂O = 30. 180 ÷ 30 = 6, so the formula is C₆H₁₂O₆ (glucose).",
+  "A": "C₄H₈O₂ has mass 88.",
+  "B": "C₄H₈O₃ has mass 104.",
+  "C": "C₆H₁₀O₅ does not fit CH₂O."
+ },
+ "chem-400": {
+  "why": "MO shows M has valency 2; X₂O shows X has valency 1. Combining them gives MX₂.",
+  "B": "M₂X would need M to have valency 1.",
+  "C": "MX would need equal valencies.",
+  "D": "M₃X₂ would need different valencies."
+ },
+ "chem-401": {
+  "why": "Sewage is organic waste, so bacteria can break it down naturally: it is biodegradable.",
+  "B": "Most plastics are not broken down by microbes.",
+  "C": "Metal scrap is not broken down by living things.",
+  "D": "Lead compounds persist and are toxic."
+ },
+ "chem-402": {
+  "why": "In SO₂, S = +4 (since 2O = −4). In H₂SO₄, S = +6. So sulphur goes from +4 to +6 (it is oxidised).",
+  "A": "Sulphur starts at +4, not +2.",
+  "C": "Sulphur starts at +4, not 0.",
+  "D": "The numbers are wrong at both ends."
+ },
+ "chem-403": {
+  "why": "Enzymes break starch down fully into glucose units.",
+  "B": "Maltose is formed part-way.",
+  "C": "Sucrose is not made from starch.",
+  "D": "Fructose is not a unit of starch."
+ },
+ "chem-404": {
+  "why": "Sodium reacts with water at room temperature, quickly and vigorously, giving NaOH and hydrogen.",
+  "A": "This needs red-hot carbon.",
+  "B": "This needs heating.",
+  "C": "This needs high temperature, high pressure and a catalyst (the Haber process)."
+ },
+ "chem-405": {
+  "why": "The electrons occupy shells 1, 2 and 3, so there are three principal shells (this is sodium).",
+  "A": "Electrons are in more than shell 1.",
+  "B": "The 3s electron is in a third shell.",
+  "D": "Nothing is in shell 4."
+ },
+ "chem-406": {
+  "why": "Ionic compounds have strong forces between ions, so they hardly evaporate: their vapour pressures are low, not high.",
+  "A": "True: they form crystals.",
+  "B": "True: they dissolve in polar solvents such as water.",
+  "D": "True: they have high melting and boiling points."
+ },
+ "chem-407": {
+  "why": "Compounds with the same molecular formula but different structures are isomers.",
+  "A": "Allotropy is for elements.",
+  "B": "Polymorphism is one substance with different crystal forms.",
+  "C": "Polymers are long chains of repeating units."
+ },
+ "chem-408": {
+  "why": "Iodine crystals are made of I₂ molecules held together only by weak van der Waals forces, which is why iodine sublimes easily.",
+  "A": "Sodium chloride is held by ionic bonds.",
+  "B": "Ice is held by hydrogen bonds.",
+  "C": "Diamond is held by covalent bonds throughout."
+ },
+ "chem-409": {
+  "why": "Charge = 4.0 × 3600 = 14 400 C = 0.149 F. Cu²⁺ needs 2 F per mole, so 0.0746 mol × 64 ≈ 4.8 g.",
+  "A": "3.2 g does not follow.",
+  "C": "6.4 g does not follow.",
+  "D": "48 g is ten times too much."
+ },
+ "chem-410": {
+  "why": "Freezing turns a liquid into an ordered solid, so disorder (entropy) decreases.",
+  "B": "Solid carbon turning into a gas increases entropy.",
+  "C": "One gas molecule becomes two, so entropy increases.",
+  "D": "Dissolving spreads the ions out, so entropy increases."
+ },
+ "chem-411": {
+  "why": "Chlorine kills germs in water: it is a germicide.",
+  "B": "Decolourising is done by charcoal.",
+  "C": "Chlorine is an oxidant, not an antioxidant.",
+  "D": "Coagulation is done by alum."
+ },
+ "chem-412": {
+  "why": "Charge = 10 × 965 = 9650 C = 0.1 F. Cu²⁺ needs 2 F per mole, so 0.05 mol.",
+  "A": "0.005 is ten times too small.",
+  "B": "0.025 is half.",
+  "D": "1.00 does not follow."
+ },
+ "chem-413": {
+  "why": "Small amounts of transition metal oxides (chromium in ruby, iron and titanium in sapphire) give these gems their colour.",
+  "A": "Group IV elements do not colour them.",
+  "B": "Group I metals do not colour them.",
+  "D": "Alkaline earth metals do not colour them."
+ },
+ "chem-414": {
+  "why": "Adding concentrated HCl increases a product, which shifts the equilibrium to the left and dissolves the CaC₂O₄.",
+  "A": "Stirring does not shift the equilibrium.",
+  "B": "More CaCl₂ makes more precipitate.",
+  "C": "More acid reactant makes more precipitate."
+ },
+ "chem-415": {
+  "why": "Ethane (C₂H₆) is saturated, with no double or triple bond, so it does not decolourise bromine water.",
+  "B": "Ethene has C=C and decolourises it.",
+  "C": "Ethyne has C≡C and decolourises it.",
+  "D": "Propyne has C≡C and decolourises it."
+ },
+ "chem-416": {
+  "why": "Moles = 0.4 × 2.0 = 0.8. Final volume = 0.8 ÷ 0.20 = 4.0 dm³ = 4000 cm³. Water to add = 4000 − 400 = 3600 cm³.",
+  "A": "600 cm³ does not follow.",
+  "B": "800 cm³ does not follow.",
+  "C": "1000 cm³ does not follow."
+ },
+ "chem-417": {
+  "why": "Oxidising power increases up the group: iodine is weakest and fluorine strongest. I < Br < Cl < F.",
+  "A": "This is the reverse.",
+  "C": "Cl and Br are in the wrong order.",
+  "D": "Br and I are in the wrong order."
+ },
+ "chem-418": {
+  "why": "Na₂O₂ contains the peroxide ion O₂²⁻ (oxygen at −1).",
+  "B": "CuO is a normal oxide.",
+  "C": "Pb₃O₄ is a mixed oxide.",
+  "D": "Fe₂O₃ is a normal oxide."
+ },
+ "chem-419": {
+  "why": "Alkaline pyrogallol absorbs oxygen, so it removes oxygen from air.",
+  "A": "CO₂ is removed by an alkali such as KOH.",
+  "C": "Water vapour is removed by drying agents.",
+  "D": "Nitrogen is not absorbed."
+ },
+ "chem-420": {
+  "why": "An acid in water produces hydroxonium (H₃O⁺) ions.",
+  "A": "Salts form when acids react with bases.",
+  "B": "Acids do not produce oxygen.",
+  "C": "Fizzing happens only with metals or carbonates."
+ },
+ "chem-421": {
+  "why": "The cathode is negative, so positive ions (cations) such as Zn²⁺ move to it.",
+  "B": "Chloride ions are negative and go to the anode.",
+  "C": "Sulphide ions are negative.",
+  "D": "Sulphate ions are negative."
+ },
+ "chem-422": {
+  "why": "Mn goes from +7 in MnO₄⁻ to +4 in MnO₂, gaining 3 electrons. So x = 3. (Charge check: −1 + 4 − 3 = 0.)",
+  "A": "2 electrons do not balance.",
+  "C": "4 electrons do not balance.",
+  "D": "7 is the oxidation number, not the electrons gained."
+ },
+ "chem-423": {
+  "why": "A negative ΔH means heat is given out to the surroundings: an exothermic reaction.",
+  "A": "ΔH says nothing about speed.",
+  "C": "Spontaneity depends on ΔG.",
+  "D": "ΔH does not decide reversibility."
+ },
+ "chem-424": {
+  "why": "A reaction is spontaneous when the free energy change ΔG is negative.",
+  "A": "Concentration affects rate, not spontaneity.",
+  "B": "Temperature enters ΔG but does not decide it alone.",
+  "D": "Pressure does not decide it alone."
+ },
+ "chem-425": {
+  "why": "Hardness comes from calcium (Ca²⁺) and magnesium (Mg²⁺) ions.",
+  "A": "Zinc ions do not cause hardness.",
+  "B": "Copper and sodium ions do not cause hardness.",
+  "D": "Sodium ions do not cause hardness."
+ },
+ "chem-426": {
+  "why": "In rusting, iron is oxidised and oxygen is reduced: a redox reaction.",
+  "A": "Deliquescence is absorbing water until dissolving.",
+  "B": "Rusting forms a new compound; it does not split one.",
+  "C": "No metal is displaced from a compound."
+ },
+ "chem-427": {
+  "why": "Aluminium is extracted by electrolysis of alumina purified from bauxite.",
+  "A": "Magnetite is an iron ore.",
+  "B": "Cryolite is a solvent used in the process, not the ore.",
+  "D": "Cassiterite is a tin ore."
+ },
+ "chem-428": {
+  "why": "'Malleable' means able to be hammered or beaten into sheets without breaking, because layers of metal atoms can slide over each other.",
+  "A": "Heat conduction is a different property.",
+  "B": "Electrical conduction is a different property.",
+  "D": "Being alloyable is a different property."
+ },
+ "chem-429": {
+  "why": "Benzene usually undergoes substitution (keeping its stable ring), but under special conditions it can also undergo addition, for example with hydrogen.",
+  "B": "Pentane only undergoes substitution.",
+  "C": "Propene mainly undergoes addition.",
+  "D": "Hexane only undergoes substitution."
+ },
+ "chem-430": {
+  "why": "Heating coal without air gives coke, coal gas, coal tar and ammoniacal liquor, a liquid product.",
+  "A": "Kerosene comes from crude oil.",
+  "B": "Ethanol comes from fermentation.",
+  "D": "Paraffin oil comes from crude oil."
+ },
+ "chem-431": {
+  "why": "Boiling point rises with chain length because of stronger van der Waals forces. Pentane (C₅) is the largest here.",
+  "B": "Ethane (C₂) boils lowest.",
+  "C": "Propane (C₃) boils lower.",
+  "D": "Butane (C₄) boils lower than pentane."
+ },
+ "chem-432": {
+  "why": "Silver halides such as silver chloride are light-sensitive, so they are used in photography.",
+  "A": "Aluminium chloride is not light-sensitive.",
+  "B": "Zinc chloride is not light-sensitive.",
+  "D": "Mercury(II) chloride is not used in photography."
+ },
+ "chem-433": {
+  "why": "24.0 g of magnesium is 1 mol, which contains 6.02 × 10²³ atoms.",
+  "A": "Half a mole would be 12 g.",
+  "C": "Two moles would be 48 g.",
+  "D": "Three moles would be 72 g."
+ },
+ "chem-434": {
+  "why": "Crystallising sulphur from carbon disulphide at room temperature gives rhombic (octahedral) sulphur.",
+  "A": "Plastic sulphur forms when molten sulphur is poured into cold water.",
+  "B": "Amorphous sulphur has no crystal form.",
+  "D": "Monoclinic sulphur forms from molten sulphur above 96 °C."
+ },
+ "chem-435": {
+  "why": "−92 kJ is released when 2 mol of NH₃ form. Per mole, ΔHf = −92 ÷ 2 = −46 kJ mol⁻¹.",
+  "B": "−184 doubles instead of halving.",
+  "C": "−92 is for 2 mol.",
+  "D": "The sign is wrong."
+ },
+ "chem-436": {
+  "why": "Brass is copper with zinc, not tin. Copper with tin is bronze. So D is not true.",
+  "A": "True: tin is in Group 14 (p-block).",
+  "B": "True: tin comes from cassiterite.",
+  "C": "True: tin plating protects iron cans."
+ },
+ "chem-437": {
+  "why": "9.0 g Al = 1/3 mol. Al³⁺ needs 3 F per mole, so 1 F was passed. 1 F deposits 0.5 mol Cu (Cu²⁺) = 32 g.",
+  "A": "64 g needs 2 F.",
+  "C": "7.1 g does not follow.",
+  "D": "6.4 g does not follow."
+ },
+ "chem-438": {
+  "why": "X (2,8,1) has 1 outer electron: Group 1. Y fills up to the 4th shell (4s²), so it is in Period 4.",
+  "A": "Y uses four shells, so it is in Period 4.",
+  "C": "X has 1 outer electron, so Group 1.",
+  "D": "X is Group 1, not Group 3."
+ },
+ "chem-439": {
+  "why": "A reaction is spontaneous when ΔG = ΔH − TΔS is negative.",
+  "A": "This expression is not meaningful.",
+  "B": "Positive ΔG means not spontaneous.",
+  "D": "ΔS = 0 does not decide spontaneity."
+ },
+ "chem-440": {
+  "why": "Magnalium is aluminium and magnesium, with no copper.",
+  "B": "Duralumin contains copper.",
+  "C": "Bronze is copper and tin.",
+  "D": "Brass is copper and zinc."
+ },
+ "chem-441": {
+  "why": "Moles = concentration × volume = 0.01 × 0.5 = 0.005 mol.",
+  "B": "0.05 is ten times too much.",
+  "C": "0.5 forgets the concentration.",
+  "D": "5 does not follow."
+ },
+ "chem-442": {
+  "why": "A strong acid is one that ionises completely in water. Sulphuric acid does.",
+  "A": "Basicity does not decide strength.",
+  "B": "Concentration is different from strength.",
+  "D": "This is not the definition of a strong acid."
+ },
+ "chem-443": {
+  "why": "Nitric acid is strongly oxidising, so it oxidises any hydrogen formed to water and gives nitrogen oxides instead.",
+  "A": "Volatility is not the reason.",
+  "C": "An oxide layer forms only with some metals.",
+  "D": "Soluble salts do not stop hydrogen forming."
+ },
+ "chem-444": {
+  "why": "Ammonia is basic, so it is dried with a basic drying agent: calcium oxide (quicklime).",
+  "A": "Sulphuric acid reacts with ammonia.",
+  "C": "Calcium chloride forms a compound with ammonia.",
+  "D": "P₂O₅ is acidic and reacts with ammonia."
+ },
+ "chem-445": {
+  "why": "Sodium chloride crystals contain no water of crystallisation.",
+  "A": "Sodium carbonate forms Na₂CO₃·10H₂O.",
+  "B": "Copper sulphate forms CuSO₄·5H₂O.",
+  "C": "Magnesium sulphate forms MgSO₄·7H₂O."
+ },
+ "chem-446": {
+  "why": "The zwitterion has an acidic group (−NH₃⁺ can give H⁺) and a basic group (−COO⁻ can accept H⁺), so it can act as a weak acid or a weak base (amphoteric).",
+  "A": "It is not soluble in all liquids.",
+  "C": "It does form salts with mineral acids.",
+  "D": "It is not highly acidic."
+ },
+ "chem-447": {
+  "why": "Hydrogen is flammable, so it can never be used to put out fires.",
+  "A": "Hydrogen is used to make ammonia (Haber process).",
+  "B": "Hydrogen is used to make hydrochloric acid.",
+  "D": "Hydrogen is used to turn coal into liquid fuels."
+ },
+ "chem-448": {
+  "why": "A mass spectrometer separates atoms by mass, showing each isotope and how abundant it is.",
+  "A": "A balance cannot separate isotopes.",
+  "B": "A cathode ray tube does not separate isotopes.",
+  "D": "A Geiger counter only detects radiation."
+ },
+ "chem-449": {
+  "why": "Hardness is caused by dissolved ions, which pass straight through a filter. Filtration does not change hardness.",
+  "A": "Washing soda precipitates Ca²⁺ and Mg²⁺.",
+  "B": "Soap reacts with hardness ions (forming scum) and so reduces hardness.",
+  "C": "Ion exchange swaps Ca²⁺ and Mg²⁺ for Na⁺."
+ },
+ "chem-450": {
+  "why": "Group I nitrates decompose only to the nitrite and oxygen: 2YNO₃ → 2YNO₂ + O₂.",
+  "A": "Y₂O would form only with stronger heating, as with lithium.",
+  "C": "Y₂O₃ is not formed.",
+  "D": "The formula Y(NO₂)₂ is wrong for a Group I metal."
+ },
+ "chem-451": {
+  "why": "Calcium chloride and sodium hydroxide both absorb so much water from the air that they dissolve in it: both are deliquescent.",
+  "A": "Concentrated H₂SO₄ is hygroscopic (it absorbs water but is already a liquid).",
+  "B": "Epsom salt crystals are not deliquescent.",
+  "D": "CuO and NaCl are not deliquescent."
+ },
+ "chem-452": {
+  "why": "Producer gas is made by passing air over hot coke. It is mainly nitrogen (from the air) and carbon(II) oxide.",
+  "A": "Oxygen and hydrogen would explode.",
+  "B": "Hydrogen and nitrogen is the Haber process feed.",
+  "C": "Nitrogen and oxygen is simply air."
+ },
+ "chem-453": {
+  "why": "Adding hydrogen across the C=C bond (with a nickel catalyst) turns an alkene into an alkane: hydrogenation.",
+  "A": "Halogenation gives a dihaloalkane.",
+  "B": "Hydrolysis uses water to split compounds.",
+  "C": "Dehydration removes water, for example making alkenes from alcohols."
+ },
+ "chem-454": {
+  "why": "Helium exists as single atoms (monatomic), like all noble gases.",
+  "A": "Nitrogen is N₂.",
+  "C": "Hydrogen is H₂.",
+  "D": "Fluorine is F₂."
+ },
+ "chem-455": {
+  "why": "The 1s orbital is the lowest energy level, closest to the nucleus.",
+  "A": "The two 1s electrons have opposite spins (Pauli principle).",
+  "B": "They are the hardest to remove.",
+  "D": "1s is lower in energy than 2s."
+ },
+ "chem-456": {
+  "why": "Excess acidified dichromate fully oxidises ethanol, first to ethanal and then to ethanoic acid.",
+  "A": "Ethanal forms only with limited oxidant, distilled off quickly.",
+  "B": "An ester needs an acid and an alcohol.",
+  "D": "Ethyne is not formed."
+ },
+ "chem-457": {
+  "why": "8 g of H₂ = 4 mol. 2 mol releases 571.7 kJ, so 4 mol releases 2 × 571.7 = 1143.4 kJ.",
+  "A": "1142.9 is a slip in arithmetic.",
+  "B": "571.7 kJ is for 2 mol only.",
+  "D": "285.9 kJ is for 1 mol only."
+ },
+ "chem-458": {
+  "why": "Molar mass is not something you can use to separate solids physically. Melting point, solubility and particle size can all be used.",
+  "A": "Melting point can separate solids (for example by melting one).",
+  "B": "Solubility differences are used (dissolve and filter).",
+  "C": "Particle size differences are used (sieving)."
+ },
+ "chem-459": {
+  "why": "Ethene is unsaturated: its C=C double bond can open up to add other atoms, so it mainly undergoes addition reactions.",
+  "A": "Being a gas does not decide the reaction type.",
+  "B": "Alkanes are hydrocarbons too but undergo substitution.",
+  "D": "Polymerisation is itself an addition reaction, a result of unsaturation."
+ },
+ "chem-460": {
+  "why": "An alkanoic acid and an alkanol, with a mineral acid catalyst, react to give an ester: esterification.",
+  "A": "Saponification is fats with alkali making soap.",
+  "B": "Hydrolysis breaks esters down.",
+  "C": "Polymerisation joins many monomers."
+ },
+ "chem-461": {
+  "why": "Esters (alkanoates) have pleasant fruity smells and are used in flavourings and perfumes.",
+  "B": "Ketones are mainly solvents.",
+  "C": "Alkanes are fuels.",
+  "D": "Complex sugars are foods."
+ },
+ "chem-462": {
+  "why": "Diamond is the hardest natural substance, so it is used to cut and grind other materials.",
+  "A": "Its high melting point is not why it is an abrasive.",
+  "B": "Durability alone is not the reason.",
+  "C": "Lustre is for jewellery."
+ },
+ "chem-463": {
+  "why": "Petrol is a mixture of hydrocarbons, mainly alkanes of about C₅ to C₁₀.",
+  "A": "Petrol is not made of polymers.",
+  "B": "Esters are not the main part.",
+  "D": "Alcohols are not the main part."
+ },
+ "chem-464": {
+  "why": "Removing water from ethanol (with hot concentrated H₂SO₄ or alumina) gives ethene.",
+  "A": "Ethanoic acid comes from oxidation.",
+  "B": "Propane-1,2,3-triol is glycerol.",
+  "D": "Ethanal comes from partial oxidation."
+ },
+ "chem-465": {
+  "why": "Alkanols react with sodium to give sodium alkoxide and hydrogen gas.",
+  "B": "No oxygen is produced.",
+  "C": "No methane is produced.",
+  "D": "No ethyne is produced."
+ },
+ "chem-466": {
+  "why": "Propanoic acid + methanol gives the ester methyl propanoate, CH₃CH₂COOCH₃, plus water.",
+  "B": "That is ethyl propanoate, which needs ethanol.",
+  "C": "That is butanoic acid.",
+  "D": "That is propanol."
+ },
+ "chem-467": {
+  "why": "Fehling's solution gives a brick-red precipitate with reducing sugars such as glucose.",
+  "A": "Starch is tested with iodine.",
+  "C": "Fehling's detects reducing agents, not oxidising agents.",
+  "D": "Acids are tested with indicators or carbonates."
+ },
+ "chem-468": {
+  "why": "Butane (CH₃CH₂CH₂CH₃) is a gas used as cooking and lighter fuel (in LPG).",
+  "A": "Ethyl ethanoate is a liquid solvent.",
+  "C": "Chloroform is a liquid solvent.",
+  "D": "Propanoic acid is a liquid acid."
+ },
+ "chem-469": {
+  "why": "Elements are arranged by atomic number, the number of protons.",
+  "A": "Density does not decide position.",
+  "B": "Atomic radius is a trend, not the basis.",
+  "C": "Early tables used relative atomic mass, but the modern table uses atomic number."
+ },
+ "chem-470": {
+  "why": "1s² 2s² 2p⁶ 3s² 3p⁶ is argon (2,8,8), a noble gas with a full outer shell.",
+  "A": "1s² 2s² is beryllium.",
+  "B": "2p⁴ is oxygen.",
+  "D": "2p² is carbon."
+ },
+ "chem-471": {
+  "why": "Energy of motion is kinetic energy.",
+  "A": "Potential energy is stored energy.",
+  "B": "Free energy decides spontaneity.",
+  "C": "Bond energy is stored in bonds."
+ },
+ "chem-472": {
+  "why": "Potassium carbonate is very stable and does not decompose on ordinary heating.",
+  "A": "NaHCO₃ decomposes, giving CO₂.",
+  "C": "MgCO₃ decomposes into MgO and CO₂.",
+  "D": "Ca(HCO₃)₂ decomposes into CaCO₃."
+ },
+ "chem-473": {
+  "why": "The first ionisation energy is the energy to remove one electron from each gaseous atom: X(g) → X⁺(g) + e⁻.",
+  "A": "This is the second ionisation, and in solution.",
+  "B": "This is the reverse of electron affinity.",
+  "C": "This is the second ionisation energy."
+ },
+ "chem-474": {
+  "why": "Sulphur in H₂S goes from −2 to 0, so H₂S loses electrons and is oxidised. It reduces the sulphuric acid, so it acts as a reducing agent.",
+  "B": "No bleaching happens.",
+  "C": "No water is removed.",
+  "D": "No sulphonation happens."
+ },
+ "chem-475": {
+  "why": "The −OH groups of alkanols form hydrogen bonds between molecules, which need extra energy to break, so boiling points are high.",
+  "B": "Metallic bonding is only in metals.",
+  "C": "Covalent bonds are inside molecules, not between them.",
+  "D": "Alkanols are not ionic."
+ },
+ "chem-476": {
+  "why": "Salt is not used to treat polluted water; that uses chlorine, alum and filtration.",
+  "B": "Salt preserves food.",
+  "C": "Salt separates soap from glycerol (salting out).",
+  "D": "Electrolysis of brine makes chlorine."
+ },
+ "chem-477": {
+  "why": "Ammonia reduces hot copper(II) oxide to copper and is itself oxidised to nitrogen gas: 2NH₃ + 3CuO → 3Cu + N₂ + 3H₂O.",
+  "A": "No oxygen is released.",
+  "C": "Hydrogen ends up in water.",
+  "D": "N₂O is not formed."
+ },
+ "chem-478": {
+  "why": "Silicon is in Group 14 (IV), so it is not a halogen. The halogens are in Group 17.",
+  "B": "Fluorine is a halogen.",
+  "C": "Astatine is a halogen.",
+  "D": "Bromine is a halogen."
+ },
+ "chem-479": {
+  "why": "Tin is extracted by reducing its oxide with carbon, not by electrolysis.",
+  "A": "Potassium is extracted by electrolysis.",
+  "B": "Calcium is extracted by electrolysis.",
+  "C": "Sodium is extracted by electrolysis."
+ },
+ "chem-480": {
+  "why": "Cracking breaks the large molecules in diesel oil into smaller ones in the petrol range.",
+  "A": "Distillation only separates what is already there.",
+  "C": "Catalysts help cracking, but the process is cracking.",
+  "D": "Polymerisation makes molecules bigger."
+ },
+ "chem-481": {
+  "why": "5.05 ÷ 101 = 0.05 mol in 0.05 dm³, giving 1.0 mol dm⁻³.",
+  "B": "1.5 does not follow.",
+  "C": "2.0 does not follow.",
+  "D": "2.5 does not follow."
+ },
+ "chem-482": {
+  "why": "Dissolving ammonium chloride takes in heat from the surroundings (endothermic), so the tube feels cold.",
+  "A": "Being unsaturated does not cause cooling.",
+  "B": "Nothing sublimes here.",
+  "C": "No ammonia is given off on simple dissolving."
+ },
+ "chem-483": {
+  "why": "Zinc is higher in the reactivity series than copper, so it displaces copper from its salt.",
+  "A": "Being a transition element is not the reason.",
+  "B": "Copper's reactivity does not explain it; zinc's greater reactivity does.",
+  "C": "It is about which metal is more reactive."
+ },
+ "chem-484": {
+  "why": "Solder, used for joining metal and plumbing, is an alloy of lead and tin.",
+  "B": "Iron and carbon is steel.",
+  "C": "Copper and tin is bronze.",
+  "D": "Aluminium and copper is duralumin."
+ },
+ "chem-485": {
+  "why": "Only V is a solid (s). Filtering leaves the solid on the filter paper; the solution passes through and the gas escapes.",
+  "A": "P is in solution, so it passes through.",
+  "B": "Q is in solution.",
+  "D": "T is a gas."
+ },
+ "chem-486": {
+  "why": "Chlorine passed over slaked lime (calcium hydroxide) forms bleaching powder, CaOCl₂.",
+  "B": "Chlorinated water is chlorine in water.",
+  "C": "Hydrochloric acid is not the product.",
+  "D": "HOCl forms in water, not with lime."
+ },
+ "chem-487": {
+  "why": "Silver nitrate decomposes on heating to silver metal, nitrogen(IV) oxide and oxygen.",
+  "A": "Sodium nitrate gives sodium nitrite.",
+  "B": "Potassium nitrate gives potassium nitrite.",
+  "D": "Lead nitrate gives lead(II) oxide."
+ },
+ "chem-488": {
+  "why": "Washing soda (Na₂CO₃·10H₂O) removes Ca²⁺ and Mg²⁺ as insoluble carbonates, softening the water.",
+  "B": "Copper sulphate does not soften water.",
+  "C": "Magnesium sulphate causes hardness.",
+  "D": "Calcium chloride causes hardness."
+ },
+ "chem-489": {
+  "why": "Iron is extracted by reducing its ore with carbon(II) oxide in a blast furnace, not by electrolysis.",
+  "B": "Sodium is extracted by electrolysis.",
+  "C": "Calcium is extracted by electrolysis.",
+  "D": "Magnesium is extracted by electrolysis."
+ },
+ "chem-490": {
+  "why": "Bauxite (hydrated aluminium oxide) is the ore of aluminium.",
+  "A": "Haematite is an iron ore.",
+  "B": "Magnetite is an iron ore.",
+  "C": "Siderite is an iron ore."
+ },
+ "chem-491": {
+  "why": "Mass number = protons + neutrons = 17 + 18 = 35.",
+  "A": "17 is the atomic number.",
+  "B": "18 is the number of neutrons.",
+  "C": "34 is protons + electrons."
+ },
+ "chem-492": {
+  "why": "R is an alkali metal, so ROH is a strong alkali like NaOH, with pH above 7.",
+  "A": "Alkali metal hydroxides are alkaline.",
+  "B": "They are not acidic.",
+  "C": "Their solutions are colourless."
+ },
+ "chem-493": {
+  "why": "Downward delivery (upward displacement of air) is for gases denser than air. Chlorine is about 2.5 times denser than air.",
+  "B": "Oxygen is collected over water.",
+  "C": "Ammonia is lighter than air (upward delivery).",
+  "D": "Hydrogen is lighter than air."
+ },
+ "chem-494": {
+  "why": "Steam over red-hot carbon gives water gas: C + H₂O → CO + H₂.",
+  "A": "Carbonic acid is not formed.",
+  "B": "Oxygen is not released.",
+  "D": "CO₂ is not the main product here."
+ },
+ "chem-495": {
+  "why": "Moist SO₂ bleaches by reduction: it removes oxygen from dyes. The colour may return as air re-oxidises them.",
+  "B": "Chlorine bleaches by oxidation.",
+  "C": "Hydration does not bleach.",
+  "D": "Adsorption is how charcoal decolourises."
+ },
+ "chem-496": {
+  "why": "A mordant fixes a dye to fabric. Aluminium hydroxide binds to both the fibre and the dye.",
+  "A": "It is a hydroxide, not a salt.",
+  "B": "It is not itself a dye.",
+  "D": "It holds the dye; it does not disperse it."
+ },
+ "chem-497": {
+  "why": "Alloys are made by melting the metals together and letting the mixture cool and solidify.",
+  "A": "Electroplating coats one metal on another.",
+  "B": "Welding joins pieces.",
+  "C": "Reducing mixed oxides is not the usual method."
+ },
+ "chem-498": {
+  "why": "Transition metals have electrons in d orbitals close in energy to the outer s electrons, so different numbers can be lost, giving variable oxidation states.",
+  "B": "Many elements have s electrons without variable states.",
+  "C": "p electrons are not the reason.",
+  "D": "Partly filled p orbitals are not the reason."
+ },
+ "chem-499": {
+  "why": "Ethyne burning in oxygen releases a great deal of heat (about 3000 °C), enough to melt and weld iron.",
+  "A": "It melts the iron; it does not make it solidify.",
+  "B": "A pop is the hydrogen test.",
+  "D": "Ethyne does not dissociate like this."
+ },
+ "chem-500": {
+  "why": "An alkyl group is an alkane minus one hydrogen: CₙH₂ₙ₊₁, such as CH₃ (methyl) or C₂H₅ (ethyl).",
+  "B": "CₙH₂ₙ is the alkene formula.",
+  "C": "CₙH₂ₙ₊₂ is the alkane formula.",
+  "D": "CₙH₂ₙ₋₂ is the alkyne formula."
+ }
+}

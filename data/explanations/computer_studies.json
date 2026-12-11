@@ -1,0 +1,3020 @@
+{
+ "cs-001": {
+  "why": "A word processor, such as Microsoft Word, lets you type (write), change (edit) and print text. Since it can do all three, all of these is correct.",
+  "A": "Writing is only one of its functions.",
+  "B": "Editing is only one of its functions.",
+  "C": "Printing is only one of its functions."
+ },
+ "cs-002": {
+  "why": "An assembler translates assembly language (short codes like MOV and ADD) into machine language (binary) that the computer can run.",
+  "A": "BASIC is a high-level language, translated by an interpreter or compiler.",
+  "B": "High-level languages are translated by compilers or interpreters.",
+  "D": "An assembler goes down to machine code, not up to a high-level language."
+ },
+ "cs-003": {
+  "why": "Booting means starting the computer and loading the operating system into memory. Without an operating system, there is nothing to load, so the computer cannot boot.",
+  "A": "A compiler translates programs. It is not needed to start up.",
+  "B": "A loader is part of the boot process, but the operating system is what must be present.",
+  "D": "An assembler translates assembly code. It is not needed to start up."
+ },
+ "cs-004": {
+  "why": "Caps Lock switches typing between capital (upper case) and small (lower case) letters.",
+  "A": "Page Up moves to the previous page.",
+  "B": "The Delete key removes items.",
+  "D": "The Spacebar adds spaces."
+ },
+ "cs-005": {
+  "why": "Backspace deletes the character to the left of the cursor.",
+  "A": "Arrow keys move the cursor.",
+  "B": "Enter starts a new line or confirms a command.",
+  "D": "Esc cancels an action."
+ },
+ "cs-006": {
+  "why": "WAN stands for Wide Area Network, a network that covers a large area such as a country or the whole world.",
+  "A": "World application network is not a real term.",
+  "C": "Wide acreage network is not a real term.",
+  "D": "Work arrangement network is not a real term."
+ },
+ "cs-007": {
+  "why": "IP stands for Internet Protocol, the set of rules for addressing and sending data across the Internet. An IP address identifies each device.",
+  "B": "An IP address is not a password.",
+  "C": "International processing is not what IP means.",
+  "D": "Internet processing is not what IP means."
+ },
+ "cs-008": {
+  "why": "Primary, main and internal memory are three names for the same thing: the memory directly used by the CPU (RAM and ROM). External memory is secondary storage, like flash drives, so it is the odd one out.",
+  "A": "Primary memory is the same as main memory.",
+  "B": "Main memory is the same as primary memory.",
+  "D": "Internal memory is the same as primary memory."
+ },
+ "cs-009": {
+  "why": "Non-volatile storage keeps its data when power is off. Examples are hard disks, flash drives and ROM.",
+  "A": "Volatile storage, like RAM, loses data when power is off.",
+  "C": "Sequential describes the order of access, not data retention.",
+  "D": "Direct describes the access method, not data retention."
+ },
+ "cs-010": {
+  "why": "Inventory software tracks stock levels. This helps businesses plan, buy (purchase) and distribute goods. It assists with all of these.",
+  "A": "Distribution is only one use.",
+  "B": "Purchasing is only one use.",
+  "C": "Planning is only one use."
+ },
+ "cs-011": {
+  "why": "Encryption scrambles a message so only the intended receiver, who has the key, can read it. This keeps it safe from third parties.",
+  "A": "Spam filters deal with spam, not encryption.",
+  "B": "Digital signatures identify the sender.",
+  "D": "Encryption hides meaning. It does not help interpret it."
+ },
+ "cs-012": {
+  "why": "Cracking is breaking into computer systems or breaking software protection illegally. It is a computer crime.",
+  "A": "Cracking is not a website service.",
+  "B": "Transcription is converting speech to text.",
+  "D": "Data security protects against cracking. It does not include it."
+ },
+ "cs-013": {
+  "why": "A file is a named unit of stored information, such as a document, picture or program, kept together on a storage device.",
+  "A": "A program is one type of file, not the definition of a file.",
+  "B": "Files can hold more than text.",
+  "D": "A computer file is digital, not paper."
+ },
+ "cs-014": {
+  "why": "NAND means NOT AND. AND gives 1 only when all inputs are 1, so NAND gives 0 only then. If any input is 0, NAND gives 1.",
+  "B": "NAND gives 1 for all 0s, but also whenever any input is 0.",
+  "C": "An input of 1 alone does not guarantee 1, since all 1s give 0.",
+  "D": "When all inputs are 1, NAND gives 0."
+ },
+ "cs-015": {
+  "why": "An XOR gate passes one input unchanged when the other input is 0, and inverts it when the other input is 1. So it works as a controlled inverter.",
+  "A": "AND can pass or block a signal but never inverts it.",
+  "B": "OR can pass or force a 1 but never inverts it.",
+  "C": "NAND can invert, but it cannot pass a signal unchanged."
+ },
+ "cs-016": {
+  "why": "In multi-tier systems, the presentation tier is the user interface, the screens and forms end users see and use.",
+  "A": "Model tier is not a standard tier.",
+  "B": "The application tier handles processing behind the scenes.",
+  "C": "The data tier stores the database."
+ },
+ "cs-017": {
+  "why": "The data tier holds the database and the query language (such as SQL) used to store and fetch data.",
+  "A": "The application tier handles business logic.",
+  "C": "The presentation tier is the user interface.",
+  "D": "Model tier is not a standard tier."
+ },
+ "cs-018": {
+  "why": "Java uses English-like words and is far removed from machine code, so it is a high-level language.",
+  "B": "Low-level languages include assembly language.",
+  "C": "Machine language is binary code.",
+  "D": "An algorithm is a set of steps, not a language."
+ },
+ "cs-019": {
+  "why": "A bit (binary digit) can only be 0 or 1, so it has 2 values.",
+  "B": "4 values need 2 bits.",
+  "C": "10 values belong to a decimal digit.",
+  "D": "256 values need 8 bits (a byte)."
+ },
+ "cs-020": {
+  "why": "The radix (base) of a number system is how many digits it uses. Binary uses 0 and 1, so its radix is 2.",
+  "A": "A base cannot be 0.",
+  "B": "Base 1 is not used.",
+  "D": "A base cannot be a fraction."
+ },
+ "cs-021": {
+  "why": "In Gray code, only one bit changes between consecutive numbers. This keeps errors to a minimum when values change.",
+  "A": "Normal binary can change several bits at once.",
+  "C": "Excess-3 is a BCD variant, not minimum-error.",
+  "D": "Octal is a number system, not an error-reducing code."
+ },
+ "cs-022": {
+  "why": "Syntax is the set of grammar rules that decide whether a statement is correctly written in a language.",
+  "B": "An instruction is a single command.",
+  "C": "A program is a complete set of instructions.",
+  "D": "Domain is a different concept."
+ },
+ "cs-023": {
+  "why": "The operating system controls hardware and software and gives the user a way to interact with the computer, such as through a desktop.",
+  "A": "Application software does specific tasks for users.",
+  "B": "The Internet is a network.",
+  "D": "The control unit is part of the CPU and does not interact with users."
+ },
+ "cs-024": {
+  "why": "A scanner uses light sensors to capture images and text from paper and turn them into digital form.",
+  "A": "A keyboard is for typing.",
+  "B": "A plotter prints large drawings.",
+  "D": "An OMR reads only marks, such as shaded answer sheets."
+ },
+ "cs-025": {
+  "why": "Hardcopy is output on paper, which is produced by a printer.",
+  "B": "A card reader is an input device.",
+  "C": "A console is a control terminal.",
+  "D": "A CRT is a screen, which gives softcopy."
+ },
+ "cs-026": {
+  "why": "The CPU is made up of the arithmetic and logic unit (ALU) and the control unit (CU).",
+  "A": "The input unit is separate from the CPU.",
+  "B": "Memory works with the CPU but the core pair is ALU and CU.",
+  "D": "I/O units are separate from the CPU."
+ },
+ "cs-027": {
+  "why": "Data conversion is changing data from one format to another, such as a Word file to PDF.",
+  "B": "Implementation means putting a plan into action.",
+  "C": "Transmission is sending data.",
+  "D": "Transfer is moving data."
+ },
+ "cs-028": {
+  "why": "Delete permission gives the right to remove files and folders.",
+  "A": "Sharing is a separate permission.",
+  "C": "Reading needs read permission.",
+  "D": "Modifying needs write or modify permission."
+ },
+ "cs-029": {
+  "why": "System software, such as the operating system, controls and manages the computer's hardware.",
+  "A": "Utilities are a type of system software, but control is the main job.",
+  "B": "Easier navigation is a side benefit.",
+  "D": "Maintenance is done by utilities, which are a subset."
+ },
+ "cs-030": {
+  "why": "First generation computers used thousands of vacuum tubes. They used huge amounts of power, produced a lot of heat and broke down often, so they were the most expensive to run.",
+  "B": "Transistors (second generation) were cheaper to run.",
+  "C": "Integrated circuits (third generation) were cheaper still.",
+  "D": "Microprocessors (fourth generation) are the cheapest."
+ },
+ "cs-031": {
+  "why": "A linker joins a compiled program with other modules and library routines it needs, producing one program ready to run.",
+  "A": "A loader places the program in memory.",
+  "B": "Relocation is done by the loader.",
+  "D": "Input interfacing is not a linker's job."
+ },
+ "cs-032": {
+  "why": "Switching user keeps your session open in the background, so your programs keep running.",
+  "A": "Logging off closes your programs.",
+  "C": "Shutting down closes everything.",
+  "D": "Rebooting closes everything."
+ },
+ "cs-033": {
+  "why": "Internet Explorer is a web browser, used to view web pages.",
+  "A": "Movies need a media player.",
+  "B": "Music needs a media player.",
+  "C": "Drawing needs a graphics program."
+ },
+ "cs-034": {
+  "why": "LAN stands for Local Area Network, a network covering a small area like a school or office.",
+  "A": "Land area network is not a real term.",
+  "B": "Local arrangement network is not a real term.",
+  "C": "Legal alternative network is not a real term."
+ },
+ "cs-035": {
+  "why": "The Internet links computers all over the world, so it is the largest Wide Area Network.",
+  "A": "A LAN covers a small area.",
+  "B": "A MAN covers a city.",
+  "C": "A CAN covers a campus."
+ },
+ "cs-036": {
+  "why": "ROM (Read Only Memory) is permanent and keeps the start-up instructions (BIOS) even when power is off.",
+  "A": "A network card connects to networks.",
+  "B": "The CPU processes data.",
+  "C": "RAM loses its data when power is off."
+ },
+ "cs-037": {
+  "why": "A menu is a list of options a user can choose from, such as File, Edit and View.",
+  "A": "An icon is a small picture.",
+  "B": "An option is one item in a menu.",
+  "C": "A selection is the act of choosing."
+ },
+ "cs-038": {
+  "why": "Cracking is illegally breaking into a computer or network.",
+  "A": "Security protects systems.",
+  "C": "A virus is harmful software.",
+  "D": "Piracy is illegally copying software."
+ },
+ "cs-039": {
+  "why": "Modem is short for MOdulator-DEModulator. It converts digital signals to analogue signals for sending, and back again.",
+  "A": "A gateway connects different networks.",
+  "B": "A protocol is a set of rules.",
+  "D": "A multiplexer combines several signals into one channel."
+ },
+ "cs-040": {
+  "why": "Updating means changing existing records to new values.",
+  "B": "Insertion means adding new records.",
+  "C": "Deletion means removing records.",
+  "D": "Retrieval means reading records."
+ },
+ "cs-041": {
+  "why": "Supercomputers are the fastest computers, built for heavy calculations like weather forecasting.",
+  "B": "Microcomputers are personal computers.",
+  "C": "Laptops are portable personal computers.",
+  "D": "Mainframes handle many users but are not the fastest."
+ },
+ "cs-042": {
+  "why": "Computer ethics are moral principles that guide how people use computers responsibly.",
+  "A": "Security guidelines are technical, not moral.",
+  "C": "Safety laws are legal rules.",
+  "D": "Computer rules is too general."
+ },
+ "cs-043": {
+  "why": "A worm copies itself and spreads across networks without any user action, slowing networks down.",
+  "A": "A trojan pretends to be useful software and needs the user to run it.",
+  "C": "Spyware secretly collects information.",
+  "D": "A virus needs a user to run an infected file."
+ },
+ "cs-044": {
+  "why": "Microsoft Excel organises data in rows and columns with formulas, so it is a spreadsheet package.",
+  "A": "Word processors, like Word, handle text.",
+  "B": "Graphics packages handle images.",
+  "C": "Database packages, like Access, manage databases."
+ },
+ "cs-045": {
+  "why": "A monitor shows information, so it is an output device. The others send data into the computer.",
+  "A": "A mouse is an input device.",
+  "C": "A keyboard is an input device.",
+  "D": "A joystick is an input device."
+ },
+ "cs-046": {
+  "why": "An integrated package combines several applications, such as a word processor, spreadsheet and database, in one program. Microsoft Works is an example.",
+  "A": "Graphics packages handle images only.",
+  "C": "Multipurpose application is not the standard term.",
+  "D": "Database packages manage data only."
+ },
+ "cs-047": {
+  "why": "The Escape (Esc) key cancels or stops the current action or process.",
+  "A": "Shutting down is done through the Start menu.",
+  "B": "Starting an application is done by double-clicking.",
+  "D": "Deleting is done with the Delete key."
+ },
+ "cs-048": {
+  "why": "Application software helps users do specific jobs, such as writing letters or keeping accounts.",
+  "A": "System software runs the computer itself.",
+  "B": "The operating system is system software.",
+  "D": "Translators convert program code."
+ },
+ "cs-049": {
+  "why": "SMTP (Simple Mail Transfer Protocol) sends email between servers.",
+  "B": "SNMP manages network devices.",
+  "C": "FTP transfers files.",
+  "D": "POP is used to download email from a server to your computer."
+ },
+ "cs-050": {
+  "why": "Hacking is breaking into systems, which is a threat to files, not a security method.",
+  "B": "Passwords protect files.",
+  "C": "Backups protect files.",
+  "D": "Anti-virus software protects files."
+ },
+ "cs-051": {
+  "why": "The CPU cycle is fetch, decode, execute. First, the instruction is fetched from memory.",
+  "A": "Decode comes second.",
+  "B": "Get is not the technical term.",
+  "D": "Execute comes last."
+ },
+ "cs-052": {
+  "why": "Quattro Pro is a spreadsheet program, not a graphics package.",
+  "A": "Freelance is a graphics package.",
+  "C": "CorelDraw is a graphics package.",
+  "D": "Harvard Graphics is a graphics package."
+ },
+ "cs-053": {
+  "why": "Debugging is finding and fixing errors (bugs) in a program.",
+  "A": "Testing finds errors but does not fix them.",
+  "C": "Editing is changing code in general.",
+  "D": "Coding is writing code."
+ },
+ "cs-054": {
+  "why": "Assembly language is a second generation (low-level) language. FORTRAN, COBOL and BASIC are third generation (high-level) languages.",
+  "A": "FORTRAN is third generation.",
+  "B": "COBOL is third generation.",
+  "D": "BASIC is third generation."
+ },
+ "cs-055": {
+  "why": "Pressing Ctrl + Alt + Del together restarts the computer (warm boot), or in Windows opens the security screen with a restart option.",
+  "B": "Ctrl + Del deletes a word.",
+  "C": "Ctrl + Alt + C is not a reboot shortcut.",
+  "D": "Ctrl + Alt alone does nothing."
+ },
+ "cs-056": {
+  "why": "A relational database stores data in tables, which are linked by common fields called keys.",
+  "B": "A network database links records with pointers.",
+  "C": "A hierarchical database uses a tree structure.",
+  "D": "An object-oriented database stores objects."
+ },
+ "cs-057": {
+  "why": "Utility programs help maintain and protect the computer. Anti-virus software is a utility.",
+  "B": "The operating system controls the whole computer.",
+  "C": "Application software does user tasks.",
+  "D": "Translators convert code."
+ },
+ "cs-058": {
+  "why": "Ctrl + N creates a New document.",
+  "B": "Ctrl + O opens a file.",
+  "C": "Ctrl + Q quits some programs.",
+  "D": "Ctrl + M indents in Word."
+ },
+ "cs-059": {
+  "why": "Python variable names may contain letters, digits and underscores, but cannot start with a digit. my_variable follows all the rules.",
+  "A": "The $ symbol is not allowed.",
+  "C": "A hyphen is read as a minus sign.",
+  "D": "A name cannot start with a digit."
+ },
+ "cs-060": {
+  "why": "A nibble is half a byte, which is 4 bits.",
+  "A": "2 bits is not a named unit.",
+  "C": "8 bits is a byte.",
+  "D": "16 bits is a word on some systems."
+ },
+ "cs-061": {
+  "why": "In a bus topology, all devices share one main cable. A star topology needs a separate cable from each device to a central hub, so the bus uses less cable.",
+  "A": "A bus is weaker, since one cable break stops the whole network.",
+  "B": "Being more expensive is not an advantage, and bus is cheaper.",
+  "C": "Removing devices is easier in a star topology."
+ },
+ "cs-062": {
+  "why": "Fifth generation computers aim to use artificial intelligence, so that machines can learn and reason.",
+  "B": "Versatility is not the defining feature.",
+  "C": "Low cost is not the defining feature.",
+  "D": "Microprocessors define the fourth generation."
+ },
+ "cs-063": {
+  "why": "Machine language is written in binary (0s and 1s), the only language the CPU understands directly.",
+  "A": "Hexadecimal is a shorthand for humans, not the machine's form.",
+  "B": "EBCDIC is a character code.",
+  "C": "ASCII is a character code."
+ },
+ "cs-064": {
+  "why": "A wait state is an extra clock cycle the CPU waits for slower memory. Zero wait states means the memory keeps up with the CPU, so their speeds are matched.",
+  "A": "Faster memory would also give zero waits, but the term means they are matched.",
+  "B": "A faster processor would need wait states.",
+  "C": "A slower processor is not what zero wait state means."
+ },
+ "cs-065": {
+  "why": "Using data is the normal purpose of files. It is not an effect of insecurity.",
+  "A": "Corruption is an effect of insecurity.",
+  "C": "Data loss is an effect of insecurity.",
+  "D": "Overwriting is an effect of insecurity."
+ },
+ "cs-066": {
+  "why": "REM (short for remark) adds comments in BASIC and QBASIC. The computer ignores them.",
+  "A": "PRINT shows output.",
+  "C": "CLS clears the screen.",
+  "D": "INPUT accepts data from the user."
+ },
+ "cs-067": {
+  "why": "BCD (Binary Coded Decimal) writes each decimal digit as 4 bits. 1 = 0001, 3 = 0011, 5 = 0101. So 135 = 0001 0011 0101.",
+  "A": "This is 135 written in pure binary, not BCD.",
+  "B": "This is not a correct BCD.",
+  "D": "This is not a correct BCD."
+ },
+ "cs-068": {
+  "why": "A good algorithm is concise (clear, without unnecessary steps) and finite (it must end).",
+  "A": "Verbose means using too many words.",
+  "B": "Lengthy is not a good quality.",
+  "C": "Continuous suggests it never ends."
+ },
+ "cs-069": {
+  "why": "The CPU is made of the control unit, the arithmetic logic unit and primary storage (main memory).",
+  "A": "Secondary storage is outside the CPU.",
+  "B": "Input and output are separate units.",
+  "D": "Processing is what the CPU does, not one of its parts."
+ },
+ "cs-070": {
+  "why": "First generation computers (1940s to 1950s) used vacuum tubes.",
+  "A": "Integrated circuits were used in the third generation.",
+  "B": "Microprocessors were used in the fourth generation.",
+  "C": "Transistors were used in the second generation."
+ },
+ "cs-071": {
+  "why": "Hexadecimal uses 16 symbols (0 to 9 and A to F), so its radix is 16.",
+  "A": "10 is the radix of decimal.",
+  "B": "2 is the radix of binary.",
+  "D": "8 is the radix of octal."
+ },
+ "cs-072": {
+  "why": "Data processing is the work of turning raw data into useful information.",
+  "A": "Collation is putting data in order.",
+  "C": "Analysis is examining data. It is one part of processing.",
+  "D": "Collection is gathering raw data."
+ },
+ "cs-073": {
+  "why": "The CMOS setup (BIOS setup) program lets you set the system date, time, boot order and passwords.",
+  "A": "GRUB is a Linux boot loader.",
+  "B": "Bootstrap is the start-up program.",
+  "D": "BIOS drivers is not the name of the configuration program."
+ },
+ "cs-074": {
+  "why": "The operating system allocates and manages resources such as memory, CPU time and devices.",
+  "A": "Utilities do maintenance tasks.",
+  "B": "Drivers control particular devices.",
+  "C": "Translators convert code."
+ },
+ "cs-075": {
+  "why": "Alt + Tab switches between open windows.",
+  "A": "Alt + F4 closes the active window.",
+  "C": "Ctrl + F opens Find.",
+  "D": "Ctrl + D adds a bookmark or opens the font dialog."
+ },
+ "cs-076": {
+  "why": "When the computer starts, the BIOS runs first and loads the Master Boot Record from the disk. The MBR then starts the operating system.",
+  "B": "Init is a Linux process that runs later.",
+  "C": "The kernel is loaded after the MBR.",
+  "D": "GRUB is a Linux boot loader loaded from the MBR."
+ },
+ "cs-077": {
+  "why": "Mail merge combines one letter with a list of names and addresses to make many personalised copies.",
+  "A": "A template is a pre-designed layout.",
+  "C": "A query searches a database.",
+  "D": "Macros record repeated actions."
+ },
+ "cs-078": {
+  "why": "An Optical Character Reader (OCR) reads printed text and converts it into editable text.",
+  "A": "A scanner alone produces an image, not editable text.",
+  "B": "An OMR reads marks.",
+  "C": "A barcode reader reads barcodes."
+ },
+ "cs-079": {
+  "why": "In MS-DOS, typing /? after a command shows help for that command.",
+  "A": "ATTRIB changes file attributes.",
+  "B": "/S includes subdirectories.",
+  "D": "HELPER is not a DOS command."
+ },
+ "cs-080": {
+  "why": "Information is processed data. An average score is worked out from individual scores, so it is information.",
+  "A": "Recorded observations are raw data.",
+  "C": "A list of items is raw data.",
+  "D": "A single score is raw data."
+ },
+ "cs-081": {
+  "why": "Ctrl + W closes the current document window in Microsoft Word.",
+  "B": "F5 refreshes a web page.",
+  "C": "Ctrl + P opens printing.",
+  "D": "Ctrl + S saves."
+ },
+ "cs-082": {
+  "why": "Inside the computer, transfer speed depends on bus widths and clock speed. Broadband status relates to the internet connection, not internal transfer.",
+  "A": "Address bus width affects internal speed.",
+  "C": "Data bus width affects internal speed.",
+  "D": "Clock speed affects internal speed."
+ },
+ "cs-083": {
+  "why": "The control unit directs and coordinates all other parts of the computer.",
+  "A": "The memory unit stores data.",
+  "C": "The ALU does calculations.",
+  "D": "The accumulator is a register."
+ },
+ "cs-084": {
+  "why": "Micro means one-millionth. One-millionth of a second is a microsecond.",
+  "A": "A nanosecond is one-billionth.",
+  "C": "A millisecond is one-thousandth.",
+  "D": "A picosecond is one-trillionth."
+ },
+ "cs-085": {
+  "why": "Quantitative data is numerical. It can be continuous (measured, like height) or discrete (counted, like number of students).",
+  "B": "Local and foreign are not data types.",
+  "C": "Nominal and ordinal are qualitative types.",
+  "D": "Primary and secondary describe the source, not the type."
+ },
+ "cs-086": {
+  "why": "Data are raw facts and figures. Information is data that has been processed to have meaning.",
+  "A": "This is reversed.",
+  "C": "Information depends on data.",
+  "D": "This is reversed."
+ },
+ "cs-087": {
+  "why": "Area, circumference and perimeter are calculated values, so they are information. A plain shape is just raw data.",
+  "A": "Area is calculated information.",
+  "B": "Circumference is calculated information.",
+  "C": "Perimeter is calculated information."
+ },
+ "cs-088": {
+  "why": "Modern computers are much faster and much smaller than early computers, which filled whole rooms.",
+  "A": "Modern computers are more reliable.",
+  "B": "They are smaller, not larger.",
+  "C": "They are smaller, not larger."
+ },
+ "cs-089": {
+  "why": "A laptop has a battery, so it can work without constant electricity. It is also portable.",
+  "A": "A desktop needs constant power.",
+  "C": "A mainframe is huge and needs constant power.",
+  "D": "A minicomputer needs constant power."
+ },
+ "cs-090": {
+  "why": "EDSAC (1949) was one of the first computers to use the stored program concept, where instructions are kept in memory with data.",
+  "A": "Circuit switching is a networking idea.",
+  "B": "Packet routing is a networking idea.",
+  "C": "Packet switching is a networking idea."
+ },
+ "cs-091": {
+  "why": "1 MB = 1024 KB, 1 KB = 1024 bytes and 1 byte = 8 bits. So 10 MB = 10 × 1024 × 1024 × 8 bits.",
+  "A": "This gives kilobytes, not bits.",
+  "B": "This is missing a factor of 1024.",
+  "C": "This gives bytes, not bits."
+ },
+ "cs-092": {
+  "why": "Primary data is collected or created by the user directly for their own purpose.",
+  "B": "Qualitative refers to the kind of data, not who created it.",
+  "C": "Quantitative refers to the kind of data.",
+  "D": "Secondary data was collected by someone else."
+ },
+ "cs-093": {
+  "why": "A computer works in the order input, process, output: it accepts data, processes it and produces output.",
+  "B": "Producing data is not a step.",
+  "C": "Producing data first is the wrong order.",
+  "D": "The input step is missing."
+ },
+ "cs-094": {
+  "why": "Raw data alone cannot guide decisions. It must be processed into information first.",
+  "A": "Data can be converted to information.",
+  "B": "Data is raw facts and figures.",
+  "C": "Data is unorganised."
+ },
+ "cs-095": {
+  "why": "Supercomputers can perform billions, even trillions, of operations per second.",
+  "A": "They are huge, not single chips.",
+  "B": "They are very expensive.",
+  "D": "They are found in research centres, not homes."
+ },
+ "cs-096": {
+  "why": "A bus is a set of wires that carries data, addresses and control signals between parts of the computer.",
+  "A": "An address identifies a memory location.",
+  "C": "A driver is software.",
+  "D": "A register is a small storage area in the CPU."
+ },
+ "cs-097": {
+  "why": "Each input can be 0 or 1. With 3 inputs, the combinations are 2³ = 8.",
+  "A": "3 is the number of inputs.",
+  "B": "4 is for 2 inputs.",
+  "D": "12 has no basis."
+ },
+ "cs-098": {
+  "why": "The Open command finds and loads a saved file.",
+  "A": "Close shuts a file.",
+  "B": "New creates a new file.",
+  "D": "Save stores a file."
+ },
+ "cs-099": {
+  "why": "Ranges and cells belong to spreadsheets, not presentation packages like PowerPoint.",
+  "A": "Animation is a presentation feature.",
+  "C": "Video and audio are presentation features.",
+  "D": "Slide show is a presentation feature."
+ },
+ "cs-100": {
+  "why": "The CPU sits in a socket on the motherboard, the main circuit board that connects all components.",
+  "A": "Expansion boards plug into the motherboard.",
+  "B": "Expansion slots are on the motherboard.",
+  "C": "Memory chips also connect through the motherboard."
+ },
+ "cs-101": {
+  "why": "A joystick is a hardware input device used for games. Applications are programs, so it is not a computer application.",
+  "A": "Microsoft Word is an application program for creating documents.",
+  "B": "Firefox is an application program, a web browser.",
+  "D": "VLC media player is an application program for playing audio and video."
+ },
+ "cs-102": {
+  "why": "Microsoft Word is a word processor, made for typing, editing and formatting documents.",
+  "A": "Developing applications is done with programming tools, not a word processor.",
+  "C": "Documents are stored on disks or drives. Word creates them but is not the storage.",
+  "D": "Browsing the web is done with a browser such as Chrome or Firefox."
+ },
+ "cs-103": {
+  "why": "Computer applications are programs, and all programs are software.",
+  "A": "Hardware means the physical parts you can touch, like the keyboard and monitor.",
+  "B": "Utilities are a separate kind of system software used for maintenance, such as antivirus or disk cleanup.",
+  "C": "Firmware is software stored permanently inside hardware, such as the BIOS, not ordinary applications."
+ },
+ "cs-104": {
+  "why": "iOS, Ubuntu and Chrome OS are operating systems, and operating systems are system software.",
+  "A": "Utilities are small helper programs like antivirus, not full operating systems.",
+  "C": "Applications run on top of an operating system. They are not the operating system itself.",
+  "D": "Application packages, like Word or Excel, do user tasks. They are not operating systems."
+ },
+ "cs-105": {
+  "why": "The touchpad lets you move the pointer and click with your finger, just like a mouse.",
+  "A": "Arrow keys move the cursor in text but do not replace the pointer and clicks of a mouse.",
+  "B": "A navigation bar is part of a program's screen, not a part of the laptop.",
+  "D": "The keyboard is for typing text, not for pointing and clicking."
+ },
+ "cs-106": {
+  "why": "A PAN (Personal Area Network) connects devices around one person, such as a phone and earbuds, so it is the smallest and most basic network.",
+  "A": "A WAN covers very large areas such as countries. It is the largest, not the most basic.",
+  "B": "A SAN is a special network for storage devices in data centres.",
+  "D": "A MAN covers a whole city, which is much bigger than a PAN."
+ },
+ "cs-107": {
+  "why": "Software is divided into two main parts: system software and application software.",
+  "A": "Three is too many. Utilities and translators are part of system software, not separate main groups.",
+  "B": "Five is too many. The main split is only into system and application software.",
+  "D": "Four is too many. There are only two main classes of software."
+ },
+ "cs-108": {
+  "why": "An operating system is a program, so it is software.",
+  "A": "A joystick is a physical device, so it is hardware.",
+  "B": "A keyboard is a physical input device, so it is hardware.",
+  "D": "A mouse is a physical input device, so it is hardware."
+ },
+ "cs-109": {
+  "why": "A firewall checks network traffic and blocks unsafe connections, so its job is cyber security.",
+  "A": "Service provision is the job of a service provider, not a firewall.",
+  "C": "Internet browsing is done with a web browser.",
+  "D": "Data storage is done by disks and drives, not a firewall."
+ },
+ "cs-110": {
+  "why": "There is no logic gate called DOR. The basic gates are AND, OR, NOT, NAND, NOR, XOR and XNOR.",
+  "A": "XOR (exclusive OR) is a real logic gate.",
+  "B": "OR is one of the basic logic gates.",
+  "C": "AND is one of the basic logic gates."
+ },
+ "cs-111": {
+  "why": "Database Management System is shortened to DBMS, using D, B (from dataBase), M and S.",
+  "A": "DMS leaves out the B from database.",
+  "C": "DMGS is not a standard abbreviation.",
+  "D": "DMSM is not a standard abbreviation."
+ },
+ "cs-112": {
+  "why": "A DBMS is used to create, update, retrieve and manage, that is manipulate, the data in a database.",
+  "A": "Virus detection is the job of antivirus software.",
+  "B": "Cyber security is handled by firewalls and security tools, not mainly a DBMS.",
+  "D": "Storage is done by the database on disk. The DBMS's main job is managing and manipulating that data."
+ },
+ "cs-113": {
+  "why": "Debugging means finding and fixing errors (bugs) in a program's code.",
+  "A": "Debugging fixes errors that are already there. It does not stop them arriving.",
+  "B": "Inserting errors is the opposite of debugging.",
+  "C": "Debugging is done on a program, not on the whole computer."
+ },
+ "cs-114": {
+  "why": "A runtime error happens while the program is running, for example when it tries to divide by zero.",
+  "A": "A syntax error is a mistake in the grammar of the code, found before the program runs.",
+  "C": "A logical error gives wrong results but the program does not crash.",
+  "D": "Arithmetic error is not one of the three standard error types. Division by zero is classed as a runtime error."
+ },
+ "cs-115": {
+  "why": "Low level languages work close to the hardware, which uses binary (0s and 1s).",
+  "A": "Duodecimal (base 12) is not used by computers.",
+  "C": "Hexadecimal is used as a short way to write binary, but the machine itself uses binary.",
+  "D": "Decimal is the base humans use, not the base of low level languages."
+ },
+ "cs-116": {
+  "why": "The main or first page of a website is called its home page.",
+  "B": "A bookmark is a saved link to a page in your browser.",
+  "C": "A search page shows search results. It is not a website's main page.",
+  "D": "Task page is not a standard name for a website's main page."
+ },
+ "cs-117": {
+  "why": "The first computers had no translators, so they were programmed directly in machine language (binary).",
+  "A": "Assembly language came later, after machine language.",
+  "C": "Source code is code written in a programming language, which needs a translator that early computers did not have.",
+  "D": "Object code is the output of a translator, which did not exist on the first computers."
+ },
+ "cs-118": {
+  "why": "Flash drives, floppy disks and compact disks are removable storage media. The memory unit is part of the CPU's system, so it is the odd one out.",
+  "A": "A flash drive is removable storage, so it belongs with the group.",
+  "B": "A floppy disk is removable storage, so it belongs with the group.",
+  "C": "A compact disk is removable storage, so it belongs with the group."
+ },
+ "cs-119": {
+  "why": "Dynamic RAM stores bits as tiny charges that leak away, so it must be refreshed many times per second.",
+  "A": "EPROM is non-volatile and does not need refreshing.",
+  "B": "ROM is non-volatile and keeps its data without refreshing.",
+  "C": "Static RAM uses flip-flops that hold data while power is on, so it does not need refreshing."
+ },
+ "cs-120": {
+  "why": "MS-DOS is an operating system, which is system software, not application software.",
+  "A": "A DBMS is application software used to manage databases.",
+  "C": "A spreadsheet is application software.",
+  "D": "A word processor is application software."
+ },
+ "cs-121": {
+  "why": "Using an organisation's idle computer for your own work without permission steals its computer time.",
+  "A": "Theft of software means copying programs illegally, not using the machine's time.",
+  "B": "Theft of computer means taking the physical machine away.",
+  "D": "Theft of use is not the standard term."
+ },
+ "cs-122": {
+  "why": "A speaker gives out sound from the computer, so it is an output device.",
+  "A": "A keyboard sends data into the computer, so it is an input device.",
+  "B": "A mouse sends data into the computer, so it is an input device.",
+  "D": "A microphone records sound into the computer, so it is an input device."
+ },
+ "cs-123": {
+  "why": "A LAN (Local Area Network) connects computers within a small area such as one building.",
+  "A": "A CAN (Campus Area Network) links several buildings on a campus.",
+  "C": "A MAN covers a whole city.",
+  "D": "A WAN covers very large areas such as countries."
+ },
+ "cs-124": {
+  "why": "DAN is not a recognised type of network.",
+  "A": "VPN (Virtual Private Network) is a real type of network.",
+  "B": "CAN (Campus Area Network) is a real type of network.",
+  "C": "WLAN (Wireless LAN) is a real type of network."
+ },
+ "cs-125": {
+  "why": "Each input can be 0 or 1, so 4 inputs give 2 x 2 x 2 x 2 = 2^4 = 16 combinations.",
+  "A": "9 does not follow the 2^n rule.",
+  "B": "8 is 2^3, the number for 3 inputs, not 4.",
+  "C": "15 is 2^4 - 1, the largest binary value, not the number of combinations. It forgets the 0000 case."
+ },
+ "cs-126": {
+  "why": "A NOR gate is an OR gate followed by NOT. OR gives 1 whenever any input is 1, so NOR then gives 0.",
+  "A": "A 0 at one input does not make NOR give 0. If all inputs are 0, NOR gives 1.",
+  "B": "When all inputs are 0, NOR gives 1, not 0.",
+  "D": "All inputs being 1 does give 0, but so does any single 1, so 'only' is wrong."
+ },
+ "cs-127": {
+  "why": "Data is raw, unprocessed facts and figures.",
+  "B": "A database is an organised collection of data, not raw facts themselves.",
+  "C": "Sequenced data is data put in order, not the basic name for raw facts.",
+  "D": "Structural data is not the standard term for raw facts."
+ },
+ "cs-128": {
+  "why": "Java source code is compiled into byte code, and the Java interpreter (JVM) turns byte code into machine language.",
+  "A": "A nibble is 4 bits, a unit of size, not a program form.",
+  "B": "A bit is a single binary digit, not a program form.",
+  "D": "High level Java code is first compiled to byte code. The interpreter works on byte code, not the source."
+ },
+ "cs-129": {
+  "why": "An applet is a small program sent across the web and run inside the user's browser.",
+  "B": "Mail is a message, not a program.",
+  "C": "An algorithm is a set of steps for solving a problem, not a program sent over the web.",
+  "D": "Data package is not the name for such a program."
+ },
+ "cs-130": {
+  "why": "Hexadecimal has 16 digits: 0 to 9, then A to F for the values 10 to 15.",
+  "A": "Stopping at E gives only 15 digits. It misses F, which stands for 15.",
+  "C": "G would be a 17th digit, which base 16 does not have.",
+  "D": "Stopping at D gives only 14 digits."
+ },
+ "cs-131": {
+  "why": "In BCD each decimal digit (0 to 9) is written as 4 bits, which is a nibble.",
+  "A": "A byte is 8 bits, which is more than one BCD digit needs.",
+  "C": "One bit can only hold 0 or 1, not a digit from 0 to 9.",
+  "D": "Only the nibble is correct, so 'all of the above' is wrong."
+ },
+ "cs-132": {
+  "why": "Cold booting means starting the computer from a fully switched off state.",
+  "A": "Hot or warm booting means restarting a computer that is already on.",
+  "B": "Spicy booting is not a real term.",
+  "D": "Cool booting is not a real term."
+ },
+ "cs-133": {
+  "why": "System software is a set of special programs, usually from the manufacturer, that run and control the machine itself.",
+  "A": "Many applications can multitask too, so this is not the difference.",
+  "B": "Size of software is not what separates system from application software.",
+  "C": "Cache memory is hardware, not a feature of system software."
+ },
+ "cs-134": {
+  "why": "An analog computer works with continuously varying quantities such as temperature or voltage.",
+  "A": "Discrete data is handled by digital computers.",
+  "B": "Intermittent data is not what analog computers process.",
+  "C": "Discretely varying data is digital data, not analog."
+ },
+ "cs-135": {
+  "why": "Laptops are small, light and run on batteries, so they suit travelling users.",
+  "A": "Supercomputers are huge machines that fill rooms.",
+  "C": "Minicomputers are too large to carry around.",
+  "D": "File servers are fixed machines that serve files on a network."
+ },
+ "cs-136": {
+  "why": "ICT stands for Information and Communication Technology.",
+  "A": "The C stands for Communication, not Community.",
+  "B": "The I stands for Information, not Internet.",
+  "D": "This adds an extra word and changes the I to Internet."
+ },
+ "cs-137": {
+  "why": "Viruses are harmful programs that spread and slow down or damage a computer system.",
+  "A": "Bugs are mistakes in a program, not programs written to cause harm.",
+  "C": "Antivirus software protects the computer. It does not reduce its effectiveness on purpose.",
+  "D": "Viruses is a correct answer, so 'none of the above' is wrong."
+ },
+ "cs-138": {
+  "why": "Debugging is the process of finding and correcting errors in a program.",
+  "A": "Compiling translates a program into machine code.",
+  "B": "Executing means running a program.",
+  "D": "Scanning usually means checking files for viruses or reading a document into a computer."
+ },
+ "cs-139": {
+  "why": "Computers by mode of operation are analog, digital and hybrid. Remote is not one of them.",
+  "B": "Hybrid is a real type, combining analog and digital.",
+  "C": "Analog is a real type that works with continuous data.",
+  "D": "Digital is a real type that works with discrete data."
+ },
+ "cs-140": {
+  "why": "In Windows, user account names can be changed through the Control Panel, under User Accounts.",
+  "A": "Newer versions of Windows also allow some account changes in Settings, but the answer expected here is Control Panel.",
+  "B": "Computer name is the name of the machine, not the user account.",
+  "C": "Code panel is not a part of Windows for managing accounts."
+ },
+ "cs-141": {
+  "why": "WAN stands for Wide Area Network, a network covering a large geographical area.",
+  "B": "The W stands for Wide, not Wireless.",
+  "C": "The A stands for Area, not Access.",
+  "D": "The W stands for Wide, not Web."
+ },
+ "cs-142": {
+  "why": "Primary, main and internal memory are all names for the same memory. External memory is secondary storage, so it is the odd one out.",
+  "A": "Primary memory is the same as main and internal memory.",
+  "B": "Main memory is the same as primary and internal memory.",
+  "D": "Internal memory is the same as primary and main memory."
+ },
+ "cs-143": {
+  "why": "Non-volatile storage keeps its data even when power is switched off.",
+  "A": "Volatile storage, like RAM, loses its data when power is removed.",
+  "C": "Sequential describes how data is accessed, not whether it survives power loss.",
+  "D": "Direct describes how data is accessed, not whether it survives power loss."
+ },
+ "cs-144": {
+  "why": "A change in the first number, such as from 1.x to 2.0, signals a major upgrade.",
+  "A": "1.0 is usually the first full release, not an upgrade.",
+  "B": "1.5 changes only the number after the point, which marks a minor update.",
+  "D": "2.5 is a minor update within version 2."
+ },
+ "cs-145": {
+  "why": "Encryption scrambles a message so that only someone with the key can read it, keeping it safe in transit.",
+  "A": "Blocking spam is done by spam filters.",
+  "B": "Identifying the sender is done by authentication or digital signatures.",
+  "D": "Encryption hides messages. It does not interpret them."
+ },
+ "cs-146": {
+  "why": "Cracking means breaking into computer systems illegally, so it is a computer crime.",
+  "A": "Cracking is not a service offered by websites.",
+  "B": "Transcription means writing down spoken words.",
+  "D": "Data security protects systems. Cracking attacks them."
+ },
+ "cs-147": {
+  "why": "A NAND gate is AND followed by NOT. AND gives 0 whenever any input is 0, so NAND gives 1.",
+  "B": "All inputs 0 does give 1, but so does any single 0, so 'only' is wrong.",
+  "C": "An input of 1 does not guarantee 1. If all inputs are 1, NAND gives 0.",
+  "D": "When all inputs are 1, NAND gives 0, the only case where it is 0."
+ },
+ "cs-148": {
+  "why": "The presentation tier is the user interface, where end users work.",
+  "A": "Model is not one of the three tiers.",
+  "B": "The application tier holds the business logic, not the user interface.",
+  "C": "The data tier holds the database, not the user interface."
+ },
+ "cs-149": {
+  "why": "The data tier holds the database and the query language used to work with it.",
+  "A": "The application tier holds the business logic.",
+  "C": "The presentation tier is the user interface.",
+  "D": "Model is not one of the three tiers."
+ },
+ "cs-150": {
+  "why": "A bit is a binary digit, so it can only be 0 or 1: two values.",
+  "B": "4 is the number of values for 2 bits.",
+  "C": "10 is the number of digits in decimal, not binary.",
+  "D": "256 is the number of values for a byte (8 bits)."
+ },
+ "cs-151": {
+  "why": "The radix is the base, and binary uses two digits (0 and 1), so its radix is 2.",
+  "A": "0 cannot be a base.",
+  "B": "1 is a digit in binary, not its base.",
+  "D": "A base must be a whole number greater than 1."
+ },
+ "cs-152": {
+  "why": "The CPU is made up of the arithmetic and logic unit and the control unit.",
+  "A": "The input unit is outside the CPU, for example the keyboard.",
+  "B": "Main memory is usually treated as separate from the ALU and control unit.",
+  "D": "I/O units are peripheral devices outside the CPU."
+ },
+ "cs-153": {
+  "why": "Changing data from one format to another is called data conversion.",
+  "B": "Data implementation is not the name of this process.",
+  "C": "Data transmission means sending data from one place to another.",
+  "D": "Data transfer means moving data, not changing its format."
+ },
+ "cs-154": {
+  "why": "The Internet connects computers all over the world, so it is a Wide Area Network.",
+  "A": "A LAN covers only a building or small area.",
+  "B": "A MAN covers only a city.",
+  "C": "A CAN covers only a campus."
+ },
+ "cs-155": {
+  "why": "ROM is non-volatile and holds the start-up instructions, such as the BIOS, even with power off.",
+  "A": "A network interface card connects the computer to a network. It is not memory.",
+  "B": "The CPU runs instructions but is not the memory that stores start-up code.",
+  "C": "RAM is volatile and loses its contents when power is off."
+ },
+ "cs-156": {
+  "why": "A menu is a list of choices shown on screen for the user to pick from.",
+  "A": "An icon is a small picture for one item, not a list of choices.",
+  "B": "An option is a single choice inside a menu, not the whole list.",
+  "C": "A selection is the item you have chosen, not the list."
+ },
+ "cs-157": {
+  "why": "Cracking means breaking into a computer system or network illegally.",
+  "A": "Security is protecting systems, the opposite of breaking in.",
+  "C": "A virus is a harmful program, not the act of breaking in.",
+  "D": "Piracy is illegal copying of software or media."
+ },
+ "cs-158": {
+  "why": "Remote access means reaching files on another computer from a distance.",
+  "A": "Local access means using files on the same computer.",
+  "C": "Cloud access is one form of this, but the general term is remote access.",
+  "D": "Special access is not a standard term."
+ },
+ "cs-159": {
+  "why": "Excel is a spreadsheet program built for calculations and number-based work.",
+  "A": "Writing essays is done in a word processor such as Word.",
+  "B": "Slide presentations are made in PowerPoint.",
+  "D": "This is not the purpose of Excel."
+ },
+ "cs-160": {
+  "why": "Double-click the sheet tab, type the new name and press Enter.",
+  "A": "Double-clicking a column header resizes the column, it does not rename the sheet.",
+  "B": "Double-clicking a row header resizes the row, it does not rename the sheet.",
+  "D": "Save As renames the whole file, not a sheet tab."
+ },
+ "cs-161": {
+  "why": "Ctrl + Z is the Undo shortcut.",
+  "A": "Ctrl + A selects all.",
+  "B": "Ctrl + U underlines text.",
+  "C": "Ctrl + X cuts the selection."
+ },
+ "cs-162": {
+  "why": "Formatting prepares a disk by dividing it into tracks and sectors.",
+  "A": "Tracking is not the name of this process.",
+  "C": "A crash is a failure, not disk preparation.",
+  "D": "Allotting is not the name of this process."
+ },
+ "cs-163": {
+  "why": "Feeding instructions or data into a computer is called inputting.",
+  "A": "Processing is what the computer does with the input.",
+  "B": "Accessing means reaching stored data.",
+  "D": "Outputting is giving results out of the computer."
+ },
+ "cs-164": {
+  "why": "The Turing test, proposed by Alan Turing, checks whether a machine can show thinking like a human.",
+  "B": "Computation test is not the name of this test.",
+  "C": "Teletype was used in early versions of the test, but the test is called the Turing test.",
+  "D": "The interrogator is a person in the Turing test, not the test's name."
+ },
+ "cs-165": {
+  "why": "TCP stands for Transmission Control Protocol.",
+  "B": "The C stands for Control, not Communication.",
+  "C": "The T stands for Transmission, not Transformation.",
+  "D": "The C and P stand for Control and Protocol, not Central and Pass."
+ },
+ "cs-166": {
+  "why": "UDP stands for User Datagram Protocol.",
+  "A": "The P stands for Protocol, not Packet.",
+  "B": "The D stands for Datagram and the P for Protocol.",
+  "D": "The U stands for User, not Unique."
+ },
+ "cs-167": {
+  "why": "ROM (Read Only Memory) is permanent memory built into the computer.",
+  "A": "RAM is temporary and loses data when power is off.",
+  "C": "The CPU is the processor, not memory.",
+  "D": "A CD-ROM is a removable disc, not built-in memory."
+ },
+ "cs-168": {
+  "why": "An operating system manages memory, files and applications, so all of the options are correct.",
+  "A": "Memory management is one job of the OS, but not the only one.",
+  "B": "File management is one job of the OS, but not the only one.",
+  "C": "Application management is one job of the OS, but not the only one."
+ },
+ "cs-169": {
+  "why": "An operating system controls the computer, so it is system software.",
+  "A": "Application software does user tasks and runs on top of the OS.",
+  "C": "Utility programs are smaller tools, not the full operating system.",
+  "D": "System software is correct, so 'none of these' is wrong."
+ },
+ "cs-170": {
+  "why": "Netiquette (net plus etiquette) means good manners when working online.",
+  "A": "Anonymity means being unknown, not a set of manners.",
+  "B": "Netflix is a video streaming service.",
+  "D": "Piracy is illegal copying of software or media."
+ },
+ "cs-171": {
+  "why": "Identity theft is stealing someone's personal details to pretend to be them.",
+  "A": "Cyber bullying is harassing people online.",
+  "C": "Identity phase is not a real term.",
+  "D": "Cyber know-how is not a crime."
+ },
+ "cs-172": {
+  "why": "A bar over a variable means NOT, which inverts the value.",
+  "A": "OR is shown with a plus sign (+).",
+  "B": "AND is shown with a dot (·) or by writing variables together.",
+  "D": "NOT is correct, so 'none of the above' is wrong."
+ },
+ "cs-173": {
+  "why": "In SQL, DROP removes database objects, so DROP FUNCTION removes a stored function.",
+  "A": "REMOVE FUNCTION is not an SQL command.",
+  "B": "DELETE removes rows from a table, not functions.",
+  "D": "ERASE FUNCTION is not an SQL command."
+ },
+ "cs-174": {
+  "why": "A DBMS controls data centrally, reducing redundancy and inconsistency and blocking unauthorised access.",
+  "A": "A table only holds data. It does not manage it.",
+  "C": "A password protects access but does not reduce redundancy or inconsistency.",
+  "D": "A database is the stored data. The DBMS is the system that manages it."
+ },
+ "cs-175": {
+  "why": "COBOL (Common Business Oriented Language) was made for commercial and business data processing.",
+  "A": "Scientific work is better suited to FORTRAN.",
+  "B": "COBOL was not designed for students.",
+  "C": "COBOL was not designed for social applications."
+ },
+ "cs-176": {
+  "why": "Hexadecimal uses the decimal digits 0 to 9 and the letters A to F.",
+  "A": "Octal digits are only 0 to 7, and hex has letters as well.",
+  "B": "Hex includes letters, which binary and octal do not have.",
+  "D": "Hex includes letters, which binary and decimal do not have."
+ },
+ "cs-177": {
+  "why": "The CPU carries out instructions and controls the other parts, so it is called the brain of the computer.",
+  "B": "The monitor only displays output.",
+  "C": "The mouse is an input device.",
+  "D": "The printer is an output device."
+ },
+ "cs-178": {
+  "why": "The Internet is the physical global network of cables, wires and satellites linking computers.",
+  "A": "The Web is the collection of pages that runs on the Internet, not the physical network.",
+  "C": "E-commerce is buying and selling online.",
+  "D": "Social media are services that run on the Internet."
+ },
+ "cs-179": {
+  "why": "A touch screen displays output and also takes input when you touch it.",
+  "A": "A scanner is input only.",
+  "C": "A speaker is output only.",
+  "D": "A digitizer is input only."
+ },
+ "cs-180": {
+  "why": "A monitor is also called a VDU, Visual Display Unit.",
+  "A": "DVU has the letters in the wrong order.",
+  "B": "UVD has the letters in the wrong order.",
+  "D": "CCTV is closed-circuit television, a camera system."
+ },
+ "cs-181": {
+  "why": "Document readers such as OMR and OCR can read marks, handwritten and printed characters, and lines, so all apply.",
+  "A": "Marks can be read, but so can the other types.",
+  "B": "Characters can be read, but so can the other types.",
+  "C": "Printed lines can be read, but so can the other types."
+ },
+ "cs-182": {
+  "why": "Supercomputers are built for huge mathematical work such as weather forecasting and scientific simulations.",
+  "A": "Data retrieval is a common job for ordinary servers and mainframes.",
+  "B": "Heavy input and output, like many transactions, is the job of mainframes.",
+  "C": "Manipulating records is business processing done by mainframes or smaller computers."
+ },
+ "cs-183": {
+  "why": "Starting a computer from a powered-down state is cold booting.",
+  "B": "Soft booting restarts a computer that is already on.",
+  "C": "Warm booting restarts a computer that is already on.",
+  "D": "Rebooting means restarting a running computer."
+ },
+ "cs-184": {
+  "why": "Linking computers to share resources and communicate is called networking.",
+  "A": "Connection is too general a term.",
+  "B": "Communication is the purpose, not the name of linking the computers.",
+  "C": "Transfer means moving data, not linking computers."
+ },
+ "cs-185": {
+  "why": "QWERTY, named after the first six letters on the top row, is the standard keyboard layout.",
+  "A": "Dvorak is an alternative layout, not the standard.",
+  "C": "AZERTY is mainly used in France and Belgium.",
+  "D": "ABCD is not a standard keyboard layout."
+ },
+ "cs-186": {
+  "why": "Analog, digital and hybrid describe how computers handle data, continuous or discrete.",
+  "B": "By purpose, computers are general purpose or special purpose.",
+  "C": "By size, computers are micro, mini, mainframe or super.",
+  "D": "Functionality is not the basis of this classification."
+ },
+ "cs-187": {
+  "why": "Linux is an operating system, which is system software.",
+  "A": "MS-Word is a word processing application.",
+  "B": "CorelDRAW is a graphics application.",
+  "D": "MacWrite is a word processing application."
+ },
+ "cs-188": {
+  "why": "Assembly language is a low level language, close to machine code.",
+  "B": "C++ is a high-level language.",
+  "C": "Python is a high-level language.",
+  "D": "Java is a high-level language."
+ },
+ "cs-189": {
+  "why": "The abacus, used thousands of years ago, was the first computing device.",
+  "A": "The slide rule came in the 1600s, long after the abacus.",
+  "B": "Pascal's calculator was built in 1642.",
+  "C": "Napier's bones were invented in 1617."
+ },
+ "cs-190": {
+  "why": "From PowerPoint 2007, presentations are saved as .pptx by default.",
+  "A": ".ppxt is a misspelling of .pptx.",
+  "B": ".pps is the older slide show format.",
+  "C": ".ppt is the older format used before 2007."
+ },
+ "cs-191": {
+  "why": "Ctrl + A selects all the content in the document.",
+  "A": "Ctrl + K inserts a hyperlink.",
+  "C": "Shift + A just types a capital A.",
+  "D": "Alt + F5 is not the Select All shortcut."
+ },
+ "cs-192": {
+  "why": "Storage is the last stage, where data and information are saved for future use.",
+  "A": "Processing is a middle stage.",
+  "B": "Recording happens early, when data is first captured.",
+  "D": "Output comes before results are stored for later use."
+ },
+ "cs-193": {
+  "why": "A fax machine scans a page and sends it over telephone lines to another fax machine.",
+  "A": "An ATM is a cash machine.",
+  "B": "A scanner digitizes pages but cannot send them over telephone lines.",
+  "C": "GSM is a mobile phone network standard."
+ },
+ "cs-194": {
+  "why": "UNIVAC I (1951) was the first computer sold for commercial use.",
+  "B": "EDSAC was a university research computer.",
+  "C": "The Mark I was built for research and the military.",
+  "D": "ENIAC was built for the US Army, not sold commercially."
+ },
+ "cs-195": {
+  "why": "Minimize hides the window to the taskbar while the program keeps running.",
+  "A": "Hide is not the standard window button name.",
+  "B": "Multitasking is running many programs at once, not hiding a window.",
+  "D": "Maximize makes the window fill the screen."
+ },
+ "cs-196": {
+  "why": "A warm boot restarts a running computer by pressing Ctrl + Alt + Del together.",
+  "A": "Ctrl + Alt without Del does not restart.",
+  "B": "Ctrl + Alt + F1 switches consoles on some systems, not a warm boot.",
+  "C": "Ctrl + Del without Alt does not restart."
+ },
+ "cs-197": {
+  "why": "EDVAC used the stored program concept, keeping programs in memory with the data.",
+  "A": "Packet routing is a networking idea.",
+  "C": "Circuit switching is a telephone networking idea.",
+  "D": "Packet switching is a networking idea that came later."
+ },
+ "cs-198": {
+  "why": "A soft reboot restarts the computer through software, without the hardware reset.",
+  "A": "A cold boot starts from power off.",
+  "B": "A hard reboot uses the hardware reset or power.",
+  "C": "A cold reboot also cuts the power."
+ },
+ "cs-199": {
+  "why": "Napier's bones were invented by John Napier in 1617.",
+  "B": "Samuel Napier did not invent them.",
+  "C": "Joseph Jacquard invented the punched-card loom.",
+  "D": "Charles Babbage designed the Analytical Engine."
+ },
+ "cs-200": {
+  "why": "Internal modems are expansion cards inside the computer, while external modems sit outside and traditionally plug into a serial port.",
+  "A": "This swaps internal and external.",
+  "C": "This wrongly calls external modems expansion cards.",
+  "D": "External modems are not expansion cards."
+ },
+ "cs-201": {
+  "why": "Users talk to an OS either by typing commands (command line) or with windows and icons (GUI).",
+  "B": "Translators and assemblers are types of software, not OS interfaces.",
+  "C": "These are the two main types of software.",
+  "D": "UNIX and Linux are operating systems, not interfaces."
+ },
+ "cs-202": {
+  "why": "Microsoft Excel is a spreadsheet application.",
+  "A": "PowerPoint is for presentations.",
+  "C": "MacWrite is a word processor.",
+  "D": "Word is a word processor."
+ },
+ "cs-203": {
+  "why": "Technical feasibility asks if the problem can be solved with the technology and resources available.",
+  "A": "This is closer to operational feasibility.",
+  "B": "Comparing benefits and costs is economic feasibility.",
+  "D": "Social issues belong to social or operational feasibility."
+ },
+ "cs-204": {
+  "why": "First generation computers used vacuum tubes and magnetic drums.",
+  "A": "Second generation used transistors.",
+  "B": "Fourth generation used microprocessors.",
+  "D": "Third generation used integrated circuits."
+ },
+ "cs-205": {
+  "why": "Mainframe computers are large, powerful computers used by big organisations.",
+  "A": "Desktops are small personal computers.",
+  "B": "Microcomputers are the smallest class.",
+  "C": "Minicomputers are mid-sized, smaller than mainframes."
+ },
+ "cs-206": {
+  "why": "A gateway links two different networks so their devices can communicate.",
+  "A": "A T-switch is not a standard networking device for this.",
+  "C": "A modem converts signals for phone or cable lines.",
+  "D": "A multiplexer combines several signals onto one line."
+ },
+ "cs-207": {
+  "why": "A flowchart shows an algorithm as a diagram with shapes and arrows.",
+  "A": "Pseudocode writes an algorithm in words, not diagrams.",
+  "B": "Code is the program written in a language.",
+  "C": "Graphic is too general a term."
+ },
+ "cs-208": {
+  "why": "Writing computer instructions from program specifications is called coding.",
+  "A": "Debugging is fixing errors.",
+  "C": "Testing checks that the program works.",
+  "D": "System design plans the system before coding."
+ },
+ "cs-209": {
+  "why": "COBOL was designed for business data processing.",
+  "A": "BASIC is a simple beginners' language.",
+  "B": "ALGOL was made for scientific algorithms.",
+  "D": "FORTRAN is for scientific and mathematical work."
+ },
+ "cs-210": {
+  "why": "Overwriting means replacing old data with new data in the same place.",
+  "A": "File loss is losing data, not replacing it.",
+  "B": "Delete removes data without putting new data in.",
+  "C": "Re-write is not the standard term."
+ },
+ "cs-211": {
+  "why": "Digital computers work with two states, 0 and 1.",
+  "A": "Analog computers use continuous values.",
+  "B": "Hybrid computers use both analog and digital.",
+  "D": "Microcomputer is a size class, not a type based on states."
+ },
+ "cs-212": {
+  "why": "Simplex sends data in one direction only, like a radio broadcast.",
+  "B": "Half duplex sends both ways, but one direction at a time.",
+  "C": "Duplex sends in both directions.",
+  "D": "Full duplex sends both ways at the same time."
+ },
+ "cs-213": {
+  "why": "A monochrome monitor shows only one colour on a background, so two colours in total.",
+  "A": "A colour monitor shows many colours.",
+  "B": "CGA can display several colours.",
+  "C": "Dichrome monitor is not a standard term."
+ },
+ "cs-214": {
+  "why": "Processing means working on data in many ways, such as sorting or calculating.",
+  "A": "Batching is grouping jobs together.",
+  "B": "Utilizing just means using.",
+  "D": "Upgrading means improving hardware or software."
+ },
+ "cs-215": {
+  "why": "A hybrid computer combines features of analog and digital computers.",
+  "A": "A digital computer has only digital features.",
+  "B": "An analog computer has only analog features.",
+  "D": "Multipurpose describes use, not analog and digital features."
+ },
+ "cs-216": {
+  "why": "Microcomputers, like PCs, are small and low-cost.",
+  "A": "Minicomputers are bigger and cost more.",
+  "B": "Small computers is not the standard term.",
+  "C": "Tablets are one type of microcomputer, not the general name."
+ },
+ "cs-217": {
+  "why": "The memory unit stores instructions, data and intermediate results.",
+  "B": "The arithmetic section does calculations.",
+  "C": "The control unit directs operations.",
+  "D": "The logic section makes comparisons."
+ },
+ "cs-218": {
+  "why": "High level languages use English-like words, so they are closest to human language.",
+  "B": "Low level languages are close to the machine.",
+  "C": "Machine language is binary.",
+  "D": "Assembly language uses short codes close to machine language."
+ },
+ "cs-219": {
+  "why": "Writing a sequence of steps to solve a problem is creating an algorithm.",
+  "A": "Coding turns those steps into a programming language.",
+  "C": "Debugging fixes errors.",
+  "D": "Documentation describes the program."
+ },
+ "cs-220": {
+  "why": "Carelessly sharing personal information makes attacks more likely, so it does not prevent viruses.",
+  "A": "Encryption protects data and is a good security practice.",
+  "B": "A firewall blocks harmful traffic.",
+  "D": "Antivirus software finds and removes viruses."
+ },
+ "cs-221": {
+  "why": "Data processing begins with collecting the data.",
+  "A": "Manipulation comes after collection.",
+  "C": "Conversion comes after collection.",
+  "D": "Sorting comes after collection."
+ },
+ "cs-222": {
+  "why": "A(A + 1) = A·1 = A, and A(B + 0) = AB, and C·1 = C. So A + AB + C = A + C, because A + AB = A.",
+  "A": "This forgets that A + AB simplifies to A, so B drops out.",
+  "B": "This changes the ORs into ANDs.",
+  "C": "This keeps AB and loses the first A term."
+ },
+ "cs-223": {
+  "why": "The system bus joins the major components and includes the address, data and control buses.",
+  "A": "The address bus is only one part of the system bus.",
+  "B": "The data bus is only one part of the system bus.",
+  "C": "The control bus is only one part of the system bus."
+ },
+ "cs-224": {
+  "why": "The operating system controls the computer and lets users interact with it.",
+  "A": "The CPU carries out instructions but does not provide the user interface.",
+  "B": "Application software does user tasks, not overall control.",
+  "D": "The ALU only does arithmetic and logic."
+ },
+ "cs-225": {
+  "why": "Application software does specific tasks for end users, like writing or calculating.",
+  "A": "System software runs the computer itself.",
+  "B": "The operating system is system software.",
+  "D": "Translators convert programs into machine code."
+ },
+ "cs-226": {
+  "why": "Hacking is breaking into a system, which is a threat, not a security method.",
+  "B": "Passwords protect files.",
+  "C": "Backups protect against data loss.",
+  "D": "Antivirus protects files from viruses."
+ },
+ "cs-227": {
+  "why": "The CPU directs and controls all the other parts, so it is the administrative section.",
+  "B": "The output unit only gives out results.",
+  "C": "The input unit only takes in data.",
+  "D": "The memory unit only stores data."
+ },
+ "cs-228": {
+  "why": "Pressing Ctrl + Alt + Del together restarts (reboots) the computer.",
+  "B": "Ctrl + Del without Alt does not reboot.",
+  "C": "Ctrl + Alt + C does not reboot.",
+  "D": "Ctrl + Alt without Del does not reboot."
+ },
+ "cs-229": {
+  "why": "A relational database links tables through a common key field.",
+  "B": "A network database links records with pointers.",
+  "C": "A hierarchical database uses a tree of parent and child records.",
+  "D": "An object-oriented database stores objects."
+ },
+ "cs-230": {
+  "why": "235ₓ uses the digit 5, so the base must be bigger than 5. Of the options, only 6 works.",
+  "A": "Base 3 only allows digits 0 to 2.",
+  "B": "Base 5 only allows digits 0 to 4, so 5 is not allowed.",
+  "C": "Base 4 only allows digits 0 to 3."
+ },
+ "cs-231": {
+  "why": "Translators such as compilers and assemblers are system software.",
+  "B": "Operating systems are a different kind of system software.",
+  "C": "Utility programs are maintenance tools like antivirus.",
+  "D": "Translators are not user applications."
+ },
+ "cs-232": {
+  "why": "An assembler turns assembly code into machine code. A compiler turns high-level code into machine code.",
+  "A": "An assembler goes from assembly to machine code, not the other way.",
+  "C": "This swaps the jobs of the assembler and the compiler.",
+  "D": "A compiler works on high-level code, not assembly code."
+ },
+ "cs-233": {
+  "why": "Cache memory is fast memory between the CPU and main memory that holds data the CPU needs often.",
+  "A": "A hard disk is slow secondary storage.",
+  "B": "A floppy disk is slow removable storage.",
+  "D": "A flash drive is removable storage."
+ },
+ "cs-234": {
+  "why": "A modem (modulator-demodulator) converts digital signals to analog and back.",
+  "A": "A gateway connects different networks.",
+  "B": "A protocol is a set of rules, not a device.",
+  "D": "A multiplexer combines signals onto one line."
+ },
+ "cs-235": {
+  "why": "Giving existing records new values is updating.",
+  "B": "Insertion adds new records.",
+  "C": "Deletion removes records.",
+  "D": "Retrieval reads records without changing them."
+ },
+ "cs-236": {
+  "why": "Supercomputers are the fastest computers, built for complex calculations.",
+  "B": "Microcomputers are personal computers.",
+  "C": "Laptops are portable personal computers.",
+  "D": "Mainframes handle many users and transactions, not the fastest calculations."
+ },
+ "cs-237": {
+  "why": "Microsoft Excel is a spreadsheet package.",
+  "A": "Word processing packages include Microsoft Word.",
+  "B": "Graphics packages include CorelDRAW.",
+  "C": "Database packages include Microsoft Access."
+ },
+ "cs-238": {
+  "why": "The Esc key cancels or interrupts the current action or process.",
+  "A": "Esc does not shut down the computer.",
+  "B": "Esc does not start applications.",
+  "D": "The Delete key deletes files, not Esc."
+ },
+ "cs-239": {
+  "why": "1011₂ = 8 + 0 + 2 + 1 = 11. 122₄ = 1×16 + 2×4 + 2 = 26. 11 + 26 = 37.",
+  "B": "51 does not come from correct conversions.",
+  "C": "47 is 10 too many, a mistake in adding or converting.",
+  "D": "73 is 37 with its digits reversed."
+ },
+ "cs-240": {
+  "why": "The control unit coordinates the other units and manages the computer's resources.",
+  "A": "Coordinating unit is not a real part of the CPU.",
+  "B": "The memory unit stores data.",
+  "C": "The ALU does calculations and comparisons."
+ },
+ "cs-241": {
+  "why": "CRUD stands for Create, Read, Update and Delete, so R is Read.",
+  "A": "Retrieve means much the same, but the standard word in CRUD is Read.",
+  "B": "Redirect is not a database operation in CRUD.",
+  "D": "Relate is not part of CRUD."
+ },
+ "cs-242": {
+  "why": "Peer-to-peer networks have no central server to control access, so their security is weak. 'Strong security' is false.",
+  "A": "This is true: peer-to-peer networks have no dedicated servers.",
+  "C": "This is true: every computer is a peer.",
+  "D": "This is true: all computers are equal."
+ },
+ "cs-243": {
+  "why": "An OR gate outputs HIGH (1) whenever at least one input is HIGH.",
+  "B": "AND needs all inputs HIGH.",
+  "C": "NOR outputs LOW when any input is HIGH.",
+  "D": "NOT has one input and inverts it."
+ },
+ "cs-244": {
+  "why": "Lists break text into clear points, highlighting key ideas and making it easier to read.",
+  "A": "Lists do not insert page breaks.",
+  "B": "Lists do not change the font style or size.",
+  "C": "Lists do not add borders or backgrounds."
+ },
+ "cs-245": {
+  "why": "SQL injection inserts harmful SQL through weak application input to change database data.",
+  "A": "Ransomware locks data and demands payment.",
+  "C": "Spoofing is pretending to be someone or something else.",
+  "D": "Phishing tricks people into giving away information."
+ },
+ "cs-246": {
+  "why": "A query retrieves specific data from tables using criteria, with filtering and sorting.",
+  "A": "This describes a form.",
+  "B": "This describes table design and relationships.",
+  "D": "This describes charts or reports."
+ },
+ "cs-247": {
+  "why": "Software is a set of coded instructions that tells the computer what to do.",
+  "A": "Data transmission elements are hardware such as cables.",
+  "C": "This is too vague and could describe hardware.",
+  "D": "Tangible components are hardware."
+ },
+ "cs-248": {
+  "why": "Interpreters translate and run code one line at a time. Translating the whole program at once is what compilers do.",
+  "A": "This is true of interpreters: they are usually slower.",
+  "B": "This is true of interpreters: they stop at the first error.",
+  "C": "This is true of interpreters: they run line by line."
+ },
+ "cs-249": {
+  "why": "Sequential access reads records one after another from the start, so finding one record can take the longest.",
+  "A": "Direct access jumps straight to the record.",
+  "C": "Indexed access uses an index to find records quickly.",
+  "D": "Random access reaches any record directly."
+ },
+ "cs-250": {
+  "why": "EDVAC stored its program in memory with its data, unlike ENIAC which was rewired for each task.",
+  "A": "Both machines used vacuum tubes.",
+  "B": "Size was not the main advance.",
+  "D": "Speed was not the main advance. The stored program was."
+ },
+ "cs-251": {
+  "why": "A thesaurus lists words with similar meanings (synonyms) and opposite meanings (antonyms), so it helps you find a better word.",
+  "B": "Document statistics such as word count come from the Word Count tool, not the thesaurus.",
+  "C": "Citations are inserted with the References or Citations tools.",
+  "D": "A table of contents is built from headings using the References tools."
+ },
+ "cs-252": {
+  "why": "Compressing files with a tool such as ZIP packs several files into one smaller archive file.",
+  "A": "Copying makes a duplicate of a file but keeps the files separate.",
+  "B": "Moving changes where a file is stored, it does not combine files.",
+  "C": "Deleting removes files, it does not combine them."
+ },
+ "cs-253": {
+  "why": "Weak passwords are easy to guess or crack, so attackers can get into accounts and files.",
+  "A": "Incompatibility is a usability problem, not a security threat.",
+  "C": "Outdated software can carry risks, but the clearest direct threat to file access listed here is weak passwords.",
+  "D": "Physical damage is a hardware hazard, not a security threat from an attacker."
+ },
+ "cs-254": {
+  "why": "Phishing uses fake e-mails or websites that pretend to be trusted, to trick people into giving personal details.",
+  "A": "Cracking means breaking passwords or software protection.",
+  "B": "Spoofing means faking an identity such as a sender address. It is often part of phishing but is not the scam itself.",
+  "C": "Hacking is the general term for gaining unauthorised access to systems."
+ },
+ "cs-255": {
+  "why": "A VR headset covers the eyes and surrounds the player with a 3D world, giving immersive gaming.",
+  "A": "A portable entertainment device plays games or media on a small screen and is not immersive.",
+  "C": "A panoramic viewer shows 360-degree pictures but is not an interactive gaming device.",
+  "D": "AR adds images on top of the real world instead of replacing it, so it is less immersive."
+ },
+ "cs-256": {
+  "why": "Efficiency means getting work done while using as little energy, time and resources as possible.",
+  "A": "Versatility means a computer can do many different kinds of tasks.",
+  "B": "Speed is about how fast a computer works, not how much it uses.",
+  "D": "Reliability means the computer gives correct results consistently."
+ },
+ "cs-257": {
+  "why": "Dropbox stores your files online so you can reach them from any device.",
+  "A": "Yandex is mainly a search engine company.",
+  "C": "DuckDuckGo is a search engine.",
+  "D": "Adobe XD is a design tool for apps and websites."
+ },
+ "cs-258": {
+  "why": "ISP means Internet Service Provider, a company that connects customers to the internet.",
+  "A": "There is no standard term called Internet Search Protocol.",
+  "C": "The I stands for Internet, not International.",
+  "D": "The P stands for Provider, not Protocol."
+ },
+ "cs-259": {
+  "why": "Each hex digit stands for four binary digits, so hex numbers are much shorter and easier for people to read and write.",
+  "A": "Being related to octal is not why hex is preferred over binary.",
+  "C": "Hex and binary can represent exactly the same values, so neither is more precise.",
+  "D": "Hex needs fewer digits, not more, and needing more digits would not be an advantage."
+ },
+ "cs-260": {
+  "why": "Microcomputers such as desktops and laptops are cheap and suitable for everyday office tasks.",
+  "A": "Minicomputers are larger, older machines for departments, not everyday small business use.",
+  "B": "Mainframes are expensive machines used by large organisations.",
+  "D": "Supercomputers are used for huge scientific calculations."
+ },
+ "cs-261": {
+  "why": "DPI means Dots Per Inch, the number of dots printed or shown in one inch, a measure of resolution.",
+  "A": "This is a made-up expansion. DPI is about resolution.",
+  "B": "This is a made-up expansion. DPI is about resolution.",
+  "C": "This is a made-up expansion. DPI is about resolution."
+ },
+ "cs-262": {
+  "why": "Files are usually classified by their type and content, for example text, image, audio or program files.",
+  "B": "Operating system compatibility is not a usual way of classifying files.",
+  "C": "Size and date describe a file but are not the usual classification criteria.",
+  "D": "Font style and colour are formatting details inside a document."
+ },
+ "cs-263": {
+  "why": "Fourth generation computers were built around the microprocessor, a whole CPU on a single chip.",
+  "A": "Second generation computers used transistors.",
+  "B": "Third generation computers used integrated circuits.",
+  "D": "Fifth generation computers are linked with artificial intelligence."
+ },
+ "cs-264": {
+  "why": "The motherboard is the main circuit board that connects the CPU, memory and other components so they can communicate.",
+  "A": "Storing data is the job of memory and storage devices.",
+  "C": "Calculations are performed by the CPU.",
+  "D": "Internet access comes from a network card or modem and an ISP."
+ },
+ "cs-265": {
+  "why": "An ICT system is made up of hardware, software and the networks that connect them.",
+  "A": "Printers, paper and pens are office supplies, not the key parts of an ICT system.",
+  "B": "Books and classrooms are learning resources, not ICT components.",
+  "C": "These are individual communication devices, not the components of an ICT system."
+ },
+ "cs-266": {
+  "why": "A string stores a sequence of characters, such as letters, words and sentences.",
+  "A": "A float stores numbers with decimal points.",
+  "B": "An integer stores whole numbers.",
+  "D": "A Boolean stores only true or false."
+ },
+ "cs-267": {
+  "why": "A file is a collection of related records, so a file contains many records.",
+  "A": "This reverses the relationship. Records are inside files.",
+  "B": "A file is not a kind of record. It is made up of records.",
+  "C": "They are different levels of data: a record is one entry, a file is many."
+ },
+ "cs-268": {
+  "why": "A formula is an instruction that performs a calculation, such as =A1+B1.",
+  "A": "A graph is a chart, not a calculation.",
+  "B": "A predefined layout is a template.",
+  "D": "Formatting rules change how cells look, not what they calculate."
+ },
+ "cs-269": {
+  "why": "SSD means Solid State Drive. It has no moving parts, so it reads and writes much faster than a hard disk.",
+  "A": "SSD does not stand for Super Speed Disk.",
+  "B": "SSD does not stand for Secure Storage Device.",
+  "C": "SSD does not stand for Simple Storage Disk."
+ },
+ "cs-270": {
+  "why": "A server provides shared resources and services to the client computers on a network.",
+  "A": "A workstation is a powerful computer used by one person.",
+  "B": "A mainframe is a large computer for big organisations. It can act as a server, but the general term for this role is server.",
+  "C": "A supercomputer is built for heavy calculations, not for serving clients."
+ },
+ "cs-271": {
+  "why": "The function keys (F1 to F12, often with an Fn key) control special features such as volume and brightness.",
+  "A": "Alphabetic keys type letters.",
+  "B": "Numeric keys type numbers.",
+  "D": "Cursor keys move the cursor around."
+ },
+ "cs-272": {
+  "why": "A hierarchical database arranges data like a tree, where each child record has one parent.",
+  "A": "A relational database stores data in linked tables.",
+  "B": "A network database lets a record have many parents, so it is not a simple tree.",
+  "D": "An object-oriented database stores data as objects."
+ },
+ "cs-273": {
+  "why": "High-level code must be translated and runs on top of extra layers, so it can run slower than low-level code.",
+  "A": "More built-in features is an advantage, not a drawback.",
+  "B": "High-level languages are usually less efficient, not more.",
+  "D": "Low-level languages need deep knowledge of the hardware. High-level languages hide it."
+ },
+ "cs-274": {
+  "why": "The continue statement skips the rest of the current loop iteration and jumps to the next one.",
+  "A": "Jump statement is a general group name, not the specific statement.",
+  "B": "There is no standard skip statement in common languages.",
+  "D": "Next is used in some languages to end a For loop, but the standard name for this action is continue."
+ },
+ "cs-275": {
+  "why": "Adobe Dreamweaver is a web design and development package for building websites.",
+  "A": "PowerPoint is for making presentations.",
+  "B": "Excel is a spreadsheet package.",
+  "C": "Figma is for designing layouts and prototypes, not for building working websites."
+ },
+ "cs-276": {
+  "why": "The Formatting toolbar holds the alignment, indentation and line spacing buttons.",
+  "A": "The Review toolbar holds spelling, comments and tracking tools.",
+  "B": "The Insert toolbar adds items such as tables and pictures.",
+  "C": "The View toolbar changes how the document is displayed."
+ },
+ "cs-277": {
+  "why": "A denial-of-service attack floods a server with traffic so that real users cannot reach it.",
+  "A": "A man-in-the-middle attack secretly intercepts communication between two parties.",
+  "B": "Phishing tricks people into giving personal information.",
+  "C": "SQL injection inserts harmful database commands through input boxes."
+ },
+ "cs-278": {
+  "why": "A laser printer uses powdered toner fused onto the paper by heat.",
+  "A": "Inkjet printers spray liquid ink.",
+  "C": "Thermal printers use heat on special paper.",
+  "D": "Dot matrix printers strike an inked ribbon with pins."
+ },
+ "cs-279": {
+  "why": "In the design phase the programmer plans the solution, for example by drawing a flowchart and writing an algorithm.",
+  "A": "Documentation is produced throughout and finalised at the end, not the purpose of design.",
+  "B": "Testing comes after the program is written.",
+  "D": "Writing source code happens in the coding phase, after design."
+ },
+ "cs-280": {
+  "why": "Observation is a way of collecting facts, not a stage of the system development cycle.",
+  "A": "Design is a stage of the cycle.",
+  "B": "Testing is a stage of the cycle.",
+  "C": "Implementation is a stage of the cycle."
+ },
+ "cs-281": {
+  "why": "Data mining searches large amounts of sales data to find patterns and trends.",
+  "B": "Data selection just picks data, it does not study trends.",
+  "C": "Data conversion changes data from one format to another.",
+  "D": "POS (point of sale) collects sales data at the till but does not analyse trends."
+ },
+ "cs-282": {
+  "why": "A scanner copies pictures and documents into the computer. It is not used to move around the screen.",
+  "A": "The cursor shows your position and is used in navigation.",
+  "B": "The keyboard can navigate with arrow keys and shortcuts.",
+  "C": "The mouse is the main pointing device for navigation."
+ },
+ "cs-283": {
+  "why": "There are two types of booting: cold booting (starting from off) and warm booting (restarting).",
+  "A": "There are only two types, not five.",
+  "B": "There are only two types, not three.",
+  "D": "There are only two types, not four."
+ },
+ "cs-284": {
+  "why": "System software is divided into the operating system and utility software.",
+  "B": "Storage is hardware, not a type of system software.",
+  "C": "Antivirus is one example of utility software, not the class itself.",
+  "D": "File management is one function of system software, not the second class."
+ },
+ "cs-285": {
+  "why": "The loader places programs into main memory to run, so it stays resident in main memory.",
+  "A": "A text editor is loaded only when needed.",
+  "B": "An assembler is loaded only when translating a program.",
+  "C": "A linker is run only when joining program modules."
+ },
+ "cs-286": {
+  "why": "These programs do useful jobs for users, so they are application packages.",
+  "B": "Utility packages maintain the computer, for example antivirus or disk cleanup.",
+  "C": "Operating system software manages the computer itself.",
+  "D": "There is a correct answer, application packages."
+ },
+ "cs-287": {
+  "why": "PowerPoint is used to create slide presentations.",
+  "B": "Graphing is mainly done in spreadsheets such as Excel.",
+  "C": "PowerPoint is not a game.",
+  "D": "The Microsoft database application is Access."
+ },
+ "cs-288": {
+  "why": "In Gray code only one bit changes between neighbouring values, which keeps errors to a minimum.",
+  "A": "Several bits can change at once in binary, for example 0111 to 1000.",
+  "C": "Excess-3 is a self-complementing code, not the minimum error code.",
+  "D": "Octal is a number system, not an error-reducing code."
+ },
+ "cs-289": {
+  "why": "Syntax is the set of grammar rules for writing correct statements in a language.",
+  "B": "Instructions are the commands themselves, not the rules for writing them.",
+  "C": "Programs are made from statements. They are not the rules.",
+  "D": "Domains are sets of allowed values, not language rules."
+ },
+ "cs-290": {
+  "why": "An Automated Teller Machine lets bank customers withdraw cash.",
+  "A": "Record keeping is done with databases, not ATMs.",
+  "B": "Budgets are made with spreadsheets.",
+  "C": "Movies are watched on TVs or media players."
+ },
+ "cs-291": {
+  "why": "A file is a collection of related records.",
+  "A": "Rows and columns describe a table layout, not the general definition of a file.",
+  "B": "Fields make up a record, not directly a file.",
+  "C": "A database contains files, not the other way round."
+ },
+ "cs-292": {
+  "why": "Directories (folders) hold files and other directories, giving the file system its tree structure.",
+  "A": "Descriptors are references used by programs to open files.",
+  "C": "Modifiers are not part of the file system structure.",
+  "D": "Relative files are a kind of file organisation, not the structure holders."
+ },
+ "cs-293": {
+  "why": "Blaise Pascal built the Pascaline in 1642, usually taught as the first mechanical calculator.",
+  "A": "Jacquard invented the punched card loom.",
+  "C": "Babbage designed the Difference and Analytical Engines later.",
+  "D": "Napier invented Napier's bones, a calculating aid rather than a machine."
+ },
+ "cs-294": {
+  "why": "Hardware is grouped into the system unit and the peripheral devices attached to it.",
+  "A": "The ALU and control unit are parts of the CPU only.",
+  "C": "The control unit is part of the CPU, so this is not a full classification.",
+  "D": "Input and output units leave out the system unit and storage."
+ },
+ "cs-295": {
+  "why": "Processed data is called information.",
+  "A": "Raw facts are data before processing.",
+  "C": "A database is an organised store of data.",
+  "D": "Computer result is not the technical term."
+ },
+ "cs-296": {
+  "why": "Herman Hollerith invented the punched card tabulating machine for the 1890 US census.",
+  "A": "Pascal built an early mechanical calculator.",
+  "B": "Leibniz built the stepped reckoner calculator.",
+  "C": "Eckert co-built the ENIAC computer."
+ },
+ "cs-297": {
+  "why": "Convert each octal digit into 3 bits: 4 = 100 and 7 = 111, so 47 in octal is 100111 in binary.",
+  "B": "110011 is 63 in octal. The digits were not converted correctly.",
+  "C": "10001 is 21 in octal, which is wrong.",
+  "D": "1111011 is 173 in octal, which is wrong."
+ },
+ "cs-298": {
+  "why": "Data validation checks that input data meets set rules, such as range or type.",
+  "A": "Verification checks that data was copied or typed correctly, for example by double entry.",
+  "C": "Data cross check is not the standard term.",
+  "D": "Data control is a general term, not this specific check."
+ },
+ "cs-299": {
+  "why": "Classification organises data that has already been collected. It is not a way of collecting it.",
+  "A": "Observation is a method of collecting data.",
+  "B": "An interview is a method of collecting data.",
+  "C": "A questionnaire is a method of collecting data."
+ },
+ "cs-300": {
+  "why": "Facebook, Twitter and WhatsApp are social media platforms for sharing and communicating.",
+  "B": "Social communication is not the standard term.",
+  "C": "Networking media is not the standard term.",
+  "D": "Search engines such as Google find information on the web."
+ },
+ "cs-301": {
+  "why": "Hacking is a security risk, not an advantage of electronic data processing.",
+  "A": "Automatic processing is an advantage.",
+  "C": "Fast and reliable processing is an advantage.",
+  "D": "Large storage capacity is an advantage."
+ },
+ "cs-302": {
+  "why": "A modem is a device that converts signals. It is not the medium the signals travel through.",
+  "A": "Twisted pair cable is a transmission medium.",
+  "B": "Coaxial cable is a transmission medium.",
+  "C": "Wireless (radio waves) is a transmission medium."
+ },
+ "cs-303": {
+  "why": "A network needs at least two computers and a network interface card to connect them. A printer is optional.",
+  "A": "Printers are not required to form a network.",
+  "C": "A network needs at least two computers, and printers are optional.",
+  "D": "Printers are not a basic required component."
+ },
+ "cs-304": {
+  "why": "Companies that sell internet access are internet service providers (ISPs).",
+  "A": "Fixed network operators run telephone lines.",
+  "B": "Network service provider is a broader term, not the usual name.",
+  "D": "Internet network operator is not the standard term."
+ },
+ "cs-305": {
+  "why": "Typing an apostrophe before a number, such as '123, makes the spreadsheet treat it as text.",
+  "A": "Quotation marks are used for text inside formulas.",
+  "B": "An equals sign starts a formula.",
+  "C": "An underscore has no special meaning here."
+ },
+ "cs-306": {
+  "why": "Pressing Esc cancels the entry, so the data is not accepted.",
+  "A": "Enter accepts the data and moves down.",
+  "B": "Arrow keys accept the data and move to another cell.",
+  "D": "Tab accepts the data and moves right."
+ },
+ "cs-307": {
+  "why": "In a database table a field is also called an attribute, a column describing one property.",
+  "A": "An index speeds up searching.",
+  "B": "A relation is a whole table.",
+  "D": "A key is a special field used to identify records, not another name for every field."
+ },
+ "cs-308": {
+  "why": "Multitasking lets the operating system run more than one program at the same time.",
+  "A": "Compiling translates source code into machine code.",
+  "B": "Virtual memory uses disk space as extra RAM.",
+  "D": "Load modules are programs ready to be loaded, not a property."
+ },
+ "cs-309": {
+  "why": "Close from the File menu closes only the current document. Word stays open.",
+  "A": "Alt + F4 closes the application.",
+  "B": "The X on the title bar closes the application.",
+  "C": "Exit closes the application."
+ },
+ "cs-310": {
+  "why": "A form gives users a friendly screen for entering and viewing data.",
+  "A": "A query retrieves specific data.",
+  "B": "A report presents data for printing.",
+  "D": "A table stores the data itself."
+ },
+ "cs-311": {
+  "why": "Planning and creating websites belong to web design.",
+  "A": "Web analysis studies website use and performance.",
+  "B": "Web maintenance keeps an existing site up to date.",
+  "D": "Web publishing uploads a finished site to a server."
+ },
+ "cs-312": {
+  "why": "Antivirus software detects and removes malicious software.",
+  "A": "A Trojan is itself malicious software.",
+  "B": "A driver lets hardware work with the operating system.",
+  "D": "Spyware is malicious software that spies on users."
+ },
+ "cs-313": {
+  "why": "A parallel database splits work across several processors, so data is processed faster.",
+  "A": "Data sharing is common to many databases, not the special advantage of parallel ones.",
+  "B": "Security does not come from running in parallel.",
+  "D": "Uniform memory access is a hardware design idea, not the advantage asked for."
+ },
+ "cs-314": {
+  "why": "A relational database organises data into tables.",
+  "A": "Tuples are the rows inside tables.",
+  "B": "Modules are parts of programs.",
+  "D": "Forms are screens for entering data."
+ },
+ "cs-315": {
+  "why": "Protocols are the agreed rules for exchanging data over a network.",
+  "A": "Transmission rules is not the technical term.",
+  "B": "Transfer rules is not the technical term.",
+  "C": "Channel rules is not the technical term."
+ },
+ "cs-316": {
+  "why": "Constraints are rules, such as NOT NULL or UNIQUE, that limit what data can be entered.",
+  "A": "Protocols are network communication rules.",
+  "B": "Regulators is not a database term.",
+  "C": "Algorithms are step-by-step procedures."
+ },
+ "cs-317": {
+  "why": "WordArt creates decorative text with special effects such as shadows and curves.",
+  "A": "SmartArt creates diagrams.",
+  "B": "The shape tool draws shapes.",
+  "C": "A text box holds plain text anywhere on the page."
+ },
+ "cs-318": {
+  "why": "Ergonomics studies how people interact with computers, to make use safe and comfortable.",
+  "B": "Economy is about money and resources.",
+  "C": "Ergophobia is a fear of work.",
+  "D": "Biomechanics studies the movement of living bodies in general."
+ },
+ "cs-319": {
+  "why": "A back-up file is a copy kept so data can be restored after an accident or disaster.",
+  "A": "A master file holds the main permanent data.",
+  "B": "A transaction file holds recent changes.",
+  "D": "A reference file holds data that is looked up."
+ },
+ "cs-320": {
+  "why": "Data recovery happens after a failure, so it is corrective, not preventive.",
+  "A": "Updating the operating system prevents problems.",
+  "B": "Shutting down properly prevents damage.",
+  "C": "A UPS prevents loss from power cuts."
+ },
+ "cs-321": {
+  "why": "A metal detector is a security device, not lab safety equipment.",
+  "A": "Surge protectors protect equipment from voltage spikes.",
+  "C": "Smoke detectors warn of fire.",
+  "D": "Fire extinguishers put out fires."
+ },
+ "cs-322": {
+  "why": "Drivers are useful programs that let hardware work. They do no damage.",
+  "B": "Worms are destructive programs that spread by themselves.",
+  "C": "Trojan horses hide harmful code inside useful-looking programs.",
+  "D": "A logic bomb triggers damage when a condition is met."
+ },
+ "cs-323": {
+  "why": "A DVD drive can jump straight to any part of the disc, so it uses direct access.",
+  "B": "Sequential access is used by tape, reading in order.",
+  "C": "Serial access is also a tape-style, one after another method.",
+  "D": "Hierarchical is a database model, not a disc access method."
+ },
+ "cs-324": {
+  "why": "Data integration combines data from sources. It does not protect data.",
+  "A": "Encryption scrambles data so only authorised users can read it.",
+  "C": "A PIN restricts access.",
+  "D": "Usernames and passwords restrict access."
+ },
+ "cs-325": {
+  "why": "More memory (RAM) lets the computer handle more work at once, so it runs faster.",
+  "A": "A larger monitor only changes the display size.",
+  "B": "A faster printer speeds up printing, not the computer.",
+  "C": "A scanner adds an input device but does not boost performance."
+ },
+ "cs-326": {
+  "why": "Ethics are the moral principles that guide right and wrong use of computers.",
+  "B": "Conduct is behaviour, not the principles behind it.",
+  "C": "Attitude is a way of thinking or feeling.",
+  "D": "Appreciation means valuing something."
+ },
+ "cs-327": {
+  "why": "An antistatic wrist strap safely carries static charge away from the technician.",
+  "B": "A voltmeter measures voltage.",
+  "C": "A screwdriver is for screws and can even carry static.",
+  "D": "A magnet can damage components and does nothing for static."
+ },
+ "cs-328": {
+  "why": "Backing up keeps a copy of files, so they can be restored if lost.",
+  "B": "Conversion changes the file format.",
+  "C": "File maintenance updates files but does not by itself keep a spare copy.",
+  "D": "Sorting arranges records in order."
+ },
+ "cs-329": {
+  "why": "A system analyst studies the existing system and plans the new computer-based system.",
+  "B": "A system administrator runs and maintains computer systems.",
+  "C": "A programmer writes the code.",
+  "D": "A computer engineer designs and repairs hardware."
+ },
+ "cs-330": {
+  "why": "Typing on the keyboard does not bring new files into the computer, so it cannot spread a virus.",
+  "A": "Downloaded files can carry viruses.",
+  "B": "E-mail attachments can carry viruses.",
+  "C": "Pen drives can carry viruses between computers."
+ },
+ "cs-331": {
+  "why": "A firewall checks traffic and blocks harmful programs and connections from entering.",
+  "A": "Spyware is malicious software itself.",
+  "B": "A passcode controls access but does not block programs.",
+  "C": "Malware is the harmful software being blocked."
+ },
+ "cs-332": {
+  "why": "A tuple is one row (record) of a relational table.",
+  "A": "A column is an attribute.",
+  "B": "A key is a special attribute used to identify rows.",
+  "D": "The whole two-dimensional table is a relation."
+ },
+ "cs-333": {
+  "why": "A foreign key in one table refers to the primary key of another table, linking them.",
+  "B": "A determinant decides the value of another attribute, but it does not link tables.",
+  "C": "A composite key uses several fields to identify a row.",
+  "D": "A candidate key could be chosen as primary key, but it does not link tables."
+ },
+ "cs-334": {
+  "why": "Computers store data as files on storage devices.",
+  "A": "Folders organise files but do not store data themselves.",
+  "C": "Documents are one type of file.",
+  "D": "Directories are folders that hold files."
+ },
+ "cs-335": {
+  "why": "John Mauchly and J. Presper Eckert built ENIAC, the first general-purpose electronic digital computer.",
+  "A": "Pascal built a mechanical calculator.",
+  "B": "Jacquard built a punched card loom.",
+  "D": "Leibniz built a mechanical calculator."
+ },
+ "cs-336": {
+  "why": "Third generation computers used integrated circuits.",
+  "A": "Fourth generation used microprocessors.",
+  "C": "Second generation used transistors.",
+  "D": "First generation used vacuum tubes."
+ },
+ "cs-337": {
+  "why": "Bed contains only letters, so it is alphabetic data.",
+  "B": "Ax44jj mixes letters and digits, so it is alphanumeric.",
+  "C": "AB+CD contains a symbol.",
+  "D": "% is a special character."
+ },
+ "cs-338": {
+  "why": "Multimedia data combines text, numbers, audio, graphics and animation.",
+  "A": "A data set is any collection of data.",
+  "C": "Multi-purpose data is not the standard term.",
+  "D": "Multi-variable data refers to data with many variables."
+ },
+ "cs-339": {
+  "why": "Computers are classified by size, type and purpose, not by where they are located.",
+  "B": "Size is a classification factor.",
+  "C": "Type is a classification factor.",
+  "D": "Purpose is a classification factor."
+ },
+ "cs-340": {
+  "why": "A SIM card connects a phone to a mobile network. It is not a payment card.",
+  "A": "MasterCard is used for online payments.",
+  "B": "Credit cards are used for online payments.",
+  "C": "Verve cards are used for online payments."
+ },
+ "cs-341": {
+  "why": "Plagiarism, copying work from the internet, is a negative effect of ICT in education.",
+  "B": "E-libraries are a benefit.",
+  "C": "Distance learning is a benefit.",
+  "D": "Computer-based tests are a benefit."
+ },
+ "cs-342": {
+  "why": "The processor is made up of the control unit and the arithmetic logic unit (ALU).",
+  "A": "Main memory is separate from the processor.",
+  "C": "Operating systems and applications are software.",
+  "D": "Memory and storage are not parts of the processor."
+ },
+ "cs-343": {
+  "why": "A television shows pictures and plays sound, so it displays audio-visual signals.",
+  "A": "The antenna only receives signals.",
+  "B": "A TV gives sound as well as pictures.",
+  "C": "A TV gives pictures as well as sound."
+ },
+ "cs-344": {
+  "why": "The telephone is a modern electronic device, not an ancient medium.",
+  "A": "Fire lighting is an ancient method.",
+  "B": "Beating drums is an ancient method.",
+  "D": "Whistling is an ancient method."
+ },
+ "cs-345": {
+  "why": "Computers that receive services from a server are called clients.",
+  "B": "Peers share equally without a central server.",
+  "C": "Routers forward data between networks.",
+  "D": "Switches connect devices within a network."
+ },
+ "cs-346": {
+  "why": "Protocols are the rules for exchanging data on a network.",
+  "A": "Transmission rules is not the technical term.",
+  "B": "Transfer rules is not the technical term.",
+  "D": "Configurations are settings, not rules for communication."
+ },
+ "cs-347": {
+  "why": "A search engine such as Google is a tool that searches the web for information.",
+  "A": "It does not search engines. This misreads the name.",
+  "B": "It is not a hardware engine.",
+  "C": "It is software, not hardware."
+ },
+ "cs-348": {
+  "why": "Refresh reloads the page to show its latest version.",
+  "B": "Forward goes to the next page in history.",
+  "C": "Back goes to the previous page.",
+  "D": "Redirect sends you to another address automatically."
+ },
+ "cs-349": {
+  "why": "Protection from power surges needs hardware such as a surge protector, not the operating system.",
+  "A": "The OS organises files and folders.",
+  "B": "The OS allocates storage.",
+  "C": "The OS creates user profiles."
+ },
+ "cs-350": {
+  "why": "CorelDRAW is a graphics package made by Corel, not Microsoft.",
+  "A": "Word is part of Microsoft Office.",
+  "B": "Access is part of Microsoft Office.",
+  "D": "PowerPoint is part of Microsoft Office."
+ },
+ "cs-351": {
+  "why": "Drop cap enlarges the first letter of a paragraph and is a text formatting feature.",
+  "A": "Oval is a drawing tool.",
+  "B": "Line is a drawing tool.",
+  "D": "Arc is a drawing tool."
+ },
+ "cs-352": {
+  "why": "Linking entities shows how they relate, which is a relationship.",
+  "A": "Attributes describe a single entity.",
+  "B": "Objects are the things themselves.",
+  "D": "A relation is a table in the relational model, not the link between entities."
+ },
+ "cs-353": {
+  "why": "The primary key holds a unique value for each record, so it identifies one record from another.",
+  "A": "Attribute key is not the standard term.",
+  "B": "A determinant decides another value but is not the unique identifier.",
+  "C": "Entity key is not the standard term."
+ },
+ "cs-354": {
+  "why": "Animation controls how and in what order objects appear on a slide.",
+  "A": "Transitions control how whole slides change.",
+  "B": "Media means sound and video.",
+  "C": "ClipArt is ready-made pictures."
+ },
+ "cs-355": {
+  "why": "Microsoft FrontPage was a website design package.",
+  "B": "PageMaker is for desktop publishing.",
+  "C": "PowerPoint is for presentations.",
+  "D": "WordPerfect is a word processor."
+ },
+ "cs-356": {
+  "why": "Cropping trims away unwanted outer parts of an image.",
+  "A": "Shaping changes an outline.",
+  "B": "Resizing changes the whole size without removing parts.",
+  "C": "Editing is a general term for any change."
+ },
+ "cs-357": {
+  "why": "Maintenance is the routine care that keeps a computer working well.",
+  "A": "Servicing is close in meaning, but the standard term is maintenance.",
+  "B": "Repairs fix faults after they happen.",
+  "D": "Installation sets up new hardware or software."
+ },
+ "cs-358": {
+  "why": "Second generation computers used transistors in place of vacuum tubes.",
+  "A": "Vacuum tubes were first generation.",
+  "C": "Microchips were fourth generation.",
+  "D": "Integrated circuits were third generation."
+ },
+ "cs-359": {
+  "why": "Good lighting reduces eye strain and accidents, so it is a safety measure.",
+  "A": "Eating can spill food and drink on equipment.",
+  "C": "Untrained people opening a monitor risk electric shock.",
+  "D": "Poor ventilation lets equipment and people overheat."
+ },
+ "cs-360": {
+  "why": "Spilling liquids in computer rooms damages equipment and can cause shocks.",
+  "A": "An anti-glare protector reduces eye strain.",
+  "B": "Correct posture prevents body strain.",
+  "C": "A dust-free room protects equipment."
+ },
+ "cs-361": {
+  "why": "Postal data retrieval is not a real benefit of file organisation, so it is the odd one out.",
+  "A": "Good file organisation speeds up processing.",
+  "C": "Good organisation helps prevent data loss.",
+  "D": "Good organisation keeps data safe."
+ },
+ "cs-362": {
+  "why": "Data integrity means keeping data accurate, complete and unchanged.",
+  "A": "Coding means converting data into codes.",
+  "C": "Secrecy means keeping data hidden.",
+  "D": "Security protects data from unauthorised access."
+ },
+ "cs-363": {
+  "why": "Processed, useful data is called information.",
+  "A": "Unique data is not the term.",
+  "B": "Raw data is unprocessed.",
+  "C": "Knowledge comes from understanding information, a further step."
+ },
+ "cs-364": {
+  "why": "Colour is described in words, not measured with numbers, so it is qualitative.",
+  "B": "Height is measured, so it is quantitative.",
+  "C": "Length is measured, so it is quantitative.",
+  "D": "Shoe size is a number, so it is quantitative."
+ },
+ "cs-365": {
+  "why": "PCs are designed to be easy to use, so complexity is not one of their characteristics.",
+  "A": "Automation is a characteristic of computers.",
+  "C": "PCs are digital.",
+  "D": "High speed is a characteristic."
+ },
+ "cs-366": {
+  "why": "The gap between those with and without access to computers is called the digital divide.",
+  "A": "Separation is not the standard term.",
+  "C": "Deprivation is not the standard term.",
+  "D": "Annihilation means total destruction."
+ },
+ "cs-367": {
+  "why": "MICR reads the magnetic ink numbers printed on bank cheques.",
+  "A": "Postal orders are not the usual use of MICR.",
+  "B": "Answer sheets are read by OMR.",
+  "C": "Bank tellers are people, not documents."
+ },
+ "cs-368": {
+  "why": "Input devices such as the keyboard send data to the CPU.",
+  "A": "A bus carries data between components but is not the source.",
+  "C": "Output devices receive data from the CPU.",
+  "D": "The processor is the CPU itself."
+ },
+ "cs-369": {
+  "why": "Wireless transmission sends data through the air or space without cables.",
+  "B": "Wired transmission uses cables.",
+  "C": "Cabled transmission uses cables.",
+  "D": "Asynchronous describes timing, not the medium."
+ },
+ "cs-370": {
+  "why": "Fibre optics uses glass cables, so it is wired, not wireless.",
+  "A": "Bluetooth is wireless.",
+  "C": "Infrared is wireless.",
+  "D": "Wi-Fi is wireless."
+ },
+ "cs-371": {
+  "why": "Networks are classified mainly by geographical area, such as LAN, MAN and WAN.",
+  "A": "Psychology is not a network criterion.",
+  "C": "Equipment availability is not the basic criterion.",
+  "D": "Cost is not the basic criterion."
+ },
+ "cs-372": {
+  "why": "Passwords, encryption and PINs all help protect data online.",
+  "A": "Passwords and PINs also secure data.",
+  "B": "Passwords and encryption also secure data.",
+  "C": "Passwords also secure data."
+ },
+ "cs-373": {
+  "why": "bcc means blind carbon copy: recipients are hidden from the others.",
+  "A": "The b stands for blind, not backup.",
+  "B": "The b stands for blind, not blank.",
+  "D": "The b stands for blind, not bulk."
+ },
+ "cs-374": {
+  "why": "A conferencing system lets people in different places meet as if together.",
+  "A": "Voice messaging leaves recorded messages, not live meetings.",
+  "C": "Online mailing sends e-mails.",
+  "D": "A fax sends copies of documents."
+ },
+ "cs-375": {
+  "why": "The Bold, Italic and Underline buttons sit on the formatting toolbar.",
+  "A": "The standard toolbar holds New, Open, Save and Print.",
+  "B": "The menu bar holds text menus such as File and Edit.",
+  "D": "The drawing toolbar holds shapes and lines."
+ },
+ "cs-376": {
+  "why": "The thesaurus shows synonyms for a selected word.",
+  "A": "The Assistant gives help tips.",
+  "B": "Change case switches between capital and small letters.",
+  "C": "Grammar check finds grammar errors."
+ },
+ "cs-377": {
+  "why": "Holding Ctrl while clicking selects cells that are not next to each other.",
+  "A": "Shift selects a continuous block of cells.",
+  "C": "Alt opens ribbon shortcuts.",
+  "D": "Ctrl + Shift is used with arrows to extend a selection to the end of data."
+ },
+ "cs-378": {
+  "why": "MS Access stores data in linked tables, so it follows the relational model.",
+  "B": "Access is not a network model database.",
+  "C": "Access is not a hierarchical database.",
+  "D": "Access is more than a simple flat file."
+ },
+ "cs-379": {
+  "why": "In a slide show, clicking the mouse moves to the next slide and runs the transition.",
+  "A": "Right-clicking opens a menu.",
+  "B": "Dragging does not advance slides.",
+  "D": "A single click is enough. Double-clicking is not the normal method."
+ },
+ "cs-380": {
+  "why": "A blower removes dust from inside the computer and keyboard.",
+  "B": "A caliper measures thickness.",
+  "C": "Cotton wool leaves fibres behind.",
+  "D": "Kerosene is flammable and damages parts."
+ },
+ "cs-381": {
+  "why": "A wet cloth can let water into the screen and damage it.",
+  "A": "Blowing dust from the system unit is good practice.",
+  "B": "Blowing the keyboard is good practice.",
+  "D": "A lens cleaner is the right way to clean the drive."
+ },
+ "cs-382": {
+  "why": "A query asks the database for specific information.",
+  "A": "Sorting only arranges records.",
+  "C": "Editing changes data.",
+  "D": "Cross-referencing is not the DBMS term."
+ },
+ "cs-383": {
+  "why": "A transition is the effect shown as one slide changes to the next.",
+  "A": "WordArt is decorative text.",
+  "C": "A theme sets colours and fonts.",
+  "D": "ClipArt is ready-made pictures."
+ },
+ "cs-384": {
+  "why": "Hyperlinks connect to other pages or resources.",
+  "A": "FTP transfers files.",
+  "C": "SMTP sends e-mail.",
+  "D": "A web page is the thing being linked to."
+ },
+ "cs-385": {
+  "why": ".rtf is Rich Text Format, a text document format, not an image format.",
+  "B": ".jpg is an image format.",
+  "C": ".gif is an image format.",
+  "D": ".bmp is an image format."
+ },
+ "cs-386": {
+  "why": "Preventive maintenance is carried out before faults occur.",
+  "A": "Corrective maintenance fixes faults after they occur.",
+  "B": "Predictive maintenance uses monitoring to forecast failures. It is related but not the general term asked for.",
+  "D": "Preservative maintenance is not a standard term."
+ },
+ "cs-387": {
+  "why": "Using a blower removes dust safely from the system unit.",
+  "A": "Water and soap damage electronics.",
+  "B": "Sunlight can overheat and damage the computer.",
+  "C": "Methylated spirit can damage the screen coating."
+ },
+ "cs-388": {
+  "why": "Computer ethics are the moral principles for computer use.",
+  "B": "A misuse act is a law, not moral principles.",
+  "C": "A use act is a law, not moral principles.",
+  "D": "Safety measures protect people and equipment."
+ },
+ "cs-389": {
+  "why": "Tuareg is the name of a computer virus.",
+  "A": "Kaspersky is antivirus software.",
+  "B": "NOD32 is antivirus software.",
+  "C": "Norton is antivirus software."
+ },
+ "cs-390": {
+  "why": "Letting unauthorised people in puts computers at risk, so it is not a precaution.",
+  "A": "Handling files with care is a precaution.",
+  "C": "Avoiding smoking is a precaution.",
+  "D": "Keeping out dust is a precaution."
+ },
+ "cs-391": {
+  "why": "A database administrator designs, manages and maintains databases.",
+  "A": "A programmer writes programs.",
+  "B": "An operator runs equipment.",
+  "C": "An instructor teaches."
+ },
+ "cs-392": {
+  "why": "Compaq is a computer maker, not antivirus software.",
+  "A": "Avast is an antivirus.",
+  "B": "AVG is an antivirus.",
+  "D": "Norton is an antivirus."
+ },
+ "cs-393": {
+  "why": "A query retrieves specific information from tables.",
+  "A": "An index speeds up searches.",
+  "C": "A report presents data.",
+  "D": "A table stores data."
+ },
+ "cs-394": {
+  "why": "In a sequential file records are stored one after another, so the first five must come before the 6th.",
+  "A": "Direct access can go straight to any position.",
+  "B": "Indexed sequential files use an index to jump.",
+  "C": "Random access can go straight to any position."
+ },
+ "cs-395": {
+  "why": "Formatting a document only changes how it looks, so it does not spread viruses.",
+  "B": "E-mail can spread viruses.",
+  "C": "External storage devices can spread viruses.",
+  "D": "The Internet can spread viruses."
+ },
+ "cs-396": {
+  "why": "Viruses do not warn users before they run. They act secretly.",
+  "A": "Viruses can modify files.",
+  "B": "Viruses replicate themselves.",
+  "C": "Viruses run without the user's approval."
+ },
+ "cs-397": {
+  "why": "Normalization is the set of rules for organising tables to reduce repetition.",
+  "B": "Isolation is a transaction property.",
+  "C": "Grouping collects rows in queries.",
+  "D": "Enumeration means listing values."
+ },
+ "cs-398": {
+  "why": "A row holds values from different columns, which can be different data types, so this statement is wrong.",
+  "A": "A file is a sequence of related records, which is correct.",
+  "B": "A record is a row with one value per column, which is correct.",
+  "C": "Each column holds one data type, which is correct."
+ },
+ "cs-399": {
+  "why": "Sorting arranges records in a chosen order.",
+  "A": "Matching compares records.",
+  "B": "Merging joins files.",
+  "D": "Updating changes records."
+ },
+ "cs-400": {
+  "why": "Database security protects a database from being compromised.",
+  "A": "Data passwording is not a standard term.",
+  "B": "Data protection is broader and often refers to laws about personal data.",
+  "C": "Encoding converts data into another form."
+ },
+ "cs-401": {
+  "why": "Parallel databases run on processors in one place that share memory or disks so they can work on the same data at the same time.",
+  "B": "Connection over a public network describes distributed or internet systems, not parallel databases.",
+  "C": "Machines in different locations is a feature of distributed databases.",
+  "D": "Local autonomy, where each site controls its own data, is a distributed database feature."
+ },
+ "cs-402": {
+  "why": "First generation computers were programmed in machine language, a low-level language of 0s and 1s.",
+  "B": "High-level languages such as FORTRAN and COBOL came with later generations.",
+  "C": "Object-oriented languages appeared much later, long after the first generation.",
+  "D": "Procedural high-level languages were not used on first generation machines."
+ },
+ "cs-403": {
+  "why": "The microprocessor, a whole CPU on one chip, defines the fourth generation of computers.",
+  "A": "First generation computers used vacuum tubes.",
+  "B": "Second generation computers used transistors.",
+  "C": "Third generation computers used integrated circuits, not full microprocessors."
+ },
+ "cs-404": {
+  "why": "E-commerce is buying and selling over the internet, so buyers and sellers in different countries can trade.",
+  "A": "An e-portal is a gateway website giving access to information, not mainly a trading channel.",
+  "B": "An e-library gives access to books and documents, not buying and selling.",
+  "D": "Podcasting distributes audio or video episodes, not business transactions."
+ },
+ "cs-405": {
+  "why": "The two main parts of the CPU are the control unit, which directs operations, and the ALU, which does calculations and comparisons.",
+  "A": "Main memory is outside the CPU, and registers are only small storage areas.",
+  "B": "Registers are part of the CPU but the ALU is the main partner of the control unit.",
+  "D": "The bus is a connecting pathway, not a main component of the CPU."
+ },
+ "cs-406": {
+  "why": "Parsing means analysing the structure of text or code. It is not a stage of the data processing cycle.",
+  "A": "Collation, arranging and organising collected data, is a stage of the cycle.",
+  "B": "Gathering or collecting data is the first stage of the cycle.",
+  "D": "Processing is a core stage of the data processing cycle."
+ },
+ "cs-407": {
+  "why": "Unguided media, such as radio waves and microwaves, carry signals through air or space without cables.",
+  "B": "An intranet is a private network, not a transmission medium.",
+  "C": "Guided media send signals along physical cables, not through free space.",
+  "D": "Ethernet is a wired networking standard."
+ },
+ "cs-408": {
+  "why": "Spamming, sending unwanted bulk messages, is a problem of networks, not an advantage.",
+  "B": "Sharing printers, files and other resources is a key advantage of networking.",
+  "C": "Easy communication such as e-mail is an advantage of networking.",
+  "D": "Networks make it easy to back up data to another computer, which is an advantage."
+ },
+ "cs-409": {
+  "why": "A URL is the full address used to locate a website or web page, so it is also called a website address.",
+  "B": "An IP address is a numeric address of a device, not the URL.",
+  "C": "A domain name is only one part of a URL.",
+  "D": "Data link is a network layer, not a name for a URL."
+ },
+ "cs-410": {
+  "why": "The .com ending stands for commercial, showing Google is a commercial organisation.",
+  "B": "Non-profit organisations usually use .org.",
+  "C": "There is no standard research ending; research bodies often use .org or .edu.",
+  "D": "Educational institutions use .edu or .edu.ng."
+ },
+ "cs-411": {
+  "why": "Linux is an operating system that manages the computer's hardware and software.",
+  "A": "Writer is a word processor, which is application software.",
+  "B": "MS OneNote is a note-taking application.",
+  "C": "MS Access is a database application."
+ },
+ "cs-412": {
+  "why": "Ctrl + Z is the Undo command, which reverses the last action.",
+  "B": "Ctrl + Y is Redo, which repeats or restores an undone action.",
+  "C": "Ctrl + W closes the document.",
+  "D": "Ctrl + U underlines text."
+ },
+ "cs-413": {
+  "why": "Ctrl + B applies bold formatting to the selected text.",
+  "A": "Underlining uses Ctrl + U.",
+  "B": "Italics uses Ctrl + I.",
+  "C": "Deleting uses the Delete or Backspace key."
+ },
+ "cs-414": {
+  "why": "A DBMS protects data integrity. Compromising data integrity is a weakness, not an advantage.",
+  "A": "Restricting unauthorised access is a real advantage of a DBMS.",
+  "B": "Offering different interfaces for different users is an advantage of a DBMS.",
+  "C": "Backup and recovery is an advantage of a DBMS."
+ },
+ "cs-415": {
+  "why": "Audio-visual information involves both sound (hearing) and pictures (sight).",
+  "A": "Audio information affects hearing only.",
+  "C": "Video can mean moving pictures only, but the term for both senses together is audio-visual.",
+  "D": "Visual information affects sight only."
+ },
+ "cs-416": {
+  "why": "A DVD lens is delicate and must not be cleaned with a damp material, as moisture can damage it.",
+  "B": "A keyboard can be wiped with a slightly damp cloth.",
+  "C": "A mouse can be wiped with a slightly damp cloth.",
+  "D": "A screen can be cleaned with a slightly damp, lint-free cloth."
+ },
+ "cs-417": {
+  "why": "Antistatic wipes remove dust without building up static electricity that could harm components.",
+  "B": "Cotton wool leaves fibres behind and can create static.",
+  "C": "Static wipes would build up static charge, which can damage parts.",
+  "D": "A wet cloth puts water near electrical parts, which is unsafe."
+ },
+ "cs-418": {
+  "why": "Spamming is sending unwanted e-mails in bulk to many people.",
+  "A": "Plagiarism is copying someone else's work as your own.",
+  "B": "Phishing uses fake messages to trick people into giving personal details.",
+  "C": "Pharming redirects users to fake websites."
+ },
+ "cs-419": {
+  "why": "Ergonomics deals with designing a safe, comfortable workspace, so it is linked with safety measures.",
+  "A": "Ethics is about right and wrong conduct, not body comfort and safety.",
+  "B": "Maintenance is about keeping the computer in good condition.",
+  "C": "Malware detection is about finding harmful software."
+ },
+ "cs-420": {
+  "why": "A CRT monitor can keep a dangerous high-voltage charge even when unplugged, which can shock the user.",
+  "A": "Reassembly difficulty is not the main reason; the danger is electric shock.",
+  "B": "Pests are not the reason for the warning.",
+  "D": "The tube is fragile, but the main danger to the person is the stored charge."
+ },
+ "cs-421": {
+  "why": "A Trojan horse pretends to be useful or harmless software but does damage once it runs.",
+  "A": "A worm spreads itself across networks; it does not need to look harmless.",
+  "C": "A macro virus hides in documents' macros.",
+  "D": "A logic bomb waits for a specific condition or date before acting."
+ },
+ "cs-422": {
+  "why": "Antivirus software that is kept up to date detects and removes viruses before they cause harm.",
+  "B": "A new operating system alone does not stop viruses.",
+  "C": "A new computer can still be infected.",
+  "D": "Using external disks on public computers actually spreads viruses."
+ },
+ "cs-423": {
+  "why": "Data integrity means data is accurate, correct and consistent.",
+  "A": "Data security is about protecting data from unauthorised access.",
+  "B": "Reliability is about a system working dependably, not the correctness of the data itself.",
+  "C": "Productivity is about output, not data correctness."
+ },
+ "cs-424": {
+  "why": "Fragmentation splits a relation (table) into smaller parts that can be stored at different sites.",
+  "A": "Replication keeps copies of the same data at several sites.",
+  "C": "Indexing creates a lookup structure to speed up searches.",
+  "D": "Normalisation organises tables to reduce redundancy, not to spread data across sites."
+ },
+ "cs-425": {
+  "why": "Modern computers follow the stored-program concept, where both program and data are kept in memory.",
+  "A": "Circuit switching is a telephone network method.",
+  "B": "Digital circuits are parts of computers, not the defining concept.",
+  "C": "Packet switching is a data networking method."
+ },
+ "cs-426": {
+  "why": "Collection is the stage of gathering facts and figures from various sources.",
+  "A": "Analysis is examining data after it has been collected.",
+  "C": "Collation is arranging data after it has been collected.",
+  "D": "Retrieval is getting stored data back."
+ },
+ "cs-427": {
+  "why": "A chart shows data in picture form, such as bars or pie slices.",
+  "B": "A map shows places, not a chart of data.",
+  "C": "A process is shown by a flowchart, not a general chart.",
+  "D": "Transmission is sending data, not something a chart represents."
+ },
+ "cs-428": {
+  "why": "Second generation computers replaced vacuum tubes with transistors.",
+  "A": "First generation computers used vacuum tubes.",
+  "C": "Third generation computers used integrated circuits.",
+  "D": "Fourth generation computers used microprocessors."
+ },
+ "cs-429": {
+  "why": "Teleconferencing lets people in different places hold a meeting using telecommunication devices.",
+  "A": "Broadcasting sends content one way to a wide audience.",
+  "B": "Multimedia combines text, sound and images; it is not a meeting service.",
+  "C": "Podcasting distributes recorded audio or video episodes."
+ },
+ "cs-430": {
+  "why": "Wireless transmission sends information through the air or space without cables.",
+  "A": "Asynchronous transmission is a timing method, not a medium through space.",
+  "B": "Guided transmission uses physical cables.",
+  "C": "Synchronous transmission is a timing method, not a medium."
+ },
+ "cs-431": {
+  "why": "Bluetooth is a short-range wireless technology used to connect devices in a PAN.",
+  "A": "Bandwidth is the capacity of a connection, not a technology.",
+  "C": "Broadband is high-speed internet access, not short-range device linking.",
+  "D": "Satellite is for long-distance communication, not personal areas."
+ },
+ "cs-432": {
+  "why": "The operating system manages the hardware and lets it work together and with other software.",
+  "A": "A translator converts program code into machine code.",
+  "B": "Liveware means the people who use computers.",
+  "D": "Application software performs user tasks, not hardware management."
+ },
+ "cs-433": {
+  "why": ".jpg is an image file format, not a Word document format.",
+  "A": ".doc is the older Word format.",
+  "B": ".docx is the modern Word format.",
+  "D": ".rtf (Rich Text Format) can be opened and saved by Word."
+ },
+ "cs-434": {
+  "why": "You must first click the chart to select it before you can edit it.",
+  "A": "Click and drag moves the chart, which is not needed to edit it.",
+  "C": "Copying makes a duplicate; it is not the first step in editing.",
+  "D": "Dragging moves the chart rather than starting an edit."
+ },
+ "cs-435": {
+  "why": "Excel right-aligns numbers in cells by default.",
+  "A": "Centring must be applied by the user.",
+  "B": "Text, not numbers, is left-aligned by default.",
+  "D": "Numbers do have a default alignment: right."
+ },
+ "cs-436": {
+  "why": "The Symbol command is found under the Insert menu or tab.",
+  "A": "The Format menu handles fonts and paragraphs, not symbols.",
+  "B": "The Help menu gives assistance.",
+  "D": "The View menu changes how the document is displayed."
+ },
+ "cs-437": {
+  "why": "Ctrl + J justifies the paragraph so both left and right edges are straight.",
+  "A": "Left alignment uses Ctrl + L.",
+  "B": "Deselecting is done by clicking elsewhere.",
+  "D": "Juxtapose is not a Word command."
+ },
+ "cs-438": {
+  "why": "One customer links to many phone numbers, which is a one-to-many relationship.",
+  "A": "Many-to-many would mean each phone number also belongs to many customers.",
+  "B": "Many-to-one is the reverse view, from phone numbers to customer.",
+  "D": "One-to-one would mean each customer has only one phone number."
+ },
+ "cs-439": {
+  "why": "The * in SELECT * means all fields, so ID, Name, Score and Grade are returned.",
+  "A": "Only some fields would need them named, for example SELECT ID, Name.",
+  "B": "* does not leave out the Name field.",
+  "C": "* returns every field, not just two."
+ },
+ "cs-440": {
+  "why": "Animations are added as effects, not as placeholders on a slide layout.",
+  "B": "Slide layouts can include chart placeholders.",
+  "C": "Lists (bulleted content) are part of slide layouts.",
+  "D": "Titles are part of nearly every slide layout."
+ },
+ "cs-441": {
+  "why": "A joystick is used to control movement in games, not to capture images.",
+  "A": "A webcam captures pictures and video.",
+  "B": "A scanner captures images of documents and photos.",
+  "D": "A digital camera captures photographs."
+ },
+ "cs-442": {
+  "why": "Isopropyl alcohol cleans the mouse ball and evaporates quickly without leaving residue.",
+  "A": "Distilled water does not remove grease well and can leave moisture.",
+  "B": "Engine oil would make the ball dirtier.",
+  "D": "Kerosene leaves residue and is unsafe."
+ },
+ "cs-443": {
+  "why": "Dirt on the ball or rollers makes the pointer jump or move erratically.",
+  "A": "Recognition problems come from connection or driver issues, not dirt.",
+  "B": "A mouse does not unmount itself because of dirt.",
+  "C": "The pointer's shape changes with the task, not dirt."
+ },
+ "cs-444": {
+  "why": "Ethical hacking is authorised testing to find and fix security weaknesses, so it is responsible use.",
+  "A": "Software piracy is illegal copying of software.",
+  "B": "Phishing is fraud to steal personal details.",
+  "C": "Pharming redirects users to fake sites to steal data."
+ },
+ "cs-445": {
+  "why": "Safety measures are steps that protect users from hazards when using a computer.",
+  "A": "Computer ethics deals with right and wrong behaviour.",
+  "B": "Maintenance protects the computer, not mainly the user.",
+  "C": "Laboratory rules are general rules, not the term for these protective activities."
+ },
+ "cs-446": {
+  "why": "Internet security software protects against web threats such as malware, phishing and intrusions.",
+  "A": "A new operating system alone does not protect against online threats.",
+  "B": "Basic antivirus does not cover all internet threats such as intrusions.",
+  "D": "An online transaction application does not protect the computer."
+ },
+ "cs-447": {
+  "why": "Network maintenance is the job of the network administrator, not the database administrator.",
+  "A": "Backing up the database is a DBA duty.",
+  "B": "Recovering data is a DBA duty.",
+  "D": "Controlling user access to the database is a DBA duty."
+ },
+ "cs-448": {
+  "why": "A Trojan horse is malware, not a protection tool.",
+  "A": "Avast is antivirus software.",
+  "B": "Kaspersky is antivirus software.",
+  "C": "Norton is antivirus software."
+ },
+ "cs-449": {
+  "why": "A worm copies and spreads itself without the user running it.",
+  "B": "A Trojan needs the user to run it and does not copy itself.",
+  "C": "A plug-in adds features to a program; it is not malware.",
+  "D": "A driver helps the operating system control a device."
+ },
+ "cs-450": {
+  "why": "Random (direct) file organisation lets any record be accessed directly in any order.",
+  "A": "Indexed organisation uses an index; the term for any-order access is random.",
+  "C": "Sequential files are read in key order, one after another.",
+  "D": "Serial files are read one by one in the order they were stored."
+ },
+ "cs-451": {
+  "why": "Third generation computers introduced monitors (visual display units) and keyboards for interaction.",
+  "A": "First generation used punched cards and printouts.",
+  "B": "Second generation still mainly used punched cards and printouts.",
+  "D": "Fifth generation is about artificial intelligence."
+ },
+ "cs-452": {
+  "why": "In hexadecimal, A=10, B=11, C=12, D=13.",
+  "A": "15 is F.",
+  "B": "14 is E.",
+  "D": "10 is A."
+ },
+ "cs-453": {
+  "why": "The average is processed data that has meaning, so it is information.",
+  "A": "A record is a set of related fields about one item.",
+  "C": "The raw scores are data; the average is the processed result.",
+  "D": "A file is a collection of records."
+ },
+ "cs-454": {
+  "why": "110 (6) + 101 (5) = 1011 (11) in binary.",
+  "A": "1101 is 13, which is too big.",
+  "B": "1110 is 14, which is too big.",
+  "C": "1100 is 12; this comes from a carry mistake."
+ },
+ "cs-455": {
+  "why": "First generation computers could calculate much faster than people or mechanical devices.",
+  "B": "They were huge, so they were not portable.",
+  "C": "They produced a lot of heat, which was a disadvantage.",
+  "D": "Being burglar-proof was not a feature of these machines."
+ },
+ "cs-456": {
+  "why": "MICR reads special magnetic ink characters printed on bank cheques.",
+  "A": "Voice recognition devices process speech.",
+  "B": "Mobile devices do not use MICR.",
+  "C": "MICR is specific to cheques, not general large data capture."
+ },
+ "cs-457": {
+  "why": "The control unit coordinates and directs all hardware so the computer runs smoothly.",
+  "A": "Main memory stores data and programs.",
+  "C": "Auxiliary storage keeps data long term.",
+  "D": "The ALU performs calculations and comparisons."
+ },
+ "cs-458": {
+  "why": "Electronic data can be attacked by hackers and viruses, which is a disadvantage.",
+  "A": "Handling complex computation is an advantage.",
+  "B": "Effective storage is an advantage.",
+  "C": "High processing speed is an advantage."
+ },
+ "cs-459": {
+  "why": "A photograph is only seen, with no sound.",
+  "A": "Television uses both sight and sound.",
+  "B": "Radio uses sound only.",
+  "D": "A computer can give both sight and sound."
+ },
+ "cs-460": {
+  "why": "A television set receives and displays information; it is not a transmission medium.",
+  "A": "Cable carries signals, so it is a medium.",
+  "B": "Satellite relays signals, so it is a medium.",
+  "D": "Wireless transmission is a medium."
+ },
+ "cs-461": {
+  "why": "Both the internet and an intranet use the same technologies, such as TCP/IP and web browsers.",
+  "A": "Neither was invented by a single company.",
+  "C": "The internet is worldwide while an intranet covers one organisation.",
+  "D": "An intranet is private, not open to the public."
+ },
+ "cs-462": {
+  "why": "Downloading is copying files from the internet to your computer.",
+  "A": "Browsing is viewing web pages.",
+  "C": "Retrieving is a general term for getting stored data back.",
+  "D": "Surfing is moving from site to site."
+ },
+ "cs-463": {
+  "why": "A modem converts digital data to analogue signals for telephone lines and back.",
+  "A": "A hub connects devices in a local network.",
+  "C": "A router directs traffic between networks.",
+  "D": "A switch connects devices in a local network."
+ },
+ "cs-464": {
+  "why": "A GUI does not require users to learn commands; that is a feature of command-line interfaces.",
+  "B": "Showing available actions is a real reason a GUI is friendly.",
+  "C": "Ease of use is a real reason a GUI is friendly.",
+  "D": "Familiar icons and menus are a real reason a GUI is friendly."
+ },
+ "cs-465": {
+  "why": "EDVAC was an early first generation mainframe, not a microcomputer.",
+  "A": "A notebook is a microcomputer.",
+  "B": "A laptop is a microcomputer.",
+  "D": "A desktop is a microcomputer."
+ },
+ "cs-466": {
+  "why": "ENIAC was built in the 1940s, in the 20th century.",
+  "A": "Napier's bones date from the 1600s.",
+  "B": "The abacus is thousands of years old.",
+  "D": "The slide rule dates from the 1600s."
+ },
+ "cs-467": {
+  "why": "Charles Babbage designed the Difference Engine and the Analytical Engine.",
+  "A": "The abacus is ancient and was not invented by Babbage.",
+  "B": "The slide rule was invented by William Oughtred.",
+  "C": "Neither the abacus nor the slide rule was invented by Babbage."
+ },
+ "cs-468": {
+  "why": "A program is a set of instructions that tells the computer how to do a task.",
+  "A": "Information is processed data, not instructions.",
+  "C": "Data is raw facts, not instructions.",
+  "D": "A file is a stored collection of data."
+ },
+ "cs-469": {
+  "why": "Storage capacity is the amount of data a disk can hold.",
+  "A": "Physical size does not decide how much data it holds.",
+  "B": "Volume can mean a storage area or loudness, not the amount it holds.",
+  "D": "Storage power is not a correct term."
+ },
+ "cs-470": {
+  "why": "A hardcopy is a printed output on paper.",
+  "B": "Writing on a hardboard is not computer output.",
+  "C": "Data on a hard disk is softcopy.",
+  "D": "Amount of data is not what hardcopy means."
+ },
+ "cs-471": {
+  "why": "The mouse is an input device.",
+  "B": "A monitor displays output; printers print.",
+  "C": "The CPU processes data; it is not the storage device.",
+  "D": "A hard disk stores data; the CPU processes it."
+ },
+ "cs-472": {
+  "why": "Save As lets you choose a new name or location for a file.",
+  "A": "Ctrl + S saves to the existing location.",
+  "B": "Save keeps the file in its current location.",
+  "D": "Alt + F then Save still saves to the same place."
+ },
+ "cs-473": {
+  "why": "Registers are small, very fast storage areas inside the CPU.",
+  "A": "Registers are inside the CPU, not around it.",
+  "B": "They are within the CPU, not beside it.",
+  "C": "They are not located beside main memory."
+ },
+ "cs-474": {
+  "why": "The control unit decodes each instruction and directs how it is carried out.",
+  "A": "Primary memory stores instructions but does not decode them.",
+  "B": "The program counter holds the address of the next instruction.",
+  "C": "The ALU performs calculations, not decoding."
+ },
+ "cs-475": {
+  "why": "A warm boot restarts a computer that is already on.",
+  "A": "A cold boot starts a computer from being fully switched off.",
+  "C": "Resume booting is not a standard term.",
+  "D": "Restart booting is not the correct term."
+ },
+ "cs-476": {
+  "why": "W^2 = 25, so Z = 4 x 25 + 2 x 10 = 100 + 20 = 120.",
+  "A": "50 comes from treating 4*W^2 as 4 x 5 + 2 x 10 + 10, a slip in the order of operations.",
+  "B": "80 comes from squaring 4 x W wrongly or dropping terms; the correct total is 120.",
+  "C": "100 forgets to add 2*Y."
+ },
+ "cs-477": {
+  "why": "11001 = 16 + 8 + 0 + 0 + 1 = 25.",
+  "A": "30 is 11110 in binary.",
+  "B": "28 is 11100 in binary.",
+  "D": "20 is 10100 in binary."
+ },
+ "cs-478": {
+  "why": "A transaction file records changes (movements) to be applied to the master file, so it is also called a movement file.",
+  "A": "A master file holds the permanent main records.",
+  "C": "A reference file holds fixed lookup data.",
+  "D": "A historical file holds old records for archive."
+ },
+ "cs-479": {
+  "why": "Sequential files are sorted by a key, so records can be found faster than in unsorted serial files.",
+  "A": "Being slow is not an advantage.",
+  "B": "Being detailed has nothing to do with access method.",
+  "C": "Sequential files do use a key to sort records."
+ },
+ "cs-480": {
+  "why": "Spamming is sending unsolicited e-mails.",
+  "A": "Hacking is gaining unauthorised access to systems.",
+  "C": "Internet fraud is cheating people online for gain.",
+  "D": "Piracy is illegal copying of software or media."
+ },
+ "cs-481": {
+  "why": "Copyright protects the expression of ideas, such as written work, not the ideas themselves.",
+  "A": "Ideas alone are not protected by copyright.",
+  "B": "Profit is not something copyright protects.",
+  "D": "Inexperience is not something that can be protected."
+ },
+ "cs-482": {
+  "why": "A database is best for storing, searching and managing huge numbers of records like census data.",
+  "A": "Word processors are for writing documents.",
+  "B": "Spreadsheets handle calculations but are weak for very large record sets.",
+  "C": "Graphics software is for images."
+ },
+ "cs-483": {
+  "why": "A GUI lets users point and click with a mouse instead of typing commands as in DOS.",
+  "A": "Diskettes were used with DOS too.",
+  "B": "The keyboard is used in both DOS and GUIs.",
+  "D": "A monitor is used in both."
+ },
+ "cs-484": {
+  "why": "Saving without a password leaves files unprotected, so it does not secure them.",
+  "A": "Backups protect files from loss.",
+  "B": "Antivirus protects files from viruses.",
+  "D": "Proper labelling helps prevent accidental loss or overwriting."
+ },
+ "cs-485": {
+  "why": "Machine language is already in binary, so the computer runs it directly with no translator.",
+  "A": "High-level languages need a compiler or interpreter.",
+  "B": "Low-level includes assembly, which needs an assembler.",
+  "D": "Assembly language needs an assembler."
+ },
+ "cs-486": {
+  "why": "In a token ring network, only the computer holding the token may send data.",
+  "A": "A packet is a unit of data, not permission to send.",
+  "B": "Data is what is sent, not the permission.",
+  "C": "The access method is the overall scheme; the token is what is held."
+ },
+ "cs-487": {
+  "why": "E-mail is cheap, fast and private to the recipients, making it suitable for confidential messages.",
+  "A": "Notice boards can be seen by many people, so they are not confidential.",
+  "B": "Teleconferencing is costly and less suited for written confidential messages.",
+  "D": "Social networks are public and not secure for confidential messages."
+ },
+ "cs-488": {
+  "why": "A web browser is the application used to view information on the internet.",
+  "B": "The World Wide Web is the collection of pages, not the software.",
+  "C": "A spreadsheet is for calculations.",
+  "D": "An internet protocol is a set of rules, not application software."
+ },
+ "cs-489": {
+  "why": "You need an ISP account for access and a browser to view web pages.",
+  "A": "Utility software is not required to connect.",
+  "C": "The internet itself is the network; an extra network is not the missing item.",
+  "D": "A printer is not needed to connect."
+ },
+ "cs-490": {
+  "why": "CorelDRAW is graphics design software.",
+  "A": "DOS Editor is a text editor.",
+  "B": "PC Writer is a word processor.",
+  "D": "Acrobat Reader views PDF files."
+ },
+ "cs-491": {
+  "why": "Open is a command in the File menu, not a ribbon tab.",
+  "A": "Home is a ribbon tab.",
+  "C": "View is a ribbon tab.",
+  "D": "Mailings is a ribbon tab."
+ },
+ "cs-492": {
+  "why": "A bus is a set of wires that carries data between computer parts.",
+  "A": "An address identifies a memory location.",
+  "C": "A driver is software that controls a device.",
+  "D": "A register is a small storage area in the CPU."
+ },
+ "cs-493": {
+  "why": "Each input can be 0 or 1, so 3 inputs give 2^3 = 8 combinations.",
+  "A": "3 just counts the inputs instead of using 2^3.",
+  "B": "4 is 2^2, the number for two inputs.",
+  "D": "12 wrongly multiplies 3 x 4."
+ },
+ "cs-494": {
+  "why": "10 GB = 10,240 MB. 10,240 / 750 = 13.65, so 14 discs are needed.",
+  "A": "75 confuses the numbers rather than dividing.",
+  "B": "31 is not the result of the division.",
+  "D": "13 rounds down, leaving part of the file without a disc."
+ },
+ "cs-495": {
+  "why": "System software, especially the operating system, controls the computer and its peripherals.",
+  "A": "Application software performs user tasks.",
+  "B": "Hardware is what is being controlled.",
+  "C": "Liveware means the people who use the computer."
+ },
+ "cs-496": {
+  "why": "COBOL means Common Business-Oriented Language and was designed for business data processing.",
+  "B": "COBOL is not used for games.",
+  "C": "COBOL came long before mobile apps.",
+  "D": "Search engine optimisation is a web marketing task."
+ },
+ "cs-497": {
+  "why": "Users and applications create data; the operating system does not.",
+  "A": "The OS organises data in storage.",
+  "B": "The OS allocates resources such as memory and CPU time.",
+  "D": "The OS manages and arranges files."
+ },
+ "cs-498": {
+  "why": "The BIOS checks and starts hardware (POST) when the computer is switched on, then loads the OS.",
+  "B": "Testing overall system performance is done by benchmark software.",
+  "C": "The BIOS does not update system performance.",
+  "D": "Operating system files are saved on the storage drive, not by the BIOS."
+ },
+ "cs-499": {
+  "why": "IF...THEN controls which statements run based on a condition, so it is a control structure.",
+  "A": "An assignment statement gives a value to a variable, such as LET.",
+  "B": "Objects belong to object-oriented programming.",
+  "C": "Classes belong to object-oriented programming."
+ },
+ "cs-500": {
+  "why": "High-level languages use English-like words and familiar symbols, so writing in them is high-level language programming.",
+  "A": "Machine language uses only 0s and 1s.",
+  "B": "Assembly language uses short mnemonics, not natural language.",
+  "C": "Algorithm language programming is not a standard term."
+ },
+ "cs-501": {
+  "why": "Maintenance comes after the system is in operation, fixing and improving it.",
+  "A": "Analysis happens before the system is built.",
+  "B": "Design happens before the system is built.",
+  "C": "Investigation is an early stage."
+ },
+ "cs-502": {
+  "why": "Powers first: 3^2 = 9. Then 3*4/2 = 6. So 5 + 6 - 9 = 2.",
+  "A": "7 comes from an order-of-operations slip. Remember 3^2 means 3 x 3 = 9 and is worked out first.",
+  "B": "4 comes from slips in the order of operations.",
+  "D": "1 comes from an arithmetic slip in the final step."
+ },
+ "cs-503": {
+  "why": "A web server stores web pages and sends them to clients that request them.",
+  "A": "A client requests pages; it does not serve them.",
+  "B": "A web page is a document, not a computer.",
+  "D": "A website is a collection of pages, not the computer that serves them."
+ }
+}

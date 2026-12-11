@@ -32,7 +32,10 @@ export function NavBar({ name }: { name: string }) {
                   <Link
                     href={n.href}
                     aria-current={isActive(path, n.href) ? 'page' : undefined}
-                    className={cx('text-label', isActive(path, n.href) ? 'text-primary' : 'text-muted hover:text-ink')}
+                    className={cx(
+                      'relative text-label transition-colors after:absolute after:inset-x-0 after:-bottom-1.5 after:h-0.5 after:origin-left after:rounded-full after:bg-primary after:transition-transform after:duration-300',
+                      isActive(path, n.href) ? 'text-primary after:scale-x-100' : 'text-muted after:scale-x-0 hover:text-ink',
+                    )}
                   >
                     {n.label}
                   </Link>

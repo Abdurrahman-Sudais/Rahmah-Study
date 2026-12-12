@@ -33,7 +33,7 @@ export async function sendTestReminder(id: string): Promise<{ sent: number }> {
   await requireAdmin()
   if (!isUserId(id)) return { sent: 0 }
   try {
-    return { sent: await sendToUser(id, { title: 'Study reminders are working', body: 'You’ll get a nudge like this on days you haven’t practised.', url: '/practice' }) }
+    return { sent: await sendToUser(id, { title: 'Time to study 📚', body: 'A few questions today will take you a step closer. Tap to start.', url: '/practice' }) }
   } catch (e) {
     console.error('Test reminder failed', (e as Error).message)
     return { sent: 0 }

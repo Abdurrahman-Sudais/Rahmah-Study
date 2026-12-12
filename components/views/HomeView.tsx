@@ -87,6 +87,9 @@ export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, 
       <ButtonLink href="/practice" variant="primary" size="lg" className="w-full">
         Start practising
       </ButtonLink>
+      <ButtonLink href="/study" variant="secondary" size="lg" className="w-full">
+        Read study notes
+      </ButtonLink>
     </div>
   )
 }

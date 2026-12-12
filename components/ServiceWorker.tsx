@@ -3,7 +3,7 @@ import { useEffect } from 'react'
 import { refreshBank, syncResults } from '@/lib/offline'
 
 /** The main pages, saved on the phone so the app opens with no internet. */
-const OFFLINE_PAGES = ['/', '/practice', '/progress', '/settings', '/test', '/offline-result', '/offline']
+const OFFLINE_PAGES = ['/', '/study', '/practice', '/progress', '/settings', '/test', '/offline-result', '/offline']
 
 /**
  * Keeps the app usable offline: registers the service worker, asks it to save the main pages,

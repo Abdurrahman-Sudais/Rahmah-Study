@@ -10,10 +10,13 @@ import { SettingsView } from '@/components/views/SettingsView'
 import { ReviewRunner } from '@/components/test/ReviewRunner'
 import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
+import { StudyHome, SubjectNotes, TopicNotes } from '@/components/study/StudyViews'
+import { getNotes } from '@/lib/notes'
 import { PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
 import { lastSevenDays } from '@/lib/streak'
 import { AdminShell } from '@/components/admin/AdminShell'
 import { AdminOverview, AttemptDetail, StudentDetail } from '@/components/admin/AdminViews'
+import { ReminderAdminCard } from '@/components/admin/ReminderAdminCard'
 import { adminAttemptFixture, adminStudents } from '../admin-fixtures'
 
 export const dynamic = 'force-dynamic'
@@ -82,7 +85,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
     case 'settings':
       return (
         <Shell>
-          <SettingsView email="rahmah@example.com" profile={{ display_name: 'Rahmah', jamb_date: '2027-04-15', dark_mode: false }} />
+          <SettingsView email="rahmah@example.com" profile={{ display_name: 'Rahmah', jamb_date: '2027-04-15', dark_mode: false }} reminder={{ enabled: true, time: '19:00' }} />
         </Shell>
       )
     case 'admin':
@@ -94,7 +97,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
     case 'admin-student':
       return (
         <AdminShell>
-          <StudentDetail s={adminStudents(30)[1]} today={TODAY} />
+          <StudentDetail s={adminStudents(30)[1]} today={TODAY} reminder={<ReminderAdminCard id="preview" name="Abdurraheem" reminder={{ enabled: true, time: '19:00', phones: 1 }} />} />
         </AdminShell>
       )
     case 'admin-test': {
@@ -103,6 +106,29 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
         <AdminShell>
           <AttemptDetail a={f.a} who={f.who} questions={f.questions.slice(0, 6)} />
         </AdminShell>
+      )
+    }
+    case 'study':
+      return (
+        <Shell>
+          <StudyHome topicCounts={{ mathematics: 21, biology: 16, physics: 25, chemistry: 19, english: 14, computer_studies: 17 }} />
+        </Shell>
+      )
+    case 'study-subject':
+      return (
+        <Shell>
+          <SubjectNotes subject="physics" topics={await getNotes('physics')} />
+        </Shell>
+      )
+    case 'study-maths':
+    case 'study-english':
+    case 'study-computer': {
+      const [subject, order] = screen === 'study-maths' ? (['mathematics', 10] as const) : screen === 'study-english' ? (['english', 12] as const) : (['computer_studies', 14] as const)
+      const t = await getNotes(subject)
+      return (
+        <Shell>
+          <TopicNotes subject={subject} topic={t[order - 1]} prev={t[order - 2]} next={t[order]} />
+        </Shell>
       )
     }
     default:

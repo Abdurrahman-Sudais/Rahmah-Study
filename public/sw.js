@@ -25,22 +25,27 @@ self.addEventListener('activate', (event) => {
 
 /** Save a page only if it's a real page (not a redirect to sign-in, not an error). */
 async function savePage(req, res) {
-  if (!res.ok || res.redirected || !(res.headers.get('content-type') || '').includes('text/html')) return
+  if (!res.ok || res.redirected || !(res.headers.get('content-type') || '').includes('text/html')) return false
   const c = await caches.open(PAGES)
   await c.put(req, res)
+  return true
 }
 
 self.addEventListener('message', (event) => {
   if (event.data?.type !== 'warm' || !Array.isArray(event.data.urls)) return
-  event.waitUntil(
-    Promise.all(
-      event.data.urls.map((u) =>
-        fetch(u, { credentials: 'same-origin', cache: 'no-store' })
-          .then((res) => savePage(new Request(u), res))
-          .catch(() => {}),
-      ),
-    ),
-  )
+  // A few at a time, so saving a whole subject's notes doesn't choke a slow connection.
+  const queue = [...event.data.urls]
+  let saved = 0
+  const worker = async () => {
+    for (let u = queue.shift(); u; u = queue.shift()) {
+      try {
+        const res = await fetch(u, { credentials: 'same-origin', cache: 'no-store' })
+        if (await savePage(new Request(u), res)) saved++
+      } catch {}
+    }
+  }
+  // "Save to read offline" waits for this answer.
+  event.waitUntil(Promise.all([worker(), worker(), worker(), worker()]).then(() => event.ports[0]?.postMessage({ saved })))
 })
 
 self.addEventListener('fetch', (event) => {
@@ -88,5 +93,39 @@ self.addEventListener('fetch', (event) => {
         // Same page with different ?query (e.g. /offline-result?id=…, /practice?subject=…): the saved page reads it.
         return (await caches.match(url.pathname, { ignoreSearch: true, ignoreVary: true })) || caches.match('/offline')
       }),
+  )
+})
+
+// ── Study reminders ── The server sends { title, body, url }. The shared tag means a new one replaces the last.
+self.addEventListener('push', (event) => {
+  let m = {}
+  try {
+    m = event.data?.json() ?? {}
+  } catch {}
+  event.waitUntil(
+    self.registration.showNotification(m.title || 'Time to study', {
+      body: m.body || 'One short test today is a good start.',
+      icon: '/icons/icon-192.png',
+      tag: 'study-reminder',
+      renotify: true,
+      data: { url: m.url || '/practice' },
+    }),
+  )
+})
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close()
+  const url = new URL(event.notification.data?.url || '/practice', self.location.origin)
+  if (url.origin !== self.location.origin) return
+  event.waitUntil(
+    (async () => {
+      const open = await self.clients.matchAll({ type: 'window', includeUncontrolled: true })
+      const app = open[0]
+      if (!app) return self.clients.openWindow(url.href)
+      await app.focus()
+      // Never pull them out of a test that is running.
+      if (new URL(app.url).pathname.startsWith('/test')) return
+      return app.navigate(url.href).catch(() => self.clients.openWindow(url.href))
+    })(),
   )
 })

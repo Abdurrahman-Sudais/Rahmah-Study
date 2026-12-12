@@ -216,7 +216,17 @@ function SubjectAverages({ rows }: { rows: { subject: string; percent: number; a
 
 // ───────────────────────────── One student ─────────────────────────────
 
-export function StudentDetail({ s, today, renameAction }: { s: StudentWithStats; today: string; renameAction?: (form: FormData) => Promise<void> }) {
+export function StudentDetail({
+  s,
+  today,
+  renameAction,
+  reminder,
+}: {
+  s: StudentWithStats
+  today: string
+  renameAction?: (form: FormData) => Promise<void>
+  reminder?: React.ReactNode
+}) {
   const st = s.stats
   return (
     <div className="flex flex-col gap-6">
@@ -260,6 +270,8 @@ export function StudentDetail({ s, today, renameAction }: { s: StudentWithStats;
         <Stat label="Average score" value={pct(st.averagePercent)} hint={st.bestPercent === null ? undefined : `Best ${st.bestPercent}%`} />
         <Stat label="Streak" value={days(st.streak.current)} hint={`Best ${days(st.streak.best)}`} />
       </dl>
+
+      {reminder}
 
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
         <Card>

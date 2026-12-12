@@ -1,0 +1,119 @@
+import Link from 'next/link'
+import { ButtonLink } from '@/components/ui/Button'
+import { Icon } from '@/components/ui/Icon'
+import { NoteBody, sectionId } from '@/components/study/NoteBody'
+import { SaveNotes } from '@/components/study/SaveNotes'
+import { parseNotes } from '@/lib/note-markup'
+import { readMinutes, type NoteTopic } from '@/lib/notes'
+import { SUBJECT_ABBREV, SUBJECT_LABEL, SUBJECTS, type Subject } from '@/lib/types'
+
+const row = 'flex items-center gap-4 rounded-md border border-border bg-surface p-4 transition hover:border-border-strong active:scale-[0.99]'
+
+function Back({ href, children }: { href: string; children: string }) {
+  return (
+    <Link href={href} className="-ml-1 inline-flex min-h-11 items-center gap-1 self-start text-label text-primary">
+      <Icon name="chevron-left" size={18} /> {children}
+    </Link>
+  )
+}
+
+/** Study: pick a subject. */
+export function StudyHome({ topicCounts }: { topicCounts: Record<Subject, number> }) {
+  return (
+    <div className="mx-auto flex max-w-[640px] flex-col gap-5">
+      <header className="flex flex-col gap-1">
+        <h1 className="text-h1">Study notes</h1>
+        <p className="text-body text-muted">No timer and no score. Pick a subject and read at your own pace.</p>
+      </header>
+      <ul className="flex flex-col gap-3">
+        {SUBJECTS.map((s) => (
+          <li key={s}>
+            <Link href={`/study/${s}`} className={row}>
+              <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-mint text-label text-primary" aria-hidden="true">
+                {SUBJECT_ABBREV[s]}
+              </span>
+              <span className="flex min-w-0 flex-1 flex-col">
+                <span className="text-body font-semibold">{SUBJECT_LABEL[s]}</span>
+                <span className="text-small text-muted">{topicCounts[s]} topics</span>
+              </span>
+              <Icon name="chevron-right" size={20} className="shrink-0 text-muted" />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+/** One subject's topics, in order. */
+export function SubjectNotes({ subject, topics }: { subject: Subject; topics: NoteTopic[] }) {
+  return (
+    <div className="mx-auto flex max-w-[640px] flex-col gap-5">
+      <header className="flex flex-col gap-1">
+        <Back href="/study">All subjects</Back>
+        <h1 className="text-h1">{SUBJECT_LABEL[subject]} notes</h1>
+        <p className="text-body text-muted">{topics.length} topics</p>
+      </header>
+      <SaveNotes urls={['/study', `/study/${subject}`, ...topics.map((t) => `/study/${subject}/${t.order}`)]} />
+      <ol className="flex flex-col gap-3">
+        {topics.map((t) => (
+          <li key={t.order}>
+            <Link href={`/study/${subject}/${t.order}`} className={row}>
+              <span className="w-6 shrink-0 text-center text-h3 text-primary tabular" aria-hidden="true">{t.order}</span>
+              <span className="flex min-w-0 flex-1 flex-col gap-1">
+                <span className="text-body font-semibold">{t.title}</span>
+                <span className="text-small text-muted">{t.summary}</span>
+                <span className="text-caption text-muted">{readMinutes(t.words)} min read</span>
+              </span>
+              <Icon name="chevron-right" size={20} className="shrink-0 text-muted" />
+            </Link>
+          </li>
+        ))}
+      </ol>
+    </div>
+  )
+}
+
+/** One topic: contents, the notes, then on to the next topic or a practice test. */
+export function TopicNotes({ subject, topic, prev, next }: { subject: Subject; topic: NoteTopic; prev?: NoteTopic; next?: NoteTopic }) {
+  const blocks = parseNotes(topic.content)
+  const sections = blocks.flatMap((b) => (b.type === 'h2' ? [b.text.replace(/\*/g, '')] : []))
+  return (
+    <div className="mx-auto flex max-w-[680px] flex-col gap-6">
+      <header className="flex flex-col gap-2">
+        <Back href={`/study/${subject}`}>{`${SUBJECT_LABEL[subject]} notes`}</Back>
+        <h1 className="text-h1">{topic.title}</h1>
+        <p className="text-body text-muted">{topic.summary}</p>
+        <p className="text-caption text-muted">{readMinutes(topic.words)} min read</p>
+      </header>
+      <details className="rounded-md border border-border bg-surface">
+        <summary className="cursor-pointer px-4 py-3 text-label">In this topic</summary>
+        <ul className="flex flex-col px-4 pb-3">
+          {sections.map((s, i) => (
+            <li key={i}>
+              <a href={`#${sectionId(i + 1)}`} className="block py-2 text-body text-primary hover:underline">{s}</a>
+            </li>
+          ))}
+        </ul>
+      </details>
+      <article>
+        <NoteBody blocks={blocks} />
+      </article>
+      <nav aria-label="Next steps" className="flex flex-col gap-3 border-t border-border pt-6">
+        {next && (
+          <ButtonLink href={`/study/${subject}/${next.order}`} variant="primary" className="min-h-14 w-full py-3 text-center">
+            Next: {next.title}
+          </ButtonLink>
+        )}
+        <ButtonLink href={`/practice?subject=${subject}`} variant="secondary" className="min-h-14 w-full">
+          Practise {SUBJECT_LABEL[subject]}
+        </ButtonLink>
+        {prev && (
+          <ButtonLink href={`/study/${subject}/${prev.order}`} variant="ghost" className="min-h-11 w-full py-2 text-center">
+            Previous: {prev.title}
+          </ButtonLink>
+        )}
+      </nav>
+    </div>
+  )
+}

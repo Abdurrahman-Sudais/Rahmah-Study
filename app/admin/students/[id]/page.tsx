@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { StudentDetail } from '@/components/admin/AdminViews'
+import { ReminderAdminCard } from '@/components/admin/ReminderAdminCard'
 import { loadStudent } from '@/lib/admin-data'
+import { getReminder } from '@/lib/push'
 import { dateKey } from '@/lib/streak'
 import { renameStudent } from '../../actions'
 
@@ -13,5 +15,13 @@ export default async function StudentPage({ params }: { params: Promise<{ id: st
   const today = dateKey(new Date())
   const s = await loadStudent(id, today)
   if (!s) notFound()
-  return <StudentDetail s={s} today={today} renameAction={renameStudent} />
+  const reminder = await getReminder(id) // after loadStudent, which checks that this is an admin
+  return (
+    <StudentDetail
+      s={s}
+      today={today}
+      renameAction={renameStudent}
+      reminder={reminder && <ReminderAdminCard id={id} name={s.name} reminder={reminder} />}
+    />
+  )
 }

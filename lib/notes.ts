@@ -1,0 +1,28 @@
+import 'server-only'
+import type { Subject } from '@/lib/types'
+
+// Study notes, one JSON file per subject (made by scripts/import-notes.mjs). Read on the server only, so the
+// phone downloads just the topic being read. Each file is loaded the first time it's needed, then kept in memory.
+export interface NoteTopic {
+  order: number
+  title: string
+  summary: string
+  words: number
+  content: string
+}
+
+const FILES: Record<Subject, () => Promise<{ default: NoteTopic[] }>> = {
+  biology: () => import('@/data/notes/biology.json'),
+  chemistry: () => import('@/data/notes/chemistry.json'),
+  computer_studies: () => import('@/data/notes/computer_studies.json'),
+  english: () => import('@/data/notes/english.json'),
+  mathematics: () => import('@/data/notes/mathematics.json'),
+  physics: () => import('@/data/notes/physics.json'),
+}
+
+export async function getNotes(subject: Subject): Promise<NoteTopic[]> {
+  return (await FILES[subject]()).default
+}
+
+/** About 180 words a minute: these are notes to work through, not skim. */
+export const readMinutes = (words: number) => Math.max(1, Math.round(words / 180))

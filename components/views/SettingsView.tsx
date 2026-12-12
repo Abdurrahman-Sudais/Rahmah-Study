@@ -3,9 +3,20 @@ import { Icon } from '@/components/ui/Icon'
 import { DarkModeRow, JambDateForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
 import { signOut } from '@/app/(app)/settings/actions'
 import { buttonClass } from '@/components/ui/Button'
+import { ReminderSettingsCard } from '@/components/reminders/ReminderSettings'
+import type { ReminderSettings } from '@/lib/reminders'
 
 /** 07 Settings (no Figma frame yet — designed from the system). */
-export function SettingsView({ email, profile }: { email: string | null; profile: { display_name: string; jamb_date: string | null; dark_mode: boolean } }) {
+export function SettingsView({
+  email,
+  profile,
+  reminder,
+}: {
+  email: string | null
+  profile: { display_name: string; jamb_date: string | null; dark_mode: boolean }
+  /** null while reminders aren't set up on the server: the card is hidden. */
+  reminder: ReminderSettings | null
+}) {
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <h1 className="text-h1">Settings</h1>
@@ -31,6 +42,8 @@ export function SettingsView({ email, profile }: { email: string | null; profile
         </div>
         <JambDateForm initial={profile.jamb_date} />
       </Card>
+
+      {reminder && <ReminderSettingsCard initial={reminder} />}
 
       <Card className="flex items-center gap-3" aria-labelledby="dark-title">
         <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">

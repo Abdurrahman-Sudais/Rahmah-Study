@@ -48,7 +48,7 @@ Set these in Vercel (**Project → Settings → Environment Variables**) and in 
 
 Optional. A notification on the phone at a chosen time (Nigeria), only on days without a test. Set it up once for both apps:
 
-1. Run `supabase/migrations/0005_reminders.sql` in the Supabase SQL editor.
+1. Run `supabase/migrations/0005_reminders.sql`, then `0006_reminder_minutes.sql`, in the Supabase SQL editor.
 2. Add `NEXT_PUBLIC_VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT` and `REMINDER_SECRET` (see `.env.example`) to **both** Vercel projects, with the same values, then redeploy both.
 3. Put your `REMINDER_SECRET` into `supabase/reminders-schedule.sql` **in the SQL editor** (not in the file, which is on GitHub) and run it.
 4. On each phone, open the app and tap **Turn on**.

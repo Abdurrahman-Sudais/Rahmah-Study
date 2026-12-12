@@ -70,7 +70,7 @@ export async function sendToUser(uid: string, message: ReminderMessage): Promise
   return sent.filter(Boolean).length
 }
 
-/** Called every 15 minutes: sends today's reminder to everyone who is due one. */
+/** Called every 5 minutes: sends today's reminder to everyone who is due one. */
 export async function runReminders(now = new Date()): Promise<{ due: number; sent: number }> {
   const db = createAdminClient()
   const { data: rows, error } = await db.from('reminders').select('user_id, enabled, remind_at, since, last_sent_on').eq('enabled', true)

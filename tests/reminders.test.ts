@@ -28,10 +28,10 @@ describe('when a reminder is due', () => {
 })
 
 describe('reminder times', () => {
-  it('covers 5:00 am to 10:30 pm, the last of which can still be sent the same day', () => {
-    expect([REMINDER_TIMES[0], REMINDER_TIMES.at(-1)]).toEqual(['05:00', '22:30'])
-    expect(['19:30', '00:00', '03:30', '23:00'].map(nearestReminderTime)).toEqual(['19:30', '05:00', '05:00', '22:30'])
-    expect(isReminderTime('19:15')).toBe(false)
+  it('covers 5:00 am to 10:55 pm, the last of which can still be sent the same day', () => {
+    expect([REMINDER_TIMES[0], REMINDER_TIMES.at(-1)]).toEqual(['05:00', '22:55'])
+    expect(['19:30', '00:00', '03:30', '23:00'].map(nearestReminderTime)).toEqual(['19:30', '05:00', '05:00', '22:55'])
+    expect(['19:05', '19:15', '19:07', '23:00'].map(isReminderTime)).toEqual([true, true, false, false])
     expect(['05:00', '12:00', '19:30'].map(formatReminderTime)).toEqual(['5:00 am', '12:00 pm', '7:30 pm'])
   })
 })

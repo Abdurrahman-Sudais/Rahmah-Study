@@ -1,20 +1,20 @@
 import { daysUntil } from '@/lib/messages'
 import { daysBetween } from '@/lib/streak'
 
-/** What a student (or the admin) can set. `time` is Nigeria time, on the hour or half hour. */
+/** What a student (or the admin) can set. `time` is Nigeria time, to the nearest 5 minutes. */
 export interface ReminderSettings {
   enabled: boolean
   time: string
 }
 export const DEFAULT_REMINDER: ReminderSettings = { enabled: false, time: '19:00' }
 
-/** 05:00 to 22:30, every half hour. */
-export const REMINDER_TIMES: readonly string[] = Array.from({ length: 36 }, (_, i) => {
-  const m = 5 * 60 + i * 30
-  return `${String(Math.floor(m / 60)).padStart(2, '0')}:${m % 60 ? '30' : '00'}`
+/** 05:00 to 22:55, every 5 minutes. */
+export const REMINDER_TIMES: readonly string[] = Array.from({ length: 18 * 12 }, (_, i) => {
+  const m = 5 * 60 + i * 5
+  return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`
 })
 export const isReminderTime = (x: unknown): x is string => typeof x === 'string' && REMINDER_TIMES.includes(x)
-/** The same time if it's allowed, or the closest one in that half of the day: 3 am → 5 am, 11 pm → 10:30 pm. */
+/** The same time if it's allowed, or the closest one in that half of the day: 3 am → 5 am, 11 pm → 10:55 pm. */
 export function nearestReminderTime(time: string): string {
   if (REMINDER_TIMES.includes(time)) return time
   return time < REMINDER_TIMES[0] ? REMINDER_TIMES[0] : REMINDER_TIMES[REMINDER_TIMES.length - 1]

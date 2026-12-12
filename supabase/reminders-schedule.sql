@@ -1,4 +1,4 @@
--- Checks every 15 minutes whether a study reminder is due. Run once in the Supabase SQL editor, AFTER migration 0005
+-- Checks every 5 minutes whether a study reminder is due. Run once in the Supabase SQL editor, AFTER migrations 0005 and 0006
 -- and after the apps are deployed with their keys. Safe to re-run (it replaces the old schedule).
 --
 -- Before running: replace PASTE_REMINDER_SECRET_HERE with the same REMINDER_SECRET you set in Vercel.
@@ -10,7 +10,7 @@ create extension if not exists pg_net;
 
 select cron.schedule(
   'study-reminders',
-  '*/15 * * * *',
+  '*/5 * * * *',
   $job$
   select net.http_post(
     url := 'https://rahmah-study.vercel.app/api/reminders/run',

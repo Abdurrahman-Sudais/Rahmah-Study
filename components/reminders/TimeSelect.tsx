@@ -7,6 +7,7 @@ import { formatReminderTime, isReminderTime, nearestReminderTime } from '@/lib/r
 
 type Face = 'hour' | 'minute'
 const HOURS = [12, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+const MINUTES = HOURS.map((h) => String((h % 12) * 5).padStart(2, '0')) // 00, 05 … 55
 /** Numbers sit on a ring this far from the middle, as a % of the clock's width. */
 const RING = 39
 
@@ -16,7 +17,7 @@ const parts = (time: string) => {
 }
 const join = (hour: number, minute: string, pm: boolean) => `${String((hour % 12) + (pm ? 12 : 0)).padStart(2, '0')}:${minute}`
 
-/** Reminder time, on the hour or half hour, Nigeria time: a button that opens a clock face. */
+/** Reminder time, to the nearest 5 minutes, Nigeria time: a button that opens a clock face. */
 export function TimeSelect({ id, value, onChange, disabled }: { id: string; value: string; onChange: (v: string) => void; disabled?: boolean }) {
   const ref = useRef<HTMLDialogElement>(null)
   const [draft, setDraft] = useState(value)
@@ -101,8 +102,8 @@ export function TimeSelect({ id, value, onChange, disabled }: { id: string; valu
                     {h}
                   </Num>
                 ))
-              : ['00', '30'].map((m, i) => (
-                  <Num key={`m${m}`} turn={i / 2} on={m === minute} label={`${m} minutes`} focus={m === minute} onClick={() => pick(join(hour, m, pm))}>
+              : MINUTES.map((m, i) => (
+                  <Num key={`m${m}`} turn={i / 12} on={m === minute} label={`${m} minutes`} focus={m === minute} onClick={() => pick(join(hour, m, pm))}>
                     {m}
                   </Num>
                 ))}

@@ -14,6 +14,11 @@ export const REMINDER_TIMES: readonly string[] = Array.from({ length: 36 }, (_, 
   return `${String(Math.floor(m / 60)).padStart(2, '0')}:${m % 60 ? '30' : '00'}`
 })
 export const isReminderTime = (x: unknown): x is string => typeof x === 'string' && REMINDER_TIMES.includes(x)
+/** The same time if it's allowed, or the closest one in that half of the day: 3 am → 5 am, 11 pm → 10:30 pm. */
+export function nearestReminderTime(time: string): string {
+  if (REMINDER_TIMES.includes(time)) return time
+  return time < REMINDER_TIMES[0] ? REMINDER_TIMES[0] : REMINDER_TIMES[REMINDER_TIMES.length - 1]
+}
 
 /** '19:00' → '7:00 pm' */
 export function formatReminderTime(time: string): string {

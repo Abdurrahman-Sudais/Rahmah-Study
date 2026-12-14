@@ -7,6 +7,24 @@ import { parseNotes } from '@/lib/note-markup'
 import { readMinutes, type NoteTopic } from '@/lib/notes'
 import { SUBJECT_ABBREV, SUBJECT_LABEL, SUBJECTS, type Subject } from '@/lib/types'
 
+/** Where a set of notes lives and where its links go: a subject's notes, or the JAMB novel's study guide. */
+export interface Shelf {
+  base: string
+  title: string
+  practise: { href: string; label: string }
+}
+export const subjectShelf = (s: Subject): Shelf => ({
+  base: `/study/${s}`,
+  title: `${SUBJECT_LABEL[s]} notes`,
+  practise: { href: `/practice?subject=${s}`, label: `Practise ${SUBJECT_LABEL[s]}` },
+})
+export const NOVEL = {
+  base: '/study/wounds-to-wings',
+  title: 'Wounds to Wings',
+  author: 'Samuel Adekoya',
+  practise: { href: '/practice?subject=english', label: 'Practise English (includes novel questions)' },
+} satisfies Shelf & { author: string }
+
 const row = 'flex items-center gap-4 rounded-md border border-border bg-surface p-4 transition hover:border-border-strong active:scale-[0.99]'
 
 function Back({ href, children }: { href: string; children: string }) {
@@ -17,14 +35,27 @@ function Back({ href, children }: { href: string; children: string }) {
   )
 }
 
-/** Study: pick a subject. */
-export function StudyHome({ topicCounts }: { topicCounts: Record<Subject, number> }) {
+/** Study: the JAMB novel first, then each subject. */
+export function StudyHome({ topicCounts, novelTopics }: { topicCounts: Record<Subject, number>; novelTopics: number }) {
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <header className="flex flex-col gap-1">
         <h1 className="text-h1">Study notes</h1>
         <p className="text-body text-muted">No timer and no score. Pick a subject and read at your own pace.</p>
       </header>
+      <Link href={NOVEL.base} className="flex items-center gap-4 rounded-md bg-primary p-4 text-on-primary transition active:scale-[0.99]">
+        <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-surface text-primary" aria-hidden="true">
+          <Icon name="book-open" size={20} />
+        </span>
+        <span className="flex min-w-0 flex-1 flex-col">
+          <span className="text-caption uppercase opacity-80">JAMB 2027 novel</span>
+          <span className="text-body font-semibold">{NOVEL.title}</span>
+          <span className="text-small opacity-90">
+            {NOVEL.author} · {novelTopics} study pages
+          </span>
+        </span>
+        <Icon name="chevron-right" size={20} className="shrink-0" />
+      </Link>
       <ul className="flex flex-col gap-3">
         {SUBJECTS.map((s) => (
           <li key={s}>
@@ -45,20 +76,20 @@ export function StudyHome({ topicCounts }: { topicCounts: Record<Subject, number
   )
 }
 
-/** One subject's topics, in order. */
-export function SubjectNotes({ subject, topics }: { subject: Subject; topics: NoteTopic[] }) {
+/** A shelf's topics, in order. */
+export function SubjectNotes({ shelf, topics, intro }: { shelf: Shelf; topics: NoteTopic[]; intro?: string }) {
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <header className="flex flex-col gap-1">
         <Back href="/study">All subjects</Back>
-        <h1 className="text-h1">{SUBJECT_LABEL[subject]} notes</h1>
-        <p className="text-body text-muted">{topics.length} topics</p>
+        <h1 className="text-h1">{shelf.title}</h1>
+        <p className="text-body text-muted">{intro ?? `${topics.length} topics`}</p>
       </header>
-      <SaveNotes urls={['/study', `/study/${subject}`, ...topics.map((t) => `/study/${subject}/${t.order}`)]} />
+      <SaveNotes urls={['/study', shelf.base, ...topics.map((t) => `${shelf.base}/${t.order}`)]} />
       <ol className="flex flex-col gap-3">
         {topics.map((t) => (
           <li key={t.order}>
-            <Link href={`/study/${subject}/${t.order}`} className={row}>
+            <Link href={`${shelf.base}/${t.order}`} className={row}>
               <span className="w-6 shrink-0 text-center text-h3 text-primary tabular" aria-hidden="true">{t.order}</span>
               <span className="flex min-w-0 flex-1 flex-col gap-1">
                 <span className="text-body font-semibold">{t.title}</span>
@@ -75,13 +106,13 @@ export function SubjectNotes({ subject, topics }: { subject: Subject; topics: No
 }
 
 /** One topic: contents, the notes, then on to the next topic or a practice test. */
-export function TopicNotes({ subject, topic, prev, next }: { subject: Subject; topic: NoteTopic; prev?: NoteTopic; next?: NoteTopic }) {
+export function TopicNotes({ shelf, topic, prev, next }: { shelf: Shelf; topic: NoteTopic; prev?: NoteTopic; next?: NoteTopic }) {
   const blocks = parseNotes(topic.content)
   const sections = blocks.flatMap((b) => (b.type === 'h2' ? [b.text.replace(/\*/g, '')] : []))
   return (
     <div className="mx-auto flex max-w-[680px] flex-col gap-6">
       <header className="flex flex-col gap-2">
-        <Back href={`/study/${subject}`}>{`${SUBJECT_LABEL[subject]} notes`}</Back>
+        <Back href={shelf.base}>{shelf.title}</Back>
         <h1 className="text-h1">{topic.title}</h1>
         <p className="text-body text-muted">{topic.summary}</p>
         <p className="text-caption text-muted">{readMinutes(topic.words)} min read</p>
@@ -101,15 +132,15 @@ export function TopicNotes({ subject, topic, prev, next }: { subject: Subject; t
       </article>
       <nav aria-label="Next steps" className="flex flex-col gap-3 border-t border-border pt-6">
         {next && (
-          <ButtonLink href={`/study/${subject}/${next.order}`} variant="primary" className="min-h-14 w-full py-3 text-center">
+          <ButtonLink href={`${shelf.base}/${next.order}`} variant="primary" className="min-h-14 w-full py-3 text-center">
             Next: {next.title}
           </ButtonLink>
         )}
-        <ButtonLink href={`/practice?subject=${subject}`} variant="secondary" className="min-h-14 w-full">
-          Practise {SUBJECT_LABEL[subject]}
+        <ButtonLink href={shelf.practise.href} variant="secondary" className="min-h-14 w-full py-3 text-center">
+          {shelf.practise.label}
         </ButtonLink>
         {prev && (
-          <ButtonLink href={`/study/${subject}/${prev.order}`} variant="ghost" className="min-h-11 w-full py-2 text-center">
+          <ButtonLink href={`${shelf.base}/${prev.order}`} variant="ghost" className="min-h-11 w-full py-2 text-center">
             Previous: {prev.title}
           </ButtonLink>
         )}

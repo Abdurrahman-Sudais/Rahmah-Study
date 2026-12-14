@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { TopicNotes } from '@/components/study/StudyViews'
+import { TopicNotes, subjectShelf } from '@/components/study/StudyViews'
 import { getNotes } from '@/lib/notes'
 import { isSubject } from '@/lib/types'
 
@@ -12,7 +12,7 @@ async function find({ params }: Props) {
   if (!isSubject(subject)) return null
   const topics = await getNotes(subject)
   const i = topics.findIndex((t) => String(t.order) === topic)
-  return i < 0 ? null : { subject, topic: topics[i], prev: topics[i - 1], next: topics[i + 1] }
+  return i < 0 ? null : { shelf: subjectShelf(subject), topic: topics[i], prev: topics[i - 1], next: topics[i + 1] }
 }
 
 export async function generateMetadata(props: Props): Promise<Metadata> {

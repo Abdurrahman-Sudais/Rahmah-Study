@@ -2998,5 +2998,437 @@
   "A": "'Instead of accepting' does not pair with 'rather'.",
   "B": "'Than accepting' should match 'appeal'.",
   "C": "'Accepts' is wrong."
+ },
+ "eng-501": {
+  "why": "The trip to the zoo was a gift for Ade's excellent WAEC result.",
+  "B": "No birthday is mentioned in chapter one.",
+  "C": "Ade had not gained admission at that point; that came much later.",
+  "D": "The trip was for Ade, not for his father's work."
+ },
+ "eng-502": {
+  "why": "Ade had eight A's out of nine subjects, and the last one was a B.",
+  "A": "He did not get A in all nine subjects.",
+  "C": "He had eight A's, not seven.",
+  "D": "The ninth grade was a B, not a C."
+ },
+ "eng-503": {
+  "why": "Uncle Deji shouted them as they arrived at the Accident and Emergency Unit.",
+  "A": "Ade remembers the words; he did not shout them.",
+  "B": "The nurses were the ones being called for help.",
+  "D": "Jerry was not in the car."
+ },
+ "eng-504": {
+  "why": "The autopsy at the end of chapter two gives asphyxia due to laryngospasm-induced airway obstruction.",
+  "A": "The autopsy did not mention a heart attack.",
+  "B": "Poisoning was the cause of Clara's death, not his.",
+  "C": "Uncle Deji parked safely, so there was no crash."
+ },
+ "eng-505": {
+  "why": "The talent hunt was hosted by the company where his father worked as a secretary.",
+  "B": "Ade wanted to be a doctor; his father was not one.",
+  "C": "Mrs Deji was the lawyer.",
+  "D": "Uncle Deji was the businessman."
+ },
+ "eng-506": {
+  "why": "At the canteen Jerry had bitten a doughnut and found his money had fallen through his leaky pocket, so Ade paid.",
+  "A": "Jerry was only preparing for a talent hunt.",
+  "C": "No fight is described.",
+  "D": "The book says they met at the canteen."
+ },
+ "eng-507": {
+  "why": "Ara was disciplined enough to move one block each day and finished on time.",
+  "A": "Agbara waited and tried to carry many blocks at once.",
+  "B": "Jerry was a listener, not a character in the story.",
+  "D": "The consultant gave the job and paid for it."
+ },
+ "eng-508": {
+  "why": "Breaking a goal into small daily units, like one block a day, achieves it on time.",
+  "A": "Agbara was strong but failed.",
+  "B": "Dad said the story is \"about reality\", not about the consultant.",
+  "C": "Ara's kindness was rewarded, not punished."
+ },
+ "eng-509": {
+  "why": "\"Yesterday is gone forever, make the most of today and tomorrow if you want to make up for lost time.\"",
+  "B": "That was closer to Jerry's view, which Ade disagreed with.",
+  "C": "Dad said failure is not the opposite of success.",
+  "D": "The quote is about time, not risk."
+ },
+ "eng-510": {
+  "why": "Ade's father quoted Warren Buffett on discipline.",
+  "A": "Picasso's quote was about his mother and becoming Picasso.",
+  "C": "Napoleon Hill's quote was about yesterday and today.",
+  "D": "Steve Jobs is linked to the line about eating food like medicine."
+ },
+ "eng-511": {
+  "why": "He called Ade \"Doctor\" most of the time, especially to get his attention.",
+  "A": "Professor is never used.",
+  "B": "Engineer is never used.",
+  "D": "Chief is never used."
+ },
+ "eng-512": {
+  "why": "His dream throughout the novel is ophthalmology, the care of the eyes.",
+  "A": "Amaka wanted to study Nursing.",
+  "B": "Mrs Deji was the lawyer.",
+  "C": "Graphic design was a skill he learnt while waiting."
+ },
+ "eng-513": {
+  "why": "The drummer lost his sight to an eye illness that was not diagnosed early.",
+  "B": "Dr Eze appears only at the end, after Ade is a surgeon.",
+  "C": "Amaka helped him learn anatomy, but the dream began earlier.",
+  "D": "There is no blind beggar in the story."
+ },
+ "eng-514": {
+  "why": "The drummer's assistant said he knew when to stop; Ade answered with this remark.",
+  "A": "It was not said about his father.",
+  "C": "It was not said about Jerry.",
+  "D": "Ade had not met Mr Fredrick yet."
+ },
+ "eng-515": {
+  "why": "Ade says his mother was an orphan from an orphanage home, so he had no relatives on her side.",
+  "A": "No such job is given for her.",
+  "B": "Mrs Deji was the lawyer.",
+  "D": "No such job is given for her."
+ },
+ "eng-516": {
+  "why": "Uncle Deji was his father's only sibling.",
+  "A": "He was a brother, not a cousin.",
+  "B": "He was family, not just a friend.",
+  "C": "He was a brother, not an in-law."
+ },
+ "eng-517": {
+  "why": "Simi was eleven and had just completed Junior Secondary School Two.",
+  "B": "She was in junior, not senior, secondary school.",
+  "C": "The book says JSS2.",
+  "D": "She was already in secondary school."
+ },
+ "eng-518": {
+  "why": "She was a lawyer and also sold drinks in wholesale.",
+  "A": "Neither is mentioned for her.",
+  "C": "Nursing is linked to Amaka and to the author.",
+  "D": "Mrs Bunmi owned the hotel."
+ },
+ "eng-519": {
+  "why": "He squeezed the letter into his pocket, saying \"This will not happen under my roof.\"",
+  "A": "Hawking came later, under Mrs Deji.",
+  "B": "No such plan appears.",
+  "D": "He later agreed to Ade learning graphic design."
+ },
+ "eng-520": {
+  "why": "He was drawn to colours and light, and many people needed designs for their brands.",
+  "A": "The couple let him choose.",
+  "B": "Cost is not given as the reason.",
+  "C": "Jerry was not part of this decision."
+ },
+ "eng-521": {
+  "why": "Jotting in class without his own laptop meant the knowledge would leak away like water.",
+  "B": "Talking is not the issue.",
+  "C": "His speed is not the issue.",
+  "D": "The basket is only an image."
+ },
+ "eng-522": {
+  "why": "She learnt graphic design for fun while waiting to gain admission to study Nursing.",
+  "A": "Medicine was Ade's goal.",
+  "C": "Law is not linked to her.",
+  "D": "Pharmacy is not mentioned."
+ },
+ "eng-523": {
+  "why": "It is used as Mrs Deji's hostility towards Ade becomes open.",
+  "A": "It comes before Jerry's crimes are known.",
+  "B": "It is used about a bad attitude, not kindness.",
+  "D": "It is not used about Ade."
+ },
+ "eng-524": {
+  "why": "The receipt read forty-six thousand naira; she added to his 30,000 naira pay.",
+  "A": "Thirty thousand was his pay, not the receipt.",
+  "B": "Fifty thousand was the price of the laptop he wanted.",
+  "C": "Thirty-nine thousand was his own total before gifts."
+ },
+ "eng-525": {
+  "why": "Mr Gideon said it before offering Ade 6,000 naira.",
+  "B": "Uncle Deji does not say it.",
+  "C": "Mr Nagoma's sayings come later.",
+  "D": "Mrs Bunmi's sayings come later."
+ },
+ "eng-526": {
+  "why": "Simi tells Ade, \"He's our counsellor in school, such a very good man.\"",
+  "A": "He was not Ade's teacher.",
+  "C": "No such job is mentioned.",
+  "D": "He is not related to Jerry."
+ },
+ "eng-527": {
+  "why": "His leg hit a threshold and he fell forward; Mr Fredrick praised his \"regard for culture\".",
+  "A": "He had not decided how to greet him.",
+  "B": "The fall was an accident.",
+  "D": "He was already entering."
+ },
+ "eng-528": {
+  "why": "He called it a time management chart: \"I use just five minutes to save hours.\"",
+  "A": "He chose paper so he would lose something if he failed.",
+  "B": "He used a sticky note, in the morning.",
+  "C": "He taught that plans should be written down."
+ },
+ "eng-529": {
+  "why": "Ade explains that goals must have specific deadlines or time frames.",
+  "B": "Truthful is not part of SMART.",
+  "C": "Targeted is not part of SMART.",
+  "D": "Tested is not part of SMART."
+ },
+ "eng-530": {
+  "why": "The hunter noticed six was the most, so he aimed to endure seven.",
+  "A": "The number given is six.",
+  "C": "Seven was his own target.",
+  "D": "He withdrew at the eighth on his first attempt."
+ },
+ "eng-531": {
+  "why": "On his second attempt he focused on feeding the young and giving peace to the old, not on the pain.",
+  "A": "No new weapon is mentioned.",
+  "B": "The wolf is described as fierce.",
+  "D": "He went alone."
+ },
+ "eng-532": {
+  "why": "Those who tell their stories with their scars are the ones who inspire.",
+  "A": "Inspiring comes from telling it with scars.",
+  "B": "Wealth is not part of the saying.",
+  "C": "Being believed is not part of the saying."
+ },
+ "eng-533": {
+  "why": "This small phone later recorded the evidence that freed Mrs Bunmi.",
+  "B": "Ade never got his laptop from Mr Fredrick.",
+  "C": "He supported Ade by buying his drinks.",
+  "D": "The books came through Simi."
+ },
+ "eng-534": {
+  "why": "Mrs Deji claimed to find a white powder in his bag while searching for her missing necklace.",
+  "A": "No money theft is alleged.",
+  "C": "There is no fight with David.",
+  "D": "Uncle Deji had returned and Ade had stopped hawking."
+ },
+ "eng-535": {
+  "why": "David exclaimed, \"Mom, it's cocaine!\"",
+  "A": "Simi was not involved in the accusation.",
+  "B": "Uncle Deji reacted after hearing it.",
+  "D": "Mrs Deji found it, but David named it."
+ },
+ "eng-536": {
+  "why": "\"NDLEA people would be here right away!\"",
+  "A": "No school is called.",
+  "B": "Mr Fredrick is not mentioned in the scene.",
+  "C": "The army is not mentioned."
+ },
+ "eng-537": {
+  "why": "The orphanage reminded him of his mother, an orphan.",
+  "B": "No church is mentioned.",
+  "C": "He was not at a hospital.",
+  "D": "The zoo trip was in chapter one."
+ },
+ "eng-538": {
+  "why": "She handed him a card encouraging him to visit the charity home more often.",
+  "A": "She was a university student, but they met at the orphanage.",
+  "C": "No wedding is mentioned.",
+  "D": "No hospital is mentioned."
+ },
+ "eng-539": {
+  "why": "Jerry whispered, \"We do strategic robbery.\"",
+  "A": "Jerry joked about cocaine, but robbery was their work.",
+  "B": "No fraud is mentioned.",
+  "D": "No kidnapping is mentioned."
+ },
+ "eng-540": {
+  "why": "He said Ade was \"good at marking the right target\".",
+  "A": "No military training is mentioned.",
+  "B": "Strength is not the reason given.",
+  "C": "No shooting contest is mentioned."
+ },
+ "eng-541": {
+  "why": "Ade quoted the journalist Norman Cousins to Jerry.",
+  "B": "John Lennon's quote is about things being okay in the end.",
+  "C": "Gandhi's quote is about freedom.",
+  "D": "Andre Gide's quote is about repeating what was said before."
+ },
+ "eng-542": {
+  "why": "Hiding near the hotel gate, he heard Dominic boast to a driver.",
+  "A": "At Jerry's house he met robbers, not the killer.",
+  "C": "He only rested near the orphanage.",
+  "D": "In court he recognised the man he had heard."
+ },
+ "eng-543": {
+  "why": "\"I, Dominic Otche, have perfected my part.\"",
+  "A": "Tony Otche was the prosecutor.",
+  "B": "Jide Bode was the defence lawyer.",
+  "D": "Officer Duke worked at the prison."
+ },
+ "eng-544": {
+  "why": "He says Nagoma means the tenth child, and he is indeed the tenth.",
+  "A": "That is the meaning of Maikasua.",
+  "B": "This meaning is not given.",
+  "C": "This meaning is not given."
+ },
+ "eng-545": {
+  "why": "\"I am from Katsina State.\"",
+  "B": "Not stated.",
+  "C": "Not stated.",
+  "D": "Not stated."
+ },
+ "eng-546": {
+  "why": "He only took over the gate because the gateman left during the trial.",
+  "A": "He was only acting as gateman.",
+  "C": "The manager is described as away.",
+  "D": "No such job is mentioned."
+ },
+ "eng-547": {
+  "why": "Mr Nagoma quoted the English songwriter John Lennon.",
+  "A": "Steve Jobs is linked to the line about food and medicine.",
+  "B": "Warren Buffett's quote is about discipline.",
+  "D": "Picasso's quote is about becoming Picasso."
+ },
+ "eng-548": {
+  "why": "The vendor placed five pieces of akara inside a loaf of bread.",
+  "A": "Suya is not mentioned.",
+  "B": "Moi moi is not mentioned.",
+  "C": "Boli is not mentioned."
+ },
+ "eng-549": {
+  "why": "Dominic accused her of poisoning Clara's drink at their meeting.",
+  "B": "Not part of the case.",
+  "C": "Not part of the case.",
+  "D": "Not part of the case."
+ },
+ "eng-550": {
+  "why": "Barrister Jide Bode appeared for the defendant, Mrs Bunmi Akintunde.",
+  "A": "Tony Otche was the prosecutor.",
+  "C": "Mr Nagoma was her driver.",
+  "D": "Officer Duke worked at the prison."
+ },
+ "eng-551": {
+  "why": "Mr Nagoma exclaimed \"Kai, Zani!\" and called her a betrayal.",
+  "A": "Margret was Mr Fredrick's maid.",
+  "B": "Amaka was Ade's fellow trainee.",
+  "D": "Simi was Ade's cousin."
+ },
+ "eng-552": {
+  "why": "His muffled recording played clearly through the court's audio equipment.",
+  "A": "Her team found no valid footage.",
+  "B": "No letter is mentioned.",
+  "C": "No hospital report decides the case."
+ },
+ "eng-553": {
+  "why": "Mrs Bunmi was the largest shareholder and chairperson of De-Classic Group.",
+  "B": "Pathfinder is the orphanage.",
+  "C": "Centurion Communication published the book.",
+  "D": "No such company is named."
+ },
+ "eng-554": {
+  "why": "His speech was about fighting corruption and correcting bad characters in society.",
+  "A": "Marriage is discussed in chapter nine.",
+  "C": "Laziness is not his subject.",
+  "D": "Poverty is not his subject."
+ },
+ "eng-555": {
+  "why": "\"I would love to adopt you as my son,\" she said, and the legal process began.",
+  "A": "No such role is given.",
+  "B": "He studied in Nigeria.",
+  "D": "No car is given."
+ },
+ "eng-556": {
+  "why": "He was admitted to one of the best universities in Nigeria to study medicine and surgery.",
+  "A": "Nursing was Amaka's choice.",
+  "B": "Law is Mrs Deji's field.",
+  "C": "He had already learnt graphic design as a skill."
+ },
+ "eng-557": {
+  "why": "They went to extend love and care to prisoners.",
+  "B": "No wedding is planned.",
+  "C": "The zoo was the trip in chapter one.",
+  "D": "They celebrated a new hospital, not a school."
+ },
+ "eng-558": {
+  "why": "Mr Nagoma said it in the car, stepping on the brake at the supermarket.",
+  "A": "Mrs Bunmi answered with the flower and vase image.",
+  "C": "Ade said he would marry who he loved.",
+  "D": "Barrister Jide is not in this scene."
+ },
+ "eng-559": {
+  "why": "She was selling cold drinks at a traffic light and recognised Ade.",
+  "A": "They only shopped at a supermarket.",
+  "B": "She is shown hawking, not studying.",
+  "D": "A young boy sold the oranges."
+ },
+ "eng-560": {
+  "why": "His drawing showed a padlock with its key turned, as if falling open.",
+  "A": "\"Had I known!\" was Jerry's cry.",
+  "B": "Not his drawing.",
+  "C": "Not his drawing."
+ },
+ "eng-561": {
+  "why": "Ade told him to replace the bad habit with a good one, such as exercise.",
+  "B": "He actually urged him to find a good circle of people.",
+  "C": "Ade warned that repeating \"cocaine\" keeps it in the mind.",
+  "D": "He gave no such advice."
+ },
+ "eng-562": {
+  "why": "A prison inmate quoted Mahatma Gandhi.",
+  "A": "Mandela is not quoted in the book.",
+  "C": "Norman Cousins is quoted about the tragedy of life.",
+  "D": "Napoleon Hill is quoted about yesterday and today."
+ },
+ "eng-563": {
+  "why": "Jerry, with a leg damaged by bullets, cried, \"I failed my generation.\"",
+  "A": "Dominic is not seen there.",
+  "B": "Uncle Deji is on the streets, not in prison.",
+  "D": "David is abroad on a scholarship."
+ },
+ "eng-564": {
+  "why": "He wished he had listened to Ade's warning.",
+  "A": "He is ashamed, not proud.",
+  "B": "He blames his own greed, not others.",
+  "C": "The scene is sorrowful."
+ },
+ "eng-565": {
+  "why": "The earlier surgery led to retinal detachment in both eyes, worsened by delay.",
+  "B": "Cataract is not mentioned.",
+  "C": "No accident is described.",
+  "D": "Her blindness had a medical cause."
+ },
+ "eng-566": {
+  "why": "The B-scan ultrasound showed complete retinal detachment in both eyes.",
+  "A": "No X-ray is mentioned.",
+  "C": "No blood test is mentioned.",
+  "D": "The test was a scan."
+ },
+ "eng-567": {
+  "why": "\"We are looking at a 30% chance of vision restoration.\"",
+  "A": "60% was the earlier doctor's figure for the first surgery.",
+  "B": "40% was the earlier doctor's chance of failure.",
+  "D": "He made no promise of certainty to the team."
+ },
+ "eng-568": {
+  "why": "Dr Eze handled the consent, so she believed he was her surgeon.",
+  "A": "She did not yet know Ade was involved.",
+  "B": "Dr Ahmad was the anaesthesiologist.",
+  "C": "Mr Nagoma arrived later."
+ },
+ "eng-569": {
+  "why": "He said her actions were \"contributions to my growth\".",
+  "B": "He shows no anger.",
+  "C": "He is humble, not proud.",
+  "D": "He is calm, not afraid."
+ },
+ "eng-570": {
+  "why": "He said Ade brought hope back to the home that had sent him away.",
+  "A": "That was earlier; this praise comes in the last chapter.",
+  "C": "His graduation is mentioned in chapter nine.",
+  "D": "The prison visit is in chapter ten."
+ },
+ "eng-571": {
+  "why": "Ade tells his own story using \"I\".",
+  "A": "The narrator takes part in the story.",
+  "B": "Mrs Bunmi is a character, not the narrator.",
+  "D": "There are only a few short letters."
+ },
+ "eng-572": {
+  "why": "Wounds are Ade's pains; wings are his rise. Healed wounds become scars that inspire.",
+  "A": "There are no such birds.",
+  "B": "The wolf story is only one lesson.",
+  "C": "There is no war in the novel."
  }
 }

@@ -24,5 +24,10 @@ export async function getNotes(subject: Subject): Promise<NoteTopic[]> {
   return (await FILES[subject]()).default
 }
 
+/** The study guide for the JAMB 2027 reading text, Wounds to Wings, written in our own words from the book. */
+export async function getNovelNotes(): Promise<NoteTopic[]> {
+  return (await import('@/data/notes/novel.json')).default
+}
+
 /** About 180 words a minute: these are notes to work through, not skim. */
 export const readMinutes = (words: number) => Math.max(1, Math.round(words / 180))

@@ -10,8 +10,8 @@ import { SettingsView } from '@/components/views/SettingsView'
 import { ReviewRunner } from '@/components/test/ReviewRunner'
 import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
-import { StudyHome, SubjectNotes, TopicNotes } from '@/components/study/StudyViews'
-import { getNotes } from '@/lib/notes'
+import { NOVEL, StudyHome, SubjectNotes, TopicNotes, subjectShelf } from '@/components/study/StudyViews'
+import { getNotes, getNovelNotes } from '@/lib/notes'
 import { PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
 import { lastSevenDays } from '@/lib/streak'
 import { AdminShell } from '@/components/admin/AdminShell'
@@ -111,13 +111,13 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
     case 'study':
       return (
         <Shell>
-          <StudyHome topicCounts={{ mathematics: 21, biology: 16, physics: 25, chemistry: 19, english: 14, computer_studies: 17 }} />
+          <StudyHome topicCounts={{ mathematics: 21, biology: 16, physics: 25, chemistry: 19, english: 14, computer_studies: 17 }} novelTopics={15} />
         </Shell>
       )
     case 'study-subject':
       return (
         <Shell>
-          <SubjectNotes subject="physics" topics={await getNotes('physics')} />
+          <SubjectNotes shelf={subjectShelf('physics')} topics={await getNotes('physics')} />
         </Shell>
       )
     case 'study-maths':
@@ -127,7 +127,16 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
       const t = await getNotes(subject)
       return (
         <Shell>
-          <TopicNotes subject={subject} topic={t[order - 1]} prev={t[order - 2]} next={t[order]} />
+          <TopicNotes shelf={subjectShelf(subject)} topic={t[order - 1]} prev={t[order - 2]} next={t[order]} />
+        </Shell>
+      )
+    }
+    case 'novel':
+    case 'novel-chapter': {
+      const t = await getNovelNotes()
+      return (
+        <Shell>
+          {screen === 'novel' ? <SubjectNotes shelf={NOVEL} topics={t} /> : <TopicNotes shelf={NOVEL} topic={t[7]} prev={t[6]} next={t[8]} />}
         </Shell>
       )
     }

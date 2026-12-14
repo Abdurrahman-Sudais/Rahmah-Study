@@ -60,6 +60,10 @@ Students change their time in Settings. The admin can change it, turn it off or 
 The **Study** tab has notes for every subject, read from `data/notes/`. To replace them, run
 `node scripts/import-notes.mjs path/to/notes.json`, then `npm test` to check them, and deploy. No database change is needed.
 
+The **JAMB 2027 novel**, *Wounds to Wings*, has its own study guide at `/study/wounds-to-wings` (`data/notes/novel.json`, written
+in our own words from the book, not the book's text), and 72 practice questions in the English bank labelled
+"JAMB 2027 novel (practice)". To put the questions live, run `supabase/seed.sql` again in the Supabase SQL editor.
+
 ## Admin dashboard
 
 Open `/admin` on the site (e.g. `https://rahmah-study.vercel.app/admin`) and sign in with an email listed in `ADMIN_EMAILS`.

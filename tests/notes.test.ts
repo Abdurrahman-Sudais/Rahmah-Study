@@ -4,7 +4,7 @@ import { parseInline, parseNotes, type Block, type Inline } from '@/lib/note-mar
 import { SUBJECTS } from '@/lib/types'
 
 type Topic = { order: number; title: string; summary: string; words: number; content: string }
-const notes = SUBJECTS.map((s) => ({ s, topics: JSON.parse(readFileSync(`data/notes/${s}.json`, 'utf8')) as Topic[] }))
+const notes = [...SUBJECTS, 'novel'].map((s) => ({ s, topics: JSON.parse(readFileSync(`data/notes/${s}.json`, 'utf8')) as Topic[] }))
 const all = notes.flatMap(({ s, topics }) => topics.map((t) => ({ id: `${s}/${t.order}`, ...t, blocks: parseNotes(t.content) })))
 const plain = (n: Inline[]): string => n.map((x) => (typeof x === 'string' ? x : plain(x.children))).join('')
 const texts = (b: Block): string[] =>

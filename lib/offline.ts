@@ -36,7 +36,7 @@ export interface LocalResult {
 
 const RESULTS_KEY = 'rpr-offline-results-v1'
 const KEEP_SYNCED = 20 // synced results kept on the phone for viewing; unsynced ones are never dropped
-const BANK_MAX_AGE_MS = 6 * 60 * 60 * 1000
+const BANK_MAX_AGE_MS = 12 * 60 * 60 * 1000
 
 // Small things (results waiting to sync) live in localStorage. The question bank, about 3 MB with its
 // explanations, is too big for localStorage's ~5 MB limit (which counts every character twice), so it

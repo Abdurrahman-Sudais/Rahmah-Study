@@ -33,7 +33,8 @@ async function savePage(req, res) {
 
 self.addEventListener('message', (event) => {
   if (event.data?.type !== 'warm' || !Array.isArray(event.data.urls)) return
-  // A few at a time, so saving a whole subject's notes doesn't choke a slow connection.
+  // A few at a time, so saving a whole subject's notes doesn't choke a slow connection. The automatic refresh when the
+  // app opens goes one page at a time, so it never crowds out what the student is tapping.
   const queue = [...event.data.urls]
   let saved = 0
   const worker = async () => {
@@ -45,8 +46,17 @@ self.addEventListener('message', (event) => {
     }
   }
   // "Save to read offline" waits for this answer.
-  event.waitUntil(Promise.all([worker(), worker(), worker(), worker()]).then(() => event.ports[0]?.postMessage({ saved })))
+  event.waitUntil(Promise.all(event.data.quiet ? [worker()] : [worker(), worker(), worker(), worker()]).then(() => event.ports[0]?.postMessage({ saved })))
 })
+
+/** After `ms`, the copy of this page saved on the phone; never settles if there isn't one. */
+const savedAfter = (ms, url) =>
+  new Promise((resolve) =>
+    setTimeout(async () => {
+      const hit = await caches.match(url.pathname + url.search, { ignoreVary: true })
+      if (hit) resolve(hit)
+    }, ms),
+  )
 
 self.addEventListener('fetch', (event) => {
   const req = event.request
@@ -75,16 +85,19 @@ self.addEventListener('fetch', (event) => {
   const isPage = req.mode === 'navigate'
   const isRsc = req.headers.get('RSC') === '1'
   if (!isPage && !isRsc) return
+  const network = fetch(req).then((res) => {
+    if (isPage) savePage(new Request(url.pathname + url.search), res.clone())
+    else if (res.ok && !res.redirected) {
+      const copy = res.clone()
+      caches.open(PAGES).then((c) => c.put(req, copy))
+    }
+    return res
+  })
+  event.waitUntil(network.catch(() => {})) // keep saving the fresh page even after a saved one was shown
   event.respondWith(
-    fetch(req)
-      .then((res) => {
-        if (isPage) savePage(new Request(url.pathname + url.search), res.clone())
-        else if (res.ok && !res.redirected) {
-          const copy = res.clone()
-          caches.open(PAGES).then((c) => c.put(req, copy))
-        }
-        return res
-      })
+    // Opening the app on weak mobile data: if the server hasn't answered in 6 seconds, show the page saved
+    // on this phone instead of a blank wait. (Taps inside the app show a loading bar while they wait.)
+    (isPage ? Promise.race([network, savedAfter(6000, url)]) : network)
       .catch(async () => {
         const hit = await caches.match(req, { ignoreVary: true })
         if (hit) return hit

@@ -192,6 +192,15 @@
   animation: rpr-shimmer 1.4s ease-in-out infinite;
 }
 
+/* The loading bar at the top while a tapped page opens (components/NavProgress.tsx). */
+@keyframes rpr-nav {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(300%); }
+}
+@utility nav-progress {
+  animation: rpr-nav 1s ease-in-out infinite;
+}
+
 @utility tabular {
   font-variant-numeric: tabular-nums;
 }

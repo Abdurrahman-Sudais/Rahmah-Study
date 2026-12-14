@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import { cookies } from 'next/headers'
+import { Suspense } from 'react'
+import { NavProgress } from '@/components/NavProgress'
 import { ServiceWorker } from '@/components/ServiceWorker'
 import './globals.css'
 
@@ -36,6 +38,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         </a>
         {children}
         <ServiceWorker />
+        <Suspense>
+          <NavProgress />
+        </Suspense>
       </body>
     </html>
   )

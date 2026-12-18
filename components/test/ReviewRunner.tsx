@@ -8,6 +8,7 @@ import { OptionTile, type OptionState } from '@/components/ui/OptionTile'
 import { SourceTag } from '@/components/ui/SourceTag'
 import type { CellState } from '@/components/ui/GridCell'
 import { QuestionGrid } from './QuestionGrid'
+import { useSwipe } from '@/lib/use-swipe'
 import { CHOICES, SUBJECT_LABEL, type Choice, type Explanation, type Subject, type TestSubject } from '@/lib/types'
 
 export interface ReviewItem {
@@ -48,6 +49,11 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
     [visible, pos, goTo],
   )
 
+  const swipeRef = useSwipe<HTMLDivElement>(
+    () => step(1),
+    () => step(-1),
+  )
+
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (e.metaKey || e.ctrlKey || e.altKey) return
@@ -59,8 +65,15 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
     return () => window.removeEventListener('keydown', onKey)
   }, [step])
 
+  const jump = useCallback(
+    (i: number) => {
+      setFilter('all')
+      goTo(i)
+    },
+    [goTo],
+  )
   const item = items[current]
-  const states: CellState[] = items.map((it) => (!it.chosen ? 'unanswered' : it.chosen === it.answer ? 'correct' : 'wrong'))
+  const states = useMemo<CellState[]>(() => items.map((it) => (!it.chosen ? 'unanswered' : it.chosen === it.answer ? 'correct' : 'wrong')), [items])
   const tileState = (c: Choice): OptionState => (c === item.answer ? 'correct' : c === item.chosen ? 'wrong' : 'default')
 
   function pickFilter(f: Filter) {
@@ -89,7 +102,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
       </header>
 
       <main id="main" className="animate-fade mx-auto grid max-w-[1440px] gap-4 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
-        <div className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
+        <div ref={swipeRef} className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
           <div role="radiogroup" aria-label="Show" className="flex gap-2">
             <ChoiceChip label={`All ${items.length}`} selected={filter === 'all'} onSelect={() => pickFilter('all')} />
             <ChoiceChip label={`Wrong ${wrong}`} selected={filter === 'wrong'} onSelect={() => pickFilter('wrong')} />
@@ -123,6 +136,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
                   Next →
                 </Button>
               </div>
+              <p className="text-center text-caption text-muted lg:hidden">Swipe left or right to move between questions</p>
             </>
           )}
         </div>
@@ -130,10 +144,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
           <QuestionGrid
             states={states}
             current={current}
-            onJump={(i) => {
-              setFilter('all')
-              goTo(i)
-            }}
+            onJump={jump}
             title="Answer sheet"
             summary={`${correct} right · ${wrong} wrong · ${skipped} skipped`}
             legend={[

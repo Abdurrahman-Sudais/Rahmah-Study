@@ -3,9 +3,11 @@ import { ButtonLink } from '@/components/ui/Button'
 import { Icon } from '@/components/ui/Icon'
 import { NoteBody, sectionId } from '@/components/study/NoteBody'
 import { SaveNotes } from '@/components/study/SaveNotes'
+import { SavedLink } from '@/components/Offline'
 import { parseNotes } from '@/lib/note-markup'
 import { readMinutes, type NoteTopic } from '@/lib/notes'
-import { SUBJECT_ABBREV, SUBJECT_LABEL, SUBJECTS, type Subject } from '@/lib/types'
+import { SubjectBadge } from '@/components/ui/SubjectIcon'
+import { SUBJECT_LABEL, SUBJECTS, type Subject } from '@/lib/types'
 
 /** Where a set of notes lives and where its links go: a subject's notes, or the JAMB novel's study guide. */
 export interface Shelf {
@@ -59,16 +61,14 @@ export function StudyHome({ topicCounts, novelTopics }: { topicCounts: Record<Su
       <ul className="flex flex-col gap-3">
         {SUBJECTS.map((s) => (
           <li key={s}>
-            <Link href={`/study/${s}`} className={row}>
-              <span className="grid size-10 shrink-0 place-items-center rounded-[10px] bg-mint text-label text-primary" aria-hidden="true">
-                {SUBJECT_ABBREV[s]}
-              </span>
+            <SavedLink href={`/study/${s}`} className={row}>
+              <SubjectBadge subject={s} />
               <span className="flex min-w-0 flex-1 flex-col">
                 <span className="text-body font-semibold">{SUBJECT_LABEL[s]}</span>
                 <span className="text-small text-muted">{topicCounts[s]} topics</span>
               </span>
               <Icon name="chevron-right" size={20} className="shrink-0 text-muted" />
-            </Link>
+            </SavedLink>
           </li>
         ))}
       </ul>
@@ -89,7 +89,7 @@ export function SubjectNotes({ shelf, topics, intro }: { shelf: Shelf; topics: N
       <ol className="flex flex-col gap-3">
         {topics.map((t) => (
           <li key={t.order}>
-            <Link href={`${shelf.base}/${t.order}`} className={row}>
+            <SavedLink href={`${shelf.base}/${t.order}`} className={row}>
               <span className="w-6 shrink-0 text-center text-h3 text-primary tabular" aria-hidden="true">{t.order}</span>
               <span className="flex min-w-0 flex-1 flex-col gap-1">
                 <span className="text-body font-semibold">{t.title}</span>
@@ -97,7 +97,7 @@ export function SubjectNotes({ shelf, topics, intro }: { shelf: Shelf; topics: N
                 <span className="text-caption text-muted">{readMinutes(t.words)} min read</span>
               </span>
               <Icon name="chevron-right" size={20} className="shrink-0 text-muted" />
-            </Link>
+            </SavedLink>
           </li>
         ))}
       </ol>

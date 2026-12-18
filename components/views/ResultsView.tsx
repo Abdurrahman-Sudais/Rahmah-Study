@@ -1,4 +1,5 @@
 import { ButtonLink } from '@/components/ui/Button'
+import { NeedsInternet } from '@/components/Offline'
 import { Card } from '@/components/ui/Card'
 import { Icon } from '@/components/ui/Icon'
 import { LogoMark } from '@/components/ui/Logo'
@@ -38,9 +39,11 @@ export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptR
           )}
         </section>
         <div className="flex flex-col gap-3">
-          <ButtonLink href={reviewHref ?? `/review/${a.id}`} variant="primary" size="lg" className="w-full">
-            <Icon name="eye" size={20} /> Review answers
-          </ButtonLink>
+          <NeedsInternet label="Review needs internet">
+            <ButtonLink href={reviewHref ?? `/review/${a.id}`} variant="primary" size="lg" className="w-full">
+              <Icon name="eye" size={20} /> Review answers
+            </ButtonLink>
+          </NeedsInternet>
           <ButtonLink href={`/practice?subjects=${attemptSubjects(a).join(',')}`} variant="secondary" size="lg" className="w-full">
             <Icon name="rotate-ccw" size={20} /> Try again
           </ButtonLink>

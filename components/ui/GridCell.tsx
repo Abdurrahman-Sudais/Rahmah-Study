@@ -1,3 +1,4 @@
+import { memo } from 'react'
 import { cx } from '@/lib/cx'
 
 export type CellState = 'unanswered' | 'answered' | 'current' | 'correct' | 'wrong'
@@ -18,11 +19,12 @@ const words: Record<CellState, string> = {
   wrong: 'wrong',
 }
 
-export function GridCell({ n, state, isCurrent, onClick, extra }: { n: number; state: CellState; isCurrent?: boolean; onClick?: () => void; extra?: string }) {
+/** `onJump` gets the 0-based index, so one function serves every cell and unchanged cells don't redraw. */
+export const GridCell = memo(function GridCell({ n, state, isCurrent, onJump, extra }: { n: number; state: CellState; isCurrent?: boolean; onJump?: (i: number) => void; extra?: string }) {
   return (
     <button
       type="button"
-      onClick={onClick}
+      onClick={() => onJump?.(n - 1)}
       aria-current={isCurrent ? 'step' : undefined}
       aria-label={`Question ${n}, ${words[state]}${isCurrent && state !== 'current' ? ', current' : ''}${extra ? ', ' + extra : ''}`}
       className={cx(
@@ -34,7 +36,7 @@ export function GridCell({ n, state, isCurrent, onClick, extra }: { n: number; s
       {n}
     </button>
   )
-}
+})
 
 export function GridLegend({ items }: { items: { state: CellState; label: string }[] }) {
   return (

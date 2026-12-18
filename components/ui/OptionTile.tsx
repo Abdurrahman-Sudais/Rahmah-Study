@@ -1,3 +1,4 @@
+import { memo } from 'react'
 import { cx } from '@/lib/cx'
 import type { Choice } from '@/lib/types'
 import { Icon } from './Icon'
@@ -22,12 +23,13 @@ interface Props {
   letter: Choice
   text: string
   state?: OptionState
-  onSelect?: () => void
+  /** Called with this tile's letter, so the same function can be passed to all four tiles. */
+  onSelect?: (letter: Choice) => void
   /** Review mode: read-only, announces correct/wrong. */
   readOnly?: boolean
 }
 
-export function OptionTile({ letter, text, state = 'default', onSelect, readOnly }: Props) {
+export const OptionTile = memo(function OptionTile({ letter, text, state = 'default', onSelect, readOnly }: Props) {
   const status = state === 'correct' ? ', correct answer' : state === 'wrong' ? ', your answer, wrong' : ''
   const content = (
     <>
@@ -46,8 +48,8 @@ export function OptionTile({ letter, text, state = 'default', onSelect, readOnly
   const cls = cx('group flex min-h-16 w-full items-center gap-3 rounded-md px-4 py-3 text-ink transition', tile[state])
   if (readOnly) return <div className={cls}>{content}</div>
   return (
-    <button type="button" className={cx(cls, 'active:scale-[0.99]')}aria-pressed={state === 'selected'} onClick={onSelect} aria-keyshortcuts={letter}>
+    <button type="button" className={cx(cls, 'active:scale-[0.99]')}aria-pressed={state === 'selected'} onClick={() => onSelect?.(letter)} aria-keyshortcuts={letter}>
       {content}
     </button>
   )
-}
+})

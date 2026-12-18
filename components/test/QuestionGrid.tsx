@@ -28,7 +28,7 @@ export function QuestionGrid({
         <ol className="grid grid-cols-[repeat(auto-fill,44px)] justify-between gap-2">
           {states.map((s, i) => (
             <li key={i}>
-              <GridCell n={i + 1} state={s} isCurrent={i === current} onClick={() => onJump(i)} />
+              <GridCell n={i + 1} state={s} isCurrent={i === current} onJump={onJump} />
             </li>
           ))}
         </ol>

@@ -4,6 +4,7 @@ import { DarkModeRow, JambDateForm, ResetProgress } from '@/app/(app)/settings/S
 import { signOut } from '@/app/(app)/settings/actions'
 import { buttonClass } from '@/components/ui/Button'
 import { ReminderSettingsCard } from '@/components/reminders/ReminderSettings'
+import { NeedsInternet } from '@/components/Offline'
 import type { ReminderSettings } from '@/lib/reminders'
 
 /** 07 Settings (no Figma frame yet — designed from the system). */
@@ -40,10 +41,16 @@ export function SettingsView({
             JAMB exam date
           </h2>
         </div>
-        <JambDateForm initial={profile.jamb_date} />
+        <NeedsInternet>
+          <JambDateForm initial={profile.jamb_date} />
+        </NeedsInternet>
       </Card>
 
-      {reminder && <ReminderSettingsCard initial={reminder} />}
+      {reminder && (
+        <NeedsInternet>
+          <ReminderSettingsCard initial={reminder} />
+        </NeedsInternet>
+      )}
 
       <Card className="flex items-center gap-3" aria-labelledby="dark-title">
         <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
@@ -57,14 +64,18 @@ export function SettingsView({
           Reset progress
         </h2>
         <p className="text-small text-muted">Deletes your test history, scores and streak on every device. Your exam date and settings stay. This can’t be undone.</p>
-        <ResetProgress name={profile.display_name} />
+        <NeedsInternet className="self-start">
+          <ResetProgress name={profile.display_name} />
+        </NeedsInternet>
       </Card>
 
-      <form action={signOut}>
-        <button type="submit" className={buttonClass('ghost', 'md', 'w-full')}>
-          <Icon name="log-out" size={18} /> Sign out
-        </button>
-      </form>
+      <NeedsInternet>
+        <form action={signOut}>
+          <button type="submit" className={buttonClass('ghost', 'md', 'w-full')}>
+            <Icon name="log-out" size={18} /> Sign out
+          </button>
+        </form>
+      </NeedsInternet>
     </div>
   )
 }

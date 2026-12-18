@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Wordmark } from '@/components/ui/Logo'
 import { cx } from '@/lib/cx'
+import { OfflinePill } from '@/components/Offline'
 
 export const NAV = [
   { href: '/', label: 'Home', icon: 'home' },
@@ -26,6 +27,7 @@ export function NavBar({ name }: { name: string }) {
           <Wordmark />
         </Link>
         <div className="flex items-center gap-6">
+          <OfflinePill />
           <nav aria-label="Main" className="hidden md:block">
             <ul className="flex gap-6">
               {NAV.map((n) => (

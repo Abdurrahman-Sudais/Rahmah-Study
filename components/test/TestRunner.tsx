@@ -1,5 +1,5 @@
 'use client'
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { Button } from '@/components/ui/Button'
@@ -13,6 +13,7 @@ import { QuestionGrid } from './QuestionGrid'
 import { clearTest, loadTest, saveTest, secondsLeft as calcLeft, storedTestLabel, type StoredTest } from '@/lib/test-storage'
 import { CHOICES, orderSubjects, SUBJECT_LABEL, type Choice } from '@/lib/types'
 import { loadBank, markOffline, newLocalId, saveResult, syncResults } from '@/lib/offline'
+import { useSwipe } from '@/lib/use-swipe'
 
 type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
 
@@ -20,7 +21,7 @@ export function TestRunner({ name }: { name: string }) {
   const router = useRouter()
   const [test, setTest] = useState<StoredTest | null>(null)
   const [phase, setPhase] = useState<Phase>('loading')
-  const [left, setLeft] = useState(0)
+  const timeUpRef = useRef(false)
   const [announce, setAnnounce] = useState('')
   const [errorMsg, setErrorMsg] = useState('')
   const dialogRef = useRef<HTMLDialogElement>(null)
@@ -30,13 +31,12 @@ export function TestRunner({ name }: { name: string }) {
   testRef.current = test
 
   const update = useCallback((fn: (t: StoredTest) => StoredTest) => {
-    setTest((prev) => {
-      if (!prev) return prev
-      const next = fn(prev)
-      saveTest(next)
-      return next
-    })
+    setTest((prev) => (prev ? fn(prev) : prev))
   }, [])
+  // Kept on the phone after every change, once the screen has updated, so a tap never waits for storage.
+  useEffect(() => {
+    if (test) saveTest(test)
+  }, [test])
 
   const submit = useCallback(async () => {
     const t = testRef.current
@@ -113,29 +113,15 @@ export function TestRunner({ name }: { name: string }) {
     }
     testRef.current = t
     setTest(t)
-    setLeft(calcLeft(t))
     setPhase('running')
     if (t.pendingSubmit || calcLeft(t) === 0) queueMicrotask(submit)
   }, [router, submit])
 
-  // Countdown from an absolute deadline; auto-submits at 0.
-  useEffect(() => {
-    if (phase !== 'running' || !test) return
-    const tick = () => {
-      const s = calcLeft(test)
-      setLeft(s)
-      if (s === 0) {
-        setAnnounce('Time is up. Submitting your answers.')
-        submit()
-      } else if (s % 60 === 0) {
-        const m = s / 60
-        setAnnounce(m === 5 ? '5 minutes left.' : m <= 10 || m % 5 === 0 ? `${m} minutes left.` : '')
-      }
-    }
-    tick()
-    const id = setInterval(tick, 1000)
-    return () => clearInterval(id)
-  }, [phase, test?.clientStartedAt, test?.limitS]) // eslint-disable-line react-hooks/exhaustive-deps
+  const timeUp = useCallback(() => {
+    timeUpRef.current = true
+    setAnnounce('Time is up. Submitting your answers.')
+    submit()
+  }, [submit])
 
   // Retry a queued submission as soon as she's back online.
   useEffect(() => {
@@ -154,6 +140,10 @@ export function TestRunner({ name }: { name: string }) {
   const choose = useCallback(
     (c: Choice) => update((t) => ({ ...t, answers: { ...t.answers, [t.questions[t.current].id]: c } })),
     [update],
+  )
+  const swipeRef = useSwipe<HTMLDivElement>(
+    () => goTo((testRef.current?.current ?? 0) + 1),
+    () => goTo((testRef.current?.current ?? 0) - 1),
   )
   const openSubmit = useCallback(() => dialogRef.current?.showModal(), [])
 
@@ -214,7 +204,7 @@ export function TestRunner({ name }: { name: string }) {
             <span className="truncate text-caption text-muted">{test.subject === 'mix' ? `${SUBJECT_LABEL[q.subject]} section` : 'Timed practice'}</span>
           </div>
           <div className="flex items-center gap-3">
-            <CountdownTimer secondsLeft={left} />
+            <Clock clientStartedAt={test.clientStartedAt} limitS={test.limitS} running={phase === 'running'} onTimeUp={timeUp} onAnnounce={setAnnounce} />
             <Button variant="primary" onClick={openSubmit} aria-keyshortcuts="S">
               Submit
             </Button>
@@ -268,7 +258,7 @@ export function TestRunner({ name }: { name: string }) {
       )}
 
       <main id="main" className="mx-auto grid max-w-[1440px] gap-6 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
-        <div className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
+        <div ref={swipeRef} className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
           <article key={q.id} className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 animate-slide-in lg:p-8" aria-labelledby="q-heading">
             <div className="flex items-center justify-between gap-2">
               <SourceTag source={q.source} />
@@ -281,7 +271,7 @@ export function TestRunner({ name }: { name: string }) {
 
           <div key={`o-${q.id}`} role="group" aria-label={`Options for question ${test.current + 1}`} className="flex flex-col gap-3 animate-slide-in [animation-delay:50ms]">
             {CHOICES.map((c) => (
-              <OptionTile key={c} letter={c} text={q.options[c]} state={chosen === c ? 'selected' : 'default'} onSelect={() => choose(c)} />
+              <OptionTile key={c} letter={c} text={q.options[c]} state={chosen === c ? 'selected' : 'default'} onSelect={choose} />
             ))}
           </div>
 
@@ -299,6 +289,7 @@ export function TestRunner({ name }: { name: string }) {
               </Button>
             )}
           </div>
+          <p className="text-center text-caption text-muted lg:hidden">Swipe left or right to move between questions</p>
           <p className="hidden text-small text-muted lg:block">
             Shortcuts: <Kbd>A</Kbd>–<Kbd>D</Kbd> choose · <Kbd>N</Kbd> next · <Kbd>P</Kbd> previous · <Kbd>S</Kbd> submit
           </p>
@@ -350,12 +341,48 @@ export function TestRunner({ name }: { name: string }) {
 
       {phase === 'submitting' && (
         <div className="fixed inset-0 z-30 grid place-items-center bg-bg/80 p-6" role="status" aria-live="assertive">
-          <p className="rounded-md border border-border bg-surface px-6 py-4 text-body">{left === 0 ? 'Time’s up — marking your answers…' : 'Marking your answers…'}</p>
+          <p className="rounded-md border border-border bg-surface px-6 py-4 text-body">{timeUpRef.current ? 'Time’s up. Marking your answers…' : 'Marking your answers…'}</p>
         </div>
       )}
     </div>
   )
 }
+
+/** The countdown. It redraws itself every second; the rest of the test only redraws when an answer changes. */
+const Clock = memo(function Clock({
+  clientStartedAt,
+  limitS,
+  running,
+  onTimeUp,
+  onAnnounce,
+}: {
+  clientStartedAt: number
+  limitS: number
+  running: boolean
+  onTimeUp: () => void
+  onAnnounce: (s: string) => void
+}) {
+  const [left, setLeft] = useState(() => calcLeft({ clientStartedAt, limitS }))
+  useEffect(() => {
+    if (!running) return
+    let lastMinute = -1
+    const tick = () => {
+      const s = calcLeft({ clientStartedAt, limitS })
+      setLeft(s)
+      if (s === 0) {
+        clearInterval(id)
+        onTimeUp()
+      } else if (s % 60 === 0 && s / 60 !== lastMinute) {
+        const m = (lastMinute = s / 60)
+        if (m === 5 || m <= 10 || m % 5 === 0) onAnnounce(`${m} minutes left.`)
+      }
+    }
+    const id = setInterval(tick, 1000)
+    tick()
+    return () => clearInterval(id)
+  }, [running, clientStartedAt, limitS, onTimeUp, onAnnounce])
+  return <CountdownTimer secondsLeft={left} />
+})
 
 function Kbd({ children }: { children: React.ReactNode }) {
   return <kbd className="rounded-[4px] border border-border bg-subtle px-1.5 py-0.5 font-sans text-caption text-ink">{children}</kbd>

@@ -77,7 +77,7 @@ export function StudyHome({ topicCounts, novelTopics }: { topicCounts: Record<Su
 }
 
 /** A shelf's topics, in order. */
-export function SubjectNotes({ shelf, topics, intro }: { shelf: Shelf; topics: NoteTopic[]; intro?: string }) {
+export function SubjectNotes({ shelf, topics, intro, lead }: { shelf: Shelf; topics: NoteTopic[]; intro?: string; lead?: React.ReactNode }) {
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <header className="flex flex-col gap-1">
@@ -85,6 +85,7 @@ export function SubjectNotes({ shelf, topics, intro }: { shelf: Shelf; topics: N
         <h1 className="text-h1">{shelf.title}</h1>
         <p className="text-body text-muted">{intro ?? `${topics.length} topics`}</p>
       </header>
+      {lead}
       <SaveNotes urls={['/study', shelf.base, ...topics.map((t) => `${shelf.base}/${t.order}`)]} />
       <ol className="flex flex-col gap-3">
         {topics.map((t) => (

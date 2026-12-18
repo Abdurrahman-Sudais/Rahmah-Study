@@ -31,3 +31,8 @@ export async function getNovelNotes(): Promise<NoteTopic[]> {
 
 /** About 180 words a minute: these are notes to work through, not skim. */
 export const readMinutes = (words: number) => Math.max(1, Math.round(words / 180))
+
+/** The full text of the JAMB 2027 novel, typed from the copy the family owns. Server only: 180 KB. */
+export async function getBook(): Promise<import('@/components/study/BookReader').BookChapter[]> {
+  return (await import('@/data/book.json')).default
+}

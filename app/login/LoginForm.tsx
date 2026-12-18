@@ -85,7 +85,7 @@ function AuthForm({ mode, next, email, setEmail, password, setPassword, onSwitch
         isNew={signingUp}
         labelExtra={
           !signingUp && (
-            <button type="button" onClick={() => onSwitch('forgot')} className="-my-3 inline-flex min-h-11 items-center px-1 text-label text-primary underline">
+            <button type="button" onClick={() => onSwitch('forgot')} className="-my-1 inline-flex min-h-8 items-center px-1 text-label text-primary underline">
               Forgot password?
             </button>
           )

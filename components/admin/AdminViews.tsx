@@ -89,7 +89,7 @@ function StudentCard({ s, today }: { s: StudentWithStats; today: string }) {
     <Card className="flex min-w-0 flex-col gap-5" aria-labelledby={`s-${s.id}`}>
       <div className="flex items-center gap-3">
         <Avatar name={s.name} />
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1 basis-48">
           <h2 id={`s-${s.id}`} className="text-h3 truncate">
             {s.name}
           </h2>
@@ -236,15 +236,15 @@ export function StudentDetail({
 
       <header className="flex flex-wrap items-center gap-4">
         <Avatar name={s.name} size="lg" />
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1 basis-48">
           <h1 className="text-h1">{s.name}’s progress</h1>
-          <p className="text-small text-muted">
+          <p className="text-small text-muted break-words [overflow-wrap:anywhere]">
             {s.email} · last test {relativeDay(st.lastActive, today).toLowerCase()}
             {s.jambDate ? ` · JAMB on ${dateFmt.format(new Date(s.jambDate + 'T00:00:00Z'))}` : ''}
           </p>
         </div>
         {renameAction && (
-          <form action={renameAction} className="flex items-center gap-2">
+          <form action={renameAction} className="flex w-full items-center gap-2 sm:w-auto">
             <input type="hidden" name="id" value={s.id} />
             <label htmlFor="rename" className="sr-only">
               Display name
@@ -255,7 +255,7 @@ export function StudentDetail({
               defaultValue={s.name}
               maxLength={40}
               required
-              className="h-10 w-36 rounded-sm border-[1.5px] border-border bg-surface px-3 text-body"
+              className="h-10 min-w-0 flex-1 rounded-sm border-[1.5px] border-border bg-surface px-3 text-body sm:w-36 sm:flex-none"
             />
             <button type="submit" className="h-10 rounded-sm border-[1.5px] border-border-strong px-3 text-label hover:bg-subtle">
               Rename

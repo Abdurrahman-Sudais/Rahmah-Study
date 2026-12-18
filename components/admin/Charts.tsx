@@ -54,7 +54,7 @@ export function MinutesChart({ daily, title, compact }: { daily: DayMinutes[]; t
         <span className="text-label">{title}</span>
         <span className="text-caption text-muted tabular">{total} min total</span>
       </figcaption>
-      <div className={cx('relative', compact ? 'h-28' : 'h-40')}>
+      <div className={cx('relative', compact ? 'h-28' : 'mt-3 h-40')}>
         <GridLines ticks={[0, top / 2, top]} format={(n) => String(n)} />
         <div className="absolute inset-y-0 left-10 right-0 flex items-end">
           {daily.map((d) => {

@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Wordmark } from '@/components/ui/Logo'
 import { cx } from '@/lib/cx'
+import { Avatar } from '@/components/ui/Avatar'
 import { OfflinePill } from '@/components/Offline'
 
 export const NAV = [
@@ -18,7 +19,7 @@ export function isActive(path: string, href: string) {
 }
 
 /** Figma "Nav Bar": wordmark left, Rahmah's avatar (rose ring) right; desktop adds text links. */
-export function NavBar({ name }: { name: string }) {
+export function NavBar({ name, avatarUrl = null }: { name: string; avatarUrl?: string | null }) {
   const path = usePathname()
   return (
     <header className="sticky top-0 z-20 border-b border-border bg-surface pt-[env(safe-area-inset-top)]">
@@ -52,9 +53,7 @@ export function NavBar({ name }: { name: string }) {
             className="grid size-11 place-items-center rounded-full"
           >
             {/* 36px avatar inside a 44px tap area. */}
-            <span className="grid size-9 place-items-center rounded-full border-[1.5px] border-rose bg-rose-tint text-label text-ink">
-              {name.slice(0, 1).toUpperCase()}
-            </span>
+            <Avatar name={name} url={avatarUrl} size={36} />
           </Link>
         </div>
       </div>

@@ -1,86 +1,115 @@
-import { Card } from '@/components/ui/Card'
+import type { ReactNode } from 'react'
 import { Icon } from '@/components/ui/Icon'
-import { DarkModeRow, JambDateForm, NameForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
+import { DarkModeRow, ExpandRow, JambDateForm, NameForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
+import { AvatarPicker } from '@/app/(app)/settings/AvatarPicker'
 import { signOut } from '@/app/(app)/settings/actions'
-import { buttonClass } from '@/components/ui/Button'
 import { ReminderSettingsCard } from '@/components/reminders/ReminderSettings'
 import { NeedsInternet } from '@/components/Offline'
 import type { ReminderSettings } from '@/lib/reminders'
 
-/** 07 Settings (no Figma frame yet — designed from the system). */
+export interface SettingsStats {
+  tests: number
+  average: number | null
+  streak: number
+  daysToJamb: number | null
+}
+
+function Group({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="flex flex-col gap-2" aria-label={title}>
+      <h2 className="px-1 text-label text-muted">{title}</h2>
+      <div className="divide-y divide-border overflow-hidden rounded-md border border-border bg-surface">{children}</div>
+    </section>
+  )
+}
+
+function Stat({ value, label }: { value: string; label: string }) {
+  return (
+    <div className="flex min-w-0 flex-1 flex-col items-center gap-0.5 rounded-md bg-subtle px-2 py-3">
+      <span className="text-h3 tabular-nums">{value}</span>
+      <span className="text-small text-muted">{label}</span>
+    </div>
+  )
+}
+
+function formatDate(key: string | null) {
+  if (!key) return 'Not set'
+  return new Date(`${key}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
+}
+
+/** 07 Profile and settings: who she is at the top, then short grouped rows that open to edit. */
 export function SettingsView({
   email,
   profile,
   reminder,
+  stats,
 }: {
   email: string | null
-  profile: { display_name: string; jamb_date: string | null; dark_mode: boolean }
-  /** null while reminders aren't set up on the server: the card is hidden. */
+  profile: { display_name: string; jamb_date: string | null; dark_mode: boolean; avatar_url?: string | null }
+  /** null while reminders aren't set up on the server: the row is hidden. */
   reminder: ReminderSettings | null
+  stats: SettingsStats
 }) {
+  const days = stats.daysToJamb
   return (
-    <div className="mx-auto flex max-w-[640px] flex-col gap-5">
-      <h1 className="text-h1">Settings</h1>
+    <div className="mx-auto flex max-w-[640px] flex-col gap-6">
+      <h1 className="sr-only">Profile and settings</h1>
 
-      <Card className="flex flex-col gap-4">
-        <div className="flex items-center gap-4">
-        <span className="grid size-12 place-items-center rounded-full border-[1.5px] border-rose bg-rose-tint text-h3" aria-hidden="true">
-          {profile.display_name.slice(0, 1)}
-        </span>
-        <div className="flex min-w-0 flex-col">
-          <span className="text-h3">{profile.display_name}</span>
-          <span className="text-small text-muted break-words [overflow-wrap:anywhere]">{email ? `Signed in as ${email}` : 'Signed in with an email link'}</span>
+      <section className="flex flex-col items-center gap-4 rounded-md border border-border bg-surface px-5 pt-6 pb-5 text-center">
+        <AvatarPicker name={profile.display_name} url={profile.avatar_url ?? null} />
+        <div className="flex min-w-0 flex-col gap-1">
+          <p className="text-h2 break-words">{profile.display_name}</p>
+          {email && <p className="text-small text-muted break-words [overflow-wrap:anywhere]">{email}</p>}
+          {days !== null && days >= 0 && (
+            <p className="text-small font-semibold text-primary">{days === 0 ? 'JAMB is today. You’ve got this!' : `${days} day${days === 1 ? '' : 's'} to JAMB`}</p>
+          )}
         </div>
+        <div className="flex w-full gap-2">
+          <Stat value={String(stats.tests)} label={stats.tests === 1 ? 'test' : 'tests'} />
+          <Stat value={stats.average === null ? '-' : `${stats.average}%`} label="average" />
+          <Stat value={String(stats.streak)} label="day streak" />
         </div>
+      </section>
+
+      <Group title="Profile">
         <NeedsInternet>
-          <NameForm initial={profile.display_name} />
+          <ExpandRow id="name" label="Name" value={profile.display_name}>
+            <NameForm initial={profile.display_name} />
+          </ExpandRow>
         </NeedsInternet>
-      </Card>
+        <NeedsInternet>
+          <ExpandRow id="jamb" label="JAMB date" value={formatDate(profile.jamb_date)}>
+            <JambDateForm initial={profile.jamb_date} />
+          </ExpandRow>
+        </NeedsInternet>
+      </Group>
 
-      <Card className="flex flex-col gap-3" aria-labelledby="jamb-title">
-        <div className="flex items-center gap-3">
-          <span className="grid size-10 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
-            <Icon name="calendar" />
+      <Group title="Study">
+        {reminder && (
+          <NeedsInternet>
+            <ReminderSettingsCard initial={reminder} bare />
+          </NeedsInternet>
+        )}
+        <div className="flex min-h-14 items-center gap-3 px-4 py-3">
+          <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
+            <Icon name="moon" />
           </span>
-          <h2 id="jamb-title" className="text-h3">
-            JAMB exam date
-          </h2>
+          <DarkModeRow initial={profile.dark_mode} />
         </div>
+      </Group>
+
+      <Group title="Account">
         <NeedsInternet>
-          <JambDateForm initial={profile.jamb_date} />
+          <form action={signOut}>
+            <button type="submit" className="flex min-h-14 w-full items-center gap-3 px-4 text-left text-body font-semibold transition-colors hover:bg-subtle">
+              <Icon name="log-out" size={18} /> Sign out
+            </button>
+          </form>
         </NeedsInternet>
-      </Card>
-
-      {reminder && (
         <NeedsInternet>
-          <ReminderSettingsCard initial={reminder} />
-        </NeedsInternet>
-      )}
-
-      <Card className="flex items-center gap-3" aria-labelledby="dark-title">
-        <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
-          <Icon name="moon" />
-        </span>
-        <DarkModeRow initial={profile.dark_mode} />
-      </Card>
-
-      <Card className="flex flex-col gap-3" aria-labelledby="reset-title">
-        <h2 id="reset-title" className="text-h3">
-          Reset progress
-        </h2>
-        <p className="text-small text-muted">Deletes your test history, scores and streak on every device. Your exam date and settings stay. This can’t be undone.</p>
-        <NeedsInternet className="self-start">
           <ResetProgress name={profile.display_name} />
         </NeedsInternet>
-      </Card>
-
-      <NeedsInternet>
-        <form action={signOut}>
-          <button type="submit" className={buttonClass('ghost', 'md', 'w-full')}>
-            <Icon name="log-out" size={18} /> Sign out
-          </button>
-        </form>
-      </NeedsInternet>
+      </Group>
     </div>
   )
 }

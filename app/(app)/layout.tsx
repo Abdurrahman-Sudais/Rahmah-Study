@@ -10,7 +10,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const profile = await getProfile()
   return (
     <>
-      <NavBar name={profile.display_name} />
+      <NavBar name={profile.display_name} avatarUrl={profile.avatar_url ?? null} />
       <main id="main" className="mx-auto w-full max-w-[1040px] px-4 pb-28 pt-6 md:px-10 md:pb-16 md:pt-10">
         {children}
       </main>

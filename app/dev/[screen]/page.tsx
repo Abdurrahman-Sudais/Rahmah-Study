@@ -85,7 +85,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
     case 'settings':
       return (
         <Shell>
-          <SettingsView email="rahmah@example.com" profile={{ display_name: 'Rahmah', jamb_date: '2027-04-15', dark_mode: false }} reminder={{ enabled: true, time: '19:00' }} />
+          <SettingsView email="rahmah@example.com" profile={{ display_name: 'Rahmah', jamb_date: '2027-04-15', dark_mode: false }} reminder={{ enabled: true, time: '19:00' }} stats={{ tests: 12, average: 74, streak: 5, daysToJamb: 117 }} />
         </Shell>
       )
     case 'admin':

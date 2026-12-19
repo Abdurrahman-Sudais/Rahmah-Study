@@ -68,3 +68,40 @@ export async function signOut() {
   await supabase.auth.signOut()
   redirect('/login')
 }
+
+const AVATARS = 'avatars'
+const MAX_AVATAR = 512 * 1024
+
+async function clearAvatars(uid: string) {
+  const store = createAdminClient().storage.from(AVATARS)
+  const { data } = await store.list(uid)
+  if (data?.length) await store.remove(data.map((f) => `${uid}/${f.name}`))
+}
+
+/** Saves a profile picture. The phone has already shrunk it to a small square JPEG. */
+export async function saveAvatar(form: FormData): Promise<{ ok: boolean; message: string }> {
+  const file = form.get('photo')
+  if (!(file instanceof Blob) || file.type !== 'image/jpeg' || file.size === 0 || file.size > MAX_AVATAR) {
+    return { ok: false, message: 'That photo couldn’t be used. Try another one.' }
+  }
+  const { uid } = await requireUser()
+  const admin = createAdminClient()
+  await clearAvatars(uid)
+  const path = `${uid}/${Date.now()}.jpg`
+  const { error } = await admin.storage.from(AVATARS).upload(path, file, { contentType: 'image/jpeg', upsert: false })
+  if (error) return { ok: false, message: 'Couldn’t upload. Check your connection and try again.' }
+  const url = admin.storage.from(AVATARS).getPublicUrl(path).data.publicUrl
+  const { error: e2 } = await admin.from('profile').update({ avatar_url: url, updated_at: new Date().toISOString() }).eq('user_id', uid)
+  if (e2) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
+  revalidatePath('/', 'layout')
+  return { ok: true, message: 'Photo updated.' }
+}
+
+export async function removeAvatar(): Promise<{ ok: boolean; message: string }> {
+  const { uid } = await requireUser()
+  await clearAvatars(uid)
+  const { error } = await createAdminClient().from('profile').update({ avatar_url: null, updated_at: new Date().toISOString() }).eq('user_id', uid)
+  if (error) return { ok: false, message: 'Couldn’t remove it. Check your connection and try again.' }
+  revalidatePath('/', 'layout')
+  return { ok: true, message: 'Photo removed.' }
+}

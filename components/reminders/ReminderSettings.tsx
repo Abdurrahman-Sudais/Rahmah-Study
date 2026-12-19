@@ -9,7 +9,8 @@ import { formatReminderTime, type ReminderSettings } from '@/lib/reminders'
 import { PUSH_HELP, pushState, turnOnPush, type PushState } from './push-client'
 import { TimeSelect } from './TimeSelect'
 
-export function ReminderSettingsCard({ initial }: { initial: ReminderSettings }) {
+/** `bare`: drawn as a row inside a settings list instead of its own card. */
+export function ReminderSettingsCard({ initial, bare = false }: { initial: ReminderSettings; bare?: boolean }) {
   const [enabled, setEnabled] = useState(initial.enabled)
   const [time, setTime] = useState(initial.time)
   const [phone, setPhone] = useState<PushState | 'failed' | null>(null)
@@ -57,7 +58,7 @@ export function ReminderSettingsCard({ initial }: { initial: ReminderSettings })
   }
 
   return (
-    <Card className="flex flex-col gap-4" aria-labelledby="reminder-title">
+    <Card className={bare ? 'flex flex-col gap-4 rounded-none border-0 bg-transparent px-4 py-3' : 'flex flex-col gap-4'} aria-labelledby="reminder-title">
       <div className="flex items-center gap-3">
         <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
           <Icon name="bell" />

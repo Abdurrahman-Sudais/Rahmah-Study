@@ -77,6 +77,24 @@ function AuthForm({ mode, next, email, setEmail, password, setPassword, onSwitch
       <p className="text-body text-muted">
         {signingUp ? 'New here? Choose the email and password you’ll use to sign in. You can start straight away.' : 'Welcome back. Use the email and password you signed up with.'}
       </p>
+      {signingUp && (
+        <div className="flex flex-col gap-2">
+          <label htmlFor="display-name" className="text-label">
+            Your name
+          </label>
+          <input
+            id="display-name"
+            name="display_name"
+            autoComplete="given-name"
+            autoCapitalize="words"
+            enterKeyHint="next"
+            maxLength={40}
+            required
+            placeholder="First name"
+            className="h-12 min-w-0 rounded-md border border-border-strong bg-surface px-3 text-body text-ink placeholder:text-muted/60"
+          />
+        </div>
+      )}
       <EmailField email={email} setEmail={setEmail} />
       <PasswordField
         label={signingUp ? 'Create a password' : 'Password'}

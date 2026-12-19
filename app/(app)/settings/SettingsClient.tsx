@@ -4,7 +4,36 @@ import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/Button'
 import { Toggle } from '@/components/ui/Toggle'
 import { clearTest } from '@/lib/test-storage'
-import { resetProgress, saveJambDate, setDarkMode } from './actions'
+import { resetProgress, saveJambDate, saveName, setDarkMode } from './actions'
+
+export function NameForm({ initial }: { initial: string }) {
+  const [state, action, pending] = useActionState(saveName, null)
+  return (
+    <form action={action} className="flex flex-col gap-3">
+      <label htmlFor="display-name" className="text-small text-muted">
+        How the app greets you.
+      </label>
+      <div className="flex gap-3">
+        <input
+          id="display-name"
+          name="display_name"
+          defaultValue={initial}
+          maxLength={40}
+          required
+          autoComplete="given-name"
+          autoCapitalize="words"
+          className="h-11 min-w-0 flex-1 rounded-md border border-border-strong bg-surface px-3 text-body text-ink"
+        />
+        <Button type="submit" variant="primary" disabled={pending}>
+          {pending ? 'Saving…' : 'Save'}
+        </Button>
+      </div>
+      <p role="status" className={state?.ok === false ? 'text-small text-wrong' : 'text-small text-primary'}>
+        {state?.message}
+      </p>
+    </form>
+  )
+}
 
 export function JambDateForm({ initial }: { initial: string | null }) {
   const [state, action, pending] = useActionState(saveJambDate, null)

@@ -1,6 +1,6 @@
 import { Card } from '@/components/ui/Card'
 import { Icon } from '@/components/ui/Icon'
-import { DarkModeRow, JambDateForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
+import { DarkModeRow, JambDateForm, NameForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
 import { signOut } from '@/app/(app)/settings/actions'
 import { buttonClass } from '@/components/ui/Button'
 import { ReminderSettingsCard } from '@/components/reminders/ReminderSettings'
@@ -22,14 +22,19 @@ export function SettingsView({
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <h1 className="text-h1">Settings</h1>
 
-      <Card className="flex items-center gap-4">
+      <Card className="flex flex-col gap-4">
+        <div className="flex items-center gap-4">
         <span className="grid size-12 place-items-center rounded-full border-[1.5px] border-rose bg-rose-tint text-h3" aria-hidden="true">
           {profile.display_name.slice(0, 1)}
         </span>
-        <div className="flex flex-col">
+        <div className="flex min-w-0 flex-col">
           <span className="text-h3">{profile.display_name}</span>
-          <span className="text-small text-muted">{email ? `Signed in as ${email}` : 'Signed in with an email link'}</span>
+          <span className="text-small text-muted break-words [overflow-wrap:anywhere]">{email ? `Signed in as ${email}` : 'Signed in with an email link'}</span>
         </div>
+        </div>
+        <NeedsInternet>
+          <NameForm initial={profile.display_name} />
+        </NeedsInternet>
       </Card>
 
       <Card className="flex flex-col gap-3" aria-labelledby="jamb-title">

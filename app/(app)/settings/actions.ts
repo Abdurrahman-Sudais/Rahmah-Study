@@ -5,6 +5,7 @@ import { revalidatePath } from 'next/cache'
 import { requireUser } from '@/lib/data'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { savePhone, writeReminder } from '@/lib/push'
+import { cleanName } from '@/lib/names'
 import { isReminderTime, parsePushSub } from '@/lib/reminders'
 
 const THEME_COOKIE = { name: 'rpr-theme', maxAge: 60 * 60 * 24 * 400, path: '/', sameSite: 'lax' as const }
@@ -18,6 +19,17 @@ export async function saveJambDate(_: unknown, form: FormData): Promise<{ ok: bo
   if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
   revalidatePath('/', 'layout')
   return { ok: true, message: value ? 'Saved. Your countdown is updated.' : 'Exam date cleared.' }
+}
+
+/** Display name shown on Home and in the admin list. */
+export async function saveName(_: unknown, form: FormData): Promise<{ ok: boolean; message: string }> {
+  const name = cleanName(String(form.get('display_name') ?? ''))
+  if (!name) return { ok: false, message: 'Please type your name.' }
+  const { supabase, uid } = await requireUser()
+  const { error } = await supabase.from('profile').update({ display_name: name, updated_at: new Date().toISOString() }).eq('user_id', uid)
+  if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
+  revalidatePath('/', 'layout')
+  return { ok: true, message: `Saved. Hi, ${name}!` }
 }
 
 export async function setDarkMode(on: boolean) {

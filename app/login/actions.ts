@@ -1,4 +1,5 @@
 'use server'
+import { cleanName, nameFromEmail } from '@/lib/names'
 import { cookies, headers } from 'next/headers'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
@@ -57,7 +58,11 @@ export async function signUp(_: AuthState, form: FormData): Promise<AuthState> {
   if (password.length < MIN_PASSWORD) return { message: `Use at least ${MIN_PASSWORD} characters for your password.` }
   if (notAllowed(email)) return { message: 'This email can’t create an account here.' }
 
-  const { error } = await createAdminClient().auth.admin.createUser({ email, password, email_confirm: true })
+  const admin = createAdminClient()
+  const { data: created, error } = await admin.auth.admin.createUser({ email, password, email_confirm: true })
+  // Every new profile starts with the shared database's default name; set the one they typed (or one from their email).
+  const name = cleanName(String(form.get('display_name') ?? '')) || nameFromEmail(email)
+  if (created?.user) await admin.from('profile').update({ display_name: name }).eq('user_id', created.user.id)
   if (error) {
     const exists = error.code === 'email_exists' || /already (been )?registered/i.test(error.message)
     return exists ? { message: 'You already have an account with this email.', code: 'exists' } : { message: 'Couldn’t create your account. Check your connection and try again.' }

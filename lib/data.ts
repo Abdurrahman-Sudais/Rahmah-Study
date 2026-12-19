@@ -2,6 +2,7 @@ import 'server-only'
 import { cache } from 'react'
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
+import { selectAll } from '@/lib/supabase/select-all'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { dateKey } from '@/lib/streak'
 import { percent } from '@/lib/scoring'
@@ -61,6 +62,15 @@ export async function getAttempts(supabase: Awaited<ReturnType<typeof createClie
     .limit(limit)
   if (error) throw error
   return (data ?? []) as AttemptRow[]
+}
+
+/** Every answer this student has given (right or wrong), for per-topic scores. RLS keeps it to their own. */
+export async function getAnswerRows(supabase: Awaited<ReturnType<typeof createClient>>): Promise<{ question_id: string; is_correct: boolean }[]> {
+  const { data, error } = await selectAll<{ question_id: string; is_correct: boolean }>((from, to) =>
+    supabase.from('attempt_answers').select('question_id, is_correct').order('attempt_id').order('question_id').range(from, to),
+  )
+  if (error) throw new Error(error.message)
+  return data
 }
 
 /** How many questions each subject has. A subject with none yet is shown as "Coming soon". Server only (answer key table). */

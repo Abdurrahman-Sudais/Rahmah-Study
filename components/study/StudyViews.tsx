@@ -1,4 +1,6 @@
 import Link from 'next/link'
+import { BookmarkStar } from '@/components/BookmarkStar'
+import { noteItem } from '@/lib/bookmarks'
 import { ButtonLink } from '@/components/ui/Button'
 import { Icon } from '@/components/ui/Icon'
 import { NoteBody, sectionId } from '@/components/study/NoteBody'
@@ -14,9 +16,12 @@ export interface Shelf {
   base: string
   title: string
   practise: { href: string; label: string }
+  /** Set for a subject's notes (pages there can be saved). */
+  subject?: Subject
 }
 export const subjectShelf = (s: Subject): Shelf => ({
   base: `/study/${s}`,
+  subject: s,
   title: `${SUBJECT_LABEL[s]} notes`,
   practise: { href: `/practice?subject=${s}`, label: `Practise ${SUBJECT_LABEL[s]}` },
 })
@@ -42,7 +47,15 @@ export function StudyHome({ topicCounts, novelTopics }: { topicCounts: Record<Su
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <header className="flex flex-col gap-1">
-        <h1 className="text-h1">Study notes</h1>
+        <div className="flex items-center justify-between gap-3">
+          <h1 className="text-h1">Study notes</h1>
+          <Link href="/saved" className="inline-flex min-h-11 shrink-0 items-center gap-1 rounded-md border border-border-strong px-3 text-label hover:bg-subtle">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
+              <path d="M12 2.8l2.83 5.74 6.33.92-4.58 4.46 1.08 6.3L12 17.25l-5.66 2.97 1.08-6.3L2.84 9.46l6.33-.92z" />
+            </svg>
+            Saved
+          </Link>
+        </div>
         <p className="text-body text-muted">No timer and no score. Pick a subject and read at your own pace.</p>
       </header>
       <Link href={NOVEL.base} className="flex items-center gap-4 rounded-md bg-primary p-4 text-on-primary transition active:scale-[0.99]">
@@ -113,7 +126,10 @@ export function TopicNotes({ shelf, topic, prev, next }: { shelf: Shelf; topic: 
   return (
     <div className="mx-auto flex max-w-[680px] flex-col gap-6">
       <header className="flex flex-col gap-2">
-        <Back href={shelf.base}>{shelf.title}</Back>
+        <div className="flex items-center justify-between gap-2">
+          <Back href={shelf.base}>{shelf.title}</Back>
+          {shelf.subject && <BookmarkStar item={noteItem(shelf.subject, topic.order)} />}
+        </div>
         <h1 className="text-h1">{topic.title}</h1>
         <p className="text-body text-muted">{topic.summary}</p>
         <p className="text-caption text-muted">{readMinutes(topic.words)} min read</p>

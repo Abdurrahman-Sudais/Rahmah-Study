@@ -39,6 +39,8 @@ export interface SelectOptions {
   count: number
   /** On: questions come in a random order (mixed across subjects). Off: grouped by subject, bank order. */
   shuffle: boolean
+  /** Exact number per subject (the JAMB mock); overrides the even split. */
+  perSubject?: Partial<Record<Subject, number>>
   rng?: Rng
 }
 
@@ -61,7 +63,7 @@ export function selectQuestions(bank: readonly BankItem[], opts: SelectOptions):
 
   const subjects = orderSubjects(opts.subjects)
   if (subjects.length === 0) return []
-  const want = splitEvenly(opts.count, subjects)
+  const want = opts.perSubject ?? splitEvenly(opts.count, subjects)
 
   const pools = new Map(subjects.map((s) => [s, shuffle(bySubject.get(s) ?? [], rng)]))
   const picked = new Map<Subject, BankItem[]>(subjects.map((s) => [s, []]))

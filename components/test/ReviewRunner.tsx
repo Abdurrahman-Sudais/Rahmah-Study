@@ -1,4 +1,6 @@
 'use client'
+import { BookmarkStar } from '@/components/BookmarkStar'
+import { questionItem } from '@/lib/bookmarks'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/Button'
@@ -116,9 +118,12 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
               <article key={item.id} className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 animate-slide-in lg:p-8" aria-labelledby="rq-heading">
                 <div className="flex items-center justify-between gap-2">
                   <SourceTag source={item.source} />
-                  <h2 id="rq-heading" ref={headingRef} tabIndex={-1} className="text-label text-muted outline-none">
-                    Question {current + 1} of {items.length}
-                  </h2>
+                  <div className="flex items-center gap-1">
+                    <h2 id="rq-heading" ref={headingRef} tabIndex={-1} className="text-label text-muted outline-none">
+                      Question {current + 1} of {items.length}
+                    </h2>
+                    <BookmarkStar item={questionItem(item.id)} />
+                  </div>
                 </div>
                 <p className="whitespace-pre-line text-body-lg lg:text-h3 lg:font-normal">{item.question}</p>
               </article>
@@ -181,7 +186,7 @@ function Feedback({ item }: { item: ReviewItem }) {
         <div className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 lg:p-6">
           <div className="flex flex-col gap-1.5">
             <h3 className="text-label text-primary">Why {item.answer} is correct</h3>
-            <p className="text-body leading-relaxed">{ex.why}</p>
+            <Why text={ex.why} worked={item.subject === 'mathematics' || item.subject === 'physics'} />
           </div>
           {item.chosen && !right && ex[item.chosen] && (
             <div className="flex flex-col gap-1.5 rounded-md bg-wrong-tint p-4">
@@ -205,5 +210,30 @@ function Feedback({ item }: { item: ReviewItem }) {
         </div>
       )}
     </section>
+  )
+}
+/** Maths and physics working shows as numbered steps (one per line, or one per sentence); everything else as a paragraph. */
+export function whySteps(text: string, worked: boolean): string[] {
+  const lines = text.split('\n').map((l) => l.trim()).filter(Boolean)
+  if (lines.length > 1) return lines
+  if (!worked) return [text]
+  // Split after a full stop followed by a capital, a digit or a bracket; keeps decimals like 0.5 together.
+  return text.split(/(?<=[.!?])\s+(?=[A-Z0-9(√∴])/).map((l) => l.trim()).filter(Boolean)
+}
+
+function Why({ text, worked }: { text: string; worked: boolean }) {
+  const steps = whySteps(text, worked)
+  if (steps.length < 2) return <p className="text-body leading-relaxed">{text}</p>
+  return (
+    <ol className="flex flex-col gap-2">
+      {steps.map((s, i) => (
+        <li key={i} className="flex gap-3 text-body leading-relaxed">
+          <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-mint text-caption font-semibold text-primary" aria-hidden="true">
+            {i + 1}
+          </span>
+          <span className="min-w-0">{s}</span>
+        </li>
+      ))}
+    </ol>
   )
 }

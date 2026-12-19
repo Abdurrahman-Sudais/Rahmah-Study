@@ -8,7 +8,8 @@ import { SubjectBars } from '@/components/SubjectBars'
 import type { AttemptRow } from '@/lib/data'
 import { formatDuration, resultMessage } from '@/lib/messages'
 import { percent } from '@/lib/scoring'
-import { attemptLabel, attemptSubjects, SUBJECTS } from '@/lib/types'
+import { isMockAttempt, utmeBand, utmeScore } from '@/lib/mock'
+import { attemptLabel, attemptSubjects, SUBJECT_LABEL, SUBJECTS } from '@/lib/types'
 
 /** 04 Results (no Figma frame yet — designed from the system). */
 export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptRow; name: string; personalBest: boolean; reviewHref?: string }) {
@@ -32,6 +33,7 @@ export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptR
             <p className="text-body text-muted">{msg.sub}</p>
           </div>
           <ScoreRing correct={a.correct} total={a.total} />
+          {isMockAttempt(a) && <UtmeScore by={a.by_subject} />}
           {personalBest && (
             <p className="inline-flex items-center gap-2 rounded-full bg-rose-tint px-3 py-1 text-label text-ink">
               <Icon name="sparkles" size={16} className="text-rose" /> New personal best in {label}
@@ -70,6 +72,28 @@ export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptR
           {a.time_limit_s ? ` · ${a.time_limit_s / 60}-minute limit` : ''}
         </p>
       </div>
+    </div>
+  )
+}
+
+function UtmeScore({ by }: { by: AttemptRow['by_subject'] }) {
+  const { total, parts } = utmeScore(by)
+  return (
+    <div className="flex w-full flex-col gap-2 rounded-md bg-mint p-4 text-left">
+      <p className="text-caption uppercase text-muted">JAMB score estimate</p>
+      <p className="text-display tabular text-primary">
+        {total}
+        <span className="text-h3 text-muted">/400</span>
+      </p>
+      <ul className="grid grid-cols-2 gap-x-4 gap-y-1 text-small">
+        {parts.map((p) => (
+          <li key={p.subject} className="flex justify-between gap-2">
+            <span className="truncate">{SUBJECT_LABEL[p.subject]}</span>
+            <span className="tabular">{p.score}/100</span>
+          </li>
+        ))}
+      </ul>
+      <p className="text-small">{utmeBand(total)}</p>
     </div>
   )
 }

@@ -1,6 +1,7 @@
 import { createHash, timingSafeEqual } from 'node:crypto'
 import { NextResponse } from 'next/server'
 import { runReminders } from '@/lib/push'
+import { runWeeklyReport } from '@/lib/weekly-report'
 import { publicEnv } from '@/lib/env'
 
 export const dynamic = 'force-dynamic'
@@ -15,7 +16,10 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: 'Not allowed.' }, { status: 401 })
   }
   try {
-    return NextResponse.json(await runReminders())
+    const reminders = await runReminders()
+    // The Sunday-evening report to parents rides on the same schedule; its failure must not hide the reminders' result.
+    const report = await runWeeklyReport().catch((e) => (console.error('Weekly report failed', e), null))
+    return NextResponse.json({ ...reminders, report })
   } catch (e) {
     console.error('Reminder run failed', e)
     return NextResponse.json({ error: 'Could not send reminders.' }, { status: 500 })

@@ -1,4 +1,5 @@
 'use server'
+import { reportMessage, weekLines } from '@/lib/weekly-report'
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
 import { requireAdmin } from '@/lib/admin-data'
@@ -43,4 +44,11 @@ export async function sendTestReminder(id: string): Promise<{ sent: number }> {
 export async function adminSignOut() {
   await (await createClient()).auth.signOut()
   redirect('/login')
+}
+
+/** Sends this week's report to the admin's own phones right now (a preview; the Sunday one still goes out). */
+export async function sendWeeklyReportNow(): Promise<{ sent: number }> {
+  const { uid } = await requireAdmin()
+  const { lines } = await weekLines()
+  return { sent: await sendToUser(uid, reportMessage(lines)) }
 }

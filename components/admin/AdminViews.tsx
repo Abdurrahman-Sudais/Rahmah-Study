@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { Avatar as PhotoAvatar } from '@/components/ui/Avatar'
 import { Card } from '@/components/ui/Card'
 import { Icon } from '@/components/ui/Icon'
 import { SourceTag } from '@/components/ui/SourceTag'
@@ -17,15 +18,8 @@ const dateFmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'UTC', day: 'numeri
 export const studentHref = (id: string) => `/admin/students/${id}`
 export const attemptHref = (id: string) => `/admin/tests/${id}`
 
-function Avatar({ name, size = 'md' }: { name: string; size?: 'md' | 'lg' }) {
-  return (
-    <span
-      aria-hidden="true"
-      className={cx('grid shrink-0 place-items-center rounded-full border-2 border-rose bg-rose-tint font-semibold text-ink', size === 'lg' ? 'size-14 text-h3' : 'size-11 text-body')}
-    >
-      {name.slice(0, 1).toUpperCase()}
-    </span>
-  )
+function Avatar({ name, url, size = 'md' }: { name: string; url: string | null; size?: 'md' | 'lg' }) {
+  return <PhotoAvatar name={name} url={url} size={size === 'lg' ? 56 : 44} className="border-2" />
 }
 
 function Stat({ label, value, hint }: { label: string; value: string; hint?: string }) {
@@ -88,7 +82,7 @@ function StudentCard({ s, today }: { s: StudentWithStats; today: string }) {
   return (
     <Card className="flex min-w-0 flex-col gap-5" aria-labelledby={`s-${s.id}`}>
       <div className="flex items-center gap-3">
-        <Avatar name={s.name} />
+        <Avatar name={s.name} url={s.avatarUrl} />
         <div className="min-w-0 flex-1 basis-48">
           <h2 id={`s-${s.id}`} className="text-h3 truncate">
             {s.name}
@@ -235,7 +229,7 @@ export function StudentDetail({
       </Link>
 
       <header className="flex flex-wrap items-center gap-4">
-        <Avatar name={s.name} size="lg" />
+        <Avatar name={s.name} url={s.avatarUrl} size="lg" />
         <div className="min-w-0 flex-1 basis-48">
           <h1 className="text-h1">{s.name}’s progress</h1>
           <p className="text-small text-muted break-words [overflow-wrap:anywhere]">

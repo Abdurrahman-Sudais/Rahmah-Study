@@ -14,6 +14,7 @@ export interface Student {
   jambDate: string | null
   joined: string
   lastSignIn: string | null
+  avatarUrl: string | null
 }
 
 export interface StudentWithStats extends Student {
@@ -43,7 +44,7 @@ export async function loadStudents(today: string, days = 14): Promise<StudentWit
   const db = createAdminClient()
   const [usersRes, profilesRes, attemptsRes] = await Promise.all([
     db.auth.admin.listUsers({ page: 1, perPage: 200 }),
-    db.from('profile').select('user_id, display_name, jamb_date, created_at'),
+    db.from('profile').select('user_id, display_name, jamb_date, avatar_url, created_at'),
     db.from('attempts').select(ATTEMPT_COLUMNS).order('created_at', { ascending: false }).limit(10000),
   ])
   if (usersRes.error) throw usersRes.error
@@ -70,6 +71,7 @@ export async function loadStudents(today: string, days = 14): Promise<StudentWit
         jambDate: (p?.jamb_date as string | null | undefined) ?? null,
         joined: u.created_at,
         lastSignIn: u.last_sign_in_at ?? null,
+        avatarUrl: (p?.avatar_url as string | null | undefined) ?? null,
         attempts,
         stats: studentStats(attempts, today, days),
       }

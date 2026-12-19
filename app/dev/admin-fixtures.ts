@@ -34,7 +34,7 @@ const raheemAttempts: AdminAttempt[] = [
 
 function student(id: string, name: string, email: string, attempts: AdminAttempt[], jambDate: string, days: number): StudentWithStats {
   const sorted = [...attempts].sort((a, b) => b.created_at.localeCompare(a.created_at))
-  return { id, name, email, jambDate, joined: '2026-11-20T10:00:00Z', lastSignIn: sorted[0]?.created_at ?? null, attempts: sorted, stats: studentStats(sorted, TODAY, days) }
+  return { id, name, email, jambDate, joined: '2026-11-20T10:00:00Z', lastSignIn: sorted[0]?.created_at ?? null, avatarUrl: null, attempts: sorted, stats: studentStats(sorted, TODAY, days) }
 }
 
 export const adminStudents = (days = 14): StudentWithStats[] => [

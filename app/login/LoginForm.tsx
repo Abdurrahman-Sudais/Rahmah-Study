@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/Button'
 import { ChoiceChip } from '@/components/ui/ChoiceChip'
 import { Icon } from '@/components/ui/Icon'
 import { PasswordField } from '@/components/PasswordField'
+import { GoogleButton } from './GoogleButton'
 import { sendPasswordReset, signIn, signUp, type AuthState } from './actions'
 
 export type Mode = 'signin' | 'signup' | 'forgot'
@@ -28,6 +29,12 @@ export function LoginForm({ next, initialMode = 'signin' }: { next: string; init
           </div>
           {/* key: a fresh form per mode, so an error from one mode never shows in the other. */}
           <AuthForm key={mode} mode={mode} next={next} {...fields} />
+          <div className="flex items-center gap-3 text-small text-muted" aria-hidden="true">
+            <span className="h-px flex-1 bg-border" />
+            or
+            <span className="h-px flex-1 bg-border" />
+          </div>
+          <GoogleButton next={next} />
         </>
       )}
     </div>

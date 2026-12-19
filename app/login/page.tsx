@@ -24,6 +24,16 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
           That reset link has expired or was already used. Ask for a new one below, and open it on this same phone or computer.
         </p>
       )}
+      {error === 'google' && (
+        <p role="alert" className="rounded-md border border-rose bg-rose-tint p-4 text-body text-ink">
+          Google sign-in didn’t finish. Please try again.
+        </p>
+      )}
+      {error === 'not-allowed' && (
+        <p role="alert" className="rounded-md border border-rose bg-rose-tint p-4 text-body text-ink">
+          That Google account can’t use this app. Sign in with the email you were invited with.
+        </p>
+      )}
       <LoginForm next={safeNext(next)} initialMode={linkExpired ? 'forgot' : 'signin'} />
     </main>
   )

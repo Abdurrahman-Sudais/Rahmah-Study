@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { dateKey, daysBetween } from '@/lib/streak'
 import { Avatar as PhotoAvatar } from '@/components/ui/Avatar'
 import { Card } from '@/components/ui/Card'
 import { Icon } from '@/components/ui/Icon'
@@ -54,6 +55,8 @@ export function AdminOverview({ students, today }: { students: StudentWithStats[
         <p className="text-body text-muted">Every student on the shared question bank. Time counts submitted tests; days are Nigeria time.</p>
       </header>
 
+      <StudentCounts students={students} today={today} />
+
       {students.length === 0 ? (
         <Card>
           <p className="text-body text-muted">No students yet. They appear here after they first sign in to their app.</p>
@@ -73,6 +76,32 @@ export function AdminOverview({ students, today }: { students: StudentWithStats[
         {recent.length === 0 ? <p className="text-small text-muted">No tests submitted yet.</p> : <TestTable rows={recent.map(({ a, s }) => ({ a, who: s.name }))} linkWho />}
       </Card>
     </div>
+  )
+}
+
+/** Head count at a glance: how many students, how many are new, and how many are actually practising. */
+function StudentCounts({ students, today }: { students: StudentWithStats[]; today: string }) {
+  const day = (iso: string | null) => (iso ? dateKey(new Date(iso)) : null)
+  const within = (iso: string | null, n: number) => {
+    const d = day(iso)
+    return d !== null && daysBetween(d, today) < n
+  }
+  const items = [
+    { label: 'Students', value: students.length, note: 'in both apps' },
+    { label: 'New this week', value: students.filter((s) => within(s.joined, 7)).length, note: 'joined in the last 7 days' },
+    { label: 'Active this week', value: students.filter((s) => s.stats.weekTests > 0).length, note: 'took a test in 7 days' },
+    { label: 'Practised today', value: students.filter((s) => day(s.stats.lastActive) === today).length, note: 'took a test today' },
+  ]
+  return (
+    <section aria-label="Student numbers" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      {items.map((x, i) => (
+        <Card key={x.label} className={cx('flex min-w-0 flex-col gap-1', i === 0 && 'border-primary bg-mint')}>
+          <span className="text-small font-semibold text-muted">{x.label}</span>
+          <span className="text-display tabular-nums">{x.value}</span>
+          <span className="text-small text-muted">{x.note}</span>
+        </Card>
+      ))}
+    </section>
   )
 }
 

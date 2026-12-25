@@ -43,7 +43,7 @@ export async function loadStudents(today: string, days = 14): Promise<StudentWit
   await requireAdmin()
   const db = createAdminClient()
   const [usersRes, profilesRes, attemptsRes] = await Promise.all([
-    db.auth.admin.listUsers({ page: 1, perPage: 200 }),
+    db.auth.admin.listUsers({ page: 1, perPage: 1000 }),
     db.from('profile').select('user_id, display_name, jamb_date, avatar_url, created_at'),
     db.from('attempts').select(ATTEMPT_COLUMNS).order('created_at', { ascending: false }).limit(10000),
   ])

@@ -9,6 +9,8 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   // The admin's account isn't a student: send them to the dashboard instead of an empty Home.
   if (isAdminEmail((await requireUser()).email)) redirect('/admin')
   const [profile, waiting] = await Promise.all([getProfile(), waitingCount().catch(() => 0)])
+  // New students see the one-time welcome screen first.
+  if (profile.onboarded === false) redirect('/welcome')
   return (
     <>
       <NavBar name={profile.display_name} avatarUrl={profile.avatar_url ?? null} waiting={waiting} />

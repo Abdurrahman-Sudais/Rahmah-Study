@@ -18,6 +18,8 @@ export interface Profile {
   last_practice_date: string | null
   avatar_url?: string | null
   on_leaderboard?: boolean
+  /** false until the welcome screen is done; missing before migration 0010, which counts as done. */
+  onboarded?: boolean
 }
 
 export interface AttemptRow {

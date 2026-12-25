@@ -70,7 +70,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
         ? `You got ${myScore ?? 0}/${CHALLENGE.questions}. Now it’s ${themName}’s turn. We’ll let you know when they’ve played.`
         : state === 'declined'
           ? `${themName} said no to this one. Try someone else, or ask again later.`
-          : `This challenge ran out of time. Challenges last ${CHALLENGE.expireDays} days.`
+          : `This challenge ran out of time. Challenges last ${CHALLENGE.expireHours} hours, so try another one!`
     return (
       <div className="mx-auto flex max-w-[640px] flex-col gap-5">
         <h1 className="sr-only">Challenge: {subject}</h1>

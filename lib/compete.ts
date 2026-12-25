@@ -1,7 +1,7 @@
 import { STUDY_TZ, dateKey } from '@/lib/streak'
 
 /** A challenge: the same few questions for both players, against the clock. */
-export const CHALLENGE = { questions: 5, seconds: 90, graceSeconds: 15, expireDays: 3 } as const
+export const CHALLENGE = { questions: 5, seconds: 90, graceSeconds: 15, expireHours: 24 } as const
 
 /** Time for the whole challenge, by subject: calculation subjects get longer. */
 export const CHALLENGE_SECONDS: Record<string, number> = {
@@ -64,7 +64,7 @@ export function grade(ids: readonly string[], key: ReadonlyMap<string, string>, 
 }
 
 export function isExpired(createdAt: string, now: Date): boolean {
-  return now.getTime() - new Date(createdAt).getTime() > CHALLENGE.expireDays * 86_400_000
+  return now.getTime() - new Date(createdAt).getTime() > CHALLENGE.expireHours * 3_600_000
 }
 
 export interface BoardRow {

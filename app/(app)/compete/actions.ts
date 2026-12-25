@@ -165,7 +165,7 @@ export async function setOnLeaderboard(on: boolean): Promise<void> {
 /** How many challenges are waiting for this student to play: the red dot on the Compete tab. */
 export async function waitingCount(): Promise<number> {
   const { uid } = await requireUser()
-  const since = new Date(Date.now() - CHALLENGE.expireDays * 86_400_000).toISOString()
+  const since = new Date(Date.now() - CHALLENGE.expireHours * 3_600_000).toISOString()
   const { count } = await createAdminClient()
     .from('challenges')
     .select('id', { count: 'exact', head: true })

@@ -2,6 +2,20 @@ import { STUDY_TZ, dateKey } from '@/lib/streak'
 
 /** A challenge: the same few questions for both players, against the clock. */
 export const CHALLENGE = { questions: 5, seconds: 90, graceSeconds: 15, expireDays: 3 } as const
+
+/** Time for the whole challenge, by subject: calculation subjects get longer. */
+export const CHALLENGE_SECONDS: Record<string, number> = {
+  mathematics: 180,
+  physics: 150,
+  chemistry: 135,
+  computer_studies: 100,
+  biology: 90,
+  english: 90,
+  mix: 120,
+}
+export function challengeSeconds(subject: string): number {
+  return CHALLENGE_SECONDS[subject] ?? CHALLENGE.seconds
+}
 /** XP: one per correct answer in practice, plus a bonus for each challenge result. */
 export const XP = { win: 15, draw: 5 } as const
 
@@ -30,9 +44,9 @@ export function outcome(c: PlayerResult, o: PlayerResult): Side | 'draw' {
 }
 
 /** Seconds taken, and whether the answers arrived too late to count. */
-export function timing(startedAt: string | Date, now: Date): { timeS: number; late: boolean } {
+export function timing(startedAt: string | Date, now: Date, limit: number = CHALLENGE.seconds): { timeS: number; late: boolean } {
   const s = Math.max(0, Math.round((now.getTime() - new Date(startedAt).getTime()) / 1000))
-  return { timeS: Math.min(s, CHALLENGE.seconds), late: s > CHALLENGE.seconds + CHALLENGE.graceSeconds }
+  return { timeS: Math.min(s, limit), late: s > limit + CHALLENGE.graceSeconds }
 }
 
 /** Right answers out of the challenge's questions; anything not a real answer scores nothing. */

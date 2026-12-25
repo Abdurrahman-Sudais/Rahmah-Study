@@ -12,17 +12,19 @@ import { answerQuestion, startChallenge, submitChallenge } from '../actions'
 type Result = { picked: Choice; correct: boolean; answer: Choice }
 
 /** Start screen, then one question at a time against a shared clock. Each answer is checked straight away. */
-export function ChallengePlay({ id, opponentName, resumed }: { id: string; opponentName: string; resumed: boolean }) {
+export function ChallengePlay({ id, opponentName, resumed, seconds }: { id: string; opponentName: string; resumed: boolean; seconds: number }) {
   const router = useRouter()
   const [questions, setQuestions] = useState<PublicQuestion[] | null>(null)
-  const [left, setLeft] = useState<number>(CHALLENGE.seconds)
+  const [left, setLeft] = useState<number>(seconds)
   const [i, setI] = useState(0)
   const [results, setResults] = useState<Record<string, Result>>({})
-  const [checking, setChecking] = useState<Choice | null>(null)
   const [msg, setMsg] = useState('')
   const [sound, setSound] = useState(true)
   const [pending, start] = useTransition()
   const sent = useRef(false)
+  const key = useRef<Record<string, string>>({})
+  // Answers still being saved; finishing waits for them so none are lost.
+  const saving = useRef<Promise<unknown>[]>([])
 
   useEffect(() => setSound(soundOn()), [])
 
@@ -30,6 +32,7 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
     if (sent.current) return
     sent.current = true
     start(async () => {
+      await Promise.allSettled(saving.current)
       const r = await submitChallenge(id)
       if (!r.ok) {
         sent.current = false
@@ -57,20 +60,20 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [questions])
 
-  async function pick(q: PublicQuestion, choice: Choice, last: boolean) {
-    if (results[q.id] || checking) return
-    setChecking(choice)
+  function pick(q: PublicQuestion, choice: Choice, last: boolean) {
+    if (results[q.id]) return
+    const answer = (key.current[q.id] ?? '') as Choice
+    const correct = choice === answer
+    // Marked straight away on the phone; saved on the server in the background, where the score is worked out.
+    setResults((x) => ({ ...x, [q.id]: { picked: choice, correct, answer } }))
+    playSound(correct ? 'right' : 'wrong')
     setMsg('')
-    const r = await answerQuestion(id, q.id, choice)
-    setChecking(null)
-    if (!r.ok) {
-      setMsg(r.message)
-      if (r.message === 'Time’s up!') finish()
-      return
-    }
-    setResults((x) => ({ ...x, [q.id]: { picked: choice, correct: r.correct, answer: r.answer as Choice } }))
-    playSound(r.correct ? 'right' : 'wrong')
-    setTimeout(() => (last ? finish() : setI((n) => n + 1)), r.correct ? 700 : 1300)
+    saving.current.push(
+      answerQuestion(id, q.id, choice).then((r) => {
+        if (!r.ok && r.message === 'Time’s up!') finish()
+      }, () => undefined),
+    )
+    setTimeout(() => (last ? finish() : setI((n) => n + 1)), correct ? 650 : 1200)
   }
 
   if (!questions) {
@@ -78,7 +81,7 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
       <div className="flex flex-col items-center gap-4 rounded-md border border-border bg-surface p-6 text-center">
         <p className="text-h2">⚔️ Ready?</p>
         <p className="text-body text-muted break-words [overflow-wrap:anywhere]">
-          {CHALLENGE.questions} questions, {CHALLENGE.seconds} seconds. You’ll see straight away if each answer is right. The clock starts when you tap Start
+          {CHALLENGE.questions} questions, {seconds} seconds. You’ll see straight away if each answer is right. The clock starts when you tap Start
           {resumed ? ', and it has been running since you first started' : ''}. {opponentName} gets the same questions.
         </p>
         {msg && (
@@ -97,8 +100,16 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
               playSound('right')
               const r = await startChallenge(id)
               if (!r.ok) return setMsg(r.message)
+              key.current = r.key
+              // Coming back after a reload: show the answers already given and carry on from the next question.
+              const done: Record<string, Result> = {}
+              for (const [qid, picked] of Object.entries(r.saved)) done[qid] = { picked: picked as Choice, correct: picked === r.key[qid], answer: r.key[qid] as Choice }
+              setResults(done)
+              const next = r.questions.findIndex((x) => !done[x.id])
+              setI(next === -1 ? r.questions.length - 1 : next)
               setLeft(r.secondsLeft)
               setQuestions(r.questions)
+              if (next === -1) finish()
               if (r.secondsLeft === 0) finish()
             })
           }
@@ -113,12 +124,12 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
   const q = questions[i]
   const last = i === questions.length - 1
   const res = q ? results[q.id] : undefined
-  const pct = (left / CHALLENGE.seconds) * 100
+  const pct = (left / seconds) * 100
   const right = Object.values(results).filter((r) => r.correct).length
 
   const stateOf = (c: Choice): OptionState => {
     if (res) return c === res.answer ? 'correct' : c === res.picked ? 'wrong' : 'default'
-    return checking === c ? 'selected' : 'default'
+    return 'default'
   }
 
   if (pending || !q) {

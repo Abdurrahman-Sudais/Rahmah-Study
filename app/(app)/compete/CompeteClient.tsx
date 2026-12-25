@@ -3,7 +3,7 @@ import { useRef, useState, useTransition } from 'react'
 import { Button } from '@/components/ui/Button'
 import { ChoiceChip } from '@/components/ui/ChoiceChip'
 import { useOffline } from '@/components/Offline'
-import { CHALLENGE } from '@/lib/compete'
+import { CHALLENGE, challengeSeconds } from '@/lib/compete'
 import { SUBJECT_LABEL, SUBJECTS, type TestSubject } from '@/lib/types'
 import { refreshWaiting } from '@/components/waiting-store'
 import { createChallenge, declineChallenge } from './actions'
@@ -28,7 +28,7 @@ export function ChallengeButton({ opponentId, opponentName, big = false }: { opp
             Challenge {opponentName}
           </h2>
           <p className="text-body text-muted break-words [overflow-wrap:anywhere]">
-            You go first: {CHALLENGE.questions} questions in {CHALLENGE.seconds} seconds. Then {opponentName} gets the same questions. Most right answers wins, and if it’s level, the faster one wins.
+            You go first: {CHALLENGE.questions} questions in {challengeSeconds(subject)} seconds{subject === 'mathematics' || subject === 'physics' || subject === 'chemistry' ? ', with extra time for working' : ''}. Then {opponentName} gets the same questions. Most right answers wins, and if it’s level, the faster one wins.
           </p>
           <div role="radiogroup" aria-label="Subject" className="flex flex-wrap gap-2">
             {CHOICES.map((s) => (

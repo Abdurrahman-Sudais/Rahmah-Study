@@ -12,8 +12,25 @@ export interface Player {
   visible: boolean
 }
 
+// Names and photos change rarely, so the list is kept for a minute instead of being fetched on every page.
+let playersCache: { at: number; data: Promise<Map<string, Player>> } | null = null
+const PLAYERS_TTL = 60_000
+
 /** Every student (admins left out), by id. */
-export async function loadPlayers(): Promise<Map<string, Player>> {
+export function loadPlayers(): Promise<Map<string, Player>> {
+  if (playersCache && Date.now() - playersCache.at < PLAYERS_TTL) return playersCache.data
+  const data = fetchPlayers()
+  playersCache = { at: Date.now(), data }
+  data.catch(() => (playersCache = null))
+  return data
+}
+
+/** After a student changes their name, photo or leaderboard setting. */
+export function forgetPlayers() {
+  playersCache = null
+}
+
+async function fetchPlayers(): Promise<Map<string, Player>> {
   const db = createAdminClient()
   const [users, profiles] = await Promise.all([
     db.auth.admin.listUsers({ page: 1, perPage: 1000 }),

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { grade, outcome, rankRows, timing, weekStartIso, CHALLENGE } from '@/lib/compete'
+import { challengeSeconds, grade, outcome, rankRows, timing, weekStartIso, CHALLENGE } from '@/lib/compete'
 
 describe('compete', () => {
   it('more right answers wins, then the faster time, else a draw', () => {
@@ -21,6 +21,14 @@ describe('compete', () => {
     expect(timing(start, new Date('2026-12-25T10:00:30Z'))).toEqual({ timeS: 30, late: false })
     expect(timing(start, new Date(start.getTime() + (CHALLENGE.seconds + 5) * 1000)).late).toBe(false)
     expect(timing(start, new Date(start.getTime() + (CHALLENGE.seconds + 60) * 1000))).toEqual({ timeS: CHALLENGE.seconds, late: true })
+  })
+
+  it('gives calculation subjects more time', () => {
+    expect(challengeSeconds('mathematics')).toBeGreaterThan(challengeSeconds('english'))
+    expect(challengeSeconds('physics')).toBeGreaterThan(challengeSeconds('biology'))
+    expect(challengeSeconds('unknown')).toBe(CHALLENGE.seconds)
+    const start = new Date('2026-12-25T10:00:00Z')
+    expect(timing(start, new Date(start.getTime() + 170_000), challengeSeconds('mathematics')).late).toBe(false)
   })
 
   it('weeks start on Monday, Lagos time', () => {

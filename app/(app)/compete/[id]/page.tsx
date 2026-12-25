@@ -7,7 +7,7 @@ import { explanationsFor } from '@/lib/explanations'
 import { Avatar } from '@/components/ui/Avatar'
 import { ButtonLink } from '@/components/ui/Button'
 import { cx } from '@/lib/cx'
-import { CHALLENGE } from '@/lib/compete'
+import { CHALLENGE, challengeSeconds } from '@/lib/compete'
 import { SUBJECT_LABEL, type Choice, type TestSubject } from '@/lib/types'
 import { ChallengePlay } from './ChallengePlay'
 
@@ -58,7 +58,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
         <p className="text-center text-body text-muted break-words [overflow-wrap:anywhere]">
           {subject} · You’ll see {iAmC ? 'their' : `${themName}’s`} score after your turn.
         </p>
-        <ChallengePlay id={c.id} opponentName={themName} resumed={Boolean(started)} />
+        <ChallengePlay id={c.id} opponentName={themName} resumed={Boolean(started)} seconds={challengeSeconds(c.subject)} />
       </div>
     )
   }

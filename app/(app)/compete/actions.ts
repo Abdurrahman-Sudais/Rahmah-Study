@@ -5,8 +5,8 @@ import { requireUser } from '@/lib/data'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { selectAll } from '@/lib/supabase/select-all'
 import { sendToUser } from '@/lib/push'
-import { CHALLENGE, grade, outcome, timing } from '@/lib/compete'
-import { getChallenge, loadPlayers, stateFor, type ChallengeRow } from '@/lib/compete-data'
+import { CHALLENGE, challengeSeconds, grade, outcome, timing } from '@/lib/compete'
+import { forgetPlayers, getChallenge, loadPlayers, stateFor, type ChallengeRow } from '@/lib/compete-data'
 import { isTestSubject, SUBJECT_LABEL, SUBJECTS, type PublicQuestion, type TestSubject } from '@/lib/types'
 
 /** A notification is a bonus: the challenge works without one. */
@@ -46,7 +46,9 @@ export async function createChallenge(opponent: string, subject: string): Promis
 }
 
 /** Starts this player's clock and hands over the questions, without the answers. */
-export async function startChallenge(id: string): Promise<{ ok: true; questions: PublicQuestion[]; secondsLeft: number } | { ok: false; message: string }> {
+export async function startChallenge(
+  id: string,
+): Promise<{ ok: true; questions: PublicQuestion[]; key: Record<string, string>; saved: Record<string, string>; secondsLeft: number } | { ok: false; message: string }> {
   const { uid } = await requireUser()
   const c = await getChallenge(id)
   if (!c || (c.challenger !== uid && c.opponent !== uid)) return { ok: false, message: 'Challenge not found.' }
@@ -59,11 +61,21 @@ export async function startChallenge(id: string): Promise<{ ok: true; questions:
     started = new Date().toISOString()
     await db.from('challenges').update({ [col]: started }).eq('id', id).is(col, null)
   }
-  const { data: rows } = await db.from('questions').select('id, subject, source, question, options').in('id', c.question_ids)
-  const byId = new Map((rows ?? []).map((r) => [r.id as string, r as PublicQuestion]))
+  // The answer key goes to the phone so each tap is marked instantly. Each answer is still saved and
+  // scored on the server, and only the first answer to a question counts.
+  const { data: rows } = await db.from('questions').select('id, subject, source, question, options, answer').in('id', c.question_ids)
+  const key: Record<string, string> = {}
+  const byId = new Map(
+    (rows ?? []).map((r) => {
+      key[r.id as string] = r.answer as string
+      const { answer: _answer, ...q } = r
+      return [r.id as string, q as PublicQuestion]
+    }),
+  )
   const questions = c.question_ids.map((q) => byId.get(q)).filter((q): q is PublicQuestion => Boolean(q))
   const used = Math.round((Date.now() - new Date(started).getTime()) / 1000)
-  return { ok: true, questions, secondsLeft: Math.max(0, CHALLENGE.seconds - used) }
+  const saved = (c.challenger === uid ? c.c_answers : c.o_answers) ?? {}
+  return { ok: true, questions, key, saved, secondsLeft: Math.max(0, challengeSeconds(c.subject) - used) }
 }
 
 /**
@@ -77,7 +89,7 @@ export async function answerQuestion(id: string, qid: string, choice: string): P
   const me = c.challenger === uid ? 'challenger' : 'opponent'
   const started = me === 'challenger' ? c.c_started_at : c.o_started_at
   if (c.status !== me || !started) return { ok: false, message: 'This challenge isn’t waiting for you.' }
-  if (timing(started, new Date()).late) return { ok: false, message: 'Time’s up!' }
+  if (timing(started, new Date(), challengeSeconds(c.subject)).late) return { ok: false, message: 'Time’s up!' }
 
   const db = createAdminClient()
   const { data: q } = await db.from('questions').select('answer').eq('id', qid).maybeSingle()
@@ -105,7 +117,7 @@ export async function submitChallenge(id: string): Promise<{ ok: boolean; messag
   const { data: key } = await db.from('questions').select('id, answer').in('id', c.question_ids)
   const answers = (me === 'challenger' ? c.c_answers : c.o_answers) ?? {}
   const graded = grade(c.question_ids, new Map((key ?? []).map((k) => [k.id as string, k.answer as string])), answers)
-  const { timeS, late } = timing(started, new Date())
+  const { timeS, late } = timing(started, new Date(), challengeSeconds(c.subject))
   const score = late ? 0 : graded.score
   const players = await loadPlayers()
   const myName = players.get(uid)?.name ?? 'Someone'
@@ -118,7 +130,7 @@ export async function submitChallenge(id: string): Promise<{ ok: boolean; messag
       .eq('id', id)
       .eq('status', 'challenger')
     if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
-    await notify(c.opponent, `${myName} challenged you! ⚔️`, `${subject}: ${CHALLENGE.questions} questions, ${CHALLENGE.seconds} seconds. Think you can win?`, `/compete/${id}`)
+    await notify(c.opponent, `${myName} challenged you! ⚔️`, `${subject}: ${CHALLENGE.questions} questions, ${challengeSeconds(c.subject)} seconds. Think you can win?`, `/compete/${id}`)
   } else {
     const { error } = await db
       .from('challenges')
@@ -146,6 +158,7 @@ export async function declineChallenge(id: string): Promise<void> {
 export async function setOnLeaderboard(on: boolean): Promise<void> {
   const { supabase, uid } = await requireUser()
   await supabase.from('profile').update({ on_leaderboard: on === true, updated_at: new Date().toISOString() }).eq('user_id', uid)
+  forgetPlayers()
   revalidatePath('/compete')
 }
 

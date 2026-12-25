@@ -1,7 +1,7 @@
 import map from '@/data/question-topics.json'
 import { isSubject, type Subject } from './types'
 
-const PREFIX: Record<string, Subject> = { bio: 'biology', phy: 'physics', chem: 'chemistry', eng: 'english', cs: 'computer_studies', math: 'mathematics' }
+const PREFIX: Record<string, Subject> = { bio: 'biology', phy: 'physics', chem: 'chemistry', eng: 'english', cs: 'computer_studies', math: 'mathematics', eco: 'economics', gov: 'government', lit: 'literature', com: 'commerce', acc: 'accounting', geo: 'geography', crs: 'crs', civ: 'civic_education' }
 const Q = map.q as Record<string, number>
 const TITLES = map.titles as Partial<Record<Subject, Record<string, string>>>
 

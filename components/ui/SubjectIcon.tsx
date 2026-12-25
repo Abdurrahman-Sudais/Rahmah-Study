@@ -44,6 +44,46 @@ const ICONS: Record<Subject, React.ReactNode> = {
       <path d="M8 20h8M12 16v4M9 8.5l-2 1.5 2 1.5M15 8.5l2 1.5-2 1.5M12.8 7.5l-1.6 5" />
     </>
   ),
+  economics: (
+    <>
+      <path d="M4 20h16" /><rect x="5" y="12" width="3" height="6" rx=".8" fill="currentColor" fillOpacity=".14" /><rect x="10.5" y="8" width="3" height="10" rx=".8" fill="currentColor" fillOpacity=".14" /><rect x="16" y="4" width="3" height="14" rx=".8" fill="currentColor" fillOpacity=".14" />
+    </>
+  ),
+  government: (
+    <>
+      <path d="M3 21h18M4 10h16M12 3l8 5H4z" fill="currentColor" fillOpacity=".14" /><path d="M6 10v8M10 10v8M14 10v8M18 10v8" />
+    </>
+  ),
+  literature: (
+    <>
+      <path d="M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z" fill="currentColor" fillOpacity=".14" /><path d="M12 6.5v13" />
+    </>
+  ),
+  commerce: (
+    <>
+      <path d="M4 9h16l-1.2 10a1.5 1.5 0 0 1-1.5 1.3H6.7a1.5 1.5 0 0 1-1.5-1.3z" fill="currentColor" fillOpacity=".14" /><path d="M8.5 9V7a3.5 3.5 0 0 1 7 0v2" />
+    </>
+  ),
+  accounting: (
+    <>
+      <rect x="5" y="3" width="14" height="18" rx="2" fill="currentColor" fillOpacity=".14" /><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 14.5h2M12 14.5h2M8 18h2M12 18h4M16 14.5v0" />
+    </>
+  ),
+  geography: (
+    <>
+      <circle cx="12" cy="12" r="9" fill="currentColor" fillOpacity=".14" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" />
+    </>
+  ),
+  crs: (
+    <>
+      <path d="M12 3v18M7 8h10" /><rect x="9.5" y="3" width="5" height="18" rx="1" fill="currentColor" fillOpacity=".14" stroke="none" />
+    </>
+  ),
+  civic_education: (
+    <>
+      <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z" fill="currentColor" fillOpacity=".14" /><path d="M9 12l2 2 4-4" />
+    </>
+  ),
 }
 
 export function SubjectIcon({ subject, size = 22, className }: { subject: Subject; size?: number; className?: string }) {

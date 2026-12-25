@@ -5,7 +5,10 @@ import { addDays, dateKey, streakFromDays } from '@/lib/streak'
 import { percent } from '@/lib/scoring'
 
 /** Every subject the shared database allows (see supabase/migrations), in display order. */
-export const ADMIN_SUBJECTS = ['mathematics', 'english', 'biology', 'physics', 'chemistry', 'computer_studies'] as const
+export const ADMIN_SUBJECTS = [
+  'mathematics', 'english', 'biology', 'physics', 'chemistry', 'computer_studies',
+  'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education',
+] as const
 
 const LABEL: Record<string, string> = {
   mathematics: 'Mathematics',
@@ -14,6 +17,14 @@ const LABEL: Record<string, string> = {
   physics: 'Physics',
   chemistry: 'Chemistry',
   computer_studies: 'Computer Studies',
+  economics: 'Economics',
+  government: 'Government',
+  literature: 'Literature in English',
+  commerce: 'Commerce',
+  accounting: 'Accounting',
+  geography: 'Geography',
+  crs: 'CRS',
+  civic_education: 'Civic Education',
 }
 const UTME_FOUR = ['english', 'biology', 'physics', 'chemistry']
 

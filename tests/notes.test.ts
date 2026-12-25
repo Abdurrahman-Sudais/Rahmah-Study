@@ -1,10 +1,10 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { parseInline, parseNotes, type Block, type Inline } from '@/lib/note-markup'
 import { SUBJECTS } from '@/lib/types'
 
 type Topic = { order: number; title: string; summary: string; words: number; content: string }
-const notes = [...SUBJECTS, 'novel'].map((s) => ({ s, topics: JSON.parse(readFileSync(`data/notes/${s}.json`, 'utf8')) as Topic[] }))
+const notes = [...SUBJECTS, 'novel'].filter((s) => existsSync(`data/notes/${s}.json`)).map((s) => ({ s, topics: JSON.parse(readFileSync(`data/notes/${s}.json`, 'utf8')) as Topic[] }))
 const all = notes.flatMap(({ s, topics }) => topics.map((t) => ({ id: `${s}/${t.order}`, ...t, blocks: parseNotes(t.content) })))
 const plain = (n: Inline[]): string => n.map((x) => (typeof x === 'string' ? x : plain(x.children))).join('')
 const texts = (b: Block): string[] =>

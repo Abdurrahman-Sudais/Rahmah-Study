@@ -6,7 +6,7 @@ import { SubjectCard } from '@/components/ui/SubjectCard'
 import { ButtonLink } from '@/components/ui/Button'
 import { Greeting } from '@/components/Greeting'
 import { daysUntil } from '@/lib/messages'
-import { SUBJECTS, type Subject } from '@/lib/types'
+import { CORE_SUBJECTS, SUBJECTS, type Subject } from '@/lib/types'
 import { cx } from '@/lib/cx'
 
 export interface HomeViewProps {
@@ -78,7 +78,7 @@ export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, 
           <span className="text-small text-muted">Best scores</span>
         </div>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
-          {SUBJECTS.map((s) => (
+          {SUBJECTS.filter((s) => (CORE_SUBJECTS as readonly string[]).includes(s) || best[s] !== null).map((s) => (
             <SubjectCard key={s} subject={s} best={best[s]} comingSoon={counts ? !counts[s] : false} />
           ))}
         </div>

@@ -1,4 +1,9 @@
-export const SUBJECTS = ['mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
+export const SUBJECTS = [
+  'mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies',
+  'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education',
+] as const
+/** The original six: always shown on Home. Other subjects show there once they've been practised. */
+export const CORE_SUBJECTS = ['mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
 export type Subject = (typeof SUBJECTS)[number]
 /** The four UTME subjects: the "UTME four" quick pick on Practise. */
 export const MIX_SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as const satisfies readonly Subject[]
@@ -16,6 +21,14 @@ export const SUBJECT_LABEL: Record<TestSubject, string> = {
   english: 'English',
   computer_studies: 'Computer Studies',
   mathematics: 'Mathematics',
+  economics: 'Economics',
+  government: 'Government',
+  literature: 'Literature in English',
+  commerce: 'Commerce',
+  accounting: 'Accounting',
+  geography: 'Geography',
+  crs: 'CRS',
+  civic_education: 'Civic Education',
   mix: 'UTME mix',
 }
 export const SUBJECT_ABBREV: Record<Subject, string> = {
@@ -25,6 +38,14 @@ export const SUBJECT_ABBREV: Record<Subject, string> = {
   english: 'En',
   computer_studies: 'Cs',
   mathematics: 'Ma',
+  economics: 'Ec',
+  government: 'Gv',
+  literature: 'Li',
+  commerce: 'Cm',
+  accounting: 'Ac',
+  geography: 'Ge',
+  crs: 'Cr',
+  civic_education: 'Cv',
 }
 
 export const QUESTION_COUNTS = [20, 40, 100] as const

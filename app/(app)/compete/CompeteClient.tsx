@@ -4,14 +4,14 @@ import { Button } from '@/components/ui/Button'
 import { ChoiceChip } from '@/components/ui/ChoiceChip'
 import { useOffline } from '@/components/Offline'
 import { CHALLENGE, challengeSeconds } from '@/lib/compete'
-import { SUBJECT_LABEL, SUBJECTS, type TestSubject } from '@/lib/types'
+import { SUBJECT_LABEL, SUBJECTS, type Subject, type TestSubject } from '@/lib/types'
 import { refreshWaiting } from '@/components/waiting-store'
 import { createChallenge, declineChallenge } from './actions'
 
-const CHOICES: TestSubject[] = ['mix', ...SUBJECTS]
 
 /** "Challenge" button on a leaderboard row: pick a subject, then the challenger plays first. */
-export function ChallengeButton({ opponentId, opponentName, big = false }: { opponentId: string; opponentName: string; big?: boolean }) {
+export function ChallengeButton({ opponentId, opponentName, big = false, subjects = [...SUBJECTS] }: { opponentId: string; opponentName: string; big?: boolean; subjects?: readonly Subject[] }) {
+  const CHOICES: TestSubject[] = ['mix', ...subjects]
   const ref = useRef<HTMLDialogElement>(null)
   const offline = useOffline()
   const [subject, setSubject] = useState<TestSubject>('mix')

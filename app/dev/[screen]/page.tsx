@@ -149,7 +149,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
     case 'study':
       return (
         <Shell>
-          <StudyHome topicCounts={{ mathematics: 21, biology: 16, physics: 25, chemistry: 19, english: 14, computer_studies: 17 }} novelTopics={15} />
+          <StudyHome topicCounts={{ mathematics: 21, biology: 16, physics: 25, chemistry: 19, english: 14, computer_studies: 17, economics: 0, government: 0, literature: 0, commerce: 0, accounting: 0, geography: 0, crs: 0, civic_education: 0 }} novelTopics={15} />
         </Shell>
       )
     case 'study-subject':

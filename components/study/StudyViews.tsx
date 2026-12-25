@@ -72,7 +72,7 @@ export function StudyHome({ topicCounts, novelTopics }: { topicCounts: Record<Su
         <Icon name="chevron-right" size={20} className="shrink-0" />
       </Link>
       <ul className="flex flex-col gap-3">
-        {SUBJECTS.map((s) => (
+        {SUBJECTS.filter((s) => topicCounts[s] > 0).map((s) => (
           <li key={s}>
             <SavedLink href={`/study/${s}`} className={row}>
               <SubjectBadge subject={s} />

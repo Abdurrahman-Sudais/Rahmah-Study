@@ -7,7 +7,7 @@ import type { Explanation, Subject } from '@/lib/types'
 // key. Each subject's file is loaded the first time it's needed, then kept in memory.
 type Table = Record<string, Explanation>
 
-const FILES: Record<Subject, () => Promise<{ default: Table }>> = {
+const FILES: Partial<Record<Subject, () => Promise<{ default: Table }>>> = {
   biology: () => import('@/data/explanations/biology.json'),
   chemistry: () => import('@/data/explanations/chemistry.json'),
   computer_studies: () => import('@/data/explanations/computer_studies.json'),
@@ -17,7 +17,7 @@ const FILES: Record<Subject, () => Promise<{ default: Table }>> = {
 }
 
 /** Question ids start with their subject's prefix: bio-001, chem-001, cs-001, eng-001, math-001, phy-001. */
-const PREFIX: Record<string, Subject> = { bio: 'biology', chem: 'chemistry', cs: 'computer_studies', eng: 'english', math: 'mathematics', phy: 'physics' }
+const PREFIX: Record<string, Subject> = { bio: 'biology', chem: 'chemistry', cs: 'computer_studies', eng: 'english', math: 'mathematics', phy: 'physics', eco: 'economics', gov: 'government', lit: 'literature', com: 'commerce', acc: 'accounting', geo: 'geography', crs: 'crs', civ: 'civic_education' }
 
 export function subjectOfId(id: string): Subject | undefined {
   return PREFIX[id.slice(0, id.indexOf('-'))]
@@ -27,7 +27,8 @@ const loaded = new Map<Subject, Promise<Table>>()
 function table(subject: Subject): Promise<Table> {
   let t = loaded.get(subject)
   if (!t) {
-    t = FILES[subject]().then((m) => m.default)
+    const file = FILES[subject]
+    t = file ? file().then((m) => m.default) : Promise.resolve({} as Table) // none written yet
     loaded.set(subject, t)
   }
   return t

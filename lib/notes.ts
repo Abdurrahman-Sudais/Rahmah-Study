@@ -11,7 +11,7 @@ export interface NoteTopic {
   content: string
 }
 
-const FILES: Record<Subject, () => Promise<{ default: NoteTopic[] }>> = {
+const FILES: Partial<Record<Subject, () => Promise<{ default: NoteTopic[] }>>> = {
   biology: () => import('@/data/notes/biology.json'),
   chemistry: () => import('@/data/notes/chemistry.json'),
   computer_studies: () => import('@/data/notes/computer_studies.json'),
@@ -21,7 +21,8 @@ const FILES: Record<Subject, () => Promise<{ default: NoteTopic[] }>> = {
 }
 
 export async function getNotes(subject: Subject): Promise<NoteTopic[]> {
-  return (await FILES[subject]()).default
+  const file = FILES[subject]
+  return file ? (await file()).default : [] // no notes for this subject yet
 }
 
 /** The study guide for the JAMB 2027 reading text, Wounds to Wings, written in our own words from the book. */

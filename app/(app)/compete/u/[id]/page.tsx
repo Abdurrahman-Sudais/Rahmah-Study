@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { requireUser } from '@/lib/data'
+import { getQuestionCounts, requireUser } from '@/lib/data'
+import { SUBJECTS } from '@/lib/types'
 import { loadPlayerProfile } from '@/lib/compete-data'
 import { Avatar } from '@/components/ui/Avatar'
 import { ButtonLink } from '@/components/ui/Button'
@@ -22,7 +23,7 @@ function Stat({ value, label }: { value: string; label: string }) {
 export default async function PlayerPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
   const { uid } = await requireUser()
-  const p = await loadPlayerProfile(id, uid)
+  const [p, counts] = await Promise.all([loadPlayerProfile(id, uid), getQuestionCounts()])
   if (!p) notFound()
   const mine = id === uid
   const { record: r, versus: v } = p
@@ -68,7 +69,7 @@ export default async function PlayerPage({ params }: { params: Promise<{ id: str
       <div className="flex flex-col gap-3 sm:flex-row-reverse">
         {!mine && (
           <NeedsInternet className="sm:flex-1 [&_button]:w-full">
-            <ChallengeButton opponentId={id} opponentName={p.player.name} big />
+            <ChallengeButton opponentId={id} opponentName={p.player.name} big subjects={SUBJECTS.filter((s) => counts[s] >= 5)} />
           </NeedsInternet>
         )}
         <ButtonLink href="/compete" variant="secondary" size="lg" className="sm:flex-1">

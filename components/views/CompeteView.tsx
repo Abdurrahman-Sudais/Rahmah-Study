@@ -5,7 +5,7 @@ import { Avatar } from '@/components/ui/Avatar'
 import { ButtonLink } from '@/components/ui/Button'
 import { NeedsInternet } from '@/components/Offline'
 import { cx } from '@/lib/cx'
-import { SUBJECT_LABEL, type TestSubject } from '@/lib/types'
+import { SUBJECT_LABEL, type Subject, type TestSubject } from '@/lib/types'
 import { ChallengeButton, DeclineButton } from '@/app/(app)/compete/CompeteClient'
 
 const MEDAL: Record<number, string> = { 1: '🥇', 2: '🥈', 3: '🥉' }
@@ -16,12 +16,15 @@ export function CompeteView({
   board,
   players,
   challenges,
+  subjects,
 }: {
   period: Period
   uid: string
   board: (BoardRow & { rank: number })[]
   players: Map<string, Player>
   challenges: ChallengeRow[]
+  /** Subjects with enough questions for a challenge. */
+  subjects?: readonly Subject[]
 }) {
   const me = players.get(uid)
   const nameOf = (id: string) => players.get(id)?.name ?? 'A student'
@@ -118,7 +121,7 @@ export function CompeteView({
                   </Link>
                   {!mine && (
                     <NeedsInternet>
-                      <ChallengeButton opponentId={r.id} opponentName={r.name} />
+                      <ChallengeButton opponentId={r.id} opponentName={r.name} subjects={subjects} />
                     </NeedsInternet>
                   )}
                 </li>

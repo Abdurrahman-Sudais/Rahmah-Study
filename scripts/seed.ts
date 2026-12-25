@@ -14,7 +14,7 @@ if (!url || !key) {
 
 type Raw = { id: string; source: string; question: string; options: Record<'A' | 'B' | 'C' | 'D', string>; answer: string }
 // Every subject in the shared question bank (Rahmah's app doesn't show mathematics; Abdurraheem's does).
-const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies', 'mathematics'] as const
+const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies', 'mathematics', 'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education'] as const
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
 
 const rows: Record<string, unknown>[] = []

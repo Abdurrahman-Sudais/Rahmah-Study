@@ -1,4 +1,5 @@
 'use client'
+import { CORE_SUBJECTS } from '@/lib/types'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/Button'
@@ -135,7 +136,7 @@ export function SetupForm({ name, initialSubjects, counts }: { name: string; ini
           )}
         </div>
         <div className="flex flex-col gap-3">
-          {SUBJECTS.map((s) => (
+          {SUBJECTS.filter((s) => counts[s] > 0 || (CORE_SUBJECTS as readonly string[]).includes(s)).map((s) => (
             <CheckRow
               key={s}
               title={SUBJECT_LABEL[s]}

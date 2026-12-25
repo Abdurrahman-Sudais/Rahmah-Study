@@ -5,12 +5,13 @@ import { ChoiceChip } from '@/components/ui/ChoiceChip'
 import { useOffline } from '@/components/Offline'
 import { CHALLENGE } from '@/lib/compete'
 import { SUBJECT_LABEL, SUBJECTS, type TestSubject } from '@/lib/types'
+import { refreshWaiting } from '@/components/waiting-store'
 import { createChallenge, declineChallenge } from './actions'
 
 const CHOICES: TestSubject[] = ['mix', ...SUBJECTS]
 
 /** "Challenge" button on a leaderboard row: pick a subject, then the challenger plays first. */
-export function ChallengeButton({ opponentId, opponentName }: { opponentId: string; opponentName: string }) {
+export function ChallengeButton({ opponentId, opponentName, big = false }: { opponentId: string; opponentName: string; big?: boolean }) {
   const ref = useRef<HTMLDialogElement>(null)
   const offline = useOffline()
   const [subject, setSubject] = useState<TestSubject>('mix')
@@ -18,15 +19,15 @@ export function ChallengeButton({ opponentId, opponentName }: { opponentId: stri
   const [pending, start] = useTransition()
   return (
     <>
-      <Button variant="secondary" disabled={offline} onClick={() => ref.current?.showModal()}>
-        Challenge
+      <Button variant={big ? 'primary' : 'secondary'} size={big ? 'lg' : 'md'} className={big ? 'w-full' : 'shrink-0'} disabled={offline} onClick={() => ref.current?.showModal()}>
+        {big ? `Challenge ${opponentName.split(' ')[0].slice(0, 16)}` : 'Challenge'}
       </Button>
       <dialog ref={ref} aria-labelledby={`dlg-${opponentId}`} className="m-auto w-[calc(100%-32px)] max-w-[440px] rounded-md border border-border bg-surface p-0 text-ink backdrop:bg-black/50">
         <div className="flex flex-col gap-4 p-6">
-          <h2 id={`dlg-${opponentId}`} className="text-h2">
+          <h2 id={`dlg-${opponentId}`} className="text-h2 break-words [overflow-wrap:anywhere]">
             Challenge {opponentName}
           </h2>
-          <p className="text-body text-muted">
+          <p className="text-body text-muted break-words [overflow-wrap:anywhere]">
             You go first: {CHALLENGE.questions} questions in {CHALLENGE.seconds} seconds. Then {opponentName} gets the same questions. Most right answers wins, and if it’s level, the faster one wins.
           </p>
           <div role="radiogroup" aria-label="Subject" className="flex flex-wrap gap-2">
@@ -69,7 +70,10 @@ export function ChallengeButton({ opponentId, opponentName }: { opponentId: stri
 export function DeclineButton({ id }: { id: string }) {
   const [pending, start] = useTransition()
   return (
-    <Button variant="ghost" disabled={pending} onClick={() => start(() => declineChallenge(id))}>
+    <Button variant="ghost" disabled={pending} onClick={() => start(async () => {
+        await declineChallenge(id)
+        refreshWaiting()
+      })}>
       {pending ? 'Declining…' : 'Decline'}
     </Button>
   )

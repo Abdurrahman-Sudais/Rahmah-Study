@@ -2,34 +2,41 @@
 import { useCallback, useEffect, useRef, useState, useTransition } from 'react'
 import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/Button'
-import { OptionTile } from '@/components/ui/OptionTile'
+import { OptionTile, type OptionState } from '@/components/ui/OptionTile'
 import { CHALLENGE } from '@/lib/compete'
+import { playSound, setSoundOn, soundOn } from '@/lib/sounds'
 import { CHOICES, type Choice, type PublicQuestion } from '@/lib/types'
-import { startChallenge, submitChallenge } from '../actions'
+import { refreshWaiting } from '@/components/waiting-store'
+import { answerQuestion, startChallenge, submitChallenge } from '../actions'
 
-/** Start screen, then one question at a time against a shared clock. The server keeps the real time. */
+type Result = { picked: Choice; correct: boolean; answer: Choice }
+
+/** Start screen, then one question at a time against a shared clock. Each answer is checked straight away. */
 export function ChallengePlay({ id, opponentName, resumed }: { id: string; opponentName: string; resumed: boolean }) {
   const router = useRouter()
   const [questions, setQuestions] = useState<PublicQuestion[] | null>(null)
   const [left, setLeft] = useState<number>(CHALLENGE.seconds)
   const [i, setI] = useState(0)
-  const [answers, setAnswers] = useState<Record<string, Choice>>({})
+  const [results, setResults] = useState<Record<string, Result>>({})
+  const [checking, setChecking] = useState<Choice | null>(null)
   const [msg, setMsg] = useState('')
+  const [sound, setSound] = useState(true)
   const [pending, start] = useTransition()
   const sent = useRef(false)
-  const answersRef = useRef(answers)
-  answersRef.current = answers
+
+  useEffect(() => setSound(soundOn()), [])
 
   const finish = useCallback(() => {
     if (sent.current) return
     sent.current = true
     start(async () => {
-      const r = await submitChallenge(id, answersRef.current)
+      const r = await submitChallenge(id)
       if (!r.ok) {
         sent.current = false
         setMsg(r.message ?? 'Couldn’t send your answers. Try again.')
         return
       }
+      refreshWaiting()
       router.refresh()
     })
   }, [id, router])
@@ -50,12 +57,29 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [questions])
 
+  async function pick(q: PublicQuestion, choice: Choice, last: boolean) {
+    if (results[q.id] || checking) return
+    setChecking(choice)
+    setMsg('')
+    const r = await answerQuestion(id, q.id, choice)
+    setChecking(null)
+    if (!r.ok) {
+      setMsg(r.message)
+      if (r.message === 'Time’s up!') finish()
+      return
+    }
+    setResults((x) => ({ ...x, [q.id]: { picked: choice, correct: r.correct, answer: r.answer as Choice } }))
+    playSound(r.correct ? 'right' : 'wrong')
+    setTimeout(() => (last ? finish() : setI((n) => n + 1)), r.correct ? 700 : 1300)
+  }
+
   if (!questions) {
     return (
       <div className="flex flex-col items-center gap-4 rounded-md border border-border bg-surface p-6 text-center">
         <p className="text-h2">⚔️ Ready?</p>
-        <p className="text-body text-muted">
-          {CHALLENGE.questions} questions, {CHALLENGE.seconds} seconds. The clock starts when you tap Start{resumed ? ', and it has already been running since you first started' : ''}. {opponentName} gets the same questions.
+        <p className="text-body text-muted break-words [overflow-wrap:anywhere]">
+          {CHALLENGE.questions} questions, {CHALLENGE.seconds} seconds. You’ll see straight away if each answer is right. The clock starts when you tap Start
+          {resumed ? ', and it has been running since you first started' : ''}. {opponentName} gets the same questions.
         </p>
         {msg && (
           <p role="alert" className="text-small text-wrong">
@@ -69,6 +93,8 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
           aria-busy={pending}
           onClick={() =>
             start(async () => {
+              // Wakes the sound up inside the tap, so phones allow it later.
+              playSound('right')
               const r = await startChallenge(id)
               if (!r.ok) return setMsg(r.message)
               setLeft(r.secondsLeft)
@@ -83,42 +109,59 @@ export function ChallengePlay({ id, opponentName, resumed }: { id: string; oppon
     )
   }
 
+  // Resuming after a reload: skip questions already answered.
   const q = questions[i]
   const last = i === questions.length - 1
-  const picked = q ? answers[q.id] : undefined
+  const res = q ? results[q.id] : undefined
   const pct = (left / CHALLENGE.seconds) * 100
+  const right = Object.values(results).filter((r) => r.correct).length
+
+  const stateOf = (c: Choice): OptionState => {
+    if (res) return c === res.answer ? 'correct' : c === res.picked ? 'wrong' : 'default'
+    return checking === c ? 'selected' : 'default'
+  }
+
+  if (pending || !q) {
+    return <p className="rounded-md border border-border bg-surface p-6 text-center text-body">{msg || 'Sending your answers…'}</p>
+  }
 
   return (
     <div className="flex flex-col gap-4">
       <div className="flex items-center justify-between gap-3">
-        <span className="text-label text-muted">
-          Question {i + 1} of {questions.length}
-        </span>
-        <span className={left <= 10 ? 'text-h3 tabular-nums text-wrong' : 'text-h3 tabular-nums'} aria-live="off">
-          {left}s
-        </span>
+        <div className="flex items-center gap-1.5" aria-label={`Question ${i + 1} of ${questions.length}, ${right} right so far`}>
+          {questions.map((x, n) => {
+            const r = results[x.id]
+            return <span key={x.id} aria-hidden="true" className={`h-2.5 w-6 rounded-full ${r ? (r.correct ? 'bg-primary' : 'bg-wrong') : n === i ? 'bg-ink/40' : 'bg-subtle'}`} />
+          })}
+        </div>
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              setSoundOn(!sound)
+              setSound(!sound)
+            }}
+            aria-label={sound ? 'Turn sound off' : 'Turn sound on'}
+            aria-pressed={sound}
+            className="grid size-11 place-items-center rounded-full text-h3 hover:bg-subtle"
+          >
+            {sound ? '🔊' : '🔇'}
+          </button>
+          <span className={left <= 10 ? 'w-12 text-right text-h3 tabular-nums text-wrong' : 'w-12 text-right text-h3 tabular-nums'}>{left}s</span>
+        </div>
       </div>
       <div className="h-2 overflow-hidden rounded-full bg-subtle" aria-hidden="true">
         <div className={left <= 10 ? 'h-full bg-wrong transition-[width] duration-300' : 'h-full bg-primary transition-[width] duration-300'} style={{ width: `${pct}%` }} />
       </div>
-      {q && (
-        <>
-          <p className="text-body font-semibold whitespace-pre-line">{q.question}</p>
-          <div className="flex flex-col gap-3">
-            {CHOICES.map((c) => (
-              <OptionTile key={c} letter={c} text={q.options[c]} state={picked === c ? 'selected' : 'default'} onSelect={(l) => setAnswers((a) => ({ ...a, [q.id]: l }))} />
-            ))}
-          </div>
-        </>
-      )}
-      {msg && (
-        <p role="alert" className="text-small text-wrong">
-          {msg}
-        </p>
-      )}
-      <Button variant="primary" size="lg" disabled={pending || (!picked && !last)} aria-busy={pending} onClick={() => (last ? finish() : setI(i + 1))}>
-        {pending ? 'Sending…' : last ? 'Finish' : 'Next'}
-      </Button>
+      <p className="text-body font-semibold whitespace-pre-line break-words">{q.question}</p>
+      <div className="flex flex-col gap-3">
+        {CHOICES.map((c) => (
+          <OptionTile key={c} letter={c} text={q.options[c]} state={stateOf(c)} readOnly={Boolean(res)} onSelect={res ? undefined : (l) => pick(q, l, last)} />
+        ))}
+      </div>
+      <p role="status" aria-live="polite" className={res ? (res.correct ? 'text-center text-h3 text-primary' : 'text-center text-h3 text-wrong') : 'text-center text-small text-wrong'}>
+        {res ? (res.correct ? 'Correct! 🎉' : `Not quite. It’s ${res.answer}.`) : msg}
+      </p>
     </div>
   )
 }

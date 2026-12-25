@@ -38,7 +38,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
       <span className="text-h2 text-muted">vs</span>
       <div className="flex flex-col items-center gap-1">
         <Avatar name={themName} url={them?.avatarUrl} size={56} />
-        <span className="max-w-24 truncate text-small font-semibold">{themName}</span>
+        <span className="max-w-28 truncate text-small font-semibold">{themName}</span>
       </div>
     </div>
   )
@@ -55,9 +55,8 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
       <div className="mx-auto flex max-w-[640px] flex-col gap-5">
         <h1 className="sr-only">Challenge: {subject}</h1>
         {head}
-        <p className="text-center text-body text-muted">
-          {subject}
-          {!iAmC && c.c_score !== null && ` · ${themName} got ${c.c_score}/${CHALLENGE.questions}. Beat it!`}
+        <p className="text-center text-body text-muted break-words [overflow-wrap:anywhere]">
+          {subject} · You’ll see {iAmC ? 'their' : `${themName}’s`} score after your turn.
         </p>
         <ChallengePlay id={c.id} opponentName={themName} resumed={Boolean(started)} />
       </div>
@@ -76,7 +75,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
       <div className="mx-auto flex max-w-[640px] flex-col gap-5">
         <h1 className="sr-only">Challenge: {subject}</h1>
         {head}
-        <p className="rounded-md border border-border bg-surface p-5 text-center text-body">{text}</p>
+        <p className="rounded-md border border-border bg-surface p-5 text-center text-body break-words [overflow-wrap:anywhere]">{text}</p>
         {back}
       </div>
     )
@@ -93,7 +92,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
 
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
-      <h1 className="text-center text-h1">{w === 'draw' ? 'It’s a draw! 🤝' : won ? 'You won! 🏆' : `${themName} won`}</h1>
+      <h1 className="text-center text-h1 break-words [overflow-wrap:anywhere]">{w === 'draw' ? 'It’s a draw! 🤝' : won ? 'You won! 🏆' : `${themName} won`}</h1>
       {head}
       <div className="flex gap-3">
         {[
@@ -122,7 +121,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
               <p className="text-body">
                 <span className="font-semibold text-primary">Answer: {q.answer}.</span> {q.options[q.answer]}
               </p>
-              <p className="text-small">
+              <p className="text-small break-words [overflow-wrap:anywhere]">
                 <span className={a === q.answer ? 'text-primary' : 'text-wrong'}>You: {a ? `${a} ${a === q.answer ? '✓' : '✗'}` : 'no answer'}</span>
                 {' · '}
                 <span className={b === q.answer ? 'text-primary' : 'text-wrong'}>

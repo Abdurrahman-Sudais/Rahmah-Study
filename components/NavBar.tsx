@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Wordmark } from '@/components/ui/Logo'
 import { cx } from '@/lib/cx'
+import { Badge, useWaitingCount } from '@/components/waiting-store'
 import { Avatar } from '@/components/ui/Avatar'
 import { OfflinePill } from '@/components/Offline'
 
@@ -19,8 +20,9 @@ export function isActive(path: string, href: string) {
 }
 
 /** Figma "Nav Bar": wordmark left, Rahmah's avatar (rose ring) right; desktop adds text links. */
-export function NavBar({ name, avatarUrl = null }: { name: string; avatarUrl?: string | null }) {
+export function NavBar({ name, avatarUrl = null, waiting = 0 }: { name: string; avatarUrl?: string | null; waiting?: number }) {
   const path = usePathname()
+  const count = useWaitingCount(waiting)
   return (
     <header className="sticky top-0 z-20 border-b border-border bg-surface pt-[env(safe-area-inset-top)]">
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between px-4 md:px-10">
@@ -42,6 +44,7 @@ export function NavBar({ name, avatarUrl = null }: { name: string; avatarUrl?: s
                     )}
                   >
                     {n.label}
+                    {n.href === '/compete' && <Badge n={count} className="absolute -top-2.5 -right-4" />}
                   </Link>
                 </li>
               ))}

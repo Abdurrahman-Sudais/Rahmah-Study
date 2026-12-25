@@ -122,3 +122,55 @@ export async function myChallenges(uid: string): Promise<ChallengeRow[]> {
     .limit(30)
   return (data ?? []) as ChallengeRow[]
 }
+
+export interface PlayerProfile {
+  player: Player
+  week: { rank: number | null; xp: number }
+  all: { rank: number | null; xp: number }
+  tests: number
+  average: number | null
+  record: { wins: number; losses: number; draws: number }
+  /** Head to head with the student looking at the page. */
+  versus: { wins: number; losses: number; draws: number }
+}
+
+/** What a student sees when they tap someone on the leaderboard. Null if hidden or unknown. */
+export async function loadPlayerProfile(id: string, viewer: string): Promise<PlayerProfile | null> {
+  if (!/^[0-9a-f-]{36}$/i.test(id)) return null
+  const players = await loadPlayers()
+  const player = players.get(id)
+  if (!player || (!player.visible && id !== viewer)) return null
+  const db = createAdminClient()
+  const [week, all, attempts, done] = await Promise.all([
+    loadBoard('week'),
+    loadBoard('all'),
+    selectAll((from, to) => db.from('attempts').select('correct, total').eq('user_id', id).order('id').range(from, to)),
+    selectAll((from, to) =>
+      db.from('challenges').select('*').eq('status', 'done').or(`challenger.eq.${id},opponent.eq.${id}`).order('id').range(from, to),
+    ),
+  ])
+  const rows = (attempts.data ?? []) as { correct: number; total: number }[]
+  const t = rows.reduce((a, r) => ({ c: a.c + r.correct, n: a.n + r.total }), { c: 0, n: 0 })
+  const record = { wins: 0, losses: 0, draws: 0 }
+  const versus = { wins: 0, losses: 0, draws: 0 }
+  for (const c of (done.data ?? []) as ChallengeRow[]) {
+    const w = winnerOf(c)
+    if (!w) continue
+    const side = c.challenger === id ? 'challenger' : 'opponent'
+    const other = side === 'challenger' ? c.opponent : c.challenger
+    const key = w === 'draw' ? 'draws' : w === side ? 'wins' : 'losses'
+    record[key]++
+    if (other === viewer) versus[key]++
+  }
+  const w = week.find((r) => r.id === id)
+  const a = all.find((r) => r.id === id)
+  return {
+    player,
+    week: { rank: w?.rank ?? null, xp: w?.xp ?? 0 },
+    all: { rank: a?.rank ?? null, xp: a?.xp ?? 0 },
+    tests: rows.length,
+    average: t.n ? Math.round((t.c / t.n) * 100) : null,
+    record,
+    versus,
+  }
+}

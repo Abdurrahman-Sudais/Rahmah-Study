@@ -66,7 +66,34 @@ export async function startChallenge(id: string): Promise<{ ok: true; questions:
   return { ok: true, questions, secondsLeft: Math.max(0, CHALLENGE.seconds - used) }
 }
 
-export async function submitChallenge(id: string, answers: Record<string, string>): Promise<{ ok: boolean; message?: string }> {
+/**
+ * Checks one answer the moment it's tapped and saves it. The first answer to a question is the one that counts.
+ * Returns whether it was right and the right letter, so the player sees it straight away.
+ */
+export async function answerQuestion(id: string, qid: string, choice: string): Promise<{ ok: true; correct: boolean; answer: string } | { ok: false; message: string }> {
+  const { uid } = await requireUser()
+  const c = await getChallenge(id)
+  if (!c || (c.challenger !== uid && c.opponent !== uid) || !c.question_ids.includes(qid) || !/^[A-D]$/.test(choice)) return { ok: false, message: 'Challenge not found.' }
+  const me = c.challenger === uid ? 'challenger' : 'opponent'
+  const started = me === 'challenger' ? c.c_started_at : c.o_started_at
+  if (c.status !== me || !started) return { ok: false, message: 'This challenge isn’t waiting for you.' }
+  if (timing(started, new Date()).late) return { ok: false, message: 'Time’s up!' }
+
+  const db = createAdminClient()
+  const { data: q } = await db.from('questions').select('answer').eq('id', qid).maybeSingle()
+  if (!q) return { ok: false, message: 'Couldn’t check that answer.' }
+  const col = me === 'challenger' ? 'c_answers' : 'o_answers'
+  const saved = { ...((me === 'challenger' ? c.c_answers : c.o_answers) ?? {}) }
+  const final = saved[qid] ?? choice
+  if (!saved[qid]) {
+    saved[qid] = choice
+    const { error } = await db.from('challenges').update({ [col]: saved }).eq('id', id).eq('status', me)
+    if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
+  }
+  return { ok: true, correct: final === q.answer, answer: q.answer as string }
+}
+
+export async function submitChallenge(id: string): Promise<{ ok: boolean; message?: string }> {
   const { uid } = await requireUser()
   const c = await getChallenge(id)
   if (!c || (c.challenger !== uid && c.opponent !== uid)) return { ok: false, message: 'Challenge not found.' }
@@ -76,6 +103,7 @@ export async function submitChallenge(id: string, answers: Record<string, string
 
   const db = createAdminClient()
   const { data: key } = await db.from('questions').select('id, answer').in('id', c.question_ids)
+  const answers = (me === 'challenger' ? c.c_answers : c.o_answers) ?? {}
   const graded = grade(c.question_ids, new Map((key ?? []).map((k) => [k.id as string, k.answer as string])), answers)
   const { timeS, late } = timing(started, new Date())
   const score = late ? 0 : graded.score
@@ -90,7 +118,7 @@ export async function submitChallenge(id: string, answers: Record<string, string
       .eq('id', id)
       .eq('status', 'challenger')
     if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
-    await notify(c.opponent, `${myName} challenged you! ⚔️`, `${subject}: ${CHALLENGE.questions} questions, ${CHALLENGE.seconds} seconds. Can you beat ${score}/${CHALLENGE.questions}?`, `/compete/${id}`)
+    await notify(c.opponent, `${myName} challenged you! ⚔️`, `${subject}: ${CHALLENGE.questions} questions, ${CHALLENGE.seconds} seconds. Think you can win?`, `/compete/${id}`)
   } else {
     const { error } = await db
       .from('challenges')
@@ -119,4 +147,32 @@ export async function setOnLeaderboard(on: boolean): Promise<void> {
   const { supabase, uid } = await requireUser()
   await supabase.from('profile').update({ on_leaderboard: on === true, updated_at: new Date().toISOString() }).eq('user_id', uid)
   revalidatePath('/compete')
+}
+
+/** How many challenges are waiting for this student to play: the red dot on the Compete tab. */
+export async function waitingCount(): Promise<number> {
+  const { uid } = await requireUser()
+  const since = new Date(Date.now() - CHALLENGE.expireDays * 86_400_000).toISOString()
+  const { count } = await createAdminClient()
+    .from('challenges')
+    .select('id', { count: 'exact', head: true })
+    .or(`and(opponent.eq.${uid},status.eq.opponent),and(challenger.eq.${uid},status.eq.challenger)`)
+    .gte('created_at', since)
+  return count ?? 0
+}
+
+/** The badge count, plus a fingerprint that changes when any of this student's challenges moves on. */
+export async function competePulse(): Promise<{ waiting: number; sig: string }> {
+  const { uid } = await requireUser()
+  const [waiting, latest] = await Promise.all([
+    waitingCount(),
+    createAdminClient()
+      .from('challenges')
+      .select('id, status')
+      .or(`challenger.eq.${uid},opponent.eq.${uid}`)
+      .order('created_at', { ascending: false })
+      .limit(30),
+  ])
+  const sig = (latest.data ?? []).map((c) => `${(c.id as string).slice(0, 8)}${(c.status as string)[0]}`).join('')
+  return { waiting, sig }
 }

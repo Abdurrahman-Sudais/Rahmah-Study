@@ -18,7 +18,7 @@
  * radius/sm|md|lg = 8|12|16 → rounded-sm / rounded-md (cards) / rounded-lg
  */
 @theme {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
   --color-primary: #0f7a4a;
   --color-primary-hover: #0b6139;
@@ -203,4 +203,26 @@
 
 @utility tabular {
   font-variant-numeric: tabular-nums;
+}
+
+/* Headings use the display face; everything else uses the body face. */
+.text-display,
+.text-h1,
+.text-h2 {
+  font-family: var(--font-display), var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Long names or words (a 40 letter name, a long email) wrap instead of pushing the page sideways on phones. */
+body {
+  overflow-wrap: break-word;
+}
+h1,
+h2,
+h3,
+p,
+li,
+label,
+dd {
+  overflow-wrap: anywhere;
 }

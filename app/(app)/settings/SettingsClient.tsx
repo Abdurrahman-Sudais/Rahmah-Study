@@ -90,7 +90,7 @@ export function ResetProgress({ name }: { name: string }) {
   const [msg, setMsg] = useState('')
   return (
     <>
-      <button type="button" onClick={() => ref.current?.showModal()} className="flex min-h-14 w-full flex-col justify-center px-4 text-left transition-colors hover:bg-subtle">
+      <button type="button" onClick={() => ref.current?.showModal()} className="flex min-h-14 w-full flex-col justify-center px-4 py-3 text-left transition-colors hover:bg-subtle">
         <span className="text-body font-semibold text-wrong">Reset progress</span>
         <span className="text-small text-muted">{msg || 'Deletes your tests, scores and streak. Your settings stay.'}</span>
       </button>

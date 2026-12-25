@@ -1,12 +1,13 @@
 import type { Metadata, Viewport } from 'next'
-import { Inter } from 'next/font/google'
+import { Bricolage_Grotesque, Plus_Jakarta_Sans } from 'next/font/google'
 import { cookies } from 'next/headers'
 import { Suspense } from 'react'
 import { NavProgress } from '@/components/NavProgress'
 import { ServiceWorker } from '@/components/ServiceWorker'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
+const body = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-body', display: 'swap' })
+const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-display', display: 'swap' })
 
 export const metadata: Metadata = {
   title: { default: 'Rahmah’s Prep Room', template: '%s · Rahmah’s Prep Room' },
@@ -31,7 +32,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   // Theme lives in a cookie (mirrors profile.dark_mode) so the server renders the right theme: no flash.
   const dark = (await cookies()).get('rpr-theme')?.value === 'dark'
   return (
-    <html lang="en-NG" className={`${inter.variable}${dark ? ' dark' : ''}`}>
+    <html lang="en-NG" className={`${body.variable} ${display.variable}${dark ? ' dark' : ''}`}>
       <body className="min-h-dvh">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-surface focus:px-4 focus:py-2">
           Skip to content

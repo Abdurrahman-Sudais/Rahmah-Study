@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Icon } from '@/components/ui/Icon'
-import { DarkModeRow, ExpandRow, JambDateForm, NameForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
+import { DarkModeRow, ExpandRow, LeaderboardRow, JambDateForm, NameForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
 import { AvatarPicker } from '@/app/(app)/settings/AvatarPicker'
 import { signOut } from '@/app/(app)/settings/actions'
 import { ReminderSettingsCard } from '@/components/reminders/ReminderSettings'
@@ -45,7 +45,7 @@ export function SettingsView({
   stats,
 }: {
   email: string | null
-  profile: { display_name: string; jamb_date: string | null; dark_mode: boolean; avatar_url?: string | null }
+  profile: { display_name: string; jamb_date: string | null; dark_mode: boolean; avatar_url?: string | null; on_leaderboard?: boolean }
   /** null while reminders aren't set up on the server: the row is hidden. */
   reminder: ReminderSettings | null
   stats: SettingsStats
@@ -96,6 +96,14 @@ export function SettingsView({
           </span>
           <DarkModeRow initial={profile.dark_mode} />
         </div>
+        <NeedsInternet>
+          <div className="flex min-h-14 items-center gap-3 px-4 py-3">
+            <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
+              <Icon name="trophy" />
+            </span>
+            <LeaderboardRow initial={profile.on_leaderboard ?? true} />
+          </div>
+        </NeedsInternet>
       </Group>
 
       <Group title="Account">

@@ -17,6 +17,7 @@ export interface Profile {
   streak_best: number
   last_practice_date: string | null
   avatar_url?: string | null
+  on_leaderboard?: boolean
 }
 
 export interface AttemptRow {

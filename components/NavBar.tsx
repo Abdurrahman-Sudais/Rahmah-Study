@@ -10,8 +10,8 @@ export const NAV = [
   { href: '/', label: 'Home', icon: 'home' },
   { href: '/study', label: 'Study', icon: 'book-open' },
   { href: '/practice', label: 'Practise', icon: 'target' },
+  { href: '/compete', label: 'Compete', icon: 'trophy' },
   { href: '/progress', label: 'Progress', icon: 'bar-chart' },
-  { href: '/settings', label: 'Settings', icon: 'settings' },
 ] as const
 
 export function isActive(path: string, href: string) {

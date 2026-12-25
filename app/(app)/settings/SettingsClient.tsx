@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/Button'
 import { Toggle } from '@/components/ui/Toggle'
 import { clearTest } from '@/lib/test-storage'
+import { setOnLeaderboard } from '@/app/(app)/compete/actions'
 import { resetProgress, saveJambDate, saveName, setDarkMode } from './actions'
 
 export function NameForm({ initial }: { initial: string }) {
@@ -150,5 +151,27 @@ export function ExpandRow({ id, label, value, children }: { id: string; label: s
         </div>
       )}
     </div>
+  )
+}
+
+export function LeaderboardRow({ initial }: { initial: boolean }) {
+  const [on, setOn] = useState(initial)
+  const [, start] = useTransition()
+  return (
+    <>
+      <label htmlFor="on-board" className="flex flex-1 flex-col gap-1">
+        <span className="text-body font-semibold">Show me on the leaderboard</span>
+        <span className="text-small text-muted">Others can see your name, photo and XP, and challenge you</span>
+      </label>
+      <Toggle
+        id="on-board"
+        checked={on}
+        onChange={(v) => {
+          setOn(v)
+          start(() => setOnLeaderboard(v))
+        }}
+        label="Show me on the leaderboard"
+      />
+    </>
   )
 }

@@ -3,10 +3,11 @@ import { redirect } from 'next/navigation'
 import { revalidatePath } from 'next/cache'
 import { requireUser } from '@/lib/data'
 import { cleanName } from '@/lib/names'
+import { createAdminClient } from '@/lib/supabase/admin'
 
 /** Saves what they filled in (anything left blank stays as it was) and never shows the welcome screen again. */
 export async function finishWelcome(_: unknown, form: FormData): Promise<{ message: string }> {
-  const { supabase, uid } = await requireUser()
+  const { uid } = await requireUser()
   const skip = form.get('skip') === '1'
   const update: Record<string, unknown> = { onboarded: true, updated_at: new Date().toISOString() }
   if (!skip) {
@@ -19,7 +20,8 @@ export async function finishWelcome(_: unknown, form: FormData): Promise<{ messa
       update.jamb_date = date
     }
   }
-  const { error } = await supabase.from('profile').update(update).eq('user_id', uid)
+  // Students may only change a few profile columns themselves, so the server saves this, for their own row only.
+  const { error } = await createAdminClient().from('profile').update(update).eq('user_id', uid)
   if (error) return { message: 'Couldn’t save. Check your connection and try again.' }
   revalidatePath('/', 'layout')
   redirect('/')

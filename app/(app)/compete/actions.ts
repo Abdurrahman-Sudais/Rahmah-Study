@@ -156,8 +156,9 @@ export async function declineChallenge(id: string): Promise<void> {
 }
 
 export async function setOnLeaderboard(on: boolean): Promise<void> {
-  const { supabase, uid } = await requireUser()
-  await supabase.from('profile').update({ on_leaderboard: on === true, updated_at: new Date().toISOString() }).eq('user_id', uid)
+  const { uid } = await requireUser()
+  // Not a column students can change themselves, so the server saves it, for their own row only.
+  await createAdminClient().from('profile').update({ on_leaderboard: on === true, updated_at: new Date().toISOString() }).eq('user_id', uid)
   forgetPlayers()
   revalidatePath('/compete')
 }

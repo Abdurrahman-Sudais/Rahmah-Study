@@ -2,7 +2,7 @@
 // This is an alternative to `npm run seed`: it needs no secret key on your machine. Safe to re-run (upserts by id).
 // Usage: npm run seed:sql            (every subject → supabase/seed.sql)
 //        npm run seed:sql -- more    (only the subjects added in migration 0011 → supabase/seed-more-subjects.sql)
-//        npm run seed:sql -- images  (only questions that come with a picture → supabase/seed-image-questions.sql)
+//        npm run seed:sql -- images  (questions with a picture, plus the picture-import batch, ids 701 up → supabase/seed-image-questions.sql)
 import { readFileSync, writeFileSync } from 'node:fs'
 import { parseSource } from '../lib/source.ts'
 
@@ -26,7 +26,7 @@ const lit = (s: string) => {
 const values: string[] = []
 for (const subject of SUBJECTS) {
   for (const q of data[subject] ?? []) {
-    if (onlyImages && !pictured.has(q.id)) continue
+    if (onlyImages && !pictured.has(q.id) && Number(q.id.split('-')[1]) < 701) continue
     const { exam, year } = parseSource(q.source)
     if (!exam || !year || !['A', 'B', 'C', 'D'].includes(q.answer)) throw new Error(`Bad question ${q.id}`)
     const options = JSON.stringify({ A: q.options.A, B: q.options.B, C: q.options.C, D: q.options.D })

@@ -3040,5 +3040,191 @@
   "A": "0.10 mole uses only half the drop in solubility.",
   "C": "0.01 mole is a factor of 20 too small. Check you converted 200 cm³ to 0.2 dm³, not 0.01 dm³.",
   "D": "0.02 mole is ten times too small. 200 cm³ is 0.2 dm³, not 0.02 dm³."
+ },
+ "chem-710": {
+  "why": "The boxes hold 2 electrons in 1s, 2 in 2s and one each in the three 2p orbitals: 1s² 2s² 2p³, which is 7 electrons. The element with 7 electrons is nitrogen.",
+  "A": "Chlorine has 17 electrons and fills the third shell, which the diagram does not show.",
+  "C": "Calcium has 20 electrons, ending in 4s².",
+  "D": "Neon has 10 electrons, with all three 2p orbitals full (2p⁶)."
+ },
+ "chem-711": {
+  "why": "Heat splits ammonium chloride into ammonia and hydrogen chloride. Ammonia is lighter, so it diffuses through the plug faster and reaches the damp litmus first, turning it blue. Later the HCl arrives and turns it red.",
+  "A": "Neither gas is a bleaching agent.",
+  "B": "Litmus is only red or blue. It never turns green.",
+  "C": "The paper turns red only later, when the slower hydrogen chloride arrives. The question asks what happens first."
+ },
+ "chem-712": {
+  "why": "Iron(III) is Fe³⁺ and bromide is Br⁻, so three bromide ions balance one iron ion: FeBr₃. Fe₃Br is wrong.",
+  "A": "Al³⁺ and SO₄²⁻ balance as 2 × (+3) = 3 × (−2), giving Al₂(SO₄)₃. This is correct.",
+  "B": "Ca²⁺ needs two NO₃⁻ ions, giving Ca(NO₃)₂. This is correct.",
+  "D": "Two K⁺ ions balance one S²⁻, giving K₂S. This is correct."
+ },
+ "chem-713": {
+  "why": "The anode is positive, so negative ions move to it. In aqueous K₂SO₄ the negative ions are SO₄²⁻ and OH⁻ (from water).",
+  "B": "K⁺ is positive and moves to the cathode.",
+  "C": "Water molecules are neutral, so they are not pulled to either electrode like ions are.",
+  "D": "H₃O⁺ and K⁺ are both positive and move to the cathode."
+ },
+ "chem-714": {
+  "why": "Activation energy is measured from the reactants' energy to the top of the curve. The reactants are at 15 kJ, the catalysed peak is at 45 kJ and the uncatalysed peak is at 50 kJ. So the activation energies are 45 − 15 = 30 kJ and 50 − 15 = 35 kJ.",
+  "A": "50 and 45 are the peak heights, in the wrong order. Subtract the reactant energy of 15 kJ.",
+  "B": "45 and 50 are the heights of the peaks above zero. Activation energy is measured from the reactants at 15 kJ.",
+  "C": "40 and 45 do not match the graph. The peaks are 45 and 50, and the reactants are at 15."
+ },
+ "chem-715": {
+  "why": "Z is the gap between the energy of the reactants (A + B) and the energy of the products (C + D). That difference is the heat of reaction, ΔH.",
+  "B": "Activation energy runs from the reactants up to the peak X. Z does not reach the peak.",
+  "C": "Free energy is not shown on a simple energy profile like this.",
+  "D": "Entropy is a measure of disorder and is not read off an energy profile."
+ },
+ "chem-716": {
+  "why": "Heating KClO₃ gives off oxygen quickly at first, then more slowly as the solid is used up, until no more is produced. The volume rises and levels off, which is curve R.",
+  "A": "X falls with time. The volume of gas collected can never go down.",
+  "B": "Y falls steeply, so it cannot show gas being collected.",
+  "C": "Z rises in a straight line forever, which would need an endless supply of KClO₃."
+ },
+ "chem-717": {
+  "why": "X is the vertical gap between the energy of the reactants and the energy of the products. That is the enthalpy change, ΔH, of the reaction.",
+  "A": "Enthalpy is the energy content of one substance. X is a difference between two levels.",
+  "C": "Activation energy runs from the reactants up to the top of the hump. X does not touch the hump.",
+  "D": "The activated complex is the state at the very top of the hump, not a gap between levels."
+ },
+ "chem-718": {
+  "why": "y runs from the energy of the reactants up to the peak t. The energy needed to reach that peak is the activation energy.",
+  "A": "The products are lower than the reactants, so the reaction is exothermic. Either way, a reaction type is not a single arrow on the graph.",
+  "C": "The whole graph shows an exothermic reaction, but y measures only the climb to the peak.",
+  "D": "Ionisation energy is the energy to remove an electron from an atom. It has nothing to do with a reaction profile."
+ },
+ "chem-719": {
+  "why": "The rate is highest at the start and falls as time goes on. As the reaction runs, reactants get used up and their concentration drops, so the rate falls.",
+  "B": "Temperature is normally constant during such an experiment, and the graph is plotted against time, not temperature.",
+  "C": "Surface area matters for solids, but the steady fall over time is caused by reactants being used up.",
+  "D": "Pressure affects only reactions involving gases, and nothing in the graph shows a pressure change."
+ },
+ "chem-720": {
+  "why": "The longest chain has four carbons, so it is a butane. A methyl group sits on carbon 2 when you number from the end nearer the branch: 2-methylbutane.",
+  "A": "The longest chain has only four carbons, not five, and a branch is never on carbon 1.",
+  "B": "Numbering from the wrong end gives 3. Always use the lowest possible number.",
+  "D": "A branch on carbon 1 just makes the chain longer, so 1-dimethyl propane is never a valid name."
+ },
+ "chem-722": {
+  "why": "The gas is made in the flask, dried as it bubbles through Y, and collected by downward delivery at X, so it is denser than air. Sulphur(IV) oxide, SO₂, is made this way and collected by downward delivery.",
+  "A": "SO₃ is a solid at room temperature and is not prepared with this apparatus.",
+  "C": "Sulphur is a solid, not a gas that can be collected in a jar.",
+  "D": "H₂S is not dried with concentrated H₂SO₄, which oxidises it."
+ },
+ "chem-723": {
+  "why": "For aA ⇌ bB, K = [B]ᵇ ÷ [A]ᵃ. Here one N₂O₄ gives two NO₂, so K = [NO₂]² ÷ [N₂O₄].",
+  "A": "This leaves out the power of 2 that comes from the 2 in front of NO₂.",
+  "B": "The coefficient becomes a power, not a number inside the bracket. [2NO₂] is wrong.",
+  "C": "This is upside down. Products go on top, reactants on the bottom."
+ },
+ "chem-725": {
+  "why": "Y is the flask the gas bubbles through before it is collected, so it holds the drying agent. Concentrated H₂SO₄ dries acidic gases such as SO₂ without reacting with them.",
+  "A": "Fused CaO is a basic drying agent. It would react with an acidic gas.",
+  "B": "Water would dissolve a very soluble gas instead of drying it.",
+  "C": "NaOH would absorb an acidic gas instead of drying it."
+ },
+ "chem-726": {
+  "why": "Air blown over hot coke gives producer gas. When steam (M) is blown over the hot coke instead, it gives a mixture of CO and H₂ called water gas, which leaves at L.",
+  "A": "Hydrogen is only part of water gas. The gas leaving at L is the CO and H₂ mixture.",
+  "C": "Carbon(IV) oxide does not burn, so it is not a fuel gas.",
+  "D": "Nitrogen is the main part of producer gas, from the air, and it does not burn."
+ },
+ "chem-727": {
+  "why": "Concentrated H₂SO₄ takes up water, so the chlorine bubbling through it comes out dry before it is collected.",
+  "A": "The bottle of water before it removes the HCl impurity. The acid bottle is there to remove moisture.",
+  "C": "Chlorine stays a gas at room temperature. Bubbling it through acid does not liquefy it.",
+  "D": "Chlorine keeps its smell. The acid only removes water vapour."
+ },
+ "chem-728": {
+  "why": "The longest chain containing the double bond has four carbons. Numbering from the end nearer the double bond puts it at carbon 1 and the methyl group at carbon 2: 2-methylbut-1-ene.",
+  "A": "Numbering from the wrong end gives larger numbers. The double bond should get the lowest number.",
+  "C": "An ethyl branch on carbon 2 means the chain was not the longest one. The longest chain has four carbons.",
+  "D": "The double bond is between carbons 1 and 2, not 2 and 3."
+ },
+ "chem-729": {
+  "why": "Blowing air over hot coke gives producer gas. The other gas blown in at M to make water gas is steam.",
+  "A": "Natural gas is not fed into a coke furnace to make water gas.",
+  "B": "Oxygen with coke gives carbon oxides only, not the hydrogen in water gas.",
+  "C": "Carbon, as coke, is already inside the furnace. M is a gas blown in."
+ },
+ "chem-730": {
+  "why": "The fountain works because the gas dissolves so fast in water that the pressure in the flask drops and water is pushed up. Hydrogen chloride is extremely soluble, so it works well.",
+  "B": "Hydrogen sulphide is only slightly soluble, too little to make a fountain.",
+  "C": "Nitrogen(II) oxide is almost insoluble in water.",
+  "D": "Dinitrogen(I) oxide is only slightly soluble in water."
+ },
+ "chem-731": {
+  "why": "Chlorine made from conc. HCl and KMnO₄ carries some HCl gas with it. HCl is very soluble, so the first bottle of water removes it, while most of the chlorine passes through.",
+  "A": "Oxygen is not made in this reaction.",
+  "B": "Sulphur(IV) oxide is not made in this reaction.",
+  "D": "Hydrogen is not made in this reaction."
+ },
+ "chem-732": {
+  "why": "Y is a straight line sloping upward, so its solubility rises by the same amount for each degree. That is a steady increase.",
+  "A": "X and Y have the same solubility only where the curves cross, at about 62°C.",
+  "B": "Z is a flat line, so its solubility does not depend on temperature.",
+  "C": "Z is flat, so its solubility stays at 40 g per 100 cm³ at every temperature."
+ },
+ "chem-733": {
+  "why": "Hydrogen chloride dissolves in the water to form hydrochloric acid. The acid turns the blue litmus red, so the fountain is red.",
+  "A": "Blue would mean no acid formed. HCl dissolves to give an acid.",
+  "B": "Litmus is only red or blue, never orange.",
+  "D": "Litmus never turns yellow."
+ },
+ "chem-734": {
+  "why": "The longest chain containing the double bond has four carbons. Numbering from the CH₂ end puts the double bond at carbon 1 and the methyl at carbon 3: 3-methylbut-1-ene.",
+  "A": "Numbering from the wrong end. The double bond must get the lowest number.",
+  "B": "A four-carbon chain cannot have a double bond starting at carbon 4.",
+  "C": "The double bond is at the end of the chain, between carbons 1 and 2, not 2 and 3."
+ },
+ "chem-735": {
+  "why": "Earth's air is about 78% nitrogen, 21% oxygen and 0.03% carbon(IV) oxide. Planet X has more CO₂ (4%) and more O₂ (24%) than earth, but less N₂ (72%).",
+  "B": "Planet X has less nitrogen than earth, 72% against about 78%.",
+  "C": "Nitrogen is lower on planet X, so not all three gases are higher.",
+  "D": "Oxygen is higher on planet X, but nitrogen is lower."
+ },
+ "chem-736": {
+  "why": "The chain has four carbons and an OH on the end carbon, so it is butan-1-ol. Numbering from the OH, Cl is on carbon 2 and Br on carbon 3. Substituents are listed alphabetically: 3-bromo-2-chlorobutanol.",
+  "A": "This swaps the positions. Numbering from the OH end puts Br on carbon 3 and Cl on carbon 2.",
+  "C": "The positions are right but the order is wrong. Bromo comes before chloro alphabetically.",
+  "D": "The positions are right but bromo must come first, in alphabetical order."
+ },
+ "chem-737": {
+  "why": "The longest chain runs through the butyl group, the CH and the propyl group: 4 + 1 + 3 = 8 carbons, so it is octane. Numbering from the propyl end puts the ethyl branch on carbon 4: 4-ethyloctane.",
+  "B": "Numbering from the other end gives 5. Use the end that gives the branch the lowest number.",
+  "C": "A heptane chain is not the longest. Running through the propyl group gives eight carbons.",
+  "D": "The propyl group is part of the longest chain, so it is not a branch."
+ },
+ "chem-738": {
+  "why": "The longest chain containing the double bond has six carbons: hexene. Numbering from the right end puts the double bond at carbon 2, the two Cl atoms on carbons 2 and 3, and the two methyl groups on carbon 4: 2,3-dichloro-4,4-dimethylhex-2-ene.",
+  "A": "The longest chain has six carbons, not five.",
+  "B": "Numbering from the wrong end gives larger numbers for the double bond.",
+  "D": "Carbon 2 is part of the double bond and has a Cl, so it cannot also carry two methyl groups."
+ },
+ "chem-739": {
+  "why": "The middle carbon has four different groups attached: H, OH, CH₃ and COOH. A carbon like this is chiral, so the compound (lactic acid) has two mirror-image forms and shows optical isomerism.",
+  "A": "Geometric isomerism needs a C=C double bond with two different groups on each carbon. There is no double bond here.",
+  "B": "Positional isomers have a group at a different place on the chain. The question is about this molecule's chiral carbon.",
+  "C": "Structural isomerism is about atoms joined in a different order. The key feature here is the chiral carbon."
+ },
+ "chem-740": {
+  "why": "The central carbon carries four different groups (H, OH, CH₃ and COOH), so it is chiral. The molecule has non-superimposable mirror images, which is optical isomerism.",
+  "A": "Geometric isomerism needs a C=C double bond. This compound has none.",
+  "C": "The defining feature here is the chiral carbon, which gives optical isomers.",
+  "D": "Positional isomerism is about where a group sits on a chain, not mirror images."
+ },
+ "chem-741": {
+  "why": "The C=O group is in the middle of the chain, joined to a carbon on each side. That makes it a ketone (alkanone). This one is propanone.",
+  "A": "In an alkanal the C=O is at the end of the chain with an H attached (CHO).",
+  "B": "An alkanol has an OH group, not C=O.",
+  "D": "An alkanoate (ester) has a COO group, with an oxygen inside the chain."
+ },
+ "chem-742": {
+  "why": "In a tertiary alkanol, the carbon carrying the OH is joined to three other carbons. In option B that carbon is bonded to two CH₃ groups and a CH₂, so it is tertiary.",
+  "A": "The OH carbon is joined to only two carbons, so this is a secondary alkanol.",
+  "C": "The OH is on a CH₂ at the end of the chain, joined to one carbon, so it is primary.",
+  "D": "The OH is on an end CH₂ group, so this is a primary alkanol."
  }
 }

@@ -85,7 +85,6 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
           </span>
           {myTime !== null && <span className="text-small text-muted">in {myTime}s</span>}
           <p className="mt-4 text-body font-semibold break-words [overflow-wrap:anywhere]">{first}’s turn</p>
-          <p className="text-small text-muted break-words [overflow-wrap:anywhere]">You’ll see who won once {first} has played.</p>
         </section>
         {back}
       </div>

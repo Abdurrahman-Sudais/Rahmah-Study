@@ -18,6 +18,13 @@ const FILES: Partial<Record<Subject, () => Promise<{ default: NoteTopic[] }>>> =
   english: () => import('@/data/notes/english.json'),
   mathematics: () => import('@/data/notes/mathematics.json'),
   physics: () => import('@/data/notes/physics.json'),
+  geography: () => import('@/data/notes/geography.json'),
+  accounting: () => import('@/data/notes/accounting.json'),
+  economics: () => import('@/data/notes/economics.json'),
+  commerce: () => import('@/data/notes/commerce.json'),
+  literature: () => import('@/data/notes/literature.json'),
+  government: () => import('@/data/notes/government.json'),
+  civic_education: () => import('@/data/notes/civic_education.json'),
 }
 
 export async function getNotes(subject: Subject): Promise<NoteTopic[]> {

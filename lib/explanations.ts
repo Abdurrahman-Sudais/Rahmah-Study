@@ -16,6 +16,7 @@ const FILES: Partial<Record<Subject, () => Promise<{ default: Table }>>> = {
   physics: () => import('@/data/explanations/physics.json'),
   economics: () => import('@/data/explanations/economics.json'),
   commerce: () => import('@/data/explanations/commerce.json'),
+  crs: () => import('@/data/explanations/crs.json'),
 }
 
 /** Question ids start with their subject's prefix: bio-001, chem-001, cs-001, eng-001, math-001, phy-001. */

@@ -54480,21 +54480,6 @@
       "answer": "A"
     },
     {
-      "id": "crs-030",
-      "subject": "crs",
-      "source": "JAMB 2023",
-      "exam": "JAMB",
-      "year": 2023,
-      "question": "Which Gospel gives the most detailed account of Jesus' temptation?",
-      "options": {
-        "A": "Luke",
-        "B": "Mark",
-        "C": "John",
-        "D": "Matthew"
-      },
-      "answer": "A"
-    },
-    {
       "id": "crs-031",
       "subject": "crs",
       "source": "JAMB 2022",
@@ -54703,21 +54688,6 @@
         "D": "second coming"
       },
       "answer": "C"
-    },
-    {
-      "id": "crs-045",
-      "subject": "crs",
-      "source": "JAMB 2021",
-      "exam": "JAMB",
-      "year": 2021,
-      "question": "When Paul and Barnabas healed a cripple at Lystra, the people named them",
-      "options": {
-        "A": "Zeus and Hermes",
-        "B": "Zeus and Apollo",
-        "C": "Jupiter and Mercury",
-        "D": "Zeus and Mars"
-      },
-      "answer": "A"
     },
     {
       "id": "crs-046",
@@ -55065,21 +55035,6 @@
       "answer": "B"
     },
     {
-      "id": "crs-069",
-      "subject": "crs",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "For our prayers to manifest, we must be ________.",
-      "options": {
-        "A": "caring",
-        "B": "careful",
-        "C": "cheerful",
-        "D": "carefree"
-      },
-      "answer": "C"
-    },
-    {
       "id": "crs-070",
       "subject": "crs",
       "source": "JAMB 2019",
@@ -55245,21 +55200,6 @@
       "answer": "A"
     },
     {
-      "id": "crs-081",
-      "subject": "crs",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "During the giving of the law at Mount Sinai, the Israelites wanted Moses to speak to them instead of God because",
-      "options": {
-        "A": "they thought they would die",
-        "B": "they did not consecrate themselves",
-        "C": "the people were afraid and trembled",
-        "D": "Moses was their spokesman"
-      },
-      "answer": "C"
-    },
-    {
       "id": "crs-082",
       "subject": "crs",
       "source": "JAMB 2017",
@@ -55273,21 +55213,6 @@
         "D": "would turn away his heart after their gods"
       },
       "answer": "D"
-    },
-    {
-      "id": "crs-083",
-      "subject": "crs",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "\"...But when you give alms, do not let your left hand know what your right hand is doing...\" From your assessment of Jesus' teaching about giving, what is a violation of the statement?",
-      "options": {
-        "A": "One gives only what one has",
-        "B": "One does not give from free will",
-        "C": "One is judgemental in giving",
-        "D": "One gives only what is requested"
-      },
-      "answer": "C"
     },
     {
       "id": "crs-084",
@@ -55455,21 +55380,6 @@
       "answer": "B"
     },
     {
-      "id": "crs-095",
-      "subject": "crs",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "How old was Abram when God appeared to him the second time?",
-      "options": {
-        "A": "75 years",
-        "B": "105 years",
-        "C": "85 years",
-        "D": "99 years"
-      },
-      "answer": "D"
-    },
-    {
       "id": "crs-096",
       "subject": "crs",
       "source": "JAMB 2016",
@@ -55557,7 +55467,7 @@
         "C": "going to war against Ramoth-gilead",
         "D": "greed, covetousness and murder"
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "crs-102",
@@ -55725,21 +55635,6 @@
       "answer": "A"
     },
     {
-      "id": "crs-113",
-      "subject": "crs",
-      "source": "JAMB 2014",
-      "exam": "JAMB",
-      "year": 2014,
-      "question": "According to Jeremiah, the new covenant is based on",
-      "options": {
-        "A": "circumcision",
-        "B": "providence",
-        "C": "righteousness",
-        "D": "restoration"
-      },
-      "answer": "D"
-    },
-    {
       "id": "crs-114",
       "subject": "crs",
       "source": "JAMB 2014",
@@ -55857,7 +55752,7 @@
         "C": "collective responsibility",
         "D": "individual responsibility."
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "crs-122",
@@ -55872,7 +55767,7 @@
         "C": "cedar wood",
         "D": "cypress wood"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "crs-123",
@@ -55887,7 +55782,7 @@
         "C": "seer",
         "D": "preacher."
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "crs-124",
@@ -55905,21 +55800,6 @@
       "answer": "D"
     },
     {
-      "id": "crs-125",
-      "subject": "crs",
-      "source": "JAMB 2013",
-      "exam": "JAMB",
-      "year": 2013,
-      "question": "How did God guide Eleazar in choosing a wife for lsaac?",
-      "options": {
-        "A": "He caused Rebekah to give him free accommodation",
-        "B": "He made Rebekah’s parents willing to release her",
-        "C": "He caused His angel to go ahead of him",
-        "D": "He revealed to Rebekah before Eleazar’s arrival"
-      },
-      "answer": "D"
-    },
-    {
       "id": "crs-126",
       "subject": "crs",
       "source": "JAMB 2013",
@@ -55932,7 +55812,7 @@
         "C": "mobilize his army",
         "D": "plead with Absalom"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "crs-127",
@@ -55962,7 +55842,7 @@
         "C": "David was kind to him",
         "D": "the spirit of God was working through him."
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "crs-129",
@@ -55992,7 +55872,7 @@
         "C": "Abishai",
         "D": "Abner."
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "crs-131",
@@ -56247,7 +56127,7 @@
         "C": "taking him to Abraham’s fatherland",
         "D": "giving him an exemplary woman."
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "crs-148",
@@ -56325,21 +56205,6 @@
       "answer": "B"
     },
     {
-      "id": "crs-153",
-      "subject": "crs",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "What was God’s purpose in creating man?",
-      "options": {
-        "A": "To be master of all creation",
-        "B": "To help Him look after the garden",
-        "C": "To name the things He created",
-        "D": "To multiply and fill the earth"
-      },
-      "answer": "D"
-    },
-    {
       "id": "crs-154",
       "subject": "crs",
       "source": "JAMB 2010",
@@ -56370,21 +56235,6 @@
       "answer": "C"
     },
     {
-      "id": "crs-156",
-      "subject": "crs",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "‘Who am I that I should go to Pharoah......’ When Moses resisted God’s call with the state¬ment above, it portrayed his",
-      "options": {
-        "A": "stubbornness",
-        "B": "incompetence",
-        "C": "lack of strength",
-        "D": "lack of eloquence"
-      },
-      "answer": "D"
-    },
-    {
       "id": "crs-157",
       "subject": "crs",
       "source": "JAMB 2010",
@@ -56412,7 +56262,7 @@
         "C": "a pillar of cloud and a pillar of fire",
         "D": "miracles that gave them direction on the way"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "crs-159",
@@ -56607,7 +56457,7 @@
         "C": "inherit the kingdom of heaven",
         "D": "inherit the earth."
       },
-      "answer": "A"
+      "answer": "C"
     },
     {
       "id": "crs-172",
@@ -56652,7 +56502,7 @@
         "C": "James",
         "D": "Peter"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "crs-175",
@@ -57162,7 +57012,7 @@
         "C": "to give light upon the earth.",
         "D": "to dry up flood from the face of the earth"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "crs-209",
@@ -57267,7 +57117,7 @@
         "C": "to give light upon the earth.",
         "D": "to dry up flood from the face of the earth."
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "crs-216",

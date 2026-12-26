@@ -1,4 +1,5 @@
 import { STUDY_TZ, dateKey } from '@/lib/streak'
+import { SUBJECT_GROUPS, SUBJECT_LABEL, SUBJECTS, isSubject, type Subject } from '@/lib/types'
 
 /** A challenge: the same few questions for both players, against the clock. */
 export const CHALLENGE = { questions: 5, seconds: 90, graceSeconds: 15, expireHours: 24 } as const
@@ -83,4 +84,69 @@ export function rankRows<T extends { xp: number; name: string }>(rows: T[]): (T 
     if (i === 0 || sorted[i - 1].xp !== r.xp) rank = i + 1
     return { ...r, rank }
   })
+}
+
+/** Question ids start with their subject: "phy-702" is physics. */
+const ID_PREFIX: Record<string, Subject> = {
+  bio: 'biology', phy: 'physics', chem: 'chemistry', eng: 'english', cs: 'computer_studies', math: 'mathematics', acc: 'accounting',
+  crs: 'crs', eco: 'economics', gov: 'government', com: 'commerce', lit: 'literature', geo: 'geography', civ: 'civic_education',
+}
+export function subjectOfId(id: string): Subject | null {
+  return ID_PREFIX[id.split('-')[0]] ?? null
+}
+
+/** The subjects a challenge's questions come from, in the app's order. */
+export function challengeSubjects(c: { subject: string; question_ids: readonly string[] }): Subject[] {
+  if (c.subject !== 'mix') return isSubject(c.subject) ? [c.subject] : []
+  const found = new Set(c.question_ids.map(subjectOfId))
+  return SUBJECTS.filter((s) => found.has(s))
+}
+
+/** "Physics", or for a mixed challenge the subjects in it: "Mix: Physics, Chemistry & English". */
+export function challengeLabel(c: { subject: string; question_ids: readonly string[] }): string {
+  const xs = challengeSubjects(c).map((s) => SUBJECT_LABEL[s])
+  if (c.subject !== 'mix') return xs[0] ?? 'Quiz'
+  if (!xs.length) return 'Mix'
+  return `Mix: ${xs.length === 1 ? xs[0] : `${xs.slice(0, -1).join(', ')} & ${xs[xs.length - 1]}`}`
+}
+
+/**
+ * What a mixed challenge draws from: the subjects both players take; if they share none, the opponent's
+ * (so they can take it on); if the opponent hasn't picked, the challenger's; otherwise everything available.
+ */
+export function mixPool(mine: readonly Subject[] | null, theirs: readonly Subject[] | null, available: readonly Subject[]): Subject[] {
+  const ok = (xs: readonly Subject[] | null) => (xs ? available.filter((s) => xs.includes(s)) : [])
+  const both = mine && theirs ? ok(theirs).filter((s) => mine.includes(s)) : []
+  if (both.length) return both
+  if (ok(theirs).length) return ok(theirs)
+  if (ok(mine).length) return ok(mine)
+  return [...available]
+}
+
+/** The subjects someone can be challenged in: the ones they take, or all of them if they haven't said. */
+export function challengeChoices(theirs: readonly Subject[] | null, available: readonly Subject[]): Subject[] {
+  const xs = theirs ? available.filter((s) => theirs.includes(s)) : []
+  return xs.length ? xs : [...available]
+}
+
+/** "Science", "Arts", "Commercial" or "Social science": the group their subjects match best, if any clearly does. */
+export function streamOf(subjects: readonly Subject[] | null): string | null {
+  if (!subjects?.length) return null
+  let best: { name: string; hits: number } | null = null
+  for (const g of SUBJECT_GROUPS) {
+    const hits = g.subjects.filter((s) => s !== 'english' && subjects.includes(s)).length
+    if (!best || hits > best.hits) best = { name: g.name, hits }
+  }
+  return best && best.hits >= 2 ? best.name : null
+}
+
+/** Wins as a share of finished challenges, as a whole percent; null before the first one. */
+export function winRate(r: { wins: number; losses: number; draws: number }): number | null {
+  const n = r.wins + r.losses + r.draws
+  return n ? Math.round((r.wins / n) * 100) : null
+}
+
+/** Who wears the badge: everyone sharing first place this week, as long as they have some XP. */
+export function champions(week: readonly { id: string; rank: number; xp: number }[]): Set<string> {
+  return new Set(week.filter((r) => r.rank === 1 && r.xp > 0).map((r) => r.id))
 }

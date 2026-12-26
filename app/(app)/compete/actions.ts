@@ -5,9 +5,9 @@ import { requireUser } from '@/lib/data'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { selectAll } from '@/lib/supabase/select-all'
 import { sendToUser } from '@/lib/push'
-import { CHALLENGE, challengeSeconds, grade, outcome, timing } from '@/lib/compete'
+import { CHALLENGE, challengeLabel, challengeSeconds, grade, mixPool, outcome, timing } from '@/lib/compete'
 import { forgetPlayers, getChallenge, loadPlayers, stateFor, type ChallengeRow } from '@/lib/compete-data'
-import { isTestSubject, SUBJECT_LABEL, SUBJECTS, type PublicQuestion, type TestSubject } from '@/lib/types'
+import { isTestSubject, SUBJECTS, type PublicQuestion } from '@/lib/types'
 
 /** A notification is a bonus: the challenge works without one. */
 async function notify(uid: string, title: string, body: string, url: string) {
@@ -34,7 +34,8 @@ export async function createChallenge(opponent: string, subject: string): Promis
   if (!them || !them.visible) return { ok: false, message: 'That student can’t be challenged right now.' }
 
   const db = createAdminClient()
-  const subjects = subject === 'mix' ? [...SUBJECTS] : [subject]
+  // A mix draws from the subjects both students take, so the other student knows they can take it on.
+  const subjects = subject === 'mix' ? mixPool(players.get(uid)?.subjects ?? null, them.subjects, SUBJECTS) : [subject]
   const { data: bank, error } = await selectAll((from, to) => db.from('questions').select('id').in('subject', subjects).order('id').range(from, to))
   if (error || bank.length < CHALLENGE.questions) return { ok: false, message: 'Couldn’t load questions. Try another subject.' }
   const ids = pickRandom((bank as { id: string }[]).map((q) => q.id), CHALLENGE.questions)
@@ -121,7 +122,7 @@ export async function submitChallenge(id: string): Promise<{ ok: boolean; messag
   const score = late ? 0 : graded.score
   const players = await loadPlayers()
   const myName = players.get(uid)?.name ?? 'Someone'
-  const subject = SUBJECT_LABEL[c.subject as TestSubject] ?? 'a quiz'
+  const subject = challengeLabel(c)
 
   if (me === 'challenger') {
     const { error } = await db
@@ -130,7 +131,7 @@ export async function submitChallenge(id: string): Promise<{ ok: boolean; messag
       .eq('id', id)
       .eq('status', 'challenger')
     if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
-    await notify(c.opponent, `${myName} challenged you! ⚔️`, `${subject}: ${CHALLENGE.questions} questions, ${challengeSeconds(c.subject)} seconds. Think you can win?`, `/compete/${id}`)
+    await notify(c.opponent, `${myName} challenged you! ⚔️`, `${subject} · ${CHALLENGE.questions} questions, ${challengeSeconds(c.subject)} seconds. Think you can win?`, `/compete/${id}`)
   } else {
     const { error } = await db
       .from('challenges')
@@ -140,7 +141,7 @@ export async function submitChallenge(id: string): Promise<{ ok: boolean; messag
     if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
     const w = outcome({ score: c.c_score ?? 0, timeS: c.c_time_s ?? 0 }, { score, timeS })
     const line = w === 'draw' ? 'It’s a draw!' : w === 'challenger' ? 'You won! 🏆' : `${myName} won this one.`
-    await notify(c.challenger, `${myName} answered your challenge`, `${line} ${c.c_score ?? 0} to ${score} in ${subject}.`, `/compete/${id}`)
+    await notify(c.challenger, `${myName} answered your challenge`, `${line} ${c.c_score ?? 0} to ${score} (${subject}).`, `/compete/${id}`)
   }
   revalidatePath('/compete')
   revalidatePath(`/compete/${id}`)
@@ -150,8 +151,14 @@ export async function submitChallenge(id: string): Promise<{ ok: boolean; messag
 export async function declineChallenge(id: string): Promise<void> {
   const { uid } = await requireUser()
   const c: ChallengeRow | null = await getChallenge(id)
-  if (!c || c.opponent !== uid || c.status !== 'opponent') return
-  await createAdminClient().from('challenges').update({ status: 'declined', finished_at: new Date().toISOString() }).eq('id', id).eq('status', 'opponent')
+  // Once their clock has started they've seen the questions, so it's too late to say no.
+  if (!c || c.opponent !== uid || c.status !== 'opponent' || c.o_started_at) return
+  await createAdminClient()
+    .from('challenges')
+    .update({ status: 'declined', finished_at: new Date().toISOString() })
+    .eq('id', id)
+    .eq('status', 'opponent')
+    .is('o_started_at', null)
   revalidatePath('/compete')
 }
 

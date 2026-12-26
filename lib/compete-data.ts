@@ -2,14 +2,17 @@ import 'server-only'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { selectAll } from '@/lib/supabase/select-all'
 import { isAdminEmail } from '@/lib/env'
-import { isExpired, outcome, rankRows, weekStartIso, XP, type BoardRow, type Period, type Side } from '@/lib/compete'
-import type { TestSubject } from '@/lib/types'
+import { champions, isExpired, outcome, rankRows, weekStartIso, winRate, XP, type BoardRow, type Period, type Side } from '@/lib/compete'
+import { dateKey, visibleStreak } from '@/lib/streak'
+import { SUBJECTS, type Subject, type TestSubject } from '@/lib/types'
 
 export interface Player {
   id: string
   name: string
   avatarUrl: string | null
   visible: boolean
+  /** The subjects they chose at sign-up or in Settings; null if they haven't chosen. */
+  subjects: Subject[] | null
 }
 
 // Names and photos change rarely, so the list is kept for a minute instead of being fetched on every page.
@@ -34,7 +37,7 @@ async function fetchPlayers(): Promise<Map<string, Player>> {
   const db = createAdminClient()
   const [users, profiles] = await Promise.all([
     db.auth.admin.listUsers({ page: 1, perPage: 1000 }),
-    db.from('profile').select('user_id, display_name, avatar_url, on_leaderboard'),
+    db.from('profile').select('user_id, display_name, avatar_url, on_leaderboard, subjects'),
   ])
   if (users.error) throw users.error
   const byId = new Map((profiles.data ?? []).map((p) => [p.user_id as string, p]))
@@ -47,9 +50,21 @@ async function fetchPlayers(): Promise<Map<string, Player>> {
       name: (p?.display_name as string | undefined) ?? u.email?.split('@')[0] ?? 'Student',
       avatarUrl: (p?.avatar_url as string | null | undefined) ?? null,
       visible: (p?.on_leaderboard as boolean | undefined) ?? true,
+      subjects: chosen(p?.subjects),
     })
   }
   return out
+}
+
+function chosen(raw: unknown): Subject[] | null {
+  if (!Array.isArray(raw)) return null
+  const xs = SUBJECTS.filter((s) => raw.includes(s))
+  return xs.length ? xs : null
+}
+
+/** Everyone in first place this week: they get the badge next to their name. */
+export async function loadChampions(): Promise<Set<string>> {
+  return champions(await loadBoard('week'))
 }
 
 export interface ChallengeRow {
@@ -149,6 +164,11 @@ export interface PlayerProfile {
   record: { wins: number; losses: number; draws: number }
   /** Head to head with the student looking at the page. */
   versus: { wins: number; losses: number; draws: number }
+  winRate: number | null
+  streak: { current: number; best: number }
+  /** Their last few finished challenges, newest first, from their side. */
+  recent: { id: string; opponent: string; subject: string; questionIds: string[]; result: 'won' | 'lost' | 'draw'; score: number; theirScore: number; at: string }[]
+  champion: boolean
 }
 
 /** What a student sees when they tap someone on the leaderboard. Null if hidden or unknown. */
@@ -158,18 +178,20 @@ export async function loadPlayerProfile(id: string, viewer: string): Promise<Pla
   const player = players.get(id)
   if (!player || (!player.visible && id !== viewer)) return null
   const db = createAdminClient()
-  const [week, all, attempts, done] = await Promise.all([
+  const [week, all, attempts, done, prof] = await Promise.all([
     loadBoard('week'),
     loadBoard('all'),
     selectAll((from, to) => db.from('attempts').select('correct, total').eq('user_id', id).order('id').range(from, to)),
     selectAll((from, to) =>
       db.from('challenges').select('*').eq('status', 'done').or(`challenger.eq.${id},opponent.eq.${id}`).order('id').range(from, to),
     ),
+    db.from('profile').select('streak_current, streak_best, last_practice_date').eq('user_id', id).maybeSingle(),
   ])
   const rows = (attempts.data ?? []) as { correct: number; total: number }[]
   const t = rows.reduce((a, r) => ({ c: a.c + r.correct, n: a.n + r.total }), { c: 0, n: 0 })
   const record = { wins: 0, losses: 0, draws: 0 }
   const versus = { wins: 0, losses: 0, draws: 0 }
+  const games: PlayerProfile['recent'] = []
   for (const c of (done.data ?? []) as ChallengeRow[]) {
     const w = winnerOf(c)
     if (!w) continue
@@ -178,7 +200,23 @@ export async function loadPlayerProfile(id: string, viewer: string): Promise<Pla
     const key = w === 'draw' ? 'draws' : w === side ? 'wins' : 'losses'
     record[key]++
     if (other === viewer) versus[key]++
+    const mineC = side === 'challenger'
+    games.push({
+      id: c.id,
+      opponent: other,
+      subject: c.subject,
+      questionIds: c.question_ids,
+      result: key === 'wins' ? 'won' : key === 'losses' ? 'lost' : 'draw',
+      score: (mineC ? c.c_score : c.o_score) ?? 0,
+      theirScore: (mineC ? c.o_score : c.c_score) ?? 0,
+      at: c.finished_at ?? c.created_at,
+    })
   }
+  games.sort((x, y) => y.at.localeCompare(x.at))
+  const pr = prof.data as { streak_current: number; streak_best: number; last_practice_date: string | null } | null
+  const streak = pr
+    ? { current: visibleStreak({ current: pr.streak_current, best: pr.streak_best, lastDay: pr.last_practice_date }, dateKey(new Date())).current, best: pr.streak_best }
+    : { current: 0, best: 0 }
   const w = week.find((r) => r.id === id)
   const a = all.find((r) => r.id === id)
   return {
@@ -189,5 +227,9 @@ export async function loadPlayerProfile(id: string, viewer: string): Promise<Pla
     average: t.n ? Math.round((t.c / t.n) * 100) : null,
     record,
     versus,
+    winRate: winRate(record),
+    streak,
+    recent: games.slice(0, 5),
+    champion: champions(week).has(id),
   }
 }

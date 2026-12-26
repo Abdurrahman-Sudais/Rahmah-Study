@@ -7,9 +7,10 @@ import { explanationsFor } from '@/lib/explanations'
 import { Avatar } from '@/components/ui/Avatar'
 import { ButtonLink } from '@/components/ui/Button'
 import { cx } from '@/lib/cx'
-import { CHALLENGE, challengeSeconds } from '@/lib/compete'
-import { SUBJECT_LABEL, type Choice, type TestSubject } from '@/lib/types'
+import { CHALLENGE, challengeLabel, challengeSeconds } from '@/lib/compete'
+import type { Choice } from '@/lib/types'
 import { ChallengePlay } from './ChallengePlay'
+import { DeclineButton } from '../CompeteClient'
 import { QuestionImage } from '@/components/test/QuestionImage'
 
 export const metadata: Metadata = { title: 'Challenge' }
@@ -28,7 +29,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
   const them = players.get(themId)
   const themName = them?.name ?? 'Your opponent'
   const state = stateFor(c, uid)
-  const subject = SUBJECT_LABEL[c.subject as TestSubject] ?? 'Quiz'
+  const subject = challengeLabel(c)
 
   const head = (
     <div className="flex items-center justify-center gap-4">
@@ -56,10 +57,15 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
       <div className="mx-auto flex max-w-[640px] flex-col gap-5">
         <h1 className="sr-only">Challenge: {subject}</h1>
         {head}
-        <p className="text-center text-body text-muted break-words [overflow-wrap:anywhere]">
-          {subject} · You’ll see {iAmC ? 'their' : `${themName}’s`} score after your turn.
-        </p>
-        <ChallengePlay id={c.id} opponentName={themName} resumed={Boolean(started)} seconds={challengeSeconds(c.subject)} />
+        <p className="mx-auto w-fit max-w-full rounded-full bg-mint px-3 py-1 text-center text-label text-primary break-words">{subject}</p>
+        <p className="text-center text-body text-muted break-words [overflow-wrap:anywhere]">You’ll see {iAmC ? 'their' : `${themName}’s`} score after your turn.</p>
+        <ChallengePlay
+          id={c.id}
+          opponentName={themName}
+          resumed={Boolean(started)}
+          seconds={challengeSeconds(c.subject)}
+          decline={!iAmC && !started ? <DeclineButton id={c.id} label="Not for me? Decline" /> : undefined}
+        />
       </div>
     )
   }
@@ -70,7 +76,9 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
       state === 'their-turn'
         ? `You got ${myScore ?? 0}/${CHALLENGE.questions}. Now it’s ${themName}’s turn. We’ll let you know when they’ve played.`
         : state === 'declined'
-          ? `${themName} said no to this one. Try someone else, or ask again later.`
+          ? iAmC
+            ? `${themName} said no to this one. Try someone else, or ask again later.`
+            : `You turned this one down. ${themName} won’t get any XP for it.`
           : `This challenge ran out of time. Challenges last ${CHALLENGE.expireHours} hours, so try another one!`
     return (
       <div className="mx-auto flex max-w-[640px] flex-col gap-5">

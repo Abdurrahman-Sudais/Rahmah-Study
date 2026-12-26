@@ -22,7 +22,7 @@ import { CompeteView } from '@/components/views/CompeteView'
 import type { ChallengeRow, Player } from '@/lib/compete-data'
 
 const LONG = 'Oluwadamilareoluwaseun Adebayo-Ogunleye'
-const P = (id: string, name: string): Player => ({ id, name, avatarUrl: null, visible: true })
+const P = (id: string, name: string): Player => ({ id, name, avatarUrl: null, visible: true, subjects: ['english', 'mathematics', 'physics', 'chemistry', 'biology'] })
 const previewPlayers = new Map<string, Player>([
   ['me', P('me', 'Rahmah')],
   ['a', P('a', LONG)],
@@ -113,7 +113,8 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
               { id: 'c', name: 'Chidinmaobiageliugochukwu', avatarUrl: null, xp: 980, wins: 1, rank: 2 },
               { id: 'b', name: 'Abdurraheem', avatarUrl: null, xp: 15, wins: 0, rank: 4 },
             ]}
-            challenges={[ch('1', 'a', 'me', 'opponent', 4, null), ch('2', 'me', 'c', 'opponent', 3, null), ch('3', 'me', 'a', 'done', 5, 2), ch('4', 'b', 'me', 'done', 4, 1)]}
+            champions={new Set(['a'])}
+            challenges={[{ ...ch('5', 'b', 'me', 'opponent', 3, null), subject: 'mix', question_ids: ['phy-1', 'eng-2', 'chem-3', 'phy-4', 'eng-5'] }, ch('1', 'a', 'me', 'opponent', 4, null), ch('2', 'me', 'c', 'opponent', 3, null), ch('3', 'me', 'a', 'done', 5, 2), ch('4', 'b', 'me', 'done', 4, 1)]}
           />
         </Shell>
       )

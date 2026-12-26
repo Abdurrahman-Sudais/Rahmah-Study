@@ -1,11 +1,12 @@
 import Link from 'next/link'
 import { stateFor, winnerOf, type ChallengeRow, type Player } from '@/lib/compete-data'
-import { XP, type BoardRow, type Period } from '@/lib/compete'
+import { challengeLabel, XP, type BoardRow, type Period } from '@/lib/compete'
 import { Avatar } from '@/components/ui/Avatar'
 import { ButtonLink } from '@/components/ui/Button'
 import { NeedsInternet } from '@/components/Offline'
+import { VerifiedBadge } from '@/components/ui/VerifiedBadge'
 import { cx } from '@/lib/cx'
-import { SUBJECT_LABEL, type Subject, type TestSubject } from '@/lib/types'
+import type { Subject } from '@/lib/types'
 import { ChallengeButton, DeclineButton } from '@/app/(app)/compete/CompeteClient'
 
 const MEDAL: Record<number, string> = { 1: '🥇', 2: '🥈', 3: '🥉' }
@@ -17,6 +18,7 @@ export function CompeteView({
   players,
   challenges,
   subjects,
+  champions = new Set<string>(),
 }: {
   period: Period
   uid: string
@@ -25,10 +27,13 @@ export function CompeteView({
   challenges: ChallengeRow[]
   /** Subjects with enough questions for a challenge. */
   subjects?: readonly Subject[]
+  /** Who is first this week: they get the blue tick. */
+  champions?: Set<string>
 }) {
   const me = players.get(uid)
   const nameOf = (id: string) => players.get(id)?.name ?? 'A student'
   const other = (c: ChallengeRow) => (c.challenger === uid ? c.opponent : c.challenger)
+  const badge = (id: string) => (champions.has(id) ? <VerifiedBadge /> : null)
 
   const now = new Date()
   const yourTurn = challenges.filter((c) => stateFor(c, uid, now) === 'your-turn')
@@ -55,14 +60,16 @@ export function CompeteView({
                 <div className="flex min-w-0 flex-1 items-center gap-3">
                   <Avatar name={nameOf(other(c))} url={players.get(other(c))?.avatarUrl} size={40} />
                   <div className="flex min-w-0 flex-1 flex-col">
-                    <span className="truncate text-body font-semibold">{c.challenger === uid ? `To ${nameOf(c.opponent)}` : nameOf(c.challenger)}</span>
-                    <span className="truncate text-small text-muted">
-                      {c.challenger === uid ? 'Your challenge: play your turn' : 'challenged you'} · {SUBJECT_LABEL[c.subject as TestSubject] ?? 'Quiz'}
+                    <span className="flex min-w-0 items-center text-body font-semibold">
+                      <span className="truncate">{c.challenger === uid ? `To ${nameOf(c.opponent)}` : nameOf(c.challenger)}</span>
+                      {badge(other(c))}
                     </span>
+                    <span className="truncate text-small text-muted">{c.challenger === uid ? 'Your challenge: play your turn' : 'challenged you'}</span>
+                    <span className="mt-1 w-fit max-w-full rounded-full bg-mint px-2.5 py-0.5 text-caption text-primary break-words">{challengeLabel(c)}</span>
                   </div>
                 </div>
                 <div className="flex shrink-0 justify-end gap-2">
-                  {c.opponent === uid && <DeclineButton id={c.id} />}
+                  {c.opponent === uid && !c.o_started_at && <DeclineButton id={c.id} />}
                   <ButtonLink href={`/compete/${c.id}`} variant="primary">
                     Play
                   </ButtonLink>
@@ -110,8 +117,9 @@ export function CompeteView({
                   <Link href={`/compete/u/${r.id}`} className="-my-1 flex min-w-0 flex-1 items-center gap-3 rounded-md py-1 hover:opacity-80">
                     <Avatar name={r.name} url={r.avatarUrl} size={40} />
                     <div className="flex min-w-0 flex-1 flex-col">
-                      <span className="flex min-w-0 text-body font-semibold">
+                      <span className="flex min-w-0 items-center text-body font-semibold">
                         <span className="truncate">{r.name}</span>
+                        {badge(r.id)}
                         {mine && <span className="shrink-0 font-normal text-muted">&nbsp;(you)</span>}
                       </span>
                       <span className="truncate text-small text-muted">
@@ -121,7 +129,7 @@ export function CompeteView({
                   </Link>
                   {!mine && (
                     <NeedsInternet>
-                      <ChallengeButton opponentId={r.id} opponentName={r.name} subjects={subjects} />
+                      <ChallengeButton opponentId={r.id} opponentName={r.name} subjects={subjects} theirSubjects={players.get(r.id)?.subjects ?? null} mySubjects={me?.subjects ?? null} />
                     </NeedsInternet>
                   )}
                 </li>
@@ -151,7 +159,7 @@ export function CompeteView({
                     <div className="flex min-w-0 flex-1 flex-col">
                       <span className={cx('truncate text-body font-semibold', won && 'text-primary')}>{label}</span>
                       <span className="truncate text-small text-muted">
-                        vs {nameOf(other(c))} · {SUBJECT_LABEL[c.subject as TestSubject] ?? 'Quiz'}
+                        vs {nameOf(other(c))} · {challengeLabel(c)}
                       </span>
                     </div>
                     {w && (

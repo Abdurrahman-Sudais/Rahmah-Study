@@ -13,7 +13,7 @@ import { QuestionImage } from '@/components/test/QuestionImage'
 type Result = { picked: Choice; correct: boolean; answer: Choice }
 
 /** Start screen, then one question at a time against a shared clock. Each answer is checked straight away. */
-export function ChallengePlay({ id, opponentName, resumed, seconds }: { id: string; opponentName: string; resumed: boolean; seconds: number }) {
+export function ChallengePlay({ id, opponentName, resumed, seconds, decline }: { id: string; opponentName: string; resumed: boolean; seconds: number; decline?: React.ReactNode }) {
   const router = useRouter()
   const [questions, setQuestions] = useState<PublicQuestion[] | null>(null)
   const [left, setLeft] = useState<number>(seconds)
@@ -117,6 +117,7 @@ export function ChallengePlay({ id, opponentName, resumed, seconds }: { id: stri
         >
           {pending ? 'Loading…' : resumed ? 'Carry on' : 'Start'}
         </Button>
+        {decline}
       </div>
     )
   }

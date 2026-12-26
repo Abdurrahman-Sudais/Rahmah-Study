@@ -57359,5 +57359,3202 @@
       },
       "answer": "C"
     }
+  ],
+  "economics": [
+    {
+      "id": "eco-001",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "The term ceteris paribus implies that",
+      "options": {
+        "A": "resources are scarce",
+        "B": "human problems can be solved",
+        "C": "all factors are fully utilized",
+        "D": "human beings are unpredictable"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-002",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "A major disadvantage of socialist economy is that",
+      "options": {
+        "A": "corruption is rampant",
+        "B": "consumer's sovereignty is lost",
+        "C": "income inequality is entrenched",
+        "D": "there is high level of unemployment"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-003",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "Which of the following set of statistical tools is used for further economic analysis",
+      "options": {
+        "A": "The median and standard deviation",
+        "B": "The mean and mode",
+        "C": "The mean and standard deviation",
+        "D": "The mode and median"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-004",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "If income rises from ₦2000 to ₦4000 and quantity demanded increases from 80units to 120units, find the income elasticity of demand.",
+      "options": {
+        "A": "0.5",
+        "B": "2",
+        "C": "2.5",
+        "D": "0"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-005",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "If the demand for one commodity excludes another, it is said to be",
+      "options": {
+        "A": "competitive demand",
+        "B": "composite demand",
+        "C": "derived demand",
+        "D": "complementary demand"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-006",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "Utility maximization occurs when one of the following conditions is attained",
+      "options": {
+        "A": "MU = deltaTu/deltaQ",
+        "B": "MUx/Px = MUy/Py",
+        "C": "Px = PU/(Uy.MUx)",
+        "D": "MUx/Py = Pxy/MUxy"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-007",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "An upward movement along the same supply curve result in",
+      "options": {
+        "A": "an increase in supply",
+        "B": "a decrease in price",
+        "C": "an decrease in quantity supplied",
+        "D": "an increase in quantity supplied"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-008",
+      "subject": "economics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "Given the supply function: p = 1/4(Qs +10) when p = ₦10. What is Qs?",
+      "options": {
+        "A": "30",
+        "B": "20",
+        "C": "15",
+        "D": "50"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-009",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "One factor that does not determine the demand for a commodity is the;",
+      "options": {
+        "A": "Taste of the consumer",
+        "B": "Price of related commodities",
+        "C": "Price of the commodity",
+        "D": "Change in production technology."
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-010",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "If a commodity has no close substitute, its demand will most likely be;",
+      "options": {
+        "A": "Elastic",
+        "B": "Perfectly elastic",
+        "C": "Fairly elastic",
+        "D": "Perfectly inelastic"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-011",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "When demand increases and supply is constant, equilibrium",
+      "options": {
+        "A": "Quantity will rise",
+        "B": "Price will remain constant",
+        "C": "Price will fall",
+        "D": "Quantity will decrease"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-012",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "When output is zero, total variable cost",
+      "options": {
+        "A": "increases slowly",
+        "B": "is zero",
+        "C": "increases rapidly",
+        "D": "is negative"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-013",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "The effects of adopting a new technology in a country on its production possibility curve (PPC) will be shown by",
+      "options": {
+        "A": "movement along the ppc",
+        "B": "movement within the ppc",
+        "C": "inward shift of the ppc",
+        "D": "outward shift of the ppc"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-014",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "The U shape of the marginal and Average cost curves can be best explained in terms of the law of",
+      "options": {
+        "A": "Increasing returns",
+        "B": "Demand and law of supply",
+        "C": "Variable proportion",
+        "D": "Diminishing marginal utility"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-015",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "Government can enhance industrialization by",
+      "options": {
+        "A": "encouraging foreign firms to compete with domestic firms",
+        "B": "establishing many industrial estates",
+        "C": "ensuring that local industries pay more taxes",
+        "D": "discouraging international trade"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-016",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "Real wages are likely to decline, if the prices of goods and services",
+      "options": {
+        "A": "Rises at a rate higher than that of nominal wages",
+        "B": "Rises at a rate lower than that of nominal wages",
+        "C": "And nominal wages rise at the same rate",
+        "D": "And nominal wages remain constant"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-017",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "The best indicator of the value of money in an economy is the;",
+      "options": {
+        "A": "effective supply",
+        "B": "effective demand",
+        "C": "consumer income",
+        "D": "price level"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-018",
+      "subject": "economics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "A type of tax which is usually regressive is",
+      "options": {
+        "A": "income tax",
+        "B": "company tax",
+        "C": "value added tax",
+        "D": "pay-as-you-earn tax"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-019",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "A rightward shift in the supply curve followed by a rightward shift in the demand curve will lead to",
+      "options": {
+        "A": "a fall in equilibrium price and an increase in equilibrium quantity",
+        "B": "a rise in equilibrium price and a decrease in equilibrium quantity",
+        "C": "a rise in equilibrium quantity",
+        "D": "a rise in equilibrium price"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-020",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "Given that the elasticity of demand for a commodity is 2.5, the percentage change in quantity demanded as a result of 10% change in its price is",
+      "options": {
+        "A": "4.0%",
+        "B": "0.40%",
+        "C": "25.0%",
+        "D": "2.5%"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-021",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "One of the following is included in the calculation of Gross National Product and not Net National Product",
+      "options": {
+        "A": "depreciation",
+        "B": "personal income tax",
+        "C": "interest on the national debt",
+        "D": "indirect business tax"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-022",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "Gross Domestic Product (GDP) is given by",
+      "options": {
+        "A": "GDP = C+I+G-X+M",
+        "B": "GDP = C+I+G+(X-M)",
+        "C": "GDP = C+I+G-M",
+        "D": "GDP = C+I+G-X"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-023",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "In a given set of data, if the variance is 25, what is the standard deviation?",
+      "options": {
+        "A": "45",
+        "B": "5",
+        "C": "10",
+        "D": "12"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-024",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "Economic growth can be defined as",
+      "options": {
+        "A": "a rapid and sustained rise in real output per head",
+        "B": "an increase in technology only",
+        "C": "insufficiency in food production",
+        "D": "a rise in real income per head"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-025",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "The purchasing power of the Naira will fall when",
+      "options": {
+        "A": "workers are retrenched",
+        "B": "the colour of the Naira is changed",
+        "C": "there is inflation",
+        "D": "there is deflation"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-026",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "The value of money is affected by",
+      "options": {
+        "A": "consumer's income",
+        "B": "general price level",
+        "C": "level of production",
+        "D": "equilibrium price"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-027",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "The mean of the following scores 30, 32, 34, 36, 38, 40 and 42 is 36, what is the mean deviation?",
+      "options": {
+        "A": "4.21",
+        "B": "3.24",
+        "C": "3.43",
+        "D": "4.54"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-028",
+      "subject": "economics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "The growth of a country's population is affected by",
+      "options": {
+        "A": "number of birth per thousand of the population",
+        "B": "number of people willing to be counted",
+        "C": "the amount of money in circulation",
+        "D": "the number of men in the population"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-029",
+      "subject": "economics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "A production possibility curve shows?",
+      "options": {
+        "A": "How much of the resources of society are used to produce a particular commodity",
+        "B": "The rate of inflation",
+        "C": "The rate of unemployment in the country",
+        "D": "The various combinations of two commodities that can be produced"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-030",
+      "subject": "economics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "The study of economic behavior of individual decision-making units (consumers, resources owners and business firms) in a free-enterprise economy is known as?",
+      "options": {
+        "A": "Micro economic",
+        "B": "Macro economic",
+        "C": "Production",
+        "D": "Indifference curve"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-031",
+      "subject": "economics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "Which of the following best describes the concept of opportunity cost?",
+      "options": {
+        "A": "A special bargain or scale at below market price",
+        "B": "Cost of input tends to go up as we use more of them",
+        "C": "Goods that are not produced in order to produce more of another good",
+        "D": "A cost that constantly decreases"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-032",
+      "subject": "economics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "Market is defined as?",
+      "options": {
+        "A": "One geographical location where people meet to buy and sell",
+        "B": "The demand and supply of goods and services",
+        "C": "A group of people whose sole interest is to make profit",
+        "D": "Any organizational framework which links the buyers and sellers of a goods and services"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-033",
+      "subject": "economics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "The additional revenue obtained by using one more unit of a factor is called?",
+      "options": {
+        "A": "Marginal product",
+        "B": "Additional product",
+        "C": "Marginal revenue product",
+        "D": "Average product"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-034",
+      "subject": "economics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "If a goods is an inferior goods, then",
+      "options": {
+        "A": "it is also necessarily a giffen goods",
+        "B": "the quantity of the goods demanded varies inversely with its price",
+        "C": "its income elastic of demand is negative",
+        "D": "the poor buy the goods only out of habit"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-035",
+      "subject": "economics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "An increase in supply will lower price unless",
+      "options": {
+        "A": "supply is perfectly inelastic",
+        "B": "demand is perfectly elastic",
+        "C": "it is followed by an increase in demand",
+        "D": "demand is highly inelastic"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-036",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "The major role of NDIC is to",
+      "options": {
+        "A": "insure bank deposits",
+        "B": "ensure adequate capitalisation of insurance companies",
+        "C": "accept customers' deposits",
+        "D": "regulate the activities of insurance companies"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-037",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "A major feature of an underdeveloped economy is",
+      "options": {
+        "A": "low level of standard of living",
+        "B": "low rate of population growth",
+        "C": "low level of unemployment",
+        "D": "excess capacity utilization"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-038",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "A major effect of a long distribution chain is",
+      "options": {
+        "A": "a scarcity of commodity",
+        "B": "high retail prices",
+        "C": "low producer earnings",
+        "D": "low retail prices"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-039",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "Given that Qd = 20 - 4P and Qs = 6P + 12, the equilibrium quantity is",
+      "options": {
+        "A": "16.8",
+        "B": "30.2",
+        "C": "20.8",
+        "D": "14.2"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-040",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "The full meaning of IMF is",
+      "options": {
+        "A": "International Monetary Fund",
+        "B": "International Mortgage Fund",
+        "C": "International Monetary Financing",
+        "D": "International Military Force"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-041",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "Excise duty is levied on",
+      "options": {
+        "A": "local products",
+        "B": "luxury goods",
+        "C": "total population",
+        "D": "working population"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-042",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "One of the functions of ECOWAS is to",
+      "options": {
+        "A": "determine prices of exports",
+        "B": "redistribute income among citizens",
+        "C": "provide employment for citizens of member nations",
+        "D": "provide funds for infrastructural development"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-043",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "A budget is defined as a summary of expected expenditure by individual and government",
+      "options": {
+        "A": "records of value of services rendered in a year",
+        "B": "summary of expected income",
+        "C": "summary of value of services rendered in a year",
+        "D": "summary of expected income and expenditure"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-044",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "In perfect competition price is determined by",
+      "options": {
+        "A": "market",
+        "B": "government",
+        "C": "seller",
+        "D": "buyers"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-045",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "An agreement among firms on price and segmentation is termed",
+      "options": {
+        "A": "Collusion",
+        "B": "Cartel",
+        "C": "Haggling",
+        "D": "Specialization"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-046",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "A strategy for curbing unemployment is to",
+      "options": {
+        "A": "increase taxes and decrease government expenditure",
+        "B": "implement government stabilization policy",
+        "C": "increase government expenditure and decrease taxes",
+        "D": "ensure even distribution of job opportunities"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-047",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "An economy in which the whole income is not consumed is referred to as",
+      "options": {
+        "A": "mixed economy",
+        "B": "frugal economy",
+        "C": "capitalist economy",
+        "D": "spend-thrift economy"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-048",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "Geographical distribution of a population is affected by",
+      "options": {
+        "A": "the availability of agricultural land",
+        "B": "low birth rate",
+        "C": "high birth rate",
+        "D": "the availability of skilled manpower"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-049",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "A greater burden of the taxes on essential goods is borne by the",
+      "options": {
+        "A": "Contract workers",
+        "B": "Higher income group",
+        "C": "Lower income group",
+        "D": "Newly recruited workers"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-050",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "Fiscal policy is the government's plan to control aggregate demand by manipulating",
+      "options": {
+        "A": "The structure of production",
+        "B": "Tastes and preferences of consumers",
+        "C": "Revenue and expenditure",
+        "D": "The demand and supply of money"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-051",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "A country achieves economic development when there is",
+      "options": {
+        "A": "A sustained increase in per capita income",
+        "B": "An increase in capacity utilization",
+        "C": "An increase in military expenditure",
+        "D": "An even distribution of goods and services"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-052",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "Merchant bank and commercial bank share the same functions except",
+      "options": {
+        "A": "Accepting deposit",
+        "B": "Providing foreign trade services",
+        "C": "Fixing the exchange rate",
+        "D": "Equipment leasing"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-053",
+      "subject": "economics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "Fixing the price of a commodity below equilibrium will lead to",
+      "options": {
+        "A": "Excess supply",
+        "B": "Excess demand",
+        "C": "An increase in price",
+        "D": "A decrease in price"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-054",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Choice in economic life is necessitated by",
+      "options": {
+        "A": "the need to construct scale of preference",
+        "B": "the opportunity cost of consumption",
+        "C": "unlimited wants",
+        "D": "scarcity of economic resources"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-055",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Which of these is the real cost of satisfying any want in the sense of the alternative that has to be forgone?",
+      "options": {
+        "A": "Variable cost",
+        "B": "Opportunity cost",
+        "C": "Total cost",
+        "D": "Prime cost"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-056",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Under normal circumstances the concept of consumer sovereignty implies that",
+      "options": {
+        "A": "the consumer and not the producer owns the means of production",
+        "B": "the producer and not the consumer determines what is to be produced",
+        "C": "the consumer and not the producer determines what is to be produced",
+        "D": "both the consumer and the producer determine what is to be produced"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-057",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "A firm is at its optimum size when",
+      "options": {
+        "A": "it produces the greatest output at the minimum cost",
+        "B": "it has a motive to increase output",
+        "C": "marginal cost equals marginal revenue",
+        "D": "marginal cost is less than marginal revenue"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-058",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "The degree of specialization is limited by the",
+      "options": {
+        "A": "availability of specialized skills and machinery",
+        "B": "marginal cost exceeding marginal revenue",
+        "C": "extent of the market",
+        "D": "disadvantage of standardization"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-059",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Production in Economics can be defined as",
+      "options": {
+        "A": "totality of producing, buying and consuming",
+        "B": "transformation of raw materials and services in order to provide ultimate utility",
+        "C": "transformation of raw materials and services in order to make maximum profit",
+        "D": "production of goods and services for consumption"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-060",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "A firm achieves least cost in production by substituting factors until",
+      "options": {
+        "A": "their factor prices are equal",
+        "B": "their marginal physical-products are each equal to their factor prices",
+        "C": "their marginal physical products are each zero",
+        "D": "the ratio of their marginal-physical-products equals the ratio of their prices"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-061",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "If a person receives a higher wage than would be necessary to induce him to work, he is said to be receiving",
+      "options": {
+        "A": "rent",
+        "B": "profit",
+        "C": "interest",
+        "D": "surtax income"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-062",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Mobility of labour is NOT affected by",
+      "options": {
+        "A": "optimum size of population",
+        "B": "marriage and family",
+        "C": "regulation of trade unions",
+        "D": "period of training"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-063",
+      "subject": "economics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "A country has a population distribution as shown below.\n\nWhat is the dependency ratio of the country?",
+      "options": {
+        "A": "15:85",
+        "B": "25:60",
+        "C": "40:60",
+        "D": "60:40"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-064",
+      "subject": "economics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "In market economy, the question of what, how and for whom to produce are solved by the",
+      "options": {
+        "A": "elected representatives of the people",
+        "B": "planning committee",
+        "C": "price mechanism",
+        "D": "government"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-065",
+      "subject": "economics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "Economic goods are termed scarce goods when they are",
+      "options": {
+        "A": "not available in sufficient quantities to satisfy all wants for them",
+        "B": "not produced in sufficient quantities to satisfy the effective demand for them",
+        "C": "of high quality",
+        "D": "of primary importance in satisfying the needs of a society"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-066",
+      "subject": "economics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "A school girl who needs a book and mirror, each costing five naira, decides to purchase the book instead of the mirror since she cannot pay for the two at the same time. Determine the real cost of her book.",
+      "options": {
+        "A": "The five naira she spent on the book",
+        "B": "Five naira real cash value",
+        "C": "The mirror",
+        "D": "The book"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-067",
+      "subject": "economics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "Macro-economics is a study of economic science from the point of view of",
+      "options": {
+        "A": "resource markets or production units",
+        "B": "individual producers or consumers",
+        "C": "aggregate of general economy",
+        "D": "companies or individual firms"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-068",
+      "subject": "economics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "In combining inputs x and y, the entrepreneur obtains the maximum output from a given money outlay when",
+      "options": {
+        "A": "MPx = MPy",
+        "B": "Px = Py",
+        "C": "MPx/Px = MPy/Py",
+        "D": "Px/Py = MPx/MPy"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-069",
+      "subject": "economics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "If the price of an item increases by 8% while quantity demanded falls from 1500 units to 1492 units, the demand is said to be",
+      "options": {
+        "A": "perfectly elastic",
+        "B": "inelastic",
+        "C": "elastic",
+        "D": "perfectly inelastic"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-070",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "If the arithmetic mean of 2, 3, 5, 8, Z, 10 and 12 is 7, what is the value of Z?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "7"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-071",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The most important function of agriculture to the Nigeria economy is",
+      "options": {
+        "A": "the guarantee of food security",
+        "B": "technical skill development",
+        "C": "technological development",
+        "D": "industrial development"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-072",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "Given that Qd = 15 - 2P and Qs = 5 + 3P, determine the equilibrium price.",
+      "options": {
+        "A": "₦3.00",
+        "B": "₦5.00",
+        "C": "₦2.00",
+        "D": "₦6.00"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-073",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "Scale of preference is referred to as the",
+      "options": {
+        "A": "choices consumers make",
+        "B": "array of consumer's needs",
+        "C": "consumer preference for luxurious goods",
+        "D": "consumer wants in order of priority"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-074",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "One of the basic assumptions of monopoly is",
+      "options": {
+        "A": "perfect information of the market condition",
+        "B": "the ability to either control price or output",
+        "C": "perfect mobility of factors of production",
+        "D": "large number of buyers and sellers"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-075",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "One of the characteristics of an oligopoly market is that",
+      "options": {
+        "A": "there are many sellers producing homogeneous products",
+        "B": "firms are mutually interdependent in decision-making",
+        "C": "there is completely free entry and exit of firms",
+        "D": "a single firm controls the entire market supply"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-076",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The major advantage of a public limited company over a private limited liability company is",
+      "options": {
+        "A": "limited liability enjoyed by owners",
+        "B": "separate legal entity",
+        "C": "easy transferability of shares",
+        "D": "perpetual existence"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-077",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The main activity in the upstream oil sector in Nigeria is",
+      "options": {
+        "A": "marketing of petroleum products",
+        "B": "distribution of petroleum products",
+        "C": "extraction of crude oil",
+        "D": "refining of crude oil"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-078",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The natural growth of population is calculated as",
+      "options": {
+        "A": "birth rate + death rate",
+        "B": "labour force + dependants",
+        "C": "death rate - birth rate",
+        "D": "birth rate - death rate"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-079",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The study of age structure of a population is important because it",
+      "options": {
+        "A": "determines the exchange rate",
+        "B": "provides the government with statistics on the prevailing interest rate",
+        "C": "reveals the cost of living",
+        "D": "provides the government with statistics on present size of the labour force"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-080",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "Find the range in the following data: 9, 15, 6, 20, 24, 18, 12, 8, 20, 10, 5",
+      "options": {
+        "A": "24",
+        "B": "5",
+        "C": "19",
+        "D": "12"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-081",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "All the following are problems identified with agriculture in west Africa except",
+      "options": {
+        "A": "Land tenure system",
+        "B": "ignorance of the farmers",
+        "C": "use of crude implement",
+        "D": "provision of food for the teeming population"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-082",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "The international cartel formed to stabilize the world oil market is",
+      "options": {
+        "A": "Economic commission for Africa",
+        "B": "Nigerian National Petroleum corporation",
+        "C": "Organization of petroleum exporting countries",
+        "D": "Organization of petroleum importing countries"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-083",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "The total stock of money available for use in an economy is",
+      "options": {
+        "A": "supply of money",
+        "B": "value of money",
+        "C": "demand for money",
+        "D": "attribute of money"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-084",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "All the following are the canons of taxation given by Adam Smith except",
+      "options": {
+        "A": "objective",
+        "B": "economy",
+        "C": "convenience",
+        "D": "certainty"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-085",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "Demand for ostentatious goods is an example of",
+      "options": {
+        "A": "increase in demand",
+        "B": "decrease in quantity demanded",
+        "C": "normal demand",
+        "D": "abnormal demand"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-086",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "A curve joining all points of different combinations of any two inputs which give rise to the same level of output is",
+      "options": {
+        "A": "Demand curve",
+        "B": "Isocost",
+        "C": "Supply curve",
+        "D": "Isoquant"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-087",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "What would encourage the growth of international division of labour?",
+      "options": {
+        "A": "improvement in transport system",
+        "B": "instability in international exchange rate",
+        "C": "Restrictions on the movement of resources",
+        "D": "increase in tariff"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-088",
+      "subject": "economics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "The information that can rank a consumer's preferences is given by",
+      "options": {
+        "A": "Scale of preference",
+        "B": "Indifference map",
+        "C": "Demand schedule",
+        "D": "Supply schedule"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-089",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "The major implication of high dependency ratio on an economy is",
+      "options": {
+        "A": "high capital formation",
+        "B": "vicious cycle of poverty",
+        "C": "low cost of living",
+        "D": "high standard of living"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-090",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "One of the major problems of the agricultural sector in Nigeria is",
+      "options": {
+        "A": "low literacy level of farmers",
+        "B": "small size of farms",
+        "C": "pest attack on crops",
+        "D": "inadequate modern farm implements"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-091",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "Cooperative societies are characterised with",
+      "options": {
+        "A": "divergent interest of members",
+        "B": "limited liability",
+        "C": "free entry and exit",
+        "D": "unlimited size of membership"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-092",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "The marginal propensity to save measures the",
+      "options": {
+        "A": "ratio of change in saving to a change in income",
+        "B": "change in supply as a result of a change in consumption",
+        "C": "ratio of change in consumption to a change in the level of income",
+        "D": "average propensity to consume"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-093",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "Structural unemployment is mainly caused by",
+      "options": {
+        "A": "a change in the consumption pattern",
+        "B": "a change in the business cycle",
+        "C": "decrease in the output level",
+        "D": "seasonal variation"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-094",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "One of the major problems of census in Nigeria is",
+      "options": {
+        "A": "inadequate skilled personnel",
+        "B": "high dependency ratio",
+        "C": "distortion of census figures",
+        "D": "high cost of conducting census"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-095",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "A decrease in government expenditure in an economy will cause general price level to",
+      "options": {
+        "A": "remain constant",
+        "B": "fluctuate",
+        "C": "fall",
+        "D": "rise"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-096",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "In the theory of consumer behaviour, the sum of all marginal utilities is",
+      "options": {
+        "A": "average marginal utility",
+        "B": "the initial marginal utility",
+        "C": "total utility",
+        "D": "diminishing marginal utility"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-097",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "In a pure capitalist economy, the means and forces of production are owned and controlled by the",
+      "options": {
+        "A": "Public and private sectors",
+        "B": "feudal lords",
+        "C": "public sector",
+        "D": "private sector"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-098",
+      "subject": "economics",
+      "source": "JAMB 2015",
+      "exam": "JAMB",
+      "year": 2015,
+      "question": "A factor earning which is paid out as unemployment benefits is referred to as",
+      "options": {
+        "A": "interest rate",
+        "B": "direct taxes",
+        "C": "economic rent",
+        "D": "transfer payment"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-099",
+      "subject": "economics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "The choice of how to produce in a command economy is determined by",
+      "options": {
+        "A": "consumers",
+        "B": "industrialists",
+        "C": "labour unions",
+        "D": "government"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-100",
+      "subject": "economics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "In capitalist economies, questions about what to produce are ultimately answered by",
+      "options": {
+        "A": "available technical skills in the economy",
+        "B": "output decisions of firms",
+        "C": "spending decisions of households",
+        "D": "income level of households"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-101",
+      "subject": "economics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "The best measure of dispersion to determine the tallest tree in a forest is",
+      "options": {
+        "A": "variance",
+        "B": "standard deviation",
+        "C": "mean deviation",
+        "D": "range"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-102",
+      "subject": "economics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "Given that Qd = 40 - 2P and Qs = 6P + 24, calculate the equilibrium price.",
+      "options": {
+        "A": "₦2",
+        "B": "₦36",
+        "C": "₦4",
+        "D": "₦6"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-103",
+      "subject": "economics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "A change in demand for a normal good implies that, there is a",
+      "options": {
+        "A": "shift in the demand curve",
+        "B": "movement along a given demand curve",
+        "C": "change in the price elasticity of demand",
+        "D": "change in the quantity demanded price changes"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-104",
+      "subject": "economics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "If a 10% rise in price causes a 5% decrease in the quantity demanded of a commodity, the elasticity of demand is",
+      "options": {
+        "A": "zero elastic",
+        "B": "elastic",
+        "C": "inelastic",
+        "D": "unitary elastic"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-105",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "An economy in which both the public and private sectors contribute to economic growth is a",
+      "options": {
+        "A": "socialist economy",
+        "B": "mixed economy",
+        "C": "feudal economy",
+        "D": "capitalist economy"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-106",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "If the standard deviation of a given data is 53, what is the variance?",
+      "options": {
+        "A": "2808",
+        "B": "2209",
+        "C": "2082",
+        "D": "2809"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-107",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "Which of the following set of statistical tools is used for further economic analysis?",
+      "options": {
+        "A": "The mean and standard deviation",
+        "B": "The mode and median",
+        "C": "The median and standard deviation",
+        "D": "The mean and mode"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-108",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "An advantage of the range as a measure of dispersion is that it",
+      "options": {
+        "A": "takes all the values into consideration",
+        "B": "is useful for further statistical calculations",
+        "C": "can be used to calculate open-ended distribution",
+        "D": "makes use of all values of observations in a distribution"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-109",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "Find the median of the following set of data: 35, 10, 14, 38, 15, 18, 22, 30 and 28",
+      "options": {
+        "A": "35",
+        "B": "22",
+        "C": "10",
+        "D": "38"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-110",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "An increase in demand without a corresponding change in supply will lead to",
+      "options": {
+        "A": "a decrease in equilibrium price and quantity",
+        "B": "an increase in equilibrium price and a decrease in equilibrium quantity",
+        "C": "a decrease in equilibrium price and an increase in equilibrium quantity",
+        "D": "an increase in equilibrium price and quantity"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-111",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "An increase in the price of a commodity will result in",
+      "options": {
+        "A": "an increase in quantity demanded",
+        "B": "a decrease in demand",
+        "C": "a decrease in the quantity demanded",
+        "D": "an increase in demand"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-112",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "If the price of a bicycle changes from ₦120 to ₦80 and the quantity bought changes from 300 to 500 units, the elasticity of demand for bicycle is",
+      "options": {
+        "A": "1.5",
+        "B": "2.0",
+        "C": "66.7",
+        "D": "0.5"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-113",
+      "subject": "economics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "One of the assumptions of the cardinalist approach is",
+      "options": {
+        "A": "that total utility depends on the quantity of the commodities consumed",
+        "B": "unstable marginal utility of money",
+        "C": "diminishing marginal rate of substitution",
+        "D": "the consistency and transitivity of choice"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-114",
+      "subject": "economics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "A major disadvantage of a socialist economy is that",
+      "options": {
+        "A": "corruption is rampant",
+        "B": "consumers' sovereignty is lost",
+        "C": "income inequality is entrenched",
+        "D": "there is high level of unemployment"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-115",
+      "subject": "economics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "The privatization of public enterprises will lead to efficient management of resources in the economy. This statement can best be described as",
+      "options": {
+        "A": "normative reasoning",
+        "B": "inductive reasoning",
+        "C": "deductive reasoning",
+        "D": "positive reasoning"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-116",
+      "subject": "economics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "The sign of the slope of a graph in economic analysis is important because it",
+      "options": {
+        "A": "shows whether a good is normal or inferior",
+        "B": "shows the relationship between variables",
+        "C": "reveals the magnitude of the change between variables",
+        "D": "helps to determine the unit of measurement of variables"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-117",
+      "subject": "economics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "If the quantity of rice bought decreases from 250 tonnes to 200 tonnes owing to a 2% rise in price, it shows that there is a change in",
+      "options": {
+        "A": "consumers' income",
+        "B": "demand",
+        "C": "consumers' tastes",
+        "D": "quantity demanded"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-118",
+      "subject": "economics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "A rise in income will, ceteris paribus, bring about",
+      "options": {
+        "A": "a movement along the demand curve",
+        "B": "a leftward shift of the demand curve",
+        "C": "a rightward shift of the demand curve",
+        "D": "no effect on the demand curve"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-119",
+      "subject": "economics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "If the price of an item increases by 8% while the quantity demanded falls from 1500 units to 1492 units, the demand is said to be",
+      "options": {
+        "A": "perfectly elastic",
+        "B": "inelastic",
+        "C": "elastic",
+        "D": "perfectly inelastic"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-120",
+      "subject": "economics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "Comparison of interpersonal utility is impossible because",
+      "options": {
+        "A": "utility is measured in utils",
+        "B": "marginal utility is not observable",
+        "C": "utility is subjectively determined",
+        "D": "individual income differ"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-121",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "An effective way of controlling inflation in a mixed economy is",
+      "options": {
+        "A": "increase imports",
+        "B": "increase productivity",
+        "C": "reduce income tax",
+        "D": "ration available output"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-122",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "One of the limitations of PPC assumption is that there is",
+      "options": {
+        "A": "abundant resources",
+        "B": "no indication of technological development",
+        "C": "no recognition of preferred goods for countries",
+        "D": "technical inefficiency"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-123",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "A major disadvantage of the arithmetic mean is that it is",
+      "options": {
+        "A": "affected by extreme values",
+        "B": "not useful for large data",
+        "C": "not suitable for further statistical analysis",
+        "D": "cumbersome to determine the actual value"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-124",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "Demand patterns are determined by the market on the basis of",
+      "options": {
+        "A": "price of the commodity",
+        "B": "scale of preference",
+        "C": "consumer sovereignty",
+        "D": "consumer rationality"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-125",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "A consumer surplus measures the",
+      "options": {
+        "A": "excess of marginal utility over price",
+        "B": "benefits derived from consuming a cheap commodity",
+        "C": "excess of total expenditure over total utility",
+        "D": "difference between marginal utility and marginal cost"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-126",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "The median of an odd-numbered set of scores is the",
+      "options": {
+        "A": "most frequently occurring score",
+        "B": "middle value in the set",
+        "C": "highest value in the set",
+        "D": "arithmetic mean of the set"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-127",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "If demand increases without a change in supply, equilibrium price and quantity will",
+      "options": {
+        "A": "rise",
+        "B": "remain unchanged",
+        "C": "shift inward",
+        "D": "fall"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-128",
+      "subject": "economics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "In the process of production, total output is at maximum when",
+      "options": {
+        "A": "AP > 0",
+        "B": "MP = 0",
+        "C": "MP > 0",
+        "D": "AP = 0"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-129",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "Economics is the study of human behaviour as it relates to the",
+      "options": {
+        "A": "efficient allocation of resources",
+        "B": "operation of companies",
+        "C": "production of goods",
+        "D": "generation of income"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-130",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "A classroom teacher is promoted to the rank of a principal. This is an example of",
+      "options": {
+        "A": "vertical mobility",
+        "B": "lateral mobility",
+        "C": "social mobility",
+        "D": "horizontal mobility"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-131",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "The downturn in the prices of shares on stock markets is a highlight of",
+      "options": {
+        "A": "efficient allocation of resources",
+        "B": "the regulatory nature of the market",
+        "C": "the invisible hand",
+        "D": "consumer rationality"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-132",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "If X = 6 and N = 6, determine the value of Efx.",
+      "options": {
+        "A": "36",
+        "B": "12",
+        "C": "1",
+        "D": "72"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-133",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "The standard deviation of a set of data is",
+      "options": {
+        "A": "always measured from the mode",
+        "B": "always measured from the median",
+        "C": "the most representative of averages",
+        "D": "a measure of dispersion"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-134",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "The mean is the best measure of central tendency because it",
+      "options": {
+        "A": "is not affected by extreme values in a data",
+        "B": "is a balancing point in an observation",
+        "C": "is a midpoint value in an array of data",
+        "D": "can be calculated from incomplete data"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-135",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "The most popular sizes of dresses and shoes are determined by the",
+      "options": {
+        "A": "Range",
+        "B": "mode",
+        "C": "mean",
+        "D": "median"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-136",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "If the demand for a good is more elastic than its supply, the tax burden is borne",
+      "options": {
+        "A": "equally by consumers and producers",
+        "B": "more by consumers",
+        "C": "more by producers",
+        "D": "more by retailers and producers"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-137",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "If the price of a commodity with elastic demand increases, the revenue accruing to the producer will",
+      "options": {
+        "A": "Double",
+        "B": "be constant",
+        "C": "increase",
+        "D": "decrease"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-138",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "An excess demand for beans will result from",
+      "options": {
+        "A": "an increase in the price of beans",
+        "B": "a decrease in the price of beans",
+        "C": "an increase in the supply of beans",
+        "D": "a decrease in the supply of beans"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-139",
+      "subject": "economics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "Consumer surplus tends to be higher when demand is",
+      "options": {
+        "A": "perfectly elastic",
+        "B": "inelastic",
+        "C": "elastic",
+        "D": "unitary elastic"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-140",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "Musa has a choice of buying a shirt, a book and a bag. What is the opportunity cost of buying a book?",
+      "options": {
+        "A": "A bag only",
+        "B": "A book and a bag",
+        "C": "A shirt and a bag",
+        "D": "A shirt only"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-141",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "A typical feature of a market economy is that",
+      "options": {
+        "A": "all producers make profit",
+        "B": "full employment exists",
+        "C": "consumer sovereignty exists",
+        "D": "there is equality of economic agents"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-142",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "The privatization exercise in Nigeria is a move towards a",
+      "options": {
+        "A": "mixed economy",
+        "B": "subsistence economy",
+        "C": "market economy",
+        "D": "command economy"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-143",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "A high rent on land will affect the cost of producing maize",
+      "options": {
+        "A": "positively",
+        "B": "negatively",
+        "C": "at the early stage of production",
+        "D": "at the later stage of production"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-144",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "If the active population is 50 million and unemployed is 5 million, what is the unemployment rate?",
+      "options": {
+        "A": "10%",
+        "B": "45%",
+        "C": "55%",
+        "D": "90%"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-145",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "A cumulative frequency graph is",
+      "options": {
+        "A": "a histogram",
+        "B": "an ogive",
+        "C": "a bar chart",
+        "D": "a pie chart"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-146",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "A movement along the same demand curve is caused by the",
+      "options": {
+        "A": "price of the product",
+        "B": "price of other products",
+        "C": "income of the consumer",
+        "D": "taste of the consumer"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-147",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "The demand curve for a luxury good is",
+      "options": {
+        "A": "negatively sloped",
+        "B": "parallel to the price axis",
+        "C": "parallel to the quantity axis",
+        "D": "positive sloped"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-148",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "Price elasticity of demand is expressed as",
+      "options": {
+        "A": "percentage change in price percentage change in quantity demanded",
+        "B": "percentage change in quantity demanded percentage change in Income",
+        "C": "percentage change in Income percentage change in quantity demanded",
+        "D": "percentage change in quantity demande percentage change in price"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-149",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "A major assumption in cardinal utility theory is that",
+      "options": {
+        "A": "utility is measurable",
+        "B": "utility is not measurable",
+        "C": "total utility equals marginal utility",
+        "D": "total utility is constant"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-150",
+      "subject": "economics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "A supply curve is positively sloped because",
+      "options": {
+        "A": "supply always exceeds demand",
+        "B": "demand always exceeds supply",
+        "C": "price is an incentive to consumers",
+        "D": "price is an incentive to producers"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-151",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "The production possibility curve can be used to explain the underlying concepts of",
+      "options": {
+        "A": "scale of preference and choice",
+        "B": "opportunity cost and choice",
+        "C": "wants and means",
+        "D": "opportunity cost and scale of preference"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-152",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "The deregulation of telecommunication services in Nigeria is a characteristic of",
+      "options": {
+        "A": "command economy",
+        "B": "traditional economy",
+        "C": "market economy",
+        "D": "feudal economy"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-153",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "If the increase in the price of yams is used to estimate the inflation rate, this is an example of",
+      "options": {
+        "A": "deductive reasoning",
+        "B": "inductive reasoning",
+        "C": "normative reasoning",
+        "D": "positive reasoning"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-154",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "If the standard deviation of a given data is 8.2, find its variance.",
+      "options": {
+        "A": "4.1",
+        "B": "67.2",
+        "C": "82.0",
+        "D": "91.8"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-155",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "Use the data below to answer this question.\n\n54, 36, 62, 79, 83, 36, 62, 42, 62 and 42.\n\nCalculate the mean.",
+      "options": {
+        "A": "45.5",
+        "B": "55.6",
+        "C": "55.8",
+        "D": "65.8"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-156",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "Use the data below to answer this question.\n\n54, 36, 62, 79, 83, 36, 62, 42, 62 and 42.\n\nWhat is the modal score?",
+      "options": {
+        "A": "36",
+        "B": "42",
+        "C": "54",
+        "D": "62"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-157",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "A major determinant of the demand for a luxury good is",
+      "options": {
+        "A": "the price of the good",
+        "B": "the price of other good",
+        "C": "the income of consumers",
+        "D": "tastes and fashion"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-158",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "If 100 units and 120 units of commodity X are supplied at ₦80 at different times, it means that there is",
+      "options": {
+        "A": "a change in supply",
+        "B": "a change in the quantity supplied",
+        "C": "an increase in the quantity supplied",
+        "D": "a decrease in the quantity supplied"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-159",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "If income rises from ₦2000 to ₦4000 and quantity demanded increases from 80 units to 120 units, find the income elasticity of demand.",
+      "options": {
+        "A": "0.5",
+        "B": "1.2",
+        "C": "2.5",
+        "D": "4.0"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-160",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "If the demand elasticity coefficient of cars is 0.5, it implies that the demand for petrol is",
+      "options": {
+        "A": "elastic",
+        "B": "perfectly inelastic",
+        "C": "inelastic",
+        "D": "perfectly elastic"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-161",
+      "subject": "economics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "As long as marginal utility is positive, total utility must be",
+      "options": {
+        "A": "negative",
+        "B": "increasing",
+        "C": "zero",
+        "D": "decreasing"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-162",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "One of the ways of correcting a deficit balance of payments is to",
+      "options": {
+        "A": "reduce exports",
+        "B": "revalue a country's currency",
+        "C": "devalue a country's currency",
+        "D": "increase imports"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-163",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "A continuous increase in national income accompanied by the structural transformation of all indices is called",
+      "options": {
+        "A": "economic development",
+        "B": "economic planning",
+        "C": "economic growth",
+        "D": "economic reforms"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-164",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The gains from international trade are shared on the basis of the",
+      "options": {
+        "A": "cost of production of each of the traded goods",
+        "B": "bilateral trade agreements",
+        "C": "quantity produced of each of the traded goods",
+        "D": "terms of trade"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-165",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The minimum number of shareholders for a joint-stock company is",
+      "options": {
+        "A": "7",
+        "B": "4",
+        "C": "3",
+        "D": "2"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-166",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "In a developing economy, productivity is measured by the",
+      "options": {
+        "A": "output per capita",
+        "B": "output growth rate",
+        "C": "capital-output ratio",
+        "D": "output-labour ratio"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-167",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The main objective of WTO is to",
+      "options": {
+        "A": "ensure adequate tariff protection for infant industries",
+        "B": "help countries with chronic balance of payments problems",
+        "C": "provide a mechanism for tariff reductions",
+        "D": "help debtor nations solve their problems"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-168",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The survival of a partnership depends on",
+      "options": {
+        "A": "the goodwill of the partners",
+        "B": "political stability",
+        "C": "access to finance",
+        "D": "the managerial ability of the partners"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-169",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "A firm operating at full capacity will have a",
+      "options": {
+        "A": "fairly elastic supply curve",
+        "B": "perfectly inelastic supply curve",
+        "C": "fairly inelastic supply curve",
+        "D": "perfectly elastic supply curve"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-170",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The choice of what to produce in a command economy is determined by",
+      "options": {
+        "A": "the government and labour unions",
+        "B": "industrial establishments",
+        "C": "the central government",
+        "D": "labour unions"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-171",
+      "subject": "economics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The range is used to",
+      "options": {
+        "A": "calculate the standard deviation",
+        "B": "measure the difference between the mean and the mode",
+        "C": "determine the spread of a set of data",
+        "D": "estimate the mean from grouped data"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-172",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "Product differentiation in monopolistic competition refers to a situation where",
+      "options": {
+        "A": "only one firm produces a particular commodity",
+        "B": "firms produce identical products which are perfect substitutes",
+        "C": "firms produce similar but not identical products which are close substitutes",
+        "D": "government fixes the type of product each firm should produce"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-173",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "A firm is said to have attained optimum size when it",
+      "options": {
+        "A": "produces at the lowest possible average cost",
+        "B": "employs the largest number of workers",
+        "C": "produces the maximum possible output regardless of cost",
+        "D": "earns the highest total revenue"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-174",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "Gross National Product (GNP) differs from Gross Domestic Product (GDP) because GNP includes",
+      "options": {
+        "A": "only output produced within the country's borders",
+        "B": "net income earned from abroad by citizens and firms of the country",
+        "C": "government expenditure only",
+        "D": "depreciation of capital"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-175",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "The main function of a central bank in an economy is to",
+      "options": {
+        "A": "accept deposits from the general public",
+        "B": "act as banker to commercial banks and regulate the money supply",
+        "C": "grant loans to individual traders",
+        "D": "engage in foreign trade on behalf of citizens"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-176",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "If a 10% fall in the price of a commodity leads to a 25% increase in quantity demanded, the demand for the commodity is",
+      "options": {
+        "A": "perfectly inelastic",
+        "B": "unitary elastic",
+        "C": "elastic",
+        "D": "perfectly elastic"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-177",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "Over-population exists in a country when",
+      "options": {
+        "A": "the population is increasing at a very fast rate",
+        "B": "the population exceeds the optimum level given the available resources",
+        "C": "there are more males than females",
+        "D": "the birth rate exceeds the death rate"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-178",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "The theory of comparative cost advantage states that a country should specialize in producing and exporting the commodity in which it has",
+      "options": {
+        "A": "absolute advantage over other countries",
+        "B": "the least opportunity cost of production relative to other commodities",
+        "C": "the largest labour force",
+        "D": "complete self-sufficiency"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-179",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "A tax is said to be progressive when",
+      "options": {
+        "A": "the rate of tax decreases as income increases",
+        "B": "the rate of tax increases as income increases",
+        "C": "the same rate of tax is charged irrespective of income",
+        "D": "only the rich pay tax"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-180",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "A profit-maximizing monopolist should produce within the range where his demand is",
+      "options": {
+        "A": "inelastic",
+        "B": "elastic",
+        "C": "infinitely elastic",
+        "D": "unitarily elastic"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-181",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "The savings deposit in a commercial bank is called",
+      "options": {
+        "A": "capital",
+        "B": "fund",
+        "C": "near money",
+        "D": "call money"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-182",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "The regulatory authority of the capital market in Nigeria is the",
+      "options": {
+        "A": "Central Bank",
+        "B": "Securities and Exchange Commission",
+        "C": "Nigerian Deposit Insurance Corporation",
+        "D": "Stock Exchange Market"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-183",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "In the long run, the equilibrium point of a monopolistic firm is a point where the",
+      "options": {
+        "A": "marginal cost curve is tangential to the average fixed cost curve",
+        "B": "demand curve is tangential to the average variable cost curve",
+        "C": "supply curve is tangential to the marginal cost curve",
+        "D": "demand curve is tangential to the average cost curve"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-184",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "Given that Y = C + I, where C = 50 + 0.75Y and I = ₦45m, what is the equilibrium level of income?",
+      "options": {
+        "A": "₦380m",
+        "B": "₦20 m",
+        "C": "₦180 m",
+        "D": "₦200 m"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-185",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "Above full employment level, an expansionary monetary policy will lead to a",
+      "options": {
+        "A": "fall in aggregate demand",
+        "B": "decrease in aggregate supply",
+        "C": "fall in the inflation rate",
+        "D": "rise in the inflation rate"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-186",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "A major assumption in a perfectly competitive market is that",
+      "options": {
+        "A": "the number of buyers and sellers is small",
+        "B": "individuals cannot influence prices",
+        "C": "the quality of products remains the same",
+        "D": "prices will always remain constant"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-187",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "A discount house is a market where",
+      "options": {
+        "A": "various bills are exchanged",
+        "B": "short-term and medium-term loans are obtained",
+        "C": "shares are bought and sold",
+        "D": "short-term loans are obtained"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-188",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "Idle cash balances are held for",
+      "options": {
+        "A": "planned purchases",
+        "B": "the purchase of bonds",
+        "C": "the purchase of shares",
+        "D": "unplanned purchases"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-189",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "If budget deficits are financed by borrowing, the crowding-out effect can be offset by an increase in",
+      "options": {
+        "A": "savings",
+        "B": "interest rates",
+        "C": "government expenditure",
+        "D": "exchange rates"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-190",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "The difference between payments and receipts for visible trade is called",
+      "options": {
+        "A": "current balance",
+        "B": "balance of trade",
+        "C": "balance of payments",
+        "D": "bilateral trade"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-191",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "One of the causes of the present high rate of inflation in Nigeria is",
+      "options": {
+        "A": "increasing factor costs",
+        "B": "exchange rate appreciation",
+        "C": "increasing budget surplus",
+        "D": "high capacity utilization"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-192",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "A major reason for having national development plans is to",
+      "options": {
+        "A": "involve people in national programmes",
+        "B": "make government spend more on production",
+        "C": "ensure that more citizens are involved in planning",
+        "D": "ensure efficient use of available resources"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-193",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "When the importation of a commodity is limited to a definite quantity, the trade control means used is known as",
+      "options": {
+        "A": "quotas",
+        "B": "tax relief",
+        "C": "devaluation",
+        "D": "exchange control"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-194",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "The excess of aggregate expenditure over full employment level of output is referred to as",
+      "options": {
+        "A": "GNP gap",
+        "B": "deflationary gap",
+        "C": "recessionary gap",
+        "D": "inflationary gap"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-195",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "The number of shareholders in a private limited liability company ranges from",
+      "options": {
+        "A": "two to twenty",
+        "B": "two to fifty",
+        "C": "two to seven",
+        "D": "two to three"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-196",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "The European Union was formed to",
+      "options": {
+        "A": "finance development projects in member nations",
+        "B": "promote economic integration in non-member countries",
+        "C": "assist countries to achieve their economic goals",
+        "D": "promote free trade within member nations"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-197",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "The tax levied on goods and services at each stage of production is",
+      "options": {
+        "A": "VAT",
+        "B": "PAYE",
+        "C": "surtax",
+        "D": "ad valorem tax"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-198",
+      "subject": "economics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "A country is said to have absolute advantage when she",
+      "options": {
+        "A": "can sell to other countries without buying from them",
+        "B": "has a higher opportunity cost in the production of a good",
+        "C": "has a lower opportunity cost in the production of a good",
+        "D": "can produce more of any good with fewer resources"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-199",
+      "subject": "economics",
+      "source": "WAEC 2012",
+      "exam": "WAEC",
+      "year": 2012,
+      "question": "Human wants are",
+      "options": {
+        "A": "Limited",
+        "B": "scarce",
+        "C": "unlimited",
+        "D": "in grades"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-200",
+      "subject": "economics",
+      "source": "WAEC 2012",
+      "exam": "WAEC",
+      "year": 2012,
+      "question": "The difference between the money cost and the real cost of any item is that",
+      "options": {
+        "A": "real cost is the alternative forgone while the money cost is the actual amount paid for buying the item",
+        "B": "the real cost is the opportunity cost, while the money cost is the marginal cost",
+        "C": "money cost is the opportunity cost, while the real cost is the actual cost in monetary terms",
+        "D": "money cost is always greater than real cost"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-201",
+      "subject": "economics",
+      "source": "WAEC 2010",
+      "exam": "WAEC",
+      "year": 2010,
+      "question": "The following are examples of economic goods except",
+      "options": {
+        "A": "bottled water",
+        "B": "air",
+        "C": "household utensils",
+        "D": "shelter"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-202",
+      "subject": "economics",
+      "source": "WAEC 2010",
+      "exam": "WAEC",
+      "year": 2010,
+      "question": "A tent-making factory offers",
+      "options": {
+        "A": "personal services",
+        "B": "indirect services",
+        "C": "social services",
+        "D": "reflex services"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-203",
+      "subject": "economics",
+      "source": "WAEC 2007",
+      "exam": "WAEC",
+      "year": 2007,
+      "question": "The three principal economic units in any system are",
+      "options": {
+        "A": "trade, industry and banking",
+        "B": "workers, consumers and shareholder",
+        "C": "households, firms and government",
+        "D": "companies, industry and plants"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-204",
+      "subject": "economics",
+      "source": "WAEC 2007",
+      "exam": "WAEC",
+      "year": 2007,
+      "question": "The satisfaction derived from the use of a commodity is its",
+      "options": {
+        "A": "demand",
+        "B": "elasticity",
+        "C": "wealth",
+        "D": "utility"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-205",
+      "subject": "economics",
+      "source": "WAEC 2006",
+      "exam": "WAEC",
+      "year": 2006,
+      "question": "The study of Economics enables individuals to",
+      "options": {
+        "A": "change jobs.",
+        "B": "evade taxes.",
+        "C": "accumulate huge wealth",
+        "D": "make national decision"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-206",
+      "subject": "economics",
+      "source": "WAEC 2006",
+      "exam": "WAEC",
+      "year": 2006,
+      "question": "Most of the problems of economies arise as a result of",
+      "options": {
+        "A": "demands for scarce resource",
+        "B": "increase in the demand for more goods and services.",
+        "C": "the desire of producers to supply more goods and services.",
+        "D": "the need to reduce the level of poverty."
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-207",
+      "subject": "economics",
+      "source": "WAEC 2005",
+      "exam": "WAEC",
+      "year": 2005,
+      "question": "Economic activities are undertaken to solve the problem of",
+      "options": {
+        "A": "consumption",
+        "B": "opportunity cost",
+        "C": "production",
+        "D": "scarcity"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-208",
+      "subject": "economics",
+      "source": "WAEC 2005",
+      "exam": "WAEC",
+      "year": 2005,
+      "question": "Farming, mining and fishing are",
+      "options": {
+        "A": "primary production",
+        "B": "secondary production",
+        "C": "tertiary production",
+        "D": "intermediate production"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-209",
+      "subject": "economics",
+      "source": "WAEC 2004",
+      "exam": "WAEC",
+      "year": 2004,
+      "question": "Which of the following is an economic activity?",
+      "options": {
+        "A": "Attending a town’s meeting",
+        "B": "A visit to the stadium",
+        "C": "Payment of school fee",
+        "D": "Arresting a petty thief"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-210",
+      "subject": "economics",
+      "source": "WAEC 2004",
+      "exam": "WAEC",
+      "year": 2004,
+      "question": "The reward for land as a factor of production is",
+      "options": {
+        "A": "interest",
+        "B": "rent",
+        "C": "dividend",
+        "D": "wages"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "eco-211",
+      "subject": "economics",
+      "source": "WAEC 2003",
+      "exam": "WAEC",
+      "year": 2003,
+      "question": "Economic as a field of study is a",
+      "options": {
+        "A": "pure science",
+        "B": "political science",
+        "C": "social science",
+        "D": "physical science"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-212",
+      "subject": "economics",
+      "source": "WAEC 2003",
+      "exam": "WAEC",
+      "year": 2003,
+      "question": "The three major agents of an economic system are the",
+      "options": {
+        "A": "consumers, workers and producers",
+        "B": "markets, telecommunication and banks",
+        "C": "schools, hospitals and universities",
+        "D": "individuals, firms and government"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-213",
+      "subject": "economics",
+      "source": "WAEC 2001",
+      "exam": "WAEC",
+      "year": 2001,
+      "question": "Economic problems arise because",
+      "options": {
+        "A": "resources are scarce relative to wants",
+        "B": "man is insatiable",
+        "C": "money is scarce",
+        "D": "man engages in too many economic activities"
+      },
+      "answer": "A"
+    }
   ]
 }

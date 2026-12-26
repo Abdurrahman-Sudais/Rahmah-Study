@@ -28,6 +28,9 @@ export function TestRunner({ name }: { name: string }) {
   const dialogRef = useRef<HTMLDialogElement>(null)
   const headingRef = useRef<HTMLHeadingElement>(null)
   const submittingRef = useRef(false)
+  const leaveRef = useRef<HTMLDialogElement>(null)
+  const leavingRef = useRef(false)
+  const [reachable, setReachable] = useState(false) // online, but the server didn't answer
   const testRef = useRef<StoredTest | null>(null)
   testRef.current = test
 
@@ -44,6 +47,7 @@ export function TestRunner({ name }: { name: string }) {
     if (!t || submittingRef.current) return
     submittingRef.current = true
     dialogRef.current?.close()
+    leaveRef.current?.close()
     setPhase('submitting')
     if (t.offline) {
       // Taken offline: mark it on the phone now, queue it for the server, show the result straight away.
@@ -78,7 +82,9 @@ export function TestRunner({ name }: { name: string }) {
       return
     }
     try {
+      // Never leave her staring at "Marking…": give up after 30 seconds and keep the test on the phone.
       const res = await fetch('/api/test/submit', {
+        signal: AbortSignal.timeout(30_000),
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ token: t.token, answers: t.answers, durationS: Math.round((Date.now() - t.clientStartedAt) / 1000) }),
@@ -92,7 +98,9 @@ export function TestRunner({ name }: { name: string }) {
       router.replace(`/results/${data.attemptId}`)
     } catch (e) {
       submittingRef.current = false
-      if (!navigator.onLine || e instanceof TypeError) {
+      const timedOut = e instanceof DOMException && (e.name === 'TimeoutError' || e.name === 'AbortError')
+      if (!navigator.onLine || e instanceof TypeError || timedOut) {
+        setReachable(navigator.onLine)
         // Network dropped: keep everything on the device and retry when the connection returns.
         const queued = { ...t, pendingSubmit: true }
         saveTest(queued)
@@ -123,6 +131,28 @@ export function TestRunner({ name }: { name: string }) {
     setAnnounce('Time is up. Submitting your answers.')
     submit()
   }, [submit])
+
+  // The phone's back button asks first instead of quietly leaving the test. A same-URL history entry sits on top
+  // while the test runs; pressing back pops it, and we put it back and ask.
+  const loaded = test !== null
+  useEffect(() => {
+    if (!loaded) return
+    if (!window.history.state?.testGuard) window.history.pushState({ testGuard: true }, '')
+    const onPop = () => {
+      if (leavingRef.current || submittingRef.current) return
+      window.history.pushState({ testGuard: true }, '')
+      dialogRef.current?.close()
+      if (!leaveRef.current?.open) leaveRef.current?.showModal()
+    }
+    window.addEventListener('popstate', onPop)
+    return () => window.removeEventListener('popstate', onPop)
+  }, [loaded])
+
+  const leave = useCallback(() => {
+    leavingRef.current = true
+    leaveRef.current?.close()
+    router.replace('/practice')
+  }, [router])
 
   // Retry a queued submission as soon as she's back online.
   useEffect(() => {
@@ -233,7 +263,15 @@ export function TestRunner({ name }: { name: string }) {
             <Icon name="wifi_off" size={22} className="mt-0.5 shrink-0 text-muted" />
             <div className="flex flex-1 flex-col gap-2">
               <p className="text-body">
-                <strong>You’re offline, {name}.</strong> Your answers are safe on this phone and will be submitted as soon as you’re back online.
+                {reachable ? (
+                  <>
+                    <strong>Couldn’t reach Prep Room, {name}.</strong> Your answers are safe on this phone. Tap below to try again.
+                  </>
+                ) : (
+                  <>
+                    <strong>You’re offline, {name}.</strong> Your answers are safe on this phone and will be submitted as soon as you’re back online.
+                  </>
+                )}
               </p>
               <Button variant="secondary" className="self-start" onClick={submit}>
                 Try again now
@@ -336,6 +374,34 @@ export function TestRunner({ name }: { name: string }) {
             </Button>
             <Button variant="primary" size="lg" className="sm:flex-1" onClick={submit}>
               Submit now
+            </Button>
+          </div>
+        </div>
+      </dialog>
+
+      <dialog
+        ref={leaveRef}
+        aria-labelledby="leave-title"
+        aria-describedby="leave-desc"
+        className="m-auto w-[calc(100%-32px)] max-w-[420px] rounded-md border border-border bg-surface p-0 text-ink backdrop:bg-black/50"
+      >
+        <div className="flex flex-col gap-4 p-6">
+          <h2 id="leave-title" className="text-h2">
+            Leave this test, {name}?
+          </h2>
+          <p id="leave-desc" className="text-body text-muted">
+            You’ve answered {answered} of {total}. Your answers stay saved on this phone and the clock keeps running, so you can
+            come back to it from Practise. Or submit it now to see your score.
+          </p>
+          <div className="flex flex-col gap-3">
+            <Button variant="primary" size="lg" onClick={() => leaveRef.current?.close()} autoFocus>
+              Keep going
+            </Button>
+            <Button variant="secondary" size="lg" onClick={submit}>
+              Submit now
+            </Button>
+            <Button variant="danger" size="lg" onClick={leave}>
+              Leave test
             </Button>
           </div>
         </div>

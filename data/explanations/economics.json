@@ -1,0 +1,1250 @@
+{
+ "eco-002": {
+  "why": "In socialism the state decides what is produced and at what price, so consumers can no longer direct production with their spending. That loss of consumer sovereignty is the classic disadvantage.",
+  "A": "Corruption can happen in any system; it is not a defining feature of socialism.",
+  "C": "Socialism aims to reduce income inequality, not entrench it.",
+  "D": "Socialist states usually guarantee jobs, so high unemployment is not its typical problem."
+ },
+ "eco-003": {
+  "why": "The mean measures the centre of a set of data and the standard deviation measures how spread out it is. Together they are the tools used for further analysis such as comparing distributions.",
+  "A": "The median is a simple average used mainly when data are skewed; it is not paired with the standard deviation for further analysis.",
+  "B": "The mode only shows the most common value and says nothing about spread.",
+  "D": "Mode and median are basic averages; neither measures dispersion."
+ },
+ "eco-004": {
+  "why": "Income elasticity = % change in quantity ÷ % change in income. Quantity rises from 80 to 120, which is 50%. Income rises from 2000 to 4000, which is 100%. So 50 ÷ 100 = 0.5.",
+  "B": "2 comes from dividing the percentages the wrong way round (100 ÷ 50).",
+  "C": "2.5 does not come from either correct percentage change.",
+  "D": "0 would mean demand does not respond to income at all, but quantity rose."
+ },
+ "eco-005": {
+  "why": "Competitive demand is demand for goods that are substitutes, so buying one excludes buying the other, like Coke or Pepsi.",
+  "B": "Composite demand is when one good is demanded for several different uses, like sugar for tea and for baking.",
+  "C": "Derived demand is demand for something because of the demand for another good, like labour needed to build houses.",
+  "D": "Complementary (joint) demand is for goods used together, like cars and petrol."
+ },
+ "eco-006": {
+  "why": "A consumer gets the most satisfaction when the last naira spent on each good gives the same extra utility: MUx/Px = MUy/Py. This is the equi-marginal principle.",
+  "A": "MU = ΔTU/ΔQ is just the definition of marginal utility, not the condition for maximum satisfaction.",
+  "C": "This expression is not a recognised economic condition.",
+  "D": "This mixes prices and utilities of different goods incorrectly."
+ },
+ "eco-007": {
+  "why": "Moving up along a supply curve happens when price rises, and sellers respond by offering more. That is an increase in quantity supplied.",
+  "A": "An increase in supply is a shift of the whole curve to the right, not a movement along it.",
+  "B": "Moving up the curve means price is rising, not falling.",
+  "C": "Quantity supplied falls only when you move down the curve."
+ },
+ "eco-008": {
+  "why": "Substitute p = 10: 10 = ¼(Qs + 10). Multiply both sides by 4: 40 = Qs + 10, so Qs = 30.",
+  "B": "20 would give p = 7.5, not 10.",
+  "C": "15 would give p = 6.25.",
+  "D": "50 would give p = 15."
+ },
+ "eco-009": {
+  "why": "Production technology affects how cheaply firms can make a good, so it determines supply, not demand.",
+  "A": "Taste is a key determinant of demand.",
+  "B": "Prices of substitutes and complements change how much of a good people want.",
+  "C": "The price of the good itself is the main determinant of quantity demanded."
+ },
+ "eco-010": {
+  "why": "With no close substitute, buyers cannot switch when the price rises, so demand barely responds. Among the options, perfectly inelastic is the expected answer.",
+  "A": "Elastic demand is typical of goods with many substitutes.",
+  "B": "Perfectly elastic demand means any price rise loses all buyers, the opposite case.",
+  "C": "Fairly elastic still implies buyers can switch, which they cannot here."
+ },
+ "eco-011": {
+  "why": "If demand shifts right while supply is unchanged, both equilibrium price and equilibrium quantity rise.",
+  "B": "Price rises, it does not stay the same.",
+  "C": "More demand pushes price up, not down.",
+  "D": "Quantity rises along the supply curve."
+ },
+ "eco-012": {
+  "why": "Variable costs (raw materials, casual labour) only arise when something is produced. At zero output they are zero; only fixed costs remain.",
+  "A": "Nothing is being produced, so variable cost cannot be increasing.",
+  "C": "Same reason: there is no output to drive costs up.",
+  "D": "A cost cannot be negative."
+ },
+ "eco-013": {
+  "why": "New technology lets the country produce more of both goods with the same resources, so the whole PPC shifts outward.",
+  "A": "A movement along the PPC is just reallocating existing resources between the two goods.",
+  "B": "A point inside the PPC shows unemployed or wasted resources.",
+  "C": "An inward shift shows lost capacity, for example after war or disaster."
+ },
+ "eco-014": {
+  "why": "Average and marginal cost first fall, then rise because of the law of variable proportions (diminishing returns): adding more of a variable factor to a fixed one eventually gives smaller extra output.",
+  "A": "Increasing returns only explain the falling part of the curve.",
+  "B": "Demand and supply explain prices, not the shape of cost curves.",
+  "D": "Diminishing marginal utility is about consumer satisfaction, not costs."
+ },
+ "eco-015": {
+  "why": "Industrial estates provide ready land, roads, power and water, which lowers the cost of setting up factories and encourages industrialisation.",
+  "A": "Exposing young domestic firms to strong foreign rivals can kill them off.",
+  "C": "Higher taxes reduce profits and discourage investment.",
+  "D": "International trade gives access to machines, raw materials and markets."
+ },
+ "eco-016": {
+  "why": "Real wage = nominal wage adjusted for prices. If prices rise faster than nominal wages, workers can buy less, so the real wage falls.",
+  "B": "If prices rise more slowly than wages, real wages rise.",
+  "C": "If both rise at the same rate, real wages stay the same.",
+  "D": "This option is incomplete; with wages constant, only a price rise would cut real wages."
+ },
+ "eco-017": {
+  "why": "The value of money is what it can buy, so it moves opposite to the general price level. A rising price level means money is worth less.",
+  "A": "Effective supply is not a measure of what money buys.",
+  "B": "Effective demand is demand backed by ability to pay, not a measure of money's value.",
+  "C": "Income tells you how much money someone has, not what each unit is worth."
+ },
+ "eco-018": {
+  "why": "VAT takes the same percentage from everyone when they spend. Poor people spend a larger share of their income, so VAT takes a bigger share of their income: it is regressive.",
+  "A": "Income tax is usually progressive: higher rates on higher incomes.",
+  "B": "Company tax falls on company profits, not mainly on poor households.",
+  "D": "PAYE is a way of collecting income tax, which is progressive."
+ },
+ "eco-019": {
+  "why": "Supply shifting right lowers price; demand shifting right raises it, so the price effect is uncertain. Both shifts raise quantity, so equilibrium quantity definitely rises.",
+  "A": "The price change depends on which shift is larger, so a price fall is not certain.",
+  "B": "Both shifts increase quantity, so it cannot decrease.",
+  "D": "Price may rise, fall or stay the same; only the quantity rise is certain."
+ },
+ "eco-020": {
+  "why": "Elasticity = % change in quantity ÷ % change in price. So % change in quantity = 2.5 × 10% = 25%.",
+  "A": "4.0% comes from dividing 10 by 2.5 instead of multiplying.",
+  "B": "0.40% is a misplaced decimal of the wrong calculation.",
+  "D": "2.5% ignores the 10% price change."
+ },
+ "eco-021": {
+  "why": "NNP = GNP minus depreciation (capital consumption). So depreciation is counted in GNP but taken out for NNP.",
+  "B": "Personal income tax affects disposable income, not the gap between GNP and NNP.",
+  "C": "Interest on the national debt is a transfer payment, not the GNP to NNP difference.",
+  "D": "Indirect taxes separate market price and factor cost, not GNP and NNP."
+ },
+ "eco-022": {
+  "why": "GDP by the expenditure method is consumption + investment + government spending + net exports (exports minus imports).",
+  "A": "This subtracts exports and adds imports, the reverse of the correct sign.",
+  "C": "Exports are left out entirely.",
+  "D": "Exports should be added, not subtracted, and imports are missing."
+ },
+ "eco-023": {
+  "why": "Standard deviation is the square root of the variance. √25 = 5.",
+  "A": "45 has no link to 25 by any correct rule.",
+  "C": "10 is not the square root of 25.",
+  "D": "12 is about half of 25, not its square root."
+ },
+ "eco-024": {
+  "why": "Economic growth is a sustained rise in a country's real output (real GDP) per head over time.",
+  "B": "Technology can cause growth, but growth means more output, not just better technology.",
+  "C": "Food insufficiency is a sign of underdevelopment, not growth.",
+  "D": "This is close, but the standard definition stresses a sustained rise in real output."
+ },
+ "eco-025": {
+  "why": "Inflation is a continuous rise in the general price level, so each naira buys less. Its purchasing power falls.",
+  "A": "Retrenchment affects incomes, not what each naira can buy.",
+  "B": "Changing the colour of notes does not change their value.",
+  "D": "Deflation means falling prices, which raises the purchasing power of the naira."
+ },
+ "eco-026": {
+  "why": "Money's value is what it can buy, and that depends on the general price level.",
+  "A": "Income is how much money a person has, not what each unit is worth.",
+  "C": "Production affects prices indirectly; the direct measure is the price level.",
+  "D": "Equilibrium price is the price of one good, not all goods."
+ },
+ "eco-027": {
+  "why": "Deviations from the mean 36: 6, 4, 2, 0, 2, 4, 6. They add up to 24. Mean deviation = 24 ÷ 7 = 3.43.",
+  "A": "4.21 does not come from the deviations.",
+  "B": "3.24 is a digit swap of the right answer.",
+  "D": "4.54 does not come from the correct division."
+ },
+ "eco-028": {
+  "why": "Population grows through births, deaths and migration, so the birth rate (births per thousand people) directly affects it.",
+  "B": "People's willingness to be counted affects census accuracy, not real growth.",
+  "C": "Money in circulation does not determine population growth.",
+  "D": "The number of men alone does not determine growth; births do."
+ },
+ "eco-029": {
+  "why": "A PPC shows the different combinations of two goods a country can produce when all its resources are fully and efficiently used.",
+  "A": "It shows trade offs between two goods, not resources for one good.",
+  "B": "Inflation is not shown on a PPC.",
+  "C": "Unemployment shows as a point inside the curve, but the curve itself does not measure it."
+ },
+ "eco-030": {
+  "why": "Microeconomics studies individual units: single consumers, firms and resource owners.",
+  "B": "Macroeconomics studies the whole economy: national income, inflation, unemployment.",
+  "C": "Production is one topic, not the name of this branch.",
+  "D": "An indifference curve is a tool used in consumer theory."
+ },
+ "eco-031": {
+  "why": "Opportunity cost is the next best alternative given up. Goods not produced so that more of another good can be made are exactly that.",
+  "A": "A bargain below market price is a discount, not opportunity cost.",
+  "B": "This describes rising costs or diminishing returns.",
+  "D": "A constantly decreasing cost describes economies of scale."
+ },
+ "eco-032": {
+  "why": "In economics a market is any arrangement that brings buyers and sellers together, not only a physical place. Phone and online trading count.",
+  "A": "A market need not be one physical place.",
+  "B": "Demand and supply happen in a market; they are not the market itself.",
+  "C": "A market is not defined by a group seeking profit."
+ },
+ "eco-033": {
+  "why": "Marginal revenue product is the extra revenue earned from employing one more unit of a factor (MRP = MP × MR).",
+  "A": "Marginal product is the extra output, not the extra revenue.",
+  "B": "Additional product is not a standard term.",
+  "D": "Average product is total output divided by units of the factor."
+ },
+ "eco-034": {
+  "why": "An inferior good is one people buy less of as their income rises, so its income elasticity is negative.",
+  "A": "Not every inferior good is a Giffen good; Giffen goods are a rare special case.",
+  "B": "This describes the normal law of demand, true for most goods, not what defines inferior goods.",
+  "D": "Habit is not what makes a good inferior."
+ },
+ "eco-035": {
+  "why": "More supply lowers price unless demand rises at the same time; extra demand pushes price back up.",
+  "A": "Perfectly inelastic supply cannot increase in the usual sense.",
+  "B": "With perfectly elastic demand price stays constant, but that is not the general exception expected.",
+  "D": "Inelastic demand makes the price fall larger, not stop."
+ },
+ "eco-036": {
+  "why": "The Nigeria Deposit Insurance Corporation insures bank deposits so depositors get paid if a bank fails.",
+  "B": "Capitalisation of insurance companies is handled by NAICOM.",
+  "C": "Accepting deposits is what banks do, not NDIC.",
+  "D": "Insurance companies are regulated by NAICOM."
+ },
+ "eco-037": {
+  "why": "Underdeveloped economies typically have low incomes and a low standard of living.",
+  "B": "Such economies usually have high population growth.",
+  "C": "Unemployment and underemployment are usually high.",
+  "D": "They usually have idle capacity, not excess use of it."
+ },
+ "eco-038": {
+  "why": "Each middleman in a long distribution chain adds a profit margin, so final retail prices end up high.",
+  "A": "The goods still exist; the chain mainly raises price rather than causing scarcity.",
+  "C": "Producers may earn less, but the main recognised effect is high retail prices.",
+  "D": "More middlemen push prices up, not down."
+ },
+ "eco-039": {
+  "why": "Set Qd = Qs: 20 − 4P = 6P + 12, so 8 = 10P and P = 0.8. Then Q = 20 − 4(0.8) = 16.8.",
+  "B": "30.2 is not produced by the equilibrium price.",
+  "C": "20.8 adds 4P instead of subtracting it.",
+  "D": "14.2 does not satisfy either equation at P = 0.8."
+ },
+ "eco-040": {
+  "why": "IMF stands for International Monetary Fund, which helps countries with balance of payments problems.",
+  "B": "There is no International Mortgage Fund in this role.",
+  "C": "The word is Fund, not Financing.",
+  "D": "It has nothing to do with the military."
+ },
+ "eco-041": {
+  "why": "Excise duty is a tax on goods produced within the country, such as locally brewed beer and cigarettes.",
+  "B": "Luxury goods can attract excise, but the defining point is that the goods are made locally.",
+  "C": "Taxes on each person are poll taxes.",
+  "D": "Taxing the working population describes income tax."
+ },
+ "eco-042": {
+  "why": "ECOWAS, through its bank (EBID), provides funds for regional infrastructure such as roads and power projects.",
+  "A": "ECOWAS does not fix export prices.",
+  "B": "Income redistribution is done by each national government.",
+  "C": "ECOWAS does not directly employ citizens of member states."
+ },
+ "eco-043": {
+  "why": "A budget is a statement of expected income (revenue) and planned expenditure over a period, usually a year.",
+  "A": "A record of services rendered describes accounts, not a plan.",
+  "B": "A budget includes expenditure as well as income.",
+  "C": "This describes accounts of past activity, not a plan."
+ },
+ "eco-044": {
+  "why": "Under perfect competition no single buyer or seller can influence price; it is set by the market forces of demand and supply.",
+  "B": "Government price fixing is not part of perfect competition.",
+  "C": "A single seller is a price taker in perfect competition.",
+  "D": "Buyers alone do not set the price; it comes from demand and supply together."
+ },
+ "eco-045": {
+  "why": "A cartel is a formal agreement among firms to fix prices or share out markets, like OPEC.",
+  "A": "Collusion is the general act of secretly cooperating; a formal organised agreement is a cartel.",
+  "C": "Haggling is bargaining between a buyer and a seller.",
+  "D": "Specialization is concentrating on a narrow task."
+ },
+ "eco-046": {
+  "why": "Raising government spending and cutting taxes puts more money in people's hands, which raises demand for goods and so demand for workers. This expansionary fiscal policy reduces unemployment.",
+  "A": "Higher taxes and lower spending reduce demand and would increase unemployment.",
+  "B": "Stabilisation policy is a general term; the specific tool asked for is expansionary fiscal policy.",
+  "D": "Spreading existing jobs evenly does not create new ones."
+ },
+ "eco-047": {
+  "why": "A frugal economy is one where people do not spend all their income; part of it is saved.",
+  "A": "A mixed economy is about who owns resources (private and public), not saving.",
+  "C": "Capitalism is about private ownership, not whether income is saved.",
+  "D": "A spendthrift economy is the opposite: all income is spent."
+ },
+ "eco-048": {
+  "why": "People settle where they can make a living, so fertile agricultural land attracts dense populations. This shapes where people live across a country.",
+  "B": "Birth rates affect the total size of a population, not where it is located.",
+  "C": "Same reason: high birth rates change size, not geographical spread.",
+  "D": "Skilled manpower affects the quality of labour, not where people live."
+ },
+ "eco-049": {
+  "why": "Everyone pays the same tax on essential goods, but it takes a bigger share of a poor person's income. So the lower income group bears the greater burden.",
+  "A": "Contract workers are not a specific income group for tax burden.",
+  "B": "For the rich, tax on essentials is a small share of income.",
+  "D": "New recruits are not singled out by taxes on essentials."
+ },
+ "eco-050": {
+  "why": "Fiscal policy uses government revenue (taxes) and expenditure to influence aggregate demand.",
+  "A": "The structure of production is not directly controlled by fiscal policy.",
+  "B": "Governments do not manipulate tastes through fiscal policy.",
+  "D": "Controlling money supply is monetary policy, run by the central bank."
+ },
+ "eco-051": {
+  "why": "Economic development is a sustained rise in per capita income together with better living standards over time.",
+  "B": "Using more capacity can be a short term boost, not lasting development.",
+  "C": "Military spending does not mean development.",
+  "D": "Even distribution helps welfare but is not the definition of development."
+ },
+ "eco-052": {
+  "why": "Both merchant and commercial banks accept deposits, finance foreign trade and lease equipment. Neither fixes the exchange rate; that is a central bank matter.",
+  "A": "Both types of bank accept deposits.",
+  "B": "Both offer foreign trade services.",
+  "D": "Both can provide equipment leasing."
+ },
+ "eco-053": {
+  "why": "A maximum price below equilibrium makes the good cheap, so more people want it while sellers offer less. The result is excess demand (a shortage).",
+  "A": "Excess supply comes from a price set above equilibrium.",
+  "C": "The fixed price stops the price from rising legally.",
+  "D": "The price is already fixed; the result is a shortage, not a further fall."
+ },
+ "eco-054": {
+  "why": "Resources are limited while wants are unlimited, so people must choose. Scarcity is the root cause of choice.",
+  "A": "A scale of preference is a tool for making choices, not the cause.",
+  "B": "Opportunity cost is the result of making a choice.",
+  "C": "Unlimited wants matter only because resources are scarce."
+ },
+ "eco-055": {
+  "why": "Opportunity cost is the real cost of a choice: the next best alternative you give up.",
+  "A": "Variable cost changes with output; it is a money cost.",
+  "C": "Total cost is fixed cost plus variable cost.",
+  "D": "Prime cost is direct cost of production."
+ },
+ "eco-056": {
+  "why": "Consumer sovereignty means consumers, through what they choose to buy, decide what producers make.",
+  "A": "It is about deciding output, not owning the means of production.",
+  "B": "This is the opposite of consumer sovereignty.",
+  "D": "The idea is that the consumer is \"king\", not that power is shared."
+ },
+ "eco-057": {
+  "why": "A firm's optimum size is where it produces at the lowest average cost; the greatest output at the minimum cost per unit.",
+  "B": "Wanting to grow does not make the current size optimum.",
+  "C": "MC = MR is the profit maximising output, not the optimum (least cost) size.",
+  "D": "If MC is less than MR, the firm can still raise profit by producing more."
+ },
+ "eco-058": {
+  "why": "Adam Smith noted that the division of labour is limited by the extent of the market. If few people buy a product, there is no point making it on a large specialised scale.",
+  "A": "Skills and machines can be acquired; the market size is the basic limit.",
+  "B": "MC and MR decide output, not how much specialisation is possible.",
+  "D": "Standardisation is a result of specialisation, not its limit."
+ },
+ "eco-059": {
+  "why": "In economics, production is changing resources into goods and services that satisfy wants (give utility) to the final consumer.",
+  "A": "Buying and consuming are not part of production.",
+  "C": "Profit is a motive, but production is defined by creating utility.",
+  "D": "This repeats the word being defined and leaves out services' role in creating utility."
+ },
+ "eco-060": {
+  "why": "Least cost is reached when the last naira spent on each factor brings the same extra output, so MPa/MPb = Pa/Pb.",
+  "A": "Equal factor prices are not required for least cost.",
+  "B": "Marginal product equal to price mixes physical units with money.",
+  "C": "A marginal product of zero means the factor adds nothing; that is wasteful."
+ },
+ "eco-061": {
+  "why": "Any payment above the minimum needed to keep a factor in its present use is economic rent.",
+  "B": "Profit is the reward for the entrepreneur.",
+  "C": "Interest is the reward for capital.",
+  "D": "Surtax is an extra tax, not an income."
+ },
+ "eco-062": {
+  "why": "Optimum population is a size for maximum output per head; it does not stop workers moving between jobs or places. The others all do.",
+  "B": "Family ties make many workers reluctant to move.",
+  "C": "Union rules can bar workers from entering some jobs.",
+  "D": "Long training makes it hard to switch occupations."
+ },
+ "eco-064": {
+  "why": "In a market economy, prices (the price mechanism) signal what to produce, how to produce and for whom.",
+  "A": "Elected representatives decide in planned or mixed systems.",
+  "B": "Planning committees belong to command economies.",
+  "D": "Government decides in a command economy."
+ },
+ "eco-065": {
+  "why": "A good is scarce when there is not enough of it to satisfy everyone's wants at zero price. That is why it has a price.",
+  "B": "Effective demand is demand backed by money; scarcity is about wants in general.",
+  "C": "Quality has nothing to do with scarcity.",
+  "D": "Importance is not the same as scarcity; water is important but often plentiful."
+ },
+ "eco-066": {
+  "why": "The real (opportunity) cost of the book is the next best thing she gave up for it: the mirror.",
+  "A": "Five naira is the money cost, not the real cost.",
+  "B": "This is the money cost again.",
+  "D": "The book is what she got, not what she gave up."
+ },
+ "eco-067": {
+  "why": "Macroeconomics studies the economy as a whole: total output, total employment, the general price level.",
+  "A": "Resource markets and production units are studied in microeconomics.",
+  "B": "Individual producers and consumers are microeconomics.",
+  "D": "Individual firms are microeconomics."
+ },
+ "eco-068": {
+  "why": "Maximum output for a given outlay is when the last naira spent on each input brings the same extra output: MPx/Px = MPy/Py.",
+  "A": "Equal marginal products ignore that the inputs may cost different amounts.",
+  "B": "Equal prices are not required.",
+  "D": "This flips one side of the correct ratio."
+ },
+ "eco-069": {
+  "why": "Quantity falls by only 8 units out of 1500, about 0.5%, while price rises 8%. Elasticity is about 0.07, less than 1, so demand is inelastic.",
+  "A": "Perfectly elastic demand would collapse to zero with any price rise.",
+  "C": "Elastic means quantity falls by a bigger percentage than price rose.",
+  "D": "Perfectly inelastic means quantity does not change at all, but it fell slightly."
+ },
+ "eco-070": {
+  "why": "Mean 7 for 7 numbers means the total is 49. The known numbers add to 40, so Z = 9.",
+  "A": "With 8 the total is 48 and the mean is not 7.",
+  "C": "With 10 the total is 50.",
+  "D": "With 7 the total is 47."
+ },
+ "eco-071": {
+  "why": "Agriculture's chief role is feeding the population, guaranteeing food security.",
+  "B": "Skill development is not agriculture's main role.",
+  "C": "Technology is mainly driven by other sectors.",
+  "D": "Agriculture supplies raw materials to industry, but food comes first."
+ },
+ "eco-072": {
+  "why": "Set 15 − 2P = 5 + 3P. Then 10 = 5P, so P = ₦2.",
+  "A": "At ₦3, Qd = 9 and Qs = 14: not equal.",
+  "B": "At ₦5, Qd = 5 and Qs = 20.",
+  "D": "At ₦6, Qd = 3 and Qs = 23."
+ },
+ "eco-073": {
+  "why": "A scale of preference is a list of a consumer's wants arranged in order of importance.",
+  "A": "It is the ranking that guides choices, not the choices themselves.",
+  "B": "It ranks wants by priority, not just lists needs.",
+  "C": "It covers all wants, not only luxuries."
+ },
+ "eco-074": {
+  "why": "A monopolist is the only seller, so it can set either the price or the output (but not both, because demand decides the other).",
+  "A": "Perfect information is an assumption of perfect competition.",
+  "C": "Perfect factor mobility is also a perfect competition assumption.",
+  "D": "Many buyers and sellers describe perfect competition, not monopoly."
+ },
+ "eco-075": {
+  "why": "With only a few big firms, each must consider how rivals will react, so they are interdependent in their decisions.",
+  "A": "Many sellers of identical products describes perfect competition.",
+  "C": "Entry into oligopoly is usually difficult.",
+  "D": "A single firm controlling supply is a monopoly."
+ },
+ "eco-076": {
+  "why": "Shares of a public company are traded freely on the stock exchange. Private company shares cannot be freely transferred.",
+  "A": "Both types of company enjoy limited liability.",
+  "B": "Both are separate legal entities.",
+  "D": "Both have perpetual succession."
+ },
+ "eco-077": {
+  "why": "Upstream means exploration and extraction (production) of crude oil.",
+  "A": "Marketing is a downstream activity.",
+  "B": "Distribution is downstream.",
+  "D": "Refining is downstream (sometimes called midstream)."
+ },
+ "eco-078": {
+  "why": "Natural growth = birth rate minus death rate (it ignores migration).",
+  "A": "Deaths reduce population; they are not added.",
+  "B": "This is the total population, not its growth.",
+  "C": "This is reversed and gives a negative number in a growing population."
+ },
+ "eco-079": {
+  "why": "The age structure shows how many people are of working age, so it tells the government the size of the labour force.",
+  "A": "Exchange rates are not set by population age.",
+  "B": "Interest rates come from the money market.",
+  "C": "Cost of living is measured by price indices."
+ },
+ "eco-080": {
+  "why": "Range = highest − lowest = 24 − 5 = 19.",
+  "A": "24 is just the highest value.",
+  "B": "5 is just the lowest value.",
+  "D": "12 is one value in the list, not the range."
+ },
+ "eco-081": {
+  "why": "Feeding the growing population is a function of agriculture, not a problem. The others are real problems.",
+  "A": "Land tenure systems make it hard to get large farms.",
+  "B": "Low farmer education slows adoption of new methods.",
+  "C": "Crude tools keep output low."
+ },
+ "eco-082": {
+  "why": "OPEC, the Organization of Petroleum Exporting Countries, acts as a cartel to stabilise world oil supply and price.",
+  "A": "The ECA is a UN body for African economic cooperation.",
+  "B": "NNPC is Nigeria's national oil company, not an international cartel.",
+  "D": "There is no such importers' cartel."
+ },
+ "eco-083": {
+  "why": "Money supply is the total stock of money (currency plus deposits) available in the economy.",
+  "B": "The value of money is what it can buy.",
+  "C": "Demand for money is how much people wish to hold.",
+  "D": "Attributes are the qualities of money, like portability."
+ },
+ "eco-084": {
+  "why": "Adam Smith's canons are equality, certainty, convenience and economy. \"Objective\" is not one of them.",
+  "B": "Economy (cheap to collect) is one of his canons.",
+  "C": "Convenience (easy timing and method to pay) is one.",
+  "D": "Certainty (clear amount and date) is one."
+ },
+ "eco-085": {
+  "why": "Ostentatious (show off) goods are wanted more when they are expensive, which breaks the law of demand. That is abnormal demand.",
+  "A": "An increase in demand is a shift, not a type of demand behaviour.",
+  "B": "A decrease in quantity demanded is a movement along a normal curve.",
+  "C": "Normal demand falls as price rises."
+ },
+ "eco-086": {
+  "why": "An isoquant joins combinations of two inputs that give the same output.",
+  "A": "A demand curve relates price and quantity demanded.",
+  "B": "An isocost shows input combinations with the same total cost.",
+  "C": "A supply curve relates price and quantity supplied."
+ },
+ "eco-087": {
+  "why": "Better transport makes trade between countries cheaper, so each can specialise more. That is international division of labour.",
+  "B": "Unstable exchange rates make trade risky.",
+  "C": "Restricting movement reduces trade.",
+  "D": "Tariffs make imports dearer and discourage trade."
+ },
+ "eco-088": {
+  "why": "An indifference map is a set of indifference curves, ranking combinations from less preferred to more preferred.",
+  "A": "A scale of preference ranks wants, not combinations of goods.",
+  "C": "A demand schedule shows quantities at different prices.",
+  "D": "A supply schedule is about sellers."
+ },
+ "eco-089": {
+  "why": "Many dependants mean income goes on consumption, leaving little savings and investment. Low income then continues: a vicious cycle of poverty.",
+  "A": "High dependency lowers savings, so capital formation is low.",
+  "C": "More dependants raise the cost of living for workers.",
+  "D": "It lowers the standard of living."
+ },
+ "eco-090": {
+  "why": "Nigerian farming still relies heavily on hoes and cutlasses; inadequate modern implements keep output low. This is the expected answer, though the others are also real issues.",
+  "A": "Low literacy matters, but the expected main problem here is tools.",
+  "B": "Small farm size is a related problem, but not the one keyed.",
+  "C": "Pests are a problem everywhere, not specific to Nigeria's structure."
+ },
+ "eco-091": {
+  "why": "Membership of a cooperative is voluntary: people may join or leave freely.",
+  "A": "Members share a common interest; that is the point of a cooperative.",
+  "B": "Some cooperatives have limited liability, but free entry and exit is the defining feature.",
+  "D": "Membership is open but not described as unlimited in size."
+ },
+ "eco-092": {
+  "why": "MPS = change in saving ÷ change in income.",
+  "B": "Supply is not involved.",
+  "C": "That is the marginal propensity to consume.",
+  "D": "APC is total consumption ÷ total income."
+ },
+ "eco-093": {
+  "why": "Structural unemployment comes from lasting changes in the economy, such as a shift in what people consume, making some industries and skills obsolete.",
+  "B": "Business cycle changes cause cyclical unemployment.",
+  "C": "A general output fall is cyclical.",
+  "D": "Seasonal variation causes seasonal unemployment."
+ },
+ "eco-094": {
+  "why": "Nigerian censuses are often disputed because figures are inflated or distorted for political and revenue reasons.",
+  "A": "Staff can be trained; distortion is the bigger problem.",
+  "B": "Dependency ratio is a result, not a problem of the census.",
+  "D": "Cost is a problem, but distortion is the major one."
+ },
+ "eco-095": {
+  "why": "Less government spending reduces total demand, so prices tend to fall.",
+  "A": "Demand changes, so prices do not stay constant.",
+  "B": "The effect has a clear direction: down.",
+  "D": "Prices rise when spending increases."
+ },
+ "eco-096": {
+  "why": "Total utility is the sum of the marginal utilities of all units consumed.",
+  "A": "Average utility is total utility ÷ units.",
+  "B": "Initial marginal utility is the first unit only.",
+  "D": "Diminishing marginal utility is a law, not a sum."
+ },
+ "eco-097": {
+  "why": "In pure capitalism, private individuals and firms own and control the means of production.",
+  "A": "Public and private together describes a mixed economy.",
+  "B": "Feudal lords belong to feudalism.",
+  "C": "Public ownership describes socialism."
+ },
+ "eco-098": {
+  "why": "A transfer payment is money paid without any goods or services in return, like unemployment benefit.",
+  "A": "Interest is the reward for capital.",
+  "B": "Direct taxes are collected, not paid out.",
+  "C": "Economic rent is surplus earnings above transfer earnings."
+ },
+ "eco-099": {
+  "why": "In a command economy the government (through central planning) decides how goods are produced.",
+  "A": "Consumers decide in a market economy.",
+  "B": "Industrialists follow state plans.",
+  "C": "Unions have no such power."
+ },
+ "eco-100": {
+  "why": "In capitalism, households' spending (consumer sovereignty) ultimately signals what firms should produce.",
+  "A": "Skills affect how to produce, not what.",
+  "B": "Firms decide output, but in response to household spending.",
+  "D": "Income limits spending, but the spending choices decide."
+ },
+ "eco-101": {
+  "why": "The range uses only the highest and lowest values, so it is the measure that picks out extremes such as the tallest tree.",
+  "A": "Variance averages squared deviations of all values; it does not single out the largest.",
+  "B": "Standard deviation is also an average spread of all values.",
+  "C": "Mean deviation averages all deviations."
+ },
+ "eco-102": {
+  "why": "Set 40 − 2P = 6P + 24. Then 16 = 8P, so P = ₦2.",
+  "B": "₦36 is the equilibrium quantity, not the price.",
+  "C": "At ₦4, Qd = 32 and Qs = 48: not equal.",
+  "D": "At ₦6, Qd = 28 and Qs = 60."
+ },
+ "eco-103": {
+  "why": "A change in demand (from income, tastes, related prices) shifts the whole demand curve.",
+  "B": "A movement along the curve is a change in quantity demanded caused by the good's own price.",
+  "C": "Elasticity is a measure of responsiveness, not what \"change in demand\" means.",
+  "D": "Quantity demanded changing with price is a movement along the curve."
+ },
+ "eco-104": {
+  "why": "Elasticity = 5% ÷ 10% = 0.5, which is less than 1, so demand is inelastic.",
+  "A": "Zero elasticity means quantity does not change at all.",
+  "B": "Elastic needs a value greater than 1.",
+  "D": "Unitary elasticity is exactly 1."
+ },
+ "eco-105": {
+  "why": "A mixed economy has both a public (government) sector and a private sector producing goods and services.",
+  "A": "In a socialist economy the state owns most resources.",
+  "C": "Feudalism is based on land owned by lords.",
+  "D": "In a pure capitalist economy production is private."
+ },
+ "eco-106": {
+  "why": "Variance = standard deviation squared = 53 × 53 = 2809.",
+  "A": "2808 is one less than the correct square.",
+  "B": "2209 is 47 squared.",
+  "C": "2082 is a digit mix up."
+ },
+ "eco-107": {
+  "why": "The mean measures the centre and the standard deviation measures spread. Both use every value and can be used in further calculations.",
+  "B": "Mode and median are simple averages that do not support much further analysis.",
+  "C": "The median is not usually paired with the standard deviation.",
+  "D": "The mode gives no information about spread."
+ },
+ "eco-109": {
+  "why": "Arrange in order: 10, 14, 15, 18, 22, 28, 30, 35, 38. With 9 values the median is the 5th: 22.",
+  "A": "35 is the first number in the unsorted list, not the middle.",
+  "C": "10 is the smallest value.",
+  "D": "38 is the largest value."
+ },
+ "eco-110": {
+  "why": "Demand rising with supply unchanged pushes both equilibrium price and quantity up.",
+  "A": "Both actually rise.",
+  "B": "Quantity rises along the supply curve; it does not fall.",
+  "C": "Price rises, not falls."
+ },
+ "eco-111": {
+  "why": "By the law of demand, a higher price leads to a fall in quantity demanded (a movement up the demand curve).",
+  "A": "Quantity demanded falls, not rises, when price goes up.",
+  "B": "A decrease in demand is a shift caused by other factors, not the good's own price.",
+  "D": "An increase in demand is a shift, not caused by own price."
+ },
+ "eco-112": {
+  "why": "% change in quantity = 200 ÷ 300 = 66.7%. % change in price = 40 ÷ 120 = 33.3%. Elasticity = 66.7 ÷ 33.3 = 2.0.",
+  "A": "1.5 would need a smaller quantity change.",
+  "C": "66.7 is the percentage change in quantity only.",
+  "D": "0.5 divides the wrong way round."
+ },
+ "eco-113": {
+  "why": "Cardinal utility theory assumes utility can be measured in units (utils) and that total utility depends on the quantities consumed.",
+  "B": "Cardinalists assume the marginal utility of money is constant.",
+  "C": "Diminishing MRS belongs to the ordinal (indifference curve) approach.",
+  "D": "Consistency and transitivity are ordinal assumptions."
+ },
+ "eco-114": {
+  "why": "Under socialism the state, not consumer spending, decides what is produced, so consumer sovereignty is lost.",
+  "A": "Corruption is possible in any system.",
+  "C": "Socialism aims to reduce inequality.",
+  "D": "Socialist states typically guarantee employment."
+ },
+ "eco-115": {
+  "why": "A positive statement describes what is or will be and can be tested with evidence. \"Privatisation will lead to efficient management\" is such a testable claim.",
+  "A": "Normative statements are value judgements, usually with \"should\" or \"ought\".",
+  "B": "Inductive reasoning draws a general rule from many observations.",
+  "C": "Deductive reasoning goes from a general rule to a specific case."
+ },
+ "eco-116": {
+  "why": "A positive slope shows variables move in the same direction; a negative slope shows they move in opposite directions. The sign shows the relationship between them.",
+  "A": "Normal or inferior status comes from income elasticity, not the sign of any slope.",
+  "C": "The size of the slope, not its sign, shows magnitude.",
+  "D": "Units of measurement come from the axes."
+ },
+ "eco-117": {
+  "why": "A price rise causing less to be bought is a change in quantity demanded: a movement along the same demand curve.",
+  "A": "Income is not mentioned; the price changed.",
+  "B": "A change in demand is a shift caused by factors other than own price.",
+  "C": "Tastes did not change; the price did."
+ },
+ "eco-118": {
+  "why": "For a normal good, higher income lets people buy more at every price, so the demand curve shifts right.",
+  "A": "Only a change in the good's own price causes movement along the curve.",
+  "B": "A leftward shift is a fall in demand.",
+  "D": "Income is a key determinant of demand."
+ },
+ "eco-119": {
+  "why": "Quantity falls by only 8 of 1500 units (about 0.5%) while price rises 8%. Elasticity is about 0.07, below 1: inelastic.",
+  "A": "Perfectly elastic would mean quantity falls to zero.",
+  "C": "Elastic needs quantity to change by more than price.",
+  "D": "Perfectly inelastic means no change at all in quantity."
+ },
+ "eco-120": {
+  "why": "Satisfaction is personal and subjective, so we cannot compare how much utility two different people get.",
+  "A": "Utils are a theoretical unit; the problem is that each person's feelings differ.",
+  "B": "Not being observable is part of it, but the root reason is subjectivity.",
+  "D": "Income differences do not explain why utility cannot be compared."
+ },
+ "eco-121": {
+  "why": "Inflation is too much money chasing too few goods. Raising productivity increases the supply of goods and brings prices down.",
+  "A": "Imports can help briefly but worsen the balance of payments.",
+  "C": "Cutting income tax raises spending and fuels inflation.",
+  "D": "Rationing hides inflation rather than curing it."
+ },
+ "eco-122": {
+  "why": "The PPC assumes technology is fixed, so it gives no indication of technological progress over time.",
+  "A": "The PPC assumes resources are fixed and scarce, not abundant.",
+  "C": "Points on the curve show any combination; this is not its main limitation.",
+  "D": "The curve assumes full efficiency; inefficiency is shown as a point inside."
+ },
+ "eco-123": {
+  "why": "The mean uses every value, so a few very large or very small values can pull it away from the typical value.",
+  "B": "The mean works well for large data.",
+  "C": "The mean is the best average for further statistical work.",
+  "D": "The mean is easy to calculate."
+ },
+ "eco-124": {
+  "why": "In a market economy, what consumers choose to buy (consumer sovereignty) decides demand patterns.",
+  "A": "Price affects quantity demanded, but consumer choice shapes overall patterns.",
+  "B": "A scale of preference is an individual's list, not the market's guide.",
+  "D": "Rationality is an assumption, not the deciding force."
+ },
+ "eco-125": {
+  "why": "Consumer surplus is the difference between what a consumer is willing to pay (reflected by marginal utility) and what they actually pay.",
+  "B": "A cheap good does not by itself give consumer surplus.",
+  "C": "This reverses the comparison.",
+  "D": "Marginal cost belongs to producers."
+ },
+ "eco-126": {
+  "why": "In an odd numbered set arranged in order, the median is the single middle value.",
+  "A": "The most frequent score is the mode.",
+  "C": "The highest value is the maximum.",
+  "D": "The arithmetic mean is a different average."
+ },
+ "eco-127": {
+  "why": "More demand with fixed supply raises both equilibrium price and quantity.",
+  "B": "Equilibrium changes when demand shifts.",
+  "C": "Equilibrium points do not \"shift inward\" in this sense.",
+  "D": "Both rise, not fall."
+ },
+ "eco-128": {
+  "why": "Total product keeps rising while marginal product is positive. It peaks exactly when MP = 0, then falls when MP turns negative.",
+  "A": "AP above zero is true for most of the curve, not just the peak.",
+  "C": "While MP is positive, total output is still rising.",
+  "D": "AP = 0 means no output at all."
+ },
+ "eco-129": {
+  "why": "Economics studies how people make choices to allocate scarce resources efficiently among competing wants.",
+  "B": "Company operations are only a small part of economics.",
+  "C": "Production is one topic within economics.",
+  "D": "Generating income is one topic within economics."
+ },
+ "eco-130": {
+  "why": "Moving up to a higher rank in the same profession, such as teacher to principal, is vertical mobility.",
+  "B": "Lateral (horizontal) mobility is moving between jobs at the same level.",
+  "C": "Social mobility is change in social class in general, broader than this.",
+  "D": "Horizontal mobility is a move at the same level, not a promotion."
+ },
+ "eco-131": {
+  "why": "Falling share prices show the market adjusting itself to new information; prices move to balance buyers and sellers.",
+  "A": "Efficient allocation is a broader result, not what a price fall highlights.",
+  "C": "The invisible hand is close, but the keyed answer stresses the market regulating itself.",
+  "D": "Consumer rationality is an assumption about buyers."
+ },
+ "eco-132": {
+  "why": "Σfx means the sum of frequency × value. With a value of 6 occurring 6 times, Σfx = 6 × 6 = 36.",
+  "B": "12 adds 6 and 6 instead of multiplying.",
+  "C": "1 divides 6 by 6.",
+  "D": "72 doubles the correct answer."
+ },
+ "eco-133": {
+  "why": "Standard deviation measures how spread out data are around the mean.",
+  "A": "It is measured from the mean, not the mode.",
+  "B": "It is measured from the mean, not the median.",
+  "C": "It is not an average at all."
+ },
+ "eco-134": {
+  "why": "The mean is the balancing point of the data: deviations above it exactly cancel those below it.",
+  "A": "The mean is affected by extreme values; that is its weakness.",
+  "C": "The midpoint of ordered data is the median.",
+  "D": "The mean needs all the values."
+ },
+ "eco-135": {
+  "why": "The most popular size is the one that occurs most often, which is the mode. That is why shoe and dress makers use it.",
+  "A": "The range shows spread, not popularity.",
+  "C": "The mean may give a size nobody actually wears, like 7.3.",
+  "D": "The median is the middle size, not the most common one."
+ },
+ "eco-136": {
+  "why": "The side with the more elastic response can avoid the tax more easily. If demand is more elastic than supply, consumers cut back and producers bear more of the tax.",
+  "A": "Equal sharing happens only when elasticities are equal.",
+  "B": "Consumers bear more when demand is less elastic.",
+  "D": "Retailers are not singled out in this analysis."
+ },
+ "eco-137": {
+  "why": "With elastic demand, the percentage fall in quantity is bigger than the percentage rise in price, so total revenue falls.",
+  "A": "Revenue does not double; it falls.",
+  "B": "Revenue stays constant only with unitary elasticity.",
+  "C": "Revenue increases only with inelastic demand."
+ },
+ "eco-138": {
+  "why": "At a lower price more people want beans while sellers offer fewer, so demand exceeds supply.",
+  "A": "A higher price causes excess supply.",
+  "C": "More supply tends to cause excess supply.",
+  "D": "Less supply shifts the curve; at the new equilibrium there is no excess demand."
+ },
+ "eco-139": {
+  "why": "Consumer surplus is the area between the demand curve and the price. When demand is inelastic (steep), many buyers would have paid far more, so the area is large.",
+  "A": "With perfectly elastic demand the curve is flat at the price, so there is no consumer surplus.",
+  "C": "With elastic (flatter) demand, the area above the price is smaller.",
+  "D": "Unitary elasticity gives a moderate surplus, not the highest."
+ },
+ "eco-141": {
+  "why": "In a market economy consumers decide what is produced through their spending: consumer sovereignty.",
+  "A": "Firms can and do make losses.",
+  "B": "Unemployment exists in market economies.",
+  "D": "There are large inequalities between agents."
+ },
+ "eco-142": {
+  "why": "Privatisation transfers public enterprises to private owners, moving the economy towards the market system.",
+  "A": "Nigeria already has a mixed economy; privatisation moves it towards the market end.",
+  "B": "A subsistence economy produces only for one's own use.",
+  "D": "A command economy relies on state ownership, the opposite."
+ },
+ "eco-143": {
+  "why": "High land rent is a higher cost of production, so it affects maize production negatively (raises cost and reduces profit).",
+  "A": "A higher cost is not a positive effect for the producer.",
+  "C": "Rent is paid throughout, not only at the start.",
+  "D": "Rent is paid throughout, not only at the end."
+ },
+ "eco-144": {
+  "why": "Unemployment rate = unemployed ÷ labour force × 100 = 5 ÷ 50 × 100 = 10%.",
+  "B": "45% is the employed in millions, not a rate.",
+  "C": "55% adds the numbers.",
+  "D": "90% is the employment rate."
+ },
+ "eco-145": {
+  "why": "A cumulative frequency curve is called an ogive.",
+  "A": "A histogram shows frequencies as bars.",
+  "C": "A bar chart shows separate categories.",
+  "D": "A pie chart shows shares of a whole."
+ },
+ "eco-146": {
+  "why": "Only a change in the good's own price moves you along its demand curve.",
+  "B": "Other products' prices shift the curve.",
+  "C": "Income shifts the curve.",
+  "D": "Tastes shift the curve."
+ },
+ "eco-147": {
+  "why": "Some luxury goods are bought for show: a higher price makes them more desirable, so their demand curve slopes upward (positive slope). This is abnormal demand.",
+  "A": "A negative slope is normal demand.",
+  "B": "A curve parallel to the price axis is perfectly inelastic demand.",
+  "C": "A curve parallel to the quantity axis is perfectly elastic demand."
+ },
+ "eco-148": {
+  "why": "Price elasticity of demand = percentage change in quantity demanded ÷ percentage change in price.",
+  "A": "This flips the formula.",
+  "B": "Dividing by income change gives income elasticity.",
+  "C": "This is income elasticity flipped."
+ },
+ "eco-149": {
+  "why": "The cardinalists (Marshall) assumed utility can be measured in numbers called utils.",
+  "B": "That utility cannot be measured is the ordinal view.",
+  "C": "TU equals MU only for the first unit.",
+  "D": "Total utility changes with quantity consumed."
+ },
+ "eco-150": {
+  "why": "A higher price promises more profit, so producers are encouraged to supply more. That is why supply curves slope upward.",
+  "A": "Supply does not always exceed demand.",
+  "B": "Demand does not always exceed supply.",
+  "C": "A higher price discourages consumers."
+ },
+ "eco-151": {
+  "why": "Points on a PPC show the choice between two goods, and moving along it shows the opportunity cost of one in terms of the other.",
+  "A": "Scale of preference is an individual's ranking, not shown by the PPC.",
+  "C": "Wants and means are general ideas, not the PPC's specific concepts.",
+  "D": "Scale of preference is not shown."
+ },
+ "eco-152": {
+  "why": "Deregulation lets private firms enter and compete, a feature of a market economy.",
+  "A": "In a command economy the state controls the sector.",
+  "B": "Traditional economies are based on custom.",
+  "D": "Feudalism is based on land and lords."
+ },
+ "eco-153": {
+  "why": "Using one observed price (yam) to draw a general conclusion about inflation is going from the particular to the general: inductive reasoning.",
+  "A": "Deduction goes from a general rule to a particular case.",
+  "C": "Normative reasoning is about value judgements.",
+  "D": "Positive statements describe facts; the method here is inductive."
+ },
+ "eco-154": {
+  "why": "Variance = 8.2² = 67.24, about 67.2.",
+  "A": "4.1 halves the standard deviation.",
+  "C": "82.0 multiplies by 10.",
+  "D": "91.8 is not 8.2 squared."
+ },
+ "eco-155": {
+  "why": "Add the ten scores: 54 + 36 + 62 + 79 + 83 + 36 + 62 + 42 + 62 + 42 = 558. Mean = 558 ÷ 10 = 55.8.",
+  "A": "45.5 is not the total divided by 10.",
+  "B": "55.6 is a slight addition error.",
+  "D": "65.8 adds 10 by mistake."
+ },
+ "eco-156": {
+  "why": "The mode is the most frequent value. 62 appears three times, more than any other.",
+  "A": "36 appears only twice.",
+  "B": "42 appears only twice.",
+  "C": "54 appears once."
+ },
+ "eco-157": {
+  "why": "Luxuries are bought when people can afford them, so income is a major determinant of their demand.",
+  "A": "Price matters, but income matters most for luxuries.",
+  "B": "Other goods' prices are less important here.",
+  "D": "Tastes matter, but income is the main determinant."
+ },
+ "eco-158": {
+  "why": "Different quantities supplied at the same price mean the whole supply curve has shifted: a change in supply.",
+  "B": "A change in quantity supplied comes from a change in price, which did not happen.",
+  "C": "This is a movement along the curve, needing a price change.",
+  "D": "Same: a movement along the curve needs a price change."
+ },
+ "eco-159": {
+  "why": "Income elasticity = % change in quantity ÷ % change in income = 50% ÷ 100% = 0.5.",
+  "B": "1.2 does not come from these percentages.",
+  "C": "2.5 does not come from these percentages.",
+  "D": "4.0 does not come from these percentages."
+ },
+ "eco-161": {
+  "why": "Each extra unit with positive marginal utility adds to satisfaction, so total utility keeps increasing until MU reaches zero.",
+  "A": "Total utility is negative only in extreme cases, not while MU is positive.",
+  "C": "Total utility is zero only before anything is consumed.",
+  "D": "Total utility falls only once MU becomes negative."
+ },
+ "eco-162": {
+  "why": "Devaluation makes a country's exports cheaper and its imports dearer abroad, so exports rise, imports fall and the deficit narrows.",
+  "A": "Reducing exports would make the deficit worse.",
+  "B": "Revaluation makes exports dearer, worsening the deficit.",
+  "D": "More imports deepen the deficit."
+ },
+ "eco-163": {
+  "why": "Development means growth in national income plus structural change: better health, education, industry and living standards.",
+  "B": "Planning is the process of setting targets, not the result.",
+  "C": "Growth is only a rise in output, without the structural changes.",
+  "D": "Reforms are policy changes, not the outcome described."
+ },
+ "eco-164": {
+  "why": "The terms of trade (export prices relative to import prices) decide how much each country gains from trade.",
+  "A": "Cost of production decides comparative advantage, not how gains are shared.",
+  "B": "Trade agreements set rules, but the share of gains comes from the terms of trade.",
+  "C": "Quantities produced do not decide the sharing."
+ },
+ "eco-165": {
+  "why": "Under the older company law used in these questions, a public joint stock company needs at least 7 shareholders.",
+  "B": "4 is not the legal minimum given in the syllabus.",
+  "C": "3 is not the legal minimum given.",
+  "D": "2 was the minimum for a private company."
+ },
+ "eco-166": {
+  "why": "Productivity is output per worker (the output to labour ratio).",
+  "A": "Output per capita divides by the whole population, not workers.",
+  "B": "The growth rate shows how fast output changes.",
+  "C": "The capital output ratio measures capital needed per unit of output."
+ },
+ "eco-167": {
+  "why": "The World Trade Organization provides a framework for countries to negotiate lower tariffs and freer trade.",
+  "A": "The WTO aims to reduce protection, not increase it.",
+  "B": "Balance of payments support is the IMF's role.",
+  "D": "Debt problems are handled by the IMF and World Bank."
+ },
+ "eco-168": {
+  "why": "A partnership rests on mutual trust and goodwill among the partners; disagreements or death of a partner can end it.",
+  "B": "Political stability affects all businesses, not partnerships specifically.",
+  "C": "Finance matters, but survival depends on the partners' relationship.",
+  "D": "Managerial ability helps, but the key factor is goodwill."
+ },
+ "eco-169": {
+  "why": "At full capacity the firm cannot produce any more, whatever the price, so supply is perfectly inelastic (a vertical curve).",
+  "A": "Fairly elastic supply means output can still rise easily.",
+  "C": "Fairly inelastic means a small increase is still possible.",
+  "D": "Perfectly elastic supply means unlimited output at one price."
+ },
+ "eco-170": {
+  "why": "In a command economy, the central government plans and decides what to produce.",
+  "A": "Labour unions do not share this role.",
+  "B": "Industries carry out government plans.",
+  "D": "Unions have no planning power."
+ },
+ "eco-171": {
+  "why": "The range (highest minus lowest) measures the spread of data.",
+  "A": "Standard deviation uses deviations from the mean, not the range.",
+  "B": "The range is not the mean minus the mode.",
+  "D": "The mean of grouped data uses class midpoints."
+ },
+ "eco-172": {
+  "why": "Product differentiation means firms sell similar products made slightly different by brand, packaging or quality, so they are close but not perfect substitutes.",
+  "A": "One firm only is monopoly.",
+  "B": "Identical products describe perfect competition.",
+  "D": "Government does not fix products in this market."
+ },
+ "eco-173": {
+  "why": "Optimum size is where the firm's average cost is at its lowest.",
+  "B": "Most workers does not mean lowest cost.",
+  "C": "Maximum output regardless of cost can be wasteful.",
+  "D": "Highest revenue does not mean lowest cost."
+ },
+ "eco-174": {
+  "why": "GNP = GDP + net factor income from abroad (what citizens earn abroad minus what foreigners earn here).",
+  "A": "Output within the borders is GDP.",
+  "C": "Government spending is only one part of either measure.",
+  "D": "Depreciation separates gross and net, not GNP and GDP."
+ },
+ "eco-175": {
+  "why": "A central bank is the bankers' bank and controls the money supply. It does not deal with ordinary customers.",
+  "A": "Accepting public deposits is a commercial bank function.",
+  "C": "Lending to traders is done by commercial banks.",
+  "D": "The central bank does not trade on behalf of citizens."
+ },
+ "eco-176": {
+  "why": "Elasticity = 25% ÷ 10% = 2.5, greater than 1, so demand is elastic.",
+  "A": "Perfectly inelastic means no change in quantity.",
+  "B": "Unitary means exactly 1.",
+  "D": "Perfectly elastic means infinite response at one price."
+ },
+ "eco-177": {
+  "why": "Overpopulation means more people than the available resources can support at the optimum, so output per head falls.",
+  "A": "Fast growth is not overpopulation if resources keep up.",
+  "C": "Sex ratio is not the measure.",
+  "D": "Births exceeding deaths just means growth."
+ },
+ "eco-178": {
+  "why": "Comparative advantage: specialise in the good you produce at the lowest opportunity cost, even without absolute advantage.",
+  "A": "Absolute advantage is a different theory (Adam Smith's).",
+  "C": "Labour force size is not the rule.",
+  "D": "Self sufficiency is the opposite of specialisation."
+ },
+ "eco-179": {
+  "why": "A progressive tax takes a higher percentage as income rises.",
+  "A": "A falling rate as income rises is regressive.",
+  "C": "A constant rate is proportional.",
+  "D": "Progressive tax still applies to all taxpayers; the rate rises with income."
+ },
+ "eco-180": {
+  "why": "Since marginal revenue is positive only where demand is elastic, a profit maximising monopolist (where MR = MC > 0) produces on the elastic part.",
+  "A": "In the inelastic range MR is negative; cutting output would raise revenue.",
+  "C": "Infinitely elastic demand faces perfectly competitive firms.",
+  "D": "Unitary elasticity gives MR = 0, possible only with zero marginal cost."
+ },
+ "eco-181": {
+  "why": "Savings deposits are easily turned into cash but are not used directly for payment, so they are near money.",
+  "A": "Capital is a factor of production.",
+  "B": "Fund is a general word.",
+  "D": "Call money is very short term loans between banks."
+ },
+ "eco-182": {
+  "why": "Nigeria's capital market is regulated by the Securities and Exchange Commission (SEC).",
+  "A": "The CBN regulates banks and the money market.",
+  "C": "NDIC insures bank deposits.",
+  "D": "The Stock Exchange is a market place regulated by SEC."
+ },
+ "eco-183": {
+  "why": "In the long run, free entry removes abnormal profit, so the demand (AR) curve just touches (is tangent to) the average cost curve.",
+  "A": "AFC is not relevant to long run equilibrium.",
+  "B": "AVC is a short run concept.",
+  "C": "A monopolistic firm has no supply curve in the usual sense."
+ },
+ "eco-184": {
+  "why": "Y = 50 + 0.75Y + 45, so 0.25Y = 95 and Y = ₦380m.",
+  "B": "₦20m has no link to the equation.",
+  "C": "₦180m misses the multiplier.",
+  "D": "₦200m misses part of autonomous spending."
+ },
+ "eco-185": {
+  "why": "Beyond full employment output cannot rise, so more money just pushes prices up: inflation rises.",
+  "A": "Expansionary policy raises aggregate demand.",
+  "B": "Monetary expansion does not reduce supply.",
+  "C": "Inflation rises, not falls."
+ },
+ "eco-186": {
+  "why": "In perfect competition each buyer or seller is too small to influence price: all are price takers.",
+  "A": "There are many buyers and sellers, not few.",
+  "C": "Products are identical, but the key assumption asked is no price influence.",
+  "D": "Prices change with demand and supply."
+ },
+ "eco-187": {
+  "why": "A discount house deals in short term bills such as treasury bills and bills of exchange.",
+  "B": "Medium term loans come from banks.",
+  "C": "Shares are traded on the stock exchange.",
+  "D": "It deals in bills rather than direct loans."
+ },
+ "eco-188": {
+  "why": "Precautionary balances are held for unexpected or unplanned spending, like emergencies.",
+  "A": "Planned purchases are the transactions motive.",
+  "B": "Holding money to buy bonds is the speculative motive.",
+  "C": "Same: speculation."
+ },
+ "eco-189": {
+  "why": "Government borrowing competes for loanable funds and can crowd out private investment. Higher savings increase the funds available and offset this.",
+  "B": "Higher interest rates cause crowding out.",
+  "C": "More spending increases borrowing.",
+  "D": "Exchange rates do not offset crowding out directly."
+ },
+ "eco-190": {
+  "why": "Balance of trade = visible exports − visible imports.",
+  "A": "The current account includes services and transfers too.",
+  "C": "The balance of payments covers all transactions.",
+  "D": "Bilateral trade is trade between two countries."
+ },
+ "eco-191": {
+  "why": "Rising factor costs (wages, fuel, imported inputs) push production costs up and cause cost push inflation in Nigeria.",
+  "B": "Appreciation makes imports cheaper and lowers inflation.",
+  "C": "A budget surplus reduces demand.",
+  "D": "High capacity use increases supply."
+ },
+ "eco-192": {
+  "why": "Development plans set priorities so scarce resources are used efficiently towards national goals.",
+  "A": "Involving people is a side benefit.",
+  "B": "Plans guide spending, not just increase it.",
+  "C": "Citizen involvement is not the main reason."
+ },
+ "eco-193": {
+  "why": "A quota limits the quantity of a good that can be imported.",
+  "B": "Tax relief reduces taxes.",
+  "C": "Devaluation lowers the currency's value.",
+  "D": "Exchange control limits foreign currency."
+ },
+ "eco-194": {
+  "why": "When total spending exceeds the full employment output, the excess pushes up prices: an inflationary gap.",
+  "A": "GNP gap is not the term.",
+  "B": "A deflationary gap is spending below full employment output.",
+  "C": "A recessionary gap is the same as deflationary."
+ },
+ "eco-195": {
+  "why": "A private limited company has from 2 to 50 shareholders (under the older company law).",
+  "A": "20 is the partnership maximum.",
+  "C": "7 is the public company minimum.",
+  "D": "There is no 2 to 3 rule."
+ },
+ "eco-196": {
+  "why": "The EU was formed for economic integration and free trade among its member nations.",
+  "A": "Financing projects is a secondary role of its bank.",
+  "B": "It integrates member, not non member, countries.",
+  "C": "This is too general and not its founding aim."
+ },
+ "eco-197": {
+  "why": "Value Added Tax is charged at each stage of production and distribution on the value added.",
+  "B": "PAYE is income tax deducted from wages.",
+  "C": "Surtax is an extra tax on high incomes.",
+  "D": "Ad valorem tax is any tax based on value, not specifically each stage."
+ },
+ "eco-198": {
+  "why": "Absolute advantage means producing more of a good with the same or fewer resources than another country.",
+  "A": "Selling without buying is not the definition.",
+  "B": "A higher opportunity cost is a disadvantage.",
+  "C": "Lower opportunity cost defines comparative advantage."
+ },
+ "eco-199": {
+  "why": "Human wants are unlimited: as one is satisfied, new ones arise.",
+  "A": "Wants are not limited.",
+  "B": "Resources are scarce; wants are unlimited.",
+  "D": "Wants can be ranked, but the key feature is that they are unlimited."
+ },
+ "eco-200": {
+  "why": "Real cost is the alternative given up (opportunity cost); money cost is the actual amount paid.",
+  "B": "Money cost is not marginal cost.",
+  "C": "This swaps the two.",
+  "D": "They are measured differently and cannot be compared this way."
+ },
+ "eco-201": {
+  "why": "Air is a free good: it is unlimited and has no price. The others are scarce economic goods.",
+  "A": "Bottled water is processed and sold.",
+  "C": "Utensils are produced and sold.",
+  "D": "Shelter is costly and scarce."
+ },
+ "eco-202": {
+  "why": "A tent making factory produces goods used by others in their business; it provides indirect services rather than serving persons directly.",
+  "A": "Personal (direct) services are given directly to people, like barbers.",
+  "C": "Social services are provided by government, like schools.",
+  "D": "\"Reflex services\" is not an economic term."
+ },
+ "eco-203": {
+  "why": "The three main units are households (consumers), firms (producers) and government.",
+  "A": "Trade, industry and banking are sectors.",
+  "B": "These are groups of people, not the economic units.",
+  "D": "These are business structures."
+ },
+ "eco-204": {
+  "why": "Utility is the satisfaction a consumer gets from using a good.",
+  "A": "Demand is desire backed by ability to pay.",
+  "B": "Elasticity is responsiveness.",
+  "C": "Wealth is a stock of assets."
+ },
+ "eco-205": {
+  "why": "Economics helps individuals and governments make better decisions about scarce resources, including national decisions.",
+  "A": "Changing jobs is not the purpose.",
+  "B": "Tax evasion is illegal.",
+  "C": "It does not guarantee wealth."
+ },
+ "eco-206": {
+  "why": "Economic problems arise because people demand scarce resources that cannot satisfy every want.",
+  "B": "More demand matters only because resources are scarce.",
+  "C": "Producers wanting to supply more is not the root problem.",
+  "D": "Poverty is a result, not the cause."
+ },
+ "eco-207": {
+  "why": "Economic activities exist because resources are scarce compared with wants. Scarcity is the basic problem.",
+  "A": "Consumption is an economic activity, not the problem.",
+  "B": "Opportunity cost results from scarcity; it is not the problem itself.",
+  "C": "Production is an activity undertaken to fight scarcity."
+ },
+ "eco-208": {
+  "why": "Farming, mining and fishing take resources directly from nature: primary production.",
+  "B": "Secondary production is manufacturing and construction.",
+  "C": "Tertiary production is services like trade and banking.",
+  "D": "Intermediate production is not one of the three stages."
+ },
+ "eco-209": {
+  "why": "Paying school fees uses scarce money to buy a service, so it is an economic activity.",
+  "A": "Attending a town meeting is a social activity.",
+  "B": "A stadium visit for leisure is not productive economic activity.",
+  "D": "Arresting a thief is not an economic transaction."
+ },
+ "eco-210": {
+  "why": "The reward for land is rent.",
+  "A": "Interest is the reward for capital.",
+  "C": "Dividend is a share of company profit.",
+  "D": "Wages reward labour."
+ },
+ "eco-211": {
+  "why": "Economics studies human behaviour in society, so it is a social science.",
+  "A": "Pure sciences like maths deal with abstract truths.",
+  "B": "Political science is a separate social science.",
+  "D": "Physical sciences study non living matter."
+ },
+ "eco-212": {
+  "why": "The three major agents are individuals (households), firms and government.",
+  "A": "Workers and consumers are both households.",
+  "B": "These are institutions, not the agents.",
+  "C": "These are service institutions."
+ },
+ "eco-213": {
+  "why": "Economic problems arise because resources are scarce compared with unlimited wants.",
+  "B": "Insatiable wants matter only because resources are limited.",
+  "C": "Money is not a real resource; the scarcity is of real resources.",
+  "D": "Too many activities is not the cause."
+ }
+}

@@ -57362,21 +57362,6 @@
   ],
   "economics": [
     {
-      "id": "eco-001",
-      "subject": "economics",
-      "source": "JAMB 2025",
-      "exam": "JAMB",
-      "year": 2025,
-      "question": "The term ceteris paribus implies that",
-      "options": {
-        "A": "resources are scarce",
-        "B": "human problems can be solved",
-        "C": "all factors are fully utilized",
-        "D": "human beings are unpredictable"
-      },
-      "answer": "D"
-    },
-    {
       "id": "eco-002",
       "subject": "economics",
       "source": "JAMB 2025",
@@ -58292,21 +58277,6 @@
       "answer": "A"
     },
     {
-      "id": "eco-063",
-      "subject": "economics",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "A country has a population distribution as shown below.\n\nWhat is the dependency ratio of the country?",
-      "options": {
-        "A": "15:85",
-        "B": "25:60",
-        "C": "40:60",
-        "D": "60:40"
-      },
-      "answer": "C"
-    },
-    {
       "id": "eco-064",
       "subject": "economics",
       "source": "JAMB 2018",
@@ -58967,21 +58937,6 @@
       "answer": "A"
     },
     {
-      "id": "eco-108",
-      "subject": "economics",
-      "source": "JAMB 2013",
-      "exam": "JAMB",
-      "year": 2013,
-      "question": "An advantage of the range as a measure of dispersion is that it",
-      "options": {
-        "A": "takes all the values into consideration",
-        "B": "is useful for further statistical calculations",
-        "C": "can be used to calculate open-ended distribution",
-        "D": "makes use of all values of observations in a distribution"
-      },
-      "answer": "B"
-    },
-    {
       "id": "eco-109",
       "subject": "economics",
       "source": "JAMB 2013",
@@ -59309,7 +59264,7 @@
         "C": "social mobility",
         "D": "horizontal mobility"
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "eco-131",
@@ -59384,7 +59339,7 @@
         "C": "mean",
         "D": "median"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "eco-136",
@@ -59444,22 +59399,7 @@
         "C": "elastic",
         "D": "unitary elastic"
       },
-      "answer": "C"
-    },
-    {
-      "id": "eco-140",
-      "subject": "economics",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Musa has a choice of buying a shirt, a book and a bag. What is the opportunity cost of buying a book?",
-      "options": {
-        "A": "A bag only",
-        "B": "A book and a bag",
-        "C": "A shirt and a bag",
-        "D": "A shirt only"
-      },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "eco-141",
@@ -59745,21 +59685,6 @@
         "D": "4.0"
       },
       "answer": "A"
-    },
-    {
-      "id": "eco-160",
-      "subject": "economics",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "If the demand elasticity coefficient of cars is 0.5, it implies that the demand for petrol is",
-      "options": {
-        "A": "elastic",
-        "B": "perfectly inelastic",
-        "C": "inelastic",
-        "D": "perfectly elastic"
-      },
-      "answer": "C"
     },
     {
       "id": "eco-161",
@@ -60464,7 +60389,7 @@
         "C": "production",
         "D": "scarcity"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "eco-208",

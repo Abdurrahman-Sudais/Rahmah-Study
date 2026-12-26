@@ -47023,21 +47023,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-033",
-      "subject": "accounting",
-      "source": "JAMB 2024",
-      "exam": "JAMB",
-      "year": 2024,
-      "question": "An example of fictitious assets is",
-      "options": {
-        "A": "stock",
-        "B": "overdraft",
-        "C": "goodwill",
-        "D": "profit"
-      },
-      "answer": "C"
-    },
-    {
       "id": "acc-034",
       "subject": "accounting",
       "source": "JAMB 2024",
@@ -47051,36 +47036,6 @@
         "D": "debenture"
       },
       "answer": "D"
-    },
-    {
-      "id": "acc-035",
-      "subject": "accounting",
-      "source": "JAMB 2024",
-      "exam": "JAMB",
-      "year": 2024,
-      "question": "The short term solvency of a company is determined with ___ ratio",
-      "options": {
-        "A": "debtors to equity",
-        "B": "current",
-        "C": "acid test",
-        "D": "gross profit margin"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "acc-036",
-      "subject": "accounting",
-      "source": "JAMB 2024",
-      "exam": "JAMB",
-      "year": 2024,
-      "question": "Tolu purchased a machine for ₦6,000 on credit. The effect is to debit.. supplier\nand credit the account of the",
-      "options": {
-        "A": "machinery",
-        "B": "creditor",
-        "C": "cash",
-        "D": "debtor"
-      },
-      "answer": "A"
     },
     {
       "id": "acc-037",
@@ -47141,21 +47096,6 @@
         "D": "float"
       },
       "answer": "C"
-    },
-    {
-      "id": "acc-041",
-      "subject": "accounting",
-      "source": "JAMB 2024",
-      "exam": "JAMB",
-      "year": 2024,
-      "question": "The following are causes of discrepancies between the cash book and the bank statement balances except",
-      "options": {
-        "A": "errors",
-        "B": "bank charges",
-        "C": "standing order",
-        "D": "bank deposit"
-      },
-      "answer": "D"
     },
     {
       "id": "acc-042",
@@ -47440,7 +47380,7 @@
         "C": "subscription/dues",
         "D": "entrance fees"
       },
-      "answer": "C"
+      "answer": "A"
     },
     {
       "id": "acc-061",
@@ -47516,21 +47456,6 @@
         "D": "purchases will be debited"
       },
       "answer": "D"
-    },
-    {
-      "id": "acc-066",
-      "subject": "accounting",
-      "source": "JAMB 2023",
-      "exam": "JAMB",
-      "year": 2023,
-      "question": "Changes in the profit sharing ratio may occur as a result of\n\nI. skill contributed by partners\nII. health status\nIII. old age\nIV. Intangible asset increase",
-      "options": {
-        "A": "I, III and IV",
-        "B": "I and III",
-        "C": "I, II and III",
-        "D": "I, II and IV"
-      },
-      "answer": "B"
     },
     {
       "id": "acc-067",
@@ -47683,36 +47608,6 @@
       "answer": "A"
     },
     {
-      "id": "acc-077",
-      "subject": "accounting",
-      "source": "JAMB 2022",
-      "exam": "JAMB",
-      "year": 2022,
-      "question": "Which of these is not method of stock valuation?",
-      "options": {
-        "A": "FIFO method",
-        "B": "Base method",
-        "C": "Standard method",
-        "D": "LIFO method"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "acc-078",
-      "subject": "accounting",
-      "source": "JAMB 2022",
-      "exam": "JAMB",
-      "year": 2022,
-      "question": "In a bank reconciliation statement, Dishonoured cheques is added to",
-      "options": {
-        "A": "unpresented cheques",
-        "B": "uncredited cheques",
-        "C": "statement of account",
-        "D": "aggregate balanace as per cash book"
-      },
-      "answer": "D"
-    },
-    {
       "id": "acc-079",
       "subject": "accounting",
       "source": "JAMB 2022",
@@ -47863,21 +47758,6 @@
       "answer": "A"
     },
     {
-      "id": "acc-089",
-      "subject": "accounting",
-      "source": "JAMB 2022",
-      "exam": "JAMB",
-      "year": 2022,
-      "question": "The folio in the ledger is used for referencing purposes. It helps in cross-referencing between the ledger and the journal, making it easier to track transactions and locate specific entries.",
-      "options": {
-        "A": "branch expense account and credited to branch debtors' accoount",
-        "B": "branch stock account account and credited to the goods sent to branch account",
-        "C": "branch debtors' account and credited to branch expense account",
-        "D": "goods sent to branch expense account"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-090",
       "subject": "accounting",
       "source": "JAMB 2022",
@@ -47890,7 +47770,7 @@
         "C": "profit and loss account",
         "D": "income and expenditure account"
       },
-      "answer": "A"
+      "answer": "C"
     },
     {
       "id": "acc-091",
@@ -48011,21 +47891,6 @@
         "D": "₦265,000"
       },
       "answer": "A"
-    },
-    {
-      "id": "acc-099",
-      "subject": "accounting",
-      "source": "JAMB 2021",
-      "exam": "JAMB",
-      "year": 2021,
-      "question": "Given the following departmental information: Department A has a gross profit of ₦6,000 and Department B has a gross profit of ₦4,000, making a total gross profit of ₦10,000. The total expenses are as follows: Salaries and wages ₦3,000, Electricity ₦2,000, and Depreciation ₦1,000, totaling ₦6,000 in expenses. Department A shows salaries and wages of ₦1,800 and depreciation of ₦600, while Department B shows salaries and wages of ₦1,200 and net profit of ₦1,600. The organization apportions expenses in the proportion 60:40 for departments A and B respectively. What is the net profit made by department A?",
-      "options": {
-        "A": "₦2000",
-        "B": "₦3600",
-        "C": "₦3000",
-        "D": "₦2400"
-      },
-      "answer": "D"
     },
     {
       "id": "acc-100",
@@ -48310,7 +48175,7 @@
         "C": "omission of one account from the list when extracting the ledgers",
         "D": "failure to post sales of ₦2000 and purchases of ₦2000"
       },
-      "answer": "A"
+      "answer": "C"
     },
     {
       "id": "acc-119",
@@ -48341,21 +48206,6 @@
         "D": "₦2,575"
       },
       "answer": "C"
-    },
-    {
-      "id": "acc-121",
-      "subject": "accounting",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "In a control account, provision for bad debts is found on the",
-      "options": {
-        "A": "credit side of the sales ledger control account",
-        "B": "debit side of the purchases ledger control açcount",
-        "C": "debit side of the sales ledger control account",
-        "D": "credit side of the purchases ledger control account"
-      },
-      "answer": "A"
     },
     {
       "id": "acc-122",
@@ -48688,21 +48538,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-144",
-      "subject": "accounting",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Given:\nOrdinary share dividend ₦100,000, General reserve ₦4,100, Net profit b/d ₦27,370, corporation tax ₦2,500, Profit and loss ₦28,200, Interim ordinary dividend ₦4,050, Goodwill 20,50 provide for preference Dividend ₦2100 and Final ordinary Dividend of 5% and also write off Goodwill at ₦1500.\nThe retained profit in the Appropriation account is",
-      "options": {
-        "A": "₦55,570",
-        "B": "₦36,320",
-        "C": "₦50,000",
-        "D": "₦30,000"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-145",
       "subject": "accounting",
       "source": "JAMB 2019",
@@ -48718,21 +48553,6 @@
       "answer": "A"
     },
     {
-      "id": "acc-146",
-      "subject": "accounting",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Ojo, Sam and Ade are in partnership sharing profit in the ratio 4:3:1 respectively. From their books for the year ended, interest on drawings and capital is allowed at 5% respectively, and profit for the year amounted to ₦4,950. What is Ojo's share of profit?",
-      "options": {
-        "A": "₦7,000",
-        "B": "₦2,475",
-        "C": "₦3,000",
-        "D": "₦991.8"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-147",
       "subject": "accounting",
       "source": "JAMB 2019",
@@ -48746,21 +48566,6 @@
         "D": "₦400"
       },
       "answer": "C"
-    },
-    {
-      "id": "acc-148",
-      "subject": "accounting",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Based on the Receipts and Payment Account extract showing: balance brought forward ₦3,650, subscription ₦7,500 less ₦2,000 equals ₦1,000, fees ₦8,500, insurance ₦900, rate ₦11,700, and balance carried down ₦8,050, with totals of ₦20,650 on both sides, and given the following additional information as at 1st January 1999 and 31st December 1999 respectively: rates owing ₦3,600 and ₦2,000, insurance prepaid ₦50 and ₦1,000, subscription in arrears ₦700 and ₦600, calculate the subscriptions in the Income and Expenditure Account.",
-      "options": {
-        "A": "₦8400",
-        "B": "₦7400",
-        "C": "₦6400",
-        "D": "₦7200"
-      },
-      "answer": "B"
     },
     {
       "id": "acc-149",
@@ -48834,21 +48639,6 @@
         "B": "2:3",
         "C": "1:2",
         "D": "3:2"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "acc-154",
-      "subject": "accounting",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "When goods are sent to branch at cost plus mark up, it means that the branch should sell at_____________",
-      "options": {
-        "A": "Price above or below the stipulated price",
-        "B": "Any price but not below the transfer price",
-        "C": "Cost price",
-        "D": "A price that is equal to the mark up"
       },
       "answer": "A"
     },
@@ -48928,21 +48718,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-160",
-      "subject": "accounting",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "A business has the following balance sheet as at the beginning of the year: Capital ₦40,000, Furnishing ₦10,000, Ceiling Fan ₦1,500, and Cash in Hand ₦28,500, with total assets and liabilities both equaling ₦40,000.\nDuring the year ending 31/1/95, the following transactions occurred:\n\nRent for shop ₦12,000 paid for the year\nTotal purchases ₦15,000\nTotal sales ₦8,200\nStock of goods left ₦10,000\nPaid sales boy ₦500\n\nWhat is the new balance sheet total as at 31/1/95?",
-      "options": {
-        "A": "₦39,700",
-        "B": "₦40,000",
-        "C": "₦41,500",
-        "D": "₦48,500"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-161",
       "subject": "accounting",
       "source": "JAMB 2018",
@@ -48955,7 +48730,7 @@
         "C": "Credited to the head office current account",
         "D": "Credited to the branch current account"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "acc-162",
@@ -48985,7 +48760,7 @@
         "C": "receipt and payment account",
         "D": "trading account"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "acc-164",
@@ -49048,21 +48823,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-168",
-      "subject": "accounting",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "In reconciling the branch and head office accounts, remittance in transit in the branch books is treated as a_____________",
-      "options": {
-        "A": "Debit entry",
-        "B": "Contra entry",
-        "C": ". Credit entry",
-        "D": "Reversal entry"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-169",
       "subject": "accounting",
       "source": "JAMB 2018",
@@ -49105,22 +48865,7 @@
         "C": "Premium",
         "D": "Commission"
       },
-      "answer": "A"
-    },
-    {
-      "id": "acc-172",
-      "subject": "accounting",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Which of these accounts is dissolution expenses credited?",
-      "options": {
-        "A": "partners capital account",
-        "B": "revaluation account",
-        "C": "partners current account",
-        "D": "Realization account"
-      },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "acc-173",
@@ -49180,7 +48925,7 @@
         "C": "III and IV only",
         "D": "I, III and IV only"
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "acc-177",
@@ -49393,36 +49138,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-191",
-      "subject": "accounting",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "When starting with the cash book balance in preparing the bank reconciliation statement, the followings are added",
-      "options": {
-        "A": "Unpresented cheque",
-        "B": "Dividend",
-        "C": "Uncredited cheque",
-        "D": "credit transfer"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "acc-192",
-      "subject": "accounting",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Balance as per cashbook ₦2, 970\nBank Charges ₦220\nUnpresented cheques ₦3, 950\nUncredited cheques ₦4, 178\nDirect debit by bank ₦1, 0000\n\nDetermine the balance as per bank statement.",
-      "options": {
-        "A": "₦ 1,978",
-        "B": "₦ 1962",
-        "C": "₦ 1,522",
-        "D": "₦ 2,522"
-      },
-      "answer": "C"
-    },
-    {
       "id": "acc-193",
       "subject": "accounting",
       "source": "JAMB 2016",
@@ -49465,7 +49180,7 @@
         "C": "net profit margin",
         "D": "return on equity"
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "acc-196",
@@ -49558,36 +49273,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-202",
-      "subject": "accounting",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Badge Plc issued 450,000 ordeinary shares of 50,000 each at ₦1.50 per share\nApplication and allotment 45,000\n1st call 50,000\n2nd call 55,000\n\nDetermine the amount received on final call.",
-      "options": {
-        "A": "₦225,000",
-        "B": "₦236,250",
-        "C": "₦247,500",
-        "D": "₦202,500"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "acc-203",
-      "subject": "accounting",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "When goods are sent to the branch at cost plus mark-up, it means that the branch should sell at",
-      "options": {
-        "A": "a price above or below the stipulated price",
-        "B": "any price but not below the transfer price",
-        "C": "cost price",
-        "D": "a price that is equal to the mark-up"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-204",
       "subject": "accounting",
       "source": "JAMB 2015",
@@ -49663,21 +49348,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-209",
-      "subject": "accounting",
-      "source": "JAMB 2015",
-      "exam": "JAMB",
-      "year": 2015,
-      "question": "Determine wage expenses from the given information, wages outstanding at the beginning, wages paid during the period 15000 and wages outstanding of the period 2,000",
-      "options": {
-        "A": "₦16,000",
-        "B": "₦17,000",
-        "C": "₦13,000",
-        "D": "₦14,000"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-210",
       "subject": "accounting",
       "source": "JAMB 2015",
@@ -49708,21 +49378,6 @@
       "answer": "B"
     },
     {
-      "id": "acc-212",
-      "subject": "accounting",
-      "source": "JAMB 2015",
-      "exam": "JAMB",
-      "year": 2015,
-      "question": "What will be the number of shares to be issued to a subscriber who applied for 50,000 units.",
-      "options": {
-        "A": "20,000",
-        "B": "18,000",
-        "C": "15,000",
-        "D": "12,000"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-213",
       "subject": "accounting",
       "source": "JAMB 2015",
@@ -49750,7 +49405,7 @@
         "C": "Creditor account",
         "D": "Appropriation account"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "acc-215",
@@ -49993,21 +49648,6 @@
       "answer": "B"
     },
     {
-      "id": "acc-231",
-      "subject": "accounting",
-      "source": "JAMB 2014",
-      "exam": "JAMB",
-      "year": 2014,
-      "question": "The accounting entries to record a cheque issued by a business is to",
-      "options": {
-        "A": "debit cash book and credit drawer",
-        "B": "credit cash book and debit drawer",
-        "C": "debit cash book and credit suspense account",
-        "D": "credit cash book and debit suspense account"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-232",
       "subject": "accounting",
       "source": "JAMB 2014",
@@ -50051,21 +49691,6 @@
         "D": "reversed entry"
       },
       "answer": "C"
-    },
-    {
-      "id": "acc-235",
-      "subject": "accounting",
-      "source": "JAMB 2014",
-      "exam": "JAMB",
-      "year": 2014,
-      "question": "A major way by which the headquarters guard against fraud in branches on cash remittance is through the introduction of",
-      "options": {
-        "A": "imprest system only",
-        "B": "direct purchase by branch",
-        "C": "separate accountant for the branch",
-        "D": "credit sales by only the headquarters"
-      },
-      "answer": "D"
     },
     {
       "id": "acc-236",
@@ -50578,36 +50203,6 @@
       "answer": "C"
     },
     {
-      "id": "acc-270",
-      "subject": "accounting",
-      "source": "JAMB 2011",
-      "exam": "JAMB",
-      "year": 2011,
-      "question": "Use the information below to answer questions 8 and 9.\nAdamu Stores bought accessories from Mu'azu Beverages for ₦400 on credit. A trade discount of 10% and a cash discount of 15% were provided.\n\nFind the total amount paid.",
-      "options": {
-        "A": "₦260",
-        "B": "₦300",
-        "C": "₦200",
-        "D": "₦380"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "acc-271",
-      "subject": "accounting",
-      "source": "JAMB 2011",
-      "exam": "JAMB",
-      "year": 2011,
-      "question": "Use the information below to answer questions 8 and 9.\nAdamu Stores bought accessories from Mu'azu Beverages for ₦400 on credit. A trade discount of 10% and a cash discount of 15% were provided.\n\nCalculate the cash discount.",
-      "options": {
-        "A": "₦60",
-        "B": "₦90",
-        "C": "₦40",
-        "D": "₦100"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-272",
       "subject": "accounting",
       "source": "JAMB 2011",
@@ -50636,21 +50231,6 @@
         "D": "confirmation"
       },
       "answer": "A"
-    },
-    {
-      "id": "acc-274",
-      "subject": "accounting",
-      "source": "JAMB 2011",
-      "exam": "JAMB",
-      "year": 2011,
-      "question": "In a bank reconciliation statement, interest charged for overdrawn balances should be added to the",
-      "options": {
-        "A": "balance as per bank statement",
-        "B": "bank balance as per adjusted cash book",
-        "C": "aggregate balance as per cash book",
-        "D": "bank balance as per cash book"
-      },
-      "answer": "D"
     },
     {
       "id": "acc-275",
@@ -50848,21 +50428,6 @@
       "answer": "B"
     },
     {
-      "id": "acc-288",
-      "subject": "accounting",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Musa, a prepaid customer of XYZ and KLM, bought N1500 recharge card from XYZ and N2000 recharge card from KLM for business calls. The entry to record these transaction is debit",
-      "options": {
-        "A": "telephone N 3,500, credit XYZ and KLM N 3,500",
-        "B": "telephone N 3,500. credit cash N 3,500",
-        "C": "sundries N 3,500, credit KLM N 3,500",
-        "D": "sundries N 3.500, credit telephone N3,500"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-289",
       "subject": "accounting",
       "source": "JAMB 2009",
@@ -50953,36 +50518,6 @@
       "answer": "A"
     },
     {
-      "id": "acc-295",
-      "subject": "accounting",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Which of the following should not be added or subtracted from the bank statement balance to determine the adjusted cash balance?",
-      "options": {
-        "A": "Error by the bank",
-        "B": "Under casting of the cash book",
-        "C": "Overcasting of the cash book",
-        "D": "Bank service charges"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "acc-296",
-      "subject": "accounting",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Given: Balance as per cash book [N20,000 ]; Unpresented cheques [N 5,200 ]; Direct credit to the bank [ N 1,000 ]; Direct debit from the bank [N 1,000 ]; Credit in the cash book [N 500 ]\n\nCalculate the balance as per bank statement at the end of the year",
-      "options": {
-        "A": "24,700",
-        "B": "25,200",
-        "C": "26,200",
-        "D": "27,700"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-297",
       "subject": "accounting",
       "source": "JAMB 2009",
@@ -51043,21 +50578,6 @@
       "answer": "C"
     },
     {
-      "id": "acc-301",
-      "subject": "accounting",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Use the information to answer question: Jan. 1 Received 1,000 units at N 10 each; Jan. 2 Received 2,000 units at N 12 each; Jan. 3 Issued 1,500 units; Jan. 4 Received 1,000 units at N 11 eac; Jan. 5 Issued 1000 units\n\nWhat is the value of closing stock using simple average?",
-      "options": {
-        "A": "N 11,500",
-        "B": "N 17,000",
-        "C": "N 17,500",
-        "D": "N 28,500"
-      },
-      "answer": "D"
-    },
-    {
       "id": "acc-302",
       "subject": "accounting",
       "source": "JAMB 2009",
@@ -51073,21 +50593,6 @@
       "answer": "A"
     },
     {
-      "id": "acc-303",
-      "subject": "accounting",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Apart from the common control accounts, a control account can also be opened for",
-      "options": {
-        "A": "sales account",
-        "B": "purchases account",
-        "C": "cash account",
-        "D": "wages account"
-      },
-      "answer": "C"
-    },
-    {
       "id": "acc-304",
       "subject": "accounting",
       "source": "JAMB 2009",
@@ -51101,21 +50606,6 @@
         "D": "Balance c/d"
       },
       "answer": "D"
-    },
-    {
-      "id": "acc-305",
-      "subject": "accounting",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Which of the following is an item in the debit side of the sales ledger control account?",
-      "options": {
-        "A": "Interest charged by suppliers",
-        "B": "Bills receivable honoured",
-        "C": "Transfer of credit balances from credit control account",
-        "D": "Transfer of debit balances from creditors control account"
-      },
-      "answer": "A"
     },
     {
       "id": "acc-306",
@@ -51163,36 +50653,6 @@
       "answer": "C"
     },
     {
-      "id": "acc-309",
-      "subject": "accounting",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "One basic assumption of the double entry theory is that it allows?",
-      "options": {
-        "A": "two credit entries at the same time",
-        "B": "two debit entries at the same time",
-        "C": "debit and credit two credit entries at the same time",
-        "D": "debit and credit two credit entries in corresponding account"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "acc-310",
-      "subject": "accounting",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Given:\n\nSales.....................₦4,000\nLight expenses............₦900\nRent......................₦1,500\nPurchases.................₦7,500\nDebtors...................₦6,000\nCreditors.................₦9,000\nDrawings..................₦2,500\nBank......................₦400\nGeneral expenses..........₦1,500\nCapital...................₦10,300\n\nCalculate the total of trial balance?",
-      "options": {
-        "A": "₦64 300",
-        "B": "₦46 825",
-        "C": "₦41 850",
-        "D": "₦23,300"
-      },
-      "answer": "D"
-    },
-    {
       "id": "acc-311",
       "subject": "accounting",
       "source": "JAMB 2008",
@@ -51234,21 +50694,6 @@
         "B": "i and v",
         "C": "ii and iv",
         "D": "iii and v"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "acc-314",
-      "subject": "accounting",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Given information:\n\nCapital = ₦6,500\nSales = ₦30,000\nPurchases = ₦12,250\nRent = ₦9,100\nMotor vehicle = ₦2,400\n\nFind the bank balance?",
-      "options": {
-        "A": "₦12,750 credit",
-        "B": "₦71 250 debit",
-        "C": "₦95 000 credit",
-        "D": "₦95 000 debit"
       },
       "answer": "A"
     },
@@ -51295,7 +50740,7 @@
         "C": "fixed deposit accounts only",
         "D": "all bank accounts"
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "acc-318",
@@ -51341,21 +50786,6 @@
         "D": "asset cost, salvage and useful life"
       },
       "answer": "D"
-    },
-    {
-      "id": "acc-321",
-      "subject": "accounting",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Use the information below to answer questions 17 to 18.\n\nAug. 1 Received 20 units at ₦60 each\nAug. 6 Received 20 units at ₦68 each\nAug. 10 Issued 16 units\nAug. 20 Received 40 units at ₦80 each\nAug. 31 Issued 48 units\n\nUsing the simple average method, what is the cost per unit of the closing stock?",
-      "options": {
-        "A": "₦80",
-        "B": "₦72",
-        "C": "₦64",
-        "D": "₦60"
-      },
-      "answer": "B"
     },
     {
       "id": "acc-322",
@@ -51433,21 +50863,6 @@
       "answer": "C"
     },
     {
-      "id": "acc-327",
-      "subject": "accounting",
-      "source": "JAMB 2007",
-      "exam": "JAMB",
-      "year": 2007,
-      "question": "Entrance fees [N 1,200 ]; Subscription (including N 850 arrears) [N 4,310 ]; Donations received [N 1,500]; Proceeds from sales [N 2 ,300]; Total payments [N 8,200 ]; Depreciation [N 2,100]; Closing cash balance [N 1,110 ]. The club deposited 200% of the closing cash balance in the bank during the period.\n\nDetermine the opening cash balance of the club",
-      "options": {
-        "A": "N 3070",
-        "B": "N 2220",
-        "C": "N 5710",
-        "D": "N 4320."
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-328",
       "subject": "accounting",
       "source": "JAMB 2007",
@@ -51475,7 +50890,7 @@
         "C": "I, II and IV",
         "D": "II and III."
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "acc-330",
@@ -51520,7 +50935,7 @@
         "C": "debited to the cash account.",
         "D": "credited to the realization account"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "acc-333",
@@ -51534,21 +50949,6 @@
         "B": "given separately",
         "C": "equivalent to the total cost of goods manufactured",
         "D": "always the same as the prime cost."
-      },
-      "answer": "B"
-    },
-    {
-      "id": "acc-334",
-      "subject": "accounting",
-      "source": "JAMB 2007",
-      "exam": "JAMB",
-      "year": 2007,
-      "question": "Goods worth N 50 000 were sent at different times from head office to the branch during the year. By the end of the period, only N 40 000 worth of goods had arrived at the branch. Which of the following is correct about the treatment of this transaction?",
-      "options": {
-        "A": "Branch should debit goods received from head office with N 50 000.",
-        "B": "Head office should debit goods sent to branch account with N 10 000.",
-        "C": "Head office should debit goods sent to branch account with N 50 000.",
-        "D": "Branch should debit goods received from head office with N 10000."
       },
       "answer": "B"
     },
@@ -51625,7 +51025,7 @@
         "C": "an income account",
         "D": "an expenses account"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "acc-340",
@@ -51640,7 +51040,7 @@
         "C": "shared to all the partners’ capital account",
         "D": "credited to the old partners’ capital account."
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "acc-341",
@@ -51715,7 +51115,7 @@
         "C": "profit and loss account and credit drawings account",
         "D": "stock account and credit drawings account"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "acc-346",
@@ -51746,21 +51146,6 @@
         "D": "20%"
       },
       "answer": "D"
-    },
-    {
-      "id": "acc-348",
-      "subject": "accounting",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "The objective of the purchase ledger control account is to establish the?",
-      "options": {
-        "A": "credit purchases",
-        "B": "net profit",
-        "C": "total purchases",
-        "D": "gross profit"
-      },
-      "answer": "A"
     },
     {
       "id": "acc-349",
@@ -51823,36 +51208,6 @@
       "answer": "B"
     },
     {
-      "id": "acc-353",
-      "subject": "accounting",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "The difference in the sales ledger control account is transferred to the?",
-      "options": {
-        "A": "profit and loss account",
-        "B": "sales account",
-        "C": "balance sheet",
-        "D": "trading account"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "acc-354",
-      "subject": "accounting",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "Tunde purchased goods from Femi by cash worth ₦1,000 with 10% cash discount. Tunde's ledger control account is to be?",
-      "options": {
-        "A": "debited by ₦100",
-        "B": "credited by ₦100",
-        "C": "credited by ₦1,000",
-        "D": "debited by ₦1,000"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-355",
       "subject": "accounting",
       "source": "JAMB 2006",
@@ -51883,21 +51238,6 @@
       "answer": "D"
     },
     {
-      "id": "acc-357",
-      "subject": "accounting",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "Turnover ₦120,000; Net profit before tax ₦40,000; Net profit b/f ₦68,000; Proposed dividends: Ordinary shares ₦8,000, Preference shares ₦6,000; Corporate tax is 30% (₦10,000). The undistributed profit carried forward is?",
-      "options": {
-        "A": "₦68,000",
-        "B": "₦20,000",
-        "C": "₦74,000",
-        "D": "₦34,000"
-      },
-      "answer": "C"
-    },
-    {
       "id": "acc-358",
       "subject": "accounting",
       "source": "JAMB 2006",
@@ -51911,21 +51251,6 @@
         "D": "prepayment and cash"
       },
       "answer": "B"
-    },
-    {
-      "id": "acc-359",
-      "subject": "accounting",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "Turnover ₦120,000; Net profit before tax ₦40,000; Net profit b/f ₦68,000; Proposed dividends: Ordinary shares ₦8,000, Preference shares ₦6,000; Corporate tax is 30% (₦10,000). What is the tax charged to profit and loss account?",
-      "options": {
-        "A": "₦12,000",
-        "B": "₦60,000",
-        "C": "₦34,000",
-        "D": "₦20,000"
-      },
-      "answer": "A"
     },
     {
       "id": "acc-360",
@@ -52031,21 +51356,6 @@
         "D": "matching"
       },
       "answer": "C"
-    },
-    {
-      "id": "acc-367",
-      "subject": "accounting",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "The journal entries for the purchase of stock on credit are to debit?",
-      "options": {
-        "A": "stock account and credit cash account",
-        "B": "stock account and credit liability account",
-        "C": "ourchase account and credit liability account",
-        "D": "suspense account and credit cash account"
-      },
-      "answer": "B"
     },
     {
       "id": "acc-368",
@@ -52198,21 +51508,6 @@
       "answer": "A"
     },
     {
-      "id": "acc-378",
-      "subject": "accounting",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "Given:\n...............................Jan.2003.........Dec. 2003\nProvision for bad debt........₦1000\nDebtors..........................................₦20000\nBad debt to be written off.......................₦2000\n\nThe provision for bad debt stands at 10% of debtors. How much is to be charged to profit and loss account as provision for bad debt?",
-      "options": {
-        "A": "₦800",
-        "B": "₦1000",
-        "C": "₦1800",
-        "D": "₦2000"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-379",
       "subject": "accounting",
       "source": "JAMB 2005",
@@ -52285,7 +51580,7 @@
         "C": "₦9590",
         "D": "₦9010"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "acc-384",
@@ -52481,21 +51776,6 @@
         "D": "a decrease in purchase"
       },
       "answer": "B"
-    },
-    {
-      "id": "acc-397",
-      "subject": "accounting",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "Use the information below to answer questions 17 and 18\n\nGiven Information:\n\nOpening balance: ₦10,640\nPurchases: ₦26,912\nReturns inwards: ₦492\nReturns outwards: ₦810\nCash discount received: ₦1,348\nCash discount allowed: ₦1,560\nCash paid to suppliers: ₦20,808\n\nAt the year-end, the purchases ledger showed a\ndebit balance of: ₦108\n\nThe total on the debit side of the purchase ledger control account will be:",
-      "options": {
-        "A": "₦23,074.",
-        "B": "₦2,215",
-        "C": "₦21,834",
-        "D": "₦21,054"
-      },
-      "answer": "A"
     },
     {
       "id": "acc-398",
@@ -52721,36 +52001,6 @@
         "D": "₦340,000"
       },
       "answer": "B"
-    },
-    {
-      "id": "acc-413",
-      "subject": "accounting",
-      "source": "JAMB 2003",
-      "exam": "JAMB",
-      "year": 2003,
-      "question": "Use the information below to answer questions 12 and 13.\n\nMotor Vehicle Account as at 31st December 2001.\nDebit:\nJan. 1, cost ................₦1950 000\nDec.31, Addition ............ ₦400 000\nCredit:\nJan. 1, Depreciation ........₦1360 000\nJune 30, Sales proceeds...... ₦700 000\n\nThe vehicle sold was purchase on January 1, 1998 at a cost of ₦1,000 000 and had depreciation at 25% on cost.\n\nWhat is the actual profit or loss arising from the vehicle disposed of?",
-      "options": {
-        "A": "₦250 000 loss",
-        "B": "₦50 000 loss",
-        "C": "₦450 000 profit",
-        "D": "₦575 000 profit"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "acc-414",
-      "subject": "accounting",
-      "source": "JAMB 2003",
-      "exam": "JAMB",
-      "year": 2003,
-      "question": "Given:\n(i) Order of performance\n(ii) Order of liquidity\n(iii)Vertical order\n(iv) Horizontal order\n\nThe order in which a balance assets is arranged are?",
-      "options": {
-        "A": "i and ii",
-        "B": "i and iv",
-        "C": "ii and iii",
-        "D": "iii and iv"
-      },
-      "answer": "C"
     },
     {
       "id": "acc-415",
@@ -53004,21 +52254,6 @@
         "B": "₦12000",
         "C": "₦14000",
         "D": "₦9000"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "acc-432",
-      "subject": "accounting",
-      "source": "JAMB 2002",
-      "exam": "JAMB",
-      "year": 2002,
-      "question": "(i) Orientation\n(ii) Entity\n(iii) Legal status\n(iv) Finance.\n\nWhich of the characteristics above distinguishes a profit-making from a not-for-profit-making organizations?",
-      "options": {
-        "A": "i, ii, iii and iv",
-        "B": "i, ii, and iii",
-        "C": "ii, and iii",
-        "D": "i and ii"
       },
       "answer": "A"
     },
@@ -53308,21 +52543,6 @@
       "answer": "B"
     },
     {
-      "id": "acc-452",
-      "subject": "accounting",
-      "source": "JAMB 2000",
-      "exam": "JAMB",
-      "year": 2000,
-      "question": "In order to make the cash book balance equal to the bank statement, it is usual to add?",
-      "options": {
-        "A": "uncredited cheques",
-        "B": "direct payments by bank",
-        "C": "bank charges",
-        "D": "unpresented cheques"
-      },
-      "answer": "B"
-    },
-    {
       "id": "acc-453",
       "subject": "accounting",
       "source": "JAMB 2000",
@@ -53563,21 +52783,6 @@
       "answer": "C"
     },
     {
-      "id": "acc-469",
-      "subject": "accounting",
-      "source": "JAMB 1999",
-      "exam": "JAMB",
-      "year": 1999,
-      "question": "Accrual concept stipulates that?",
-      "options": {
-        "A": "revenue should be recognized when it is earned",
-        "B": "costs should be recognized when the expenditure is paid",
-        "C": "revenue should be recognized only when cash is paid",
-        "D": "costs should be recognized when the are incurred"
-      },
-      "answer": "A"
-    },
-    {
       "id": "acc-470",
       "subject": "accounting",
       "source": "JAMB 1999",
@@ -53589,21 +52794,6 @@
         "B": "attest to finacial statements",
         "C": "measure performance",
         "D": "protect sharehlders"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "acc-471",
-      "subject": "accounting",
-      "source": "JAMB 1999",
-      "exam": "JAMB",
-      "year": 1999,
-      "question": "The need for changes in accounting theory in Nigeria was influenced by the?",
-      "options": {
-        "A": "dynamics of commercialization and privatization policies",
-        "B": "growh in size of business units",
-        "C": "introduction of the structural adjustment programme",
-        "D": "inconvertibility of the nation's currency"
       },
       "answer": "C"
     },
@@ -53863,21 +53053,6 @@
       "answer": "B"
     },
     {
-      "id": "acc-489",
-      "subject": "accounting",
-      "source": "JAMB 1998",
-      "exam": "JAMB",
-      "year": 1998,
-      "question": "The Act establishing the institute of Chartered Accountants of Nigeria (ICAN) came into force on?",
-      "options": {
-        "A": "1364",
-        "B": "Ist October, 1960",
-        "C": "Ist October,1963",
-        "D": "Ist September,1965"
-      },
-      "answer": "C"
-    },
-    {
       "id": "acc-490",
       "subject": "accounting",
       "source": "JAMB 1998",
@@ -53936,36 +53111,6 @@
         "D": "owner of the business collects ₦5,000 from the accountant"
       },
       "answer": "D"
-    },
-    {
-      "id": "acc-494",
-      "subject": "accounting",
-      "source": "JAMB 1998",
-      "exam": "JAMB",
-      "year": 1998,
-      "question": "When a transaction causes an assets account to increase, there is?",
-      "options": {
-        "A": "a decrease of equal amount inthe owner's equity account",
-        "B": "an increase in a liability account",
-        "C": "an increase of equal amonut in another assets account",
-        "D": "a decrease of equal amount in a liability account"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "acc-495",
-      "subject": "accounting",
-      "source": "JAMB 1998",
-      "exam": "JAMB",
-      "year": 1998,
-      "question": "₦\nBank account 59,410\nCapital account 50,000\nPurchase account 20,000\nRent 2,500\nStationery 90\ntypewriter 6,500\nSales 38,000\n\nIn preparing a trial from the list of balances given above, what is the total in debit and credit columns?",
-      "options": {
-        "A": "₦147,910",
-        "B": "₦138,500",
-        "C": "₦88,500",
-        "D": "₦85,800"
-      },
-      "answer": "C"
     },
     {
       "id": "acc-496",
@@ -60439,21 +59584,6 @@
       "answer": "A"
     },
     {
-      "id": "gov-008",
-      "subject": "government",
-      "source": "JAMB 2025",
-      "exam": "JAMB",
-      "year": 2025,
-      "question": "In the botched third Republic, the unit of representation in the House of Representatives was the",
-      "options": {
-        "A": "Local government",
-        "B": "Electoral ward",
-        "C": "Senetorial district",
-        "D": "Entire state"
-      },
-      "answer": "A"
-    },
-    {
       "id": "gov-009",
       "subject": "government",
       "source": "JAMB 2025",
@@ -60724,21 +59854,6 @@
       "answer": "A"
     },
     {
-      "id": "gov-027",
-      "subject": "government",
-      "source": "JAMB 2023",
-      "exam": "JAMB",
-      "year": 2023,
-      "question": "Who is the current chairperson of ECOWAS?",
-      "options": {
-        "A": "Bola Ahmed Tinubu",
-        "B": "Alassane Ouattara",
-        "C": "Macky Sall",
-        "D": "Nana-Akufo Ado"
-      },
-      "answer": "A"
-    },
-    {
       "id": "gov-028",
       "subject": "government",
       "source": "JAMB 2023",
@@ -60964,21 +60079,6 @@
       "answer": "C"
     },
     {
-      "id": "gov-043",
-      "subject": "government",
-      "source": "JAMB 2022",
-      "exam": "JAMB",
-      "year": 2022,
-      "question": "The first Legislative Councıl in Nigeria was established by",
-      "options": {
-        "A": "Clifford Constitution",
-        "B": "Richards Constitution",
-        "C": "Macpherson Constitution",
-        "D": "Lytleton Constitution"
-      },
-      "answer": "A"
-    },
-    {
       "id": "gov-044",
       "subject": "government",
       "source": "JAMB 2022",
@@ -61186,7 +60286,7 @@
         "C": "Clifford Constitution",
         "D": "Lyttleton Constitution"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "gov-058",
@@ -61384,51 +60484,6 @@
       "answer": "B"
     },
     {
-      "id": "gov-071",
-      "subject": "government",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "In a democratic system _______",
-      "options": {
-        "A": "Majority Vote",
-        "B": "Legal Sovereignty shouldn't be unquestionable",
-        "C": "Electoral college is always necessary",
-        "D": "Minority vote but majority rule"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "gov-072",
-      "subject": "government",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "That type of sovereignty that thrives on legitimacy is__________",
-      "options": {
-        "A": "external sovereignty",
-        "B": "vested on any form of government",
-        "C": "legal sovereignty",
-        "D": "within the people's mandate"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "gov-073",
-      "subject": "government",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "The right of a citizen to seek redress means the right to________",
-      "options": {
-        "A": "fair hearing",
-        "B": "free access to legal materials",
-        "C": "seek an appeal under another judgement",
-        "D": "exercise his political liberty"
-      },
-      "answer": "C"
-    },
-    {
       "id": "gov-074",
       "subject": "government",
       "source": "JAMB 2019",
@@ -61455,36 +60510,6 @@
         "B": "aristocracy",
         "C": "timocracy",
         "D": "plutocracy"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "gov-076",
-      "subject": "government",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Deconcentration of power means the_______",
-      "options": {
-        "A": "sharing of powers among tiers of government",
-        "B": "creation of semi autonomous units to govern other parts of a state",
-        "C": "process of setting strategies or policies for the subsidiary territories in the state by putting recognized personnel in place",
-        "D": "act of delegating powers and authority to component units that exist in a state"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "gov-077",
-      "subject": "government",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "The concept of the independence of the judiciary means that________",
-      "options": {
-        "A": "The judiciary must not attempt to meddle into legislative and executive affairs",
-        "B": "The powers of the courts can not be subjected of executive re-assessment",
-        "C": "The sanctity of the office of the Judges and Justices must be preserved without prejudice",
-        "D": "All means of legislative or executive influence on judicial decision making must be disabled"
       },
       "answer": "B"
     },
@@ -61532,36 +60557,6 @@
         "D": "second reading"
       },
       "answer": "D"
-    },
-    {
-      "id": "gov-081",
-      "subject": "government",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "A vote of no confidence means______",
-      "options": {
-        "A": "the same as impeachment in a presidential system",
-        "B": "the ability of the head of state to dissolve the parliament when collective responsibility fails to hold",
-        "C": "the act of showing disapproval to the prime minister having breached the collective responsibility doctrine",
-        "D": "the disapproval with dismissal in effect, the ministers and its head"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "gov-082",
-      "subject": "government",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "A cabinet reshuffle takes place......",
-      "options": {
-        "A": "only when a motion of no confidence is passed",
-        "B": "when dissolution is held",
-        "C": "when prorogation and collective responsibility have their way",
-        "D": "when the shadow cabinet fails in its effectiveness"
-      },
-      "answer": "B"
     },
     {
       "id": "gov-083",
@@ -62104,21 +61099,6 @@
       "answer": "B"
     },
     {
-      "id": "gov-119",
-      "subject": "government",
-      "source": "JAMB 2015",
-      "exam": "JAMB",
-      "year": 2015,
-      "question": "A disadvantage of the one-party system is that it",
-      "options": {
-        "A": "emphasizes political differences",
-        "B": "makes accountability difficult",
-        "C": "negates freedom of association",
-        "D": "delays decision-making."
-      },
-      "answer": "B"
-    },
-    {
       "id": "gov-120",
       "subject": "government",
       "source": "JAMB 2015",
@@ -62224,21 +61204,6 @@
       "answer": "A"
     },
     {
-      "id": "gov-127",
-      "subject": "government",
-      "source": "JAMB 2015",
-      "exam": "JAMB",
-      "year": 2015,
-      "question": "The system of indirect rule failed in the former Eastern Nigeria primarily because",
-      "options": {
-        "A": "of the fragmented political structures",
-        "B": "the Chief refused to cooperate with colonial officers",
-        "C": "the high incidence of taxation Chief refused to cooperate with colonial officers",
-        "D": "the colonial officers imposed warrant chiefs on the people"
-      },
-      "answer": "A"
-    },
-    {
       "id": "gov-128",
       "subject": "government",
       "source": "JAMB 2014",
@@ -62266,7 +61231,7 @@
         "C": "participation",
         "D": "socialization"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "gov-130",
@@ -62371,7 +61336,7 @@
         "C": "Italy",
         "D": "Libya"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "gov-137",
@@ -62431,7 +61396,7 @@
         "C": "edicts",
         "D": "acts"
       },
-      "answer": "A"
+      "answer": "C"
     },
     {
       "id": "gov-141",
@@ -62626,7 +61591,7 @@
         "C": "written",
         "D": "unwritten."
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "gov-154",
@@ -62641,7 +61606,7 @@
         "C": "violence",
         "D": "justice."
       },
-      "answer": "B"
+      "answer": "C"
     },
     {
       "id": "gov-155",
@@ -62791,7 +61756,7 @@
         "C": "Benin Republic",
         "D": "the United States of America."
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "gov-165",
@@ -62822,36 +61787,6 @@
         "D": "rotated."
       },
       "answer": "C"
-    },
-    {
-      "id": "gov-167",
-      "subject": "government",
-      "source": "JAMB 2011",
-      "exam": "JAMB",
-      "year": 2011,
-      "question": "The development of attitudes and beliefs about a political system is",
-      "options": {
-        "A": "political emancipation",
-        "B": "political socialization",
-        "C": "political participation",
-        "D": "political orientation"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "gov-168",
-      "subject": "government",
-      "source": "JAMB 2011",
-      "exam": "JAMB",
-      "year": 2011,
-      "question": "Political behaviour is governed by",
-      "options": {
-        "A": "political socialization",
-        "B": "political ideology",
-        "C": "political economy",
-        "D": "political culture"
-      },
-      "answer": "B"
     },
     {
       "id": "gov-169",
@@ -62986,7 +61921,7 @@
         "C": "adjournment of parliament",
         "D": "dissolution of parliament"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "gov-178",
@@ -63002,21 +61937,6 @@
         "D": "self-actualization"
       },
       "answer": "B"
-    },
-    {
-      "id": "gov-179",
-      "subject": "government",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "A fundamental component of political culture is",
-      "options": {
-        "A": "community structure",
-        "B": "family values",
-        "C": "economic values",
-        "D": "social values"
-      },
-      "answer": "D"
     },
     {
       "id": "gov-180",
@@ -63090,21 +62010,6 @@
         "B": "National Assembly",
         "C": "Council",
         "D": "Parliament"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "gov-185",
-      "subject": "government",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "Unicameralism is a feature of the legislature in",
-      "options": {
-        "A": "the United Kingdom",
-        "B": "the United States",
-        "C": "Ghana",
-        "D": "Israel"
       },
       "answer": "A"
     },
@@ -63195,21 +62100,6 @@
         "B": "Police Service Commission",
         "C": "House of Representatives",
         "D": "Senate of the Federal Republic"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "gov-192",
-      "subject": "government",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "A major problem associated with the Nigerian federalism is",
-      "options": {
-        "A": "ethnic conflicts",
-        "B": "environmental pollution",
-        "C": "boundary disputes",
-        "D": "fiscal allocation"
       },
       "answer": "A"
     },
@@ -63406,7 +62296,7 @@
         "C": "security and defence",
         "D": "political unity"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "gov-206",
@@ -63496,7 +62386,7 @@
         "C": "one-party system",
         "D": "multi-party system"
       },
-      "answer": "A"
+      "answer": "C"
     },
     {
       "id": "gov-212",
@@ -63512,21 +62402,6 @@
         "D": "referendum"
       },
       "answer": "A"
-    },
-    {
-      "id": "gov-213",
-      "subject": "government",
-      "source": "JAMB 2007",
-      "exam": "JAMB",
-      "year": 2007,
-      "question": "Nigeria declared that she would not attend the OAU summit in Tripoli in 1982 unless",
-      "options": {
-        "A": "Cameroon was suspended for killing Nigerian soldiers at Bakassi",
-        "B": "Colonel Gaddafi resigned as the Libyan Head of State",
-        "C": "Libyan withdrew her troops from Chad",
-        "D": "President Shehu Shagari became the chairman of OAU"
-      },
-      "answer": "C"
     },
     {
       "id": "gov-214",
@@ -63676,7 +62551,7 @@
         "C": "free education",
         "D": "housing for all"
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "gov-224",
@@ -63721,22 +62596,7 @@
         "C": "election",
         "D": "selection"
       },
-      "answer": "C"
-    },
-    {
-      "id": "gov-227",
-      "subject": "government",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "The transformation of the OAU to AU is essentially to",
-      "options": {
-        "A": "enhance Africa's economic development",
-        "B": "accelerate Africa's technological development",
-        "C": "accelerate Africa's political development",
-        "D": "promote Africa's socio-cultural advancement"
-      },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "gov-228",
@@ -63796,7 +62656,7 @@
         "C": "Ghana, Sierra Leone and Nigeria",
         "D": "Tanzania, Burkina Faso and Egypt"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "gov-232",
@@ -63904,21 +62764,6 @@
       "answer": "C"
     },
     {
-      "id": "gov-239",
-      "subject": "government",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "Nigeria is rated in the Organization of Petroleum Exporting Countries as the",
-      "options": {
-        "A": "seventh largest oil producer",
-        "B": "sixth largest oil producer",
-        "C": "third largest oil producer",
-        "D": "fifth largest oil producer"
-      },
-      "answer": "B"
-    },
-    {
       "id": "gov-240",
       "subject": "government",
       "source": "JAMB 2005",
@@ -63931,7 +62776,7 @@
         "C": "decision of the ECOWAS Tribunal",
         "D": "decision of the International Court of Justice"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "gov-241",
@@ -63961,7 +62806,7 @@
         "C": "Ministry of Foriegn Affairs",
         "D": "Nigerian Institute of International Affairs"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "gov-243",
@@ -64099,21 +62944,6 @@
       "answer": "B"
     },
     {
-      "id": "gov-252",
-      "subject": "government",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "With the admission of Asian and African countries to the Commonwealth, the Queen of England became the",
-      "options": {
-        "A": "patron of the Commonwealth",
-        "B": "head of state of these countries",
-        "C": "chairperson of the Commonwealth",
-        "D": "head of government of these countries"
-      },
-      "answer": "C"
-    },
-    {
       "id": "gov-253",
       "subject": "government",
       "source": "JAMB 2004",
@@ -64172,21 +63002,6 @@
         "D": "ideological differences"
       },
       "answer": "D"
-    },
-    {
-      "id": "gov-257",
-      "subject": "government",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "The current Executive Secretary of the ECOWAS is",
-      "options": {
-        "A": "Mohammed Ibn Chambers",
-        "B": "Lansana Kouyate",
-        "C": "Abbas Bundu",
-        "D": "Abubakar Qattara"
-      },
-      "answer": "A"
     },
     {
       "id": "gov-258",
@@ -64442,21 +63257,6 @@
         "D": "exclusive economic rights."
       },
       "answer": "A"
-    },
-    {
-      "id": "gov-275",
-      "subject": "government",
-      "source": "JAMB 2002",
-      "exam": "JAMB",
-      "year": 2002,
-      "question": "Communism is a system which recognizes",
-      "options": {
-        "A": "class stratification",
-        "B": "the existence of the state",
-        "C": "the existence of the individual",
-        "D": "the ability of the individual"
-      },
-      "answer": "B"
     },
     {
       "id": "gov-276",
@@ -64816,7 +63616,7 @@
         "C": "independent country free from external control.",
         "D": "organized body of people occupying a definite territory with sovereign government."
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "gov-300",
@@ -64892,21 +63692,6 @@
         "D": "Presiding Officer"
       },
       "answer": "B"
-    },
-    {
-      "id": "gov-305",
-      "subject": "government",
-      "source": "NECO 2013",
-      "exam": "NECO",
-      "year": 2013,
-      "question": "Authority is the",
-      "options": {
-        "A": "ability to compel others to do what they do not want",
-        "B": "ability to delegate power to other bodies",
-        "C": "ability to rule without fear or favour",
-        "D": "capacity to encourage others to do what they intended doing"
-      },
-      "answer": "D"
     },
     {
       "id": "gov-306",
@@ -65059,21 +63844,6 @@
       "answer": "D"
     },
     {
-      "id": "gov-316",
-      "subject": "government",
-      "source": "WAEC 1999",
-      "exam": "WAEC",
-      "year": 1999,
-      "question": "In a federal system of government, the center is",
-      "options": {
-        "A": "superior to the other components",
-        "B": "inferior to the other components",
-        "C": "weak to the other components",
-        "D": "equal to the other components"
-      },
-      "answer": "A"
-    },
-    {
       "id": "gov-317",
       "subject": "government",
       "source": "WAEC 1999",
@@ -65192,21 +63962,6 @@
         "D": "in draft"
       },
       "answer": "C"
-    },
-    {
-      "id": "gov-325",
-      "subject": "government",
-      "source": "WAEC 1988",
-      "exam": "WAEC",
-      "year": 1988,
-      "question": "The delegation of Administrative Powers to the local units with the central supervision and control is called.",
-      "options": {
-        "A": "devolution",
-        "B": "decentralization",
-        "C": "deconcentration",
-        "D": "centralization"
-      },
-      "answer": "A"
     }
   ],
   "commerce": [
@@ -69008,36 +67763,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-003",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Maya Angelou's \"Caged Bird\" is referred to as an allegory because",
-      "options": {
-        "A": "It teaches moral",
-        "B": "It is a fable",
-        "C": "It is metaphorical",
-        "D": "It is a short poem"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-004",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Why did Nii in Unexpected Joy at Dawn decide to come back to Nigeria?",
-      "options": {
-        "A": "He has missed home",
-        "B": "He is the only son",
-        "C": "He as offered a job",
-        "D": "He came to rejig his life"
-      },
-      "answer": "D"
-    },
-    {
       "id": "lit-005",
       "subject": "literature",
       "source": "JAMB 2020",
@@ -69079,36 +67804,6 @@
         "B": "Hatred",
         "C": "Kindness",
         "D": "Acceptance"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-008",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Question 10 to 12 are based on Emily Bronte's Wuthering Heights\n\nIn Adah's view, the white society in the novel is one in which",
-      "options": {
-        "A": "There is communal feeling",
-        "B": "Neighourliness is lacking",
-        "C": "Neighbours live happily",
-        "D": "Members are unfriendly"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "lit-009",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "To raise the readers anxiety about the story, the author sometimes",
-      "options": {
-        "A": "Stops the main story to narrate other events",
-        "B": "Creates a lot of funny episodes",
-        "C": "Puts too many difficulties in Adah's way",
-        "D": "Shows that Francis is weak"
       },
       "answer": "B"
     },
@@ -69200,7 +67895,7 @@
         "C": "Town's most expensive restaurant",
         "D": "Ballroom of the leading hotel"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "lit-016",
@@ -69215,7 +67910,7 @@
         "C": "The M.C",
         "D": "His friend"
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "lit-017",
@@ -69263,21 +67958,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-020",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Questions 22 to 26 are based on William Shakespeare's A Midsummer Night's Dream. \"Ay me, for ought that I could ever read, Could ever hear by tale or history, The course of true love. Never did run smooth…\"\n\nThe image in the quotation above depicts the speaker's",
-      "options": {
-        "A": "Hatred",
-        "B": "Desperation",
-        "C": "Love",
-        "D": "Disregard"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-021",
       "subject": "literature",
       "source": "JAMB 2020",
@@ -69293,21 +67973,6 @@
       "answer": "C"
     },
     {
-      "id": "lit-022",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "The traditional verse form of speech as dialogue in Midsummer Night's Dream is used to symbolize the",
-      "options": {
-        "A": "Impressiveness of the characters",
-        "B": "Intense feelings of the characters",
-        "C": "Traditionalist of the play",
-        "D": "Function of poetry in the play"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-023",
       "subject": "literature",
       "source": "JAMB 2020",
@@ -69321,51 +67986,6 @@
         "D": "Will win the love of Hippolyta"
       },
       "answer": "D"
-    },
-    {
-      "id": "lit-024",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "A Midsummer Night's Dream is preoccupied with the juxtaposition of",
-      "options": {
-        "A": "Death and disappointment",
-        "B": "Love and hate",
-        "C": "Appearance and reality",
-        "D": "Love and death"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-025",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Questions 27 to 33 are based on selected poems from the list of approved African and Non-African poems\n\nIn Augustino Neto's \"The Grieved Land's dramatic and emotive intensity is derived from the employment of\"",
-      "options": {
-        "A": "Reception",
-        "B": "Double rhymes",
-        "C": "Assonance",
-        "D": "End rhymes"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-026",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "What is the central theme in Niyi Osadare's \"The Leader and the Led\"?",
-      "options": {
-        "A": "Power tussle",
-        "B": "Hypocrisy",
-        "C": "Leadership",
-        "D": "Followership"
-      },
-      "answer": "A"
     },
     {
       "id": "lit-027",
@@ -69396,51 +68016,6 @@
         "D": "Negritude poem"
       },
       "answer": "D"
-    },
-    {
-      "id": "lit-029",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Oumar Farouk Sesay's \"The Song of the Women of my Land\" portrays a society that is",
-      "options": {
-        "A": "Tough with women in olden days African society",
-        "B": "Hunted by the evil land",
-        "C": "Gripped with fear",
-        "D": "Unstable"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-030",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "In \"Raider of the Treasure Trove\" by Lade Wosornu, \"the gems of your dreams in line 2, the poet is describing the",
-      "options": {
-        "A": "The cost of anger in man's life",
-        "B": "Homily to eschew anger",
-        "C": "The value of life",
-        "D": "A man's purpose being the reason for his life"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "lit-031",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "From the tone of Onu Kingsley Chibuike's \"A government Driver on his Retirement\", words such as \"booze\". \"boomed\" make it",
-      "options": {
-        "A": "Happy",
-        "B": "Sorrowful",
-        "C": "Indifferent",
-        "D": "Joyful"
-      },
-      "answer": "B"
     },
     {
       "id": "lit-032",
@@ -69518,21 +68093,6 @@
       "answer": "C"
     },
     {
-      "id": "lit-037",
-      "subject": "literature",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Catharsis is experienced",
-      "options": {
-        "A": "After one has written a play",
-        "B": "When a play is still being staged",
-        "C": "Before watching a play",
-        "D": "After watching a play"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-038",
       "subject": "literature",
       "source": "JAMB 2020",
@@ -69546,21 +68106,6 @@
         "D": "Short story"
       },
       "answer": "B"
-    },
-    {
-      "id": "lit-039",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Question 1 to 5 are based on poems of Black Africa, edited by Wole Soyinka. A selection of African Poetry by K.E Senanu and T. Vincent. New poetry from Africa. Johnson etal. Poems from Ghana edited by Kofi Awoonor. Manscape in the Sierra, New and collected poems by Gbanabom Hallowell. Gbanabam Hallowell's The Dining Table\n\n\"Dinner tonight comes with gun wounds. Our desert tongues lick the vegetable blood—the pepper\". The statement above implies.",
-      "options": {
-        "A": "Danger",
-        "B": "Humour",
-        "C": "Sarcasm",
-        "D": "Darkness"
-      },
-      "answer": "A"
     },
     {
       "id": "lit-040",
@@ -69593,21 +68138,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-042",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "One of the themes is found in \"Vanity\"",
-      "options": {
-        "A": "Pain and misery",
-        "B": "Abuse of power",
-        "C": "Innocence",
-        "D": "Clash of cultures"
-      },
-      "answer": "A"
-    },
-    {
       "id": "lit-043",
       "subject": "literature",
       "source": "JAMB 2019",
@@ -69621,36 +68151,6 @@
         "D": "Euphemism"
       },
       "answer": "B"
-    },
-    {
-      "id": "lit-044",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Question 6 to 10 are based on poems from the penguin book of English verse by John Hayward. The Golden Treasury of longer poems, selected and edited by Ernest. English Romantic Verse edited by Wright Penguin book. A Pageant of longer poems edited by E.W. Parker, Longman.\n\nIn William Morris \"The Proud King\". The rhyme scheme for the seven line stanzas is consistent it is",
-      "options": {
-        "A": "aabbcc",
-        "B": "ababbcc",
-        "C": "abcdee",
-        "D": "abccddeeff"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-045",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Robert Frost's \"Birches\". Choose the right option to relate with theme of Frost's poem",
-      "options": {
-        "A": "The morality of man and the transience of nature and life",
-        "B": "The corruptive nature of wealth and affluence",
-        "C": "Loss of the euphoria of childhood",
-        "D": "A quest for fulfillment in nature"
-      },
-      "answer": "A"
     },
     {
       "id": "lit-046",
@@ -69683,36 +68183,6 @@
       "answer": "C"
     },
     {
-      "id": "lit-048",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Question 11 is based on Amma Darko's Faceless\n\nFaceless centres on the life of a",
-      "options": {
-        "A": "Young lady",
-        "B": "Fourteen-year-old girl",
-        "C": "Thirteen-year-old girl",
-        "D": "Ten-year-old girl"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-049",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "In \"Lonely Days\", Kufi women are very",
-      "options": {
-        "A": "Wicked",
-        "B": "Respectful",
-        "C": "Domineering",
-        "D": "Industrious"
-      },
-      "answer": "D"
-    },
-    {
       "id": "lit-050",
       "subject": "literature",
       "source": "JAMB 2019",
@@ -69741,51 +68211,6 @@
         "D": "Pit"
       },
       "answer": "C"
-    },
-    {
-      "id": "lit-052",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Question 16 and 17 are based on Frank Ogbeche's \"Harvest of Corruption\"\n\nAloho is set by a",
-      "options": {
-        "A": "Kangaroo court",
-        "B": "Custom officer",
-        "C": "State prosecutor",
-        "D": "Registrar"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-053",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Chief Ade Haladu's crimes are made known to him in a",
-      "options": {
-        "A": "Police station",
-        "B": "Public place",
-        "C": "Court of law",
-        "D": "Hotel environment"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-054",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Dele Charley's \"The Blood of a Stranger\". The key characters involved in the theme of greed and ambition are",
-      "options": {
-        "A": "Kindo and soko",
-        "B": "Whitehead Malign and Soko",
-        "C": "Wara, Soko, Kindo",
-        "D": "King Santigi. Whitehead and Soko"
-      },
-      "answer": "B"
     },
     {
       "id": "lit-055",
@@ -69863,36 +68288,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-060",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "The handkerchief the speaker mentioned belongs to",
-      "options": {
-        "A": "Othello",
-        "B": "Cassio",
-        "C": "Bianca",
-        "D": "Lago"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-061",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Prithee, come will you? Who made the above speech?",
-      "options": {
-        "A": "Lago",
-        "B": "Cassio",
-        "C": "Bianca",
-        "D": "Desdemona"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-062",
       "subject": "literature",
       "source": "JAMB 2019",
@@ -69923,21 +68318,6 @@
       "answer": "B"
     },
     {
-      "id": "lit-064",
-      "subject": "literature",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "From the statement. \"Satisfying reasons\" means",
-      "options": {
-        "A": "Moral support",
-        "B": "Good conduct",
-        "C": "Satisfactory result",
-        "D": "Excuses"
-      },
-      "answer": "C"
-    },
-    {
       "id": "lit-065",
       "subject": "literature",
       "source": "JAMB 2019",
@@ -69965,7 +68345,7 @@
         "C": "Metaphor",
         "D": "Parallelism"
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "lit-067",
@@ -69980,7 +68360,7 @@
         "C": "Characters and the way they behave",
         "D": "Reader's opinion of the characters"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "lit-068",
@@ -70088,21 +68468,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-075",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Questions 3 to 4 are based on Lorraine Hansberry's \"A Raisin in the sun\"\n\nBeneatha's spraying of the apartments seems symbolic of her dissatisfaction with her surroundings, she wants to rid herself and her family of what she later refers to as",
-      "options": {
-        "A": "Graphic terrors",
-        "B": "Acute ghetto it is",
-        "C": "Ocomogoslay",
-        "D": "Claybourne"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-076",
       "subject": "literature",
       "source": "JAMB 2018",
@@ -70116,51 +68481,6 @@
         "D": "Death is inevitable"
       },
       "answer": "A"
-    },
-    {
-      "id": "lit-077",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Question 5 to 6 are based on Frank Ogbeche's \"Harvest of Corruption\"\n\nOne of the themes here reveals \"Harvest of corruption\"",
-      "options": {
-        "A": "Patriotism and resistance to oppression",
-        "B": "Irony of culture",
-        "C": "Spiritual decadence",
-        "D": "Plant corruption, harvest corruption"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "lit-078",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Ogeyi bothered by what corruption has apparently done to Aloho, her friend decides to go to ____________ with her story",
-      "options": {
-        "A": "Chief Ade Amaka and Ocbuole",
-        "B": "ACP Yakubu and Inspector Inaku",
-        "C": "Madam Hoha and ACP Yakubu",
-        "D": "Justice odili and Ayo"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-079",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Questions 7 to 8 are based on Dele Charley's \"The Blood of a Stranger\"\n\nMaligu and Soko abduct ___________ for whitehead",
-      "options": {
-        "A": "Kindo",
-        "B": "Wara",
-        "C": "Santigi",
-        "D": "Baliha"
-      },
-      "answer": "B"
     },
     {
       "id": "lit-080",
@@ -70193,246 +68513,6 @@
       "answer": "C"
     },
     {
-      "id": "lit-082",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Peggy leads Bigger into the kitchen and asks him to sit down while she gets the",
-      "options": {
-        "A": "Fruits ready",
-        "B": "Dinner ready",
-        "C": "Food ready",
-        "D": "Drinks ready"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-083",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Questions 11 to 12 are based on Bayo Adebowale's \"Lonely Days\"\n\nYaremi's major source of income generates from",
-      "options": {
-        "A": "Oil business",
-        "B": "Taffeta clothes",
-        "C": "Farming",
-        "D": "Bridal bangles"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-084",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "A good number of Kufi women secretly envy Yaremi for new",
-      "options": {
-        "A": "Marriage",
-        "B": "Liberty and freedom",
-        "C": "Loneliness",
-        "D": "Wealth"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-085",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Question 13 to 14 are based on Amma Darko's \"Faceless\"\n\nDina and Kabria hold a confidential talk",
-      "options": {
-        "A": "Mute",
-        "B": "Naa Yomo",
-        "C": "Fofo",
-        "D": "Sylv Po"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-086",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "____________ investigates Baby T's death",
-      "options": {
-        "A": "Fofo",
-        "B": "Ma Tsuru",
-        "C": "Mute",
-        "D": "Kabria"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-087",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "He made the speech to",
-      "options": {
-        "A": "Othello",
-        "B": "Lago",
-        "C": "Desdemona",
-        "D": "Cassion"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-088",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "The Turks are drown'd, means that",
-      "options": {
-        "A": "The Turkish attack will not happen",
-        "B": "Their opponents were destroyed",
-        "C": "A terrible storm has struck Cyprus",
-        "D": "It signifies war"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-089",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "The statement \"Our wars are done\" implies that",
-      "options": {
-        "A": "They have won the battle",
-        "B": "The Turkish attack will not happen",
-        "C": "The Turkish fleet was broken apart",
-        "D": "Othello's ship got sunk"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-090",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "O my sweet implies",
-      "options": {
-        "A": "Happiness",
-        "B": "Regret",
-        "C": "Surprise",
-        "D": "Friends"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-091",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Question 21 to 25 are based on poems of Black Africa, edited by Wole Soyinka. A selection of African Poetry by K.E Senanu and T. Vincent. New poetry from Africa. Johnson etal. Poems from Ghana edited by Kofi Awoonor. Manscape in the Sierra, New and collected poems by Gbanabom Hallowell\n\n\"Nor sit in learning's bower worn through with the dreary shower. How can the bird that is born for joy sit in a cage and sing? The underlined expressions above imply",
-      "options": {
-        "A": "Irony",
-        "B": "Metonymy",
-        "C": "Metaphor",
-        "D": "Satire"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-092",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "The panic of growing older. One of the themes is found in the above poem",
-      "options": {
-        "A": "Anxiety associated with ageing",
-        "B": "A forceful fusion",
-        "C": "Nostalgia",
-        "D": "Conflict of the way to go"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-093",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Vanity by Birago Diop. What eyes will watch our large mouths. Sad complaining voices of beggars. The underlined expressions imply",
-      "options": {
-        "A": "Irony",
-        "B": "Humour",
-        "C": "Metaphor",
-        "D": "Personification"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-094",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Ambush by Gbemisola Adeoti. \"The fishers turn home at dusk\" Sad without a good catch. Infants shudder home the grizzled ones snatch their gut\"\n\nThe above extract is an example of",
-      "options": {
-        "A": "Intimidation and frustration",
-        "B": "Conflict and clash of cultures",
-        "C": "Man engages the world as in a contest",
-        "D": "The twist in human fate"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-095",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Gbanabam Hallowell's \"The Dining Table\" In the poem, \"the land\" refers to",
-      "options": {
-        "A": "Land flattened by the power of gunfire",
-        "B": "Wounded soldiers",
-        "C": "Combatants and the wounded soldiers",
-        "D": "To pollution"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-096",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Questions 26 to 30 are based on the John Hayward. The Golden Treasury of longer poema, selected and edited by Ernest. English Romantic Verse edited by Wright, Penguin books. A Pageant of longer poems edited by E,W Parker, Longman\n\nAlfred Tennyson's Crossing the Bar. The use of imagery in the poem occurs in two broad, which are",
-      "options": {
-        "A": "Broad and straight",
-        "B": "Visual and audio",
-        "C": "Feelings and happiness",
-        "D": "Symbolism and imagery"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-097",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "William Morris The proud King. The Proud king is a long narrative poem, of epic proportions. It has _________ stanzas",
-      "options": {
-        "A": "190",
-        "B": "119",
-        "C": "130",
-        "D": "250"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-098",
       "subject": "literature",
       "source": "JAMB 2018",
@@ -70444,21 +68524,6 @@
         "B": "Child",
         "C": "Boy",
         "D": "Man"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-099",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "In \"the pulley\" the reason why God took the decision to withhold rest, the most important of all his gifts, from man is revealed in",
-      "options": {
-        "A": "Second stanza",
-        "B": "First stanza",
-        "C": "Third stanza",
-        "D": "Fourth stanza"
       },
       "answer": "C"
     },
@@ -70565,7 +68630,7 @@
         "C": "Tragicomedy",
         "D": "Tragic hero"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "lit-107",
@@ -70613,21 +68678,6 @@
       "answer": "B"
     },
     {
-      "id": "lit-110",
-      "subject": "literature",
-      "source": "JAMB 2018",
-      "exam": "JAMB",
-      "year": 2018,
-      "question": "Which of the following is central to narrative friction?",
-      "options": {
-        "A": "Verisimilitude",
-        "B": "Dialogue",
-        "C": "Objectivity",
-        "D": "Subjectivity"
-      },
-      "answer": "C"
-    },
-    {
       "id": "lit-111",
       "subject": "literature",
       "source": "JAMB 2017",
@@ -70640,7 +68690,7 @@
         "C": "Montano",
         "D": "Lodovio"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "lit-112",
@@ -70718,51 +68768,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-117",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Naa Yomo also delved into the history of how long she has been living in the house, the different expreiences she has had, the honour of the family, which she thinks people like __________ are trying to soil and so on",
-      "options": {
-        "A": "Kabria",
-        "B": "Vickie",
-        "C": "Maa Tsuru",
-        "D": "Mute"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-118",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Questions 8 and 9 are based on Bayo Adebowale's \"Lonely Days\"\n\nDina and Kabria hold a confidential talk with",
-      "options": {
-        "A": "Maa Tsuru",
-        "B": "Mute",
-        "C": "Fofo",
-        "D": "Naaa Yomo"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-119",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Mute receives a strange",
-      "options": {
-        "A": "Ornament",
-        "B": "Letter",
-        "C": "Parcel",
-        "D": "Gift"
-      },
-      "answer": "C"
-    },
-    {
       "id": "lit-120",
       "subject": "literature",
       "source": "JAMB 2017",
@@ -70778,36 +68783,6 @@
       "answer": "D"
     },
     {
-      "id": "lit-121",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "While assisting Marry, Bigger experiences mixed feelings of",
-      "options": {
-        "A": "Stubbornness and greatness",
-        "B": "Admiration and hate",
-        "C": "Surprise and shock",
-        "D": "Jealousy and avarice"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-122",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Question 12 and 13 are based on Fran Ogeche's \"Harvest of Corruption\"\n\nAloho has discovered that she is pregnant for chief, downcast, she sobs _____________ console's her",
-      "options": {
-        "A": "Ochuole",
-        "B": "Ogeyi",
-        "C": "ACP Yakubu",
-        "D": "Madam Hoha"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-123",
       "subject": "literature",
       "source": "JAMB 2017",
@@ -70821,36 +68796,6 @@
         "D": "Cocaine matter"
       },
       "answer": "D"
-    },
-    {
-      "id": "lit-124",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Question 14 and 15 are based on Dele Charley's \"The Blood of a stranger\"\n\nThe mission of the white man is revealed and Soko is enlisted into the",
-      "options": {
-        "A": "Plan of work",
-        "B": "Game plan",
-        "C": "Mission act",
-        "D": "Music game"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-125",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Kindo returns to find Mangu and queries him for giving",
-      "options": {
-        "A": "Gin drink and evil smelling tobacco",
-        "B": "A negative advice",
-        "C": "A profitable advice",
-        "D": "Warning concerning the white man"
-      },
-      "answer": "A"
     },
     {
       "id": "lit-126",
@@ -70911,81 +68856,6 @@
         "D": "City"
       },
       "answer": "A"
-    },
-    {
-      "id": "lit-130",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "One of the themes in A Raisin in the Sun is",
-      "options": {
-        "A": "Warning to renegades",
-        "B": "Pain and misery",
-        "C": "Abandonment",
-        "D": "Right and choice"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "lit-131",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Question 21 to 25 are based on poems of Black Africa, edited by Wole Soyinka. A selection of African Poetry by K.E Senanu and T. Vincent. New poetry from Africa. Johnson etal. Poems from Ghana edited by Kofi Awoonor. Manscape in the Sierra, New and collected poems by Gbanabom Hallowell\n\nWhat eyes will watch our large mouths? What ear to our pitiful anger, what heart will listen to our clamoring? Illustrate",
-      "options": {
-        "A": "Irony",
-        "B": "Metonymy",
-        "C": "Synecdoche",
-        "D": "Fable"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-132",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "One of the themes found in vanity is",
-      "options": {
-        "A": "Destruction",
-        "B": "Innocence",
-        "C": "Dilemma",
-        "D": "Clash of cultures"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-133",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "The pepper strong enough to push scorpions. This expression illustrates the use of",
-      "options": {
-        "A": "Euphemism",
-        "B": "Personification",
-        "C": "Irony",
-        "D": "Satire"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-134",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "The anvil, the hammer, the foraging house, songs and rumors, new flags and anthems, splash and moan of the sea. These illustrate",
-      "options": {
-        "A": "Enjambment",
-        "B": "Metaphor",
-        "C": "Pun",
-        "D": "Assonance"
-      },
-      "answer": "B"
     },
     {
       "id": "lit-135",
@@ -71090,22 +68960,7 @@
         "C": "A round character",
         "D": "An illusive character"
       },
-      "answer": "B"
-    },
-    {
-      "id": "lit-142",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "Which of the following could be applicable to all genres?",
-      "options": {
-        "A": "Symbolism",
-        "B": "Rhythm",
-        "C": "Narration",
-        "D": "Action"
-      },
-      "answer": "C"
+      "answer": "A"
     },
     {
       "id": "lit-143",
@@ -71134,21 +68989,6 @@
         "B": "C. Ekwensi",
         "C": "J.P. Clark",
         "D": "W. Soyinka"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "lit-145",
-      "subject": "literature",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "In \"The Executioner's Dream,\" the first line dream saw an eye, a pretty eye",
-      "options": {
-        "A": "Ironical",
-        "B": "Complimentary",
-        "C": "Exclamatory",
-        "D": "Rhetorical"
       },
       "answer": "D"
     },
@@ -71198,36 +69038,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-149",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "In Hardcastle's house, Hrdcastle and several \"awkward servants\" enter, the former instructing them on how to appear",
-      "options": {
-        "A": "Disgusting",
-        "B": "Sophisticated",
-        "C": "Friendly",
-        "D": "Fuming"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-150",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Marlow and Hastings are in an argument over when to see",
-      "options": {
-        "A": "Kate",
-        "B": "Constance",
-        "C": "Tony",
-        "D": "Mrs. Hardcastle"
-      },
-      "answer": "A"
-    },
-    {
       "id": "lit-151",
       "subject": "literature",
       "source": "JAMB 2016",
@@ -71239,21 +69049,6 @@
         "B": "Destruction",
         "C": "Abuse of power and position",
         "D": "Frustration"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-152",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "When Jeremy, one of the servants enters drunkenly and makes a fool of himself, Marlow refuses to discipline him but instead mocks",
-      "options": {
-        "A": "Hardcastle's request",
-        "B": "Hastings' request",
-        "C": "Tony's request",
-        "D": "Kate's request"
       },
       "answer": "A"
     },
@@ -71300,7 +69095,7 @@
         "C": "Frustration",
         "D": "Horror"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "lit-156",
@@ -71423,81 +69218,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-164",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Question 16 to 20 are based on Dele Charley's \"The Blood of a Stranger\"\n\nThe setting of the blood of a stranger is a village called",
-      "options": {
-        "A": "Biang",
-        "B": "Mando",
-        "C": "Mampama",
-        "D": "Konkp"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-165",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Question 16 to 20 are based on Dele Charley's \"The Blood of a Stranger\"\n\nMaligu persuades and blackmails Soko to partake in his dubious",
-      "options": {
-        "A": "Activities",
-        "B": "Plan",
-        "C": "Talk",
-        "D": "Character"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-166",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Question 16 to 20 are based on Dele Charley's \"The Blood of a Stranger\"\n\nThe coming together of the people signifies",
-      "options": {
-        "A": "Oneness of purpose in their deeds and actions",
-        "B": "The beginning of value depreciation in the land",
-        "C": "Secret transaction with the white man",
-        "D": "Trouble than surface reality"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-167",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Question 16 to 20 are based on Dele Charley's \"The Blood of a Stranger\"\n\nIn the theme of greed and ambition, the key characters are",
-      "options": {
-        "A": "King Santigo and Soko",
-        "B": "Whitehead, Maligu, and Soko",
-        "C": "Wara, Soko, and whitehead",
-        "D": "Maligu, Wara, and Soko"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-168",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Question 21 is based on Bayo Adebowale's Lonely Days\n\nYaremi in a dilemma, not knowing whether she is to shed tears of",
-      "options": {
-        "A": "Gratitude or tears of sorrow",
-        "B": "Ingratitude or tears of Joy",
-        "C": "Gratitude or tears of joy",
-        "D": "Happiness"
-      },
-      "answer": "A"
-    },
-    {
       "id": "lit-169",
       "subject": "literature",
       "source": "JAMB 2016",
@@ -71543,21 +69263,6 @@
       "answer": "B"
     },
     {
-      "id": "lit-172",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Question 25 is based on Amma Darko's Faceless\n\nBigger arrives at the Dalton's house and wastes no time in his efforts to ascertain the situation with",
-      "options": {
-        "A": "Mary's disapperance",
-        "B": "Mary's corpse",
-        "C": "Mary's situation",
-        "D": "Mary's Happiness"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-173",
       "subject": "literature",
       "source": "JAMB 2016",
@@ -71571,21 +69276,6 @@
         "D": "Kenya"
       },
       "answer": "C"
-    },
-    {
-      "id": "lit-174",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Question 27 is based on Amma Darko's Faceless\n\nWith a little coercion, a touch of blackmail, and a bit of deceit, poison is made to meet",
-      "options": {
-        "A": "Kabira and Sylv Po",
-        "B": "Mute and Kabria",
-        "C": "Fofo and Baby T",
-        "D": "Onko and Baby T"
-      },
-      "answer": "A"
     },
     {
       "id": "lit-175",
@@ -71678,21 +69368,6 @@
       "answer": "B"
     },
     {
-      "id": "lit-181",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Youths are known for harboring a revolutionary mind, they pull down imagined structures and think they can do better illustrates",
-      "options": {
-        "A": "Child soldiers",
-        "B": "Suffering occasioned",
-        "C": "Youthfulness and revolution",
-        "D": "War and destructiveness"
-      },
-      "answer": "C"
-    },
-    {
       "id": "lit-182",
       "subject": "literature",
       "source": "JAMB 2016",
@@ -71723,21 +69398,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-184",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Robert frost's \"Birches\" The description of the Birch tree represents the span of man from",
-      "options": {
-        "A": "Birth to death",
-        "B": "Joy to sadness",
-        "C": "Nature to birth",
-        "D": "Pleasure to distress"
-      },
-      "answer": "A"
-    },
-    {
       "id": "lit-185",
       "subject": "literature",
       "source": "JAMB 2016",
@@ -71751,51 +69411,6 @@
         "D": "Nature and love"
       },
       "answer": "A"
-    },
-    {
-      "id": "lit-186",
-      "subject": "literature",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "William Marris \"The proud king\" \"And has good counsel from him, though indeed, a scanty crop has Spprung from that good seed\" The above is an example of",
-      "options": {
-        "A": "Metaphor",
-        "B": "Personification",
-        "C": "Irony",
-        "D": "Euphemism"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-187",
-      "subject": "literature",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "Based on J.C. De Graft’s Sons and Daughter.\n\n‘I simply don’t understand what the matter with everybody is today. Everybody let me down, and ...’ The speaker above is referring to",
-      "options": {
-        "A": "Fosuwa and Maidservant",
-        "B": "Hannah and George",
-        "C": "Aaron and Maanan",
-        "D": "Lawyer B and Mrs B"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-188",
-      "subject": "literature",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "Based on J.C. De Graft’s Sons and Daughter.\n\nMaanan expresses dislike for Lawyer B because of",
-      "options": {
-        "A": "his condemnation of her choice career",
-        "B": "his recent advances towards her",
-        "C": "the betrayal of her father’s trust",
-        "D": "the betrayal of his wife’s trust"
-      },
-      "answer": "C"
     },
     {
       "id": "lit-189",
@@ -71903,21 +69518,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-196",
-      "subject": "literature",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "Based on Buchi Emecheta’s The Joys of Motherhood.\n\nIn the novel, the society puts high value on",
-      "options": {
-        "A": "egalitarianism",
-        "B": "male ascendancy",
-        "C": "procreation",
-        "D": "gender equity"
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-197",
       "subject": "literature",
       "source": "JAMB 2010",
@@ -71948,21 +69548,6 @@
       "answer": "B"
     },
     {
-      "id": "lit-199",
-      "subject": "literature",
-      "source": "JAMB 2010",
-      "exam": "JAMB",
-      "year": 2010,
-      "question": "Based on Ferdina and Oyono’s The Old Man and the Medal.\n\nThe disagreement between Mvondo and Nticentres on the latter’s claim to have",
-      "options": {
-        "A": "Assisted Meka in getting the medal",
-        "B": "eaten the entire entrails of a sheep",
-        "C": "eaten more than his share of the food",
-        "D": "been in a Whiteman’s office"
-      },
-      "answer": "A"
-    },
-    {
       "id": "lit-200",
       "subject": "literature",
       "source": "JAMB 2010",
@@ -71990,7 +69575,7 @@
         "C": "wars",
         "D": "reconciliation"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "lit-202",
@@ -72200,7 +69785,7 @@
         "C": "domestic servant",
         "D": "lawyer"
       },
-      "answer": "C"
+      "answer": "A"
     },
     {
       "id": "lit-216",
@@ -72290,7 +69875,7 @@
         "C": "afraid",
         "D": "confident"
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "lit-222",
@@ -72305,7 +69890,7 @@
         "C": "a sonnet",
         "D": "an elegy"
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "lit-223",
@@ -72320,7 +69905,7 @@
         "C": "creation of life",
         "D": "vanity of life"
       },
-      "answer": "C"
+      "answer": "A"
     },
     {
       "id": "lit-224",
@@ -72336,51 +69921,6 @@
         "D": "abba"
       },
       "answer": "B"
-    },
-    {
-      "id": "lit-225",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "In the play, the character of Lawyer B is represented through the use of",
-      "options": {
-        "A": "flashback",
-        "B": "dialogue",
-        "C": "play-within-the-play",
-        "D": "irony"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "lit-226",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "James Ofosu’s desire is to see Maanan trained as",
-      "options": {
-        "A": "a choreographer",
-        "B": "an attorney",
-        "C": "an accountant",
-        "D": "a surgeon"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-227",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "The plot of the play is,",
-      "options": {
-        "A": "linear",
-        "B": "cyclical",
-        "C": "complicated",
-        "D": "episodic"
-      },
-      "answer": "D"
     },
     {
       "id": "lit-228",
@@ -72409,21 +69949,6 @@
         "B": "rhetorical question",
         "C": "oxymoron",
         "D": "allegory"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-230",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on William Shake¬speare’s Romeo and Juliet.\n\nWhen Friar Lawrence asks if the bride is ready, he wants to know if",
-      "options": {
-        "A": "Juliet is prepared",
-        "B": "Rosaline is prepared",
-        "C": "the corpse is ready",
-        "D": "the bride is dressed"
       },
       "answer": "C"
     },
@@ -72485,22 +70010,7 @@
         "C": "brawl between Romeo and Tybalt",
         "D": "balcony scene in the second Act."
       },
-      "answer": "A"
-    },
-    {
-      "id": "lit-235",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on George Orwell’s Nineteen Eighty-Four\n\nIn the novel, the party approves separation of couples only",
-      "options": {
-        "A": "on condition of infidelity",
-        "B": "where there are no children",
-        "C": "in situation of irreconcilable differences",
-        "D": "on the death of one of the couples"
-      },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "lit-236",
@@ -72530,22 +70040,7 @@
         "C": "provide a medium of expression for world-view only",
         "D": "assist by cutting the choice of words for party members."
       },
-      "answer": "C"
-    },
-    {
-      "id": "lit-238",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on George Orwell’s Nineteen Eighty-Four\n\nThe main concern of Winston in the novel is to",
-      "options": {
-        "A": "take power for himself",
-        "B": "acquire wealth",
-        "C": "overthrow the party",
-        "D": "bring social change"
-      },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "lit-239",
@@ -72575,7 +70070,7 @@
         "C": "the church",
         "D": "the in people."
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "lit-241",
@@ -72665,7 +70160,7 @@
         "C": "disbelief",
         "D": "fertility"
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "lit-247",
@@ -72679,51 +70174,6 @@
         "B": "old age",
         "C": "patience",
         "D": "caution"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-248",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on selected poems from Ker, D. et al (eds.) New poetry from Africa; Soyinka W. (ed.): Poems of Black Africa: Senanu, K E and Vincent, T. (eds.): A Selection of African poetry; Umukoro, M et al (eels.): Exam Focus: Lit-erature in English; Eruvbetine, A. E. et al (eds.): Longman Examination guides; Nwoga, D.I (ed.): West African Verse andAdeoti G: Naked Soles.\n\n‘The silence of the battlefield heralds the widow’s anguish’ The widow in the lines above in Launko’s “Endof the War” is in anguish because of the",
-      "options": {
-        "A": "confirmation of her husband’s death",
-        "B": "uncertainty over her husband returning alive",
-        "C": "delay in the husband’s return from the battlefield",
-        "D": "death of all the soldiers in the battlefield"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-249",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on selected poems from Ker, D. et al (eds.) New poetry from Africa; Soyinka W. (ed.): Poems of Black Africa: Senanu, K E and Vincent, T. (eds.): A Selection of African poetry; Umukoro, M et al (eels.): Exam Focus: Lit-erature in English; Eruvbetine, A. E. et al (eds.): Longman Examination guides; Nwoga, D.I (ed.): West African Verse andAdeoti G: Naked Soles.\n\nThe end of “Give Me The Minstrel’s Seat”, seems to suggest that one needs the",
-      "options": {
-        "A": "support of others",
-        "B": "complete command of one’s wives",
-        "C": "support of one’s kinsmen",
-        "D": "aid of poets"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-250",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on selected poems from Ker, D. et al (eds.) New poetry from Africa; Soyinka W. (ed.): Poems of Black Africa: Senanu, K E and Vincent, T. (eds.): A Selection of African poetry; Umukoro, M et al (eels.): Exam Focus: Lit¬erature in English; Eruvbetine, A. E. et al (eds.): Longman Examination guides; Nwoga, D.I (ed.): West African Verse andAdeoti G: Naked Soles.\n\nAccording to “Give Me The Minstrels Seat”, a woman is",
-      "options": {
-        "A": "a necessary evil",
-        "B": "only fulfilled when married",
-        "C": "naturally jealous",
-        "D": "a harbinger of good luck"
       },
       "answer": "B"
     },
@@ -72743,21 +70193,6 @@
       "answer": "D"
     },
     {
-      "id": "lit-252",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on selected poems from Ker, D. et al (eds.) New poetry from Africa; Soyinka W. (ed.): Poems of Black Africa: Senanu, K E and Vincent, T. (eds.): A Selection of African poetry; Umukoro, M et al (eels.): Exam Focus: Lit¬erature in English; Eruvbetine, A. E. et al (eds.): Longman Examination guides; Nwoga, D.I (ed.): West African Verse andAdeoti G: Naked Soles.\n\nIn Lawrence’s Bat, the poet’s attitude to bat is one of",
-      "options": {
-        "A": "fear",
-        "B": "sarcasm",
-        "C": "contempt",
-        "D": "flattering"
-      },
-      "answer": "C"
-    },
-    {
       "id": "lit-253",
       "subject": "literature",
       "source": "JAMB 2009",
@@ -72769,21 +70204,6 @@
         "B": "increment of fortune for the pilgrims",
         "C": "blind acceptance of faith",
         "D": "journey as an influential factor."
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-254",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on selected poems from Ker, D. et al (eds.) New poetry from Africa; Soyinka W. (ed.): Poems of Black Africa: Senanu, K E and Vincent, T. (eds.): A Selection of African poetry; Umukoro, M et al (eels.): Exam Focus: Lit¬erature in English; Eruvbetine, A. E. et al (eds.): Longman Examination guides; Nwoga, D.I (ed.): West African Verse andAdeoti G: Naked Soles.\n\nIn cope’s “Sonnet VII”, poets are presented; as",
-      "options": {
-        "A": "recluses",
-        "B": "travelers",
-        "C": "sociologists",
-        "D": "searchers"
       },
       "answer": "A"
     },
@@ -72801,21 +70221,6 @@
         "D": "pathos"
       },
       "answer": "B"
-    },
-    {
-      "id": "lit-256",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on General Literary Principles.\n\nThe use of sound pattern to suggest meaning in poetry is",
-      "options": {
-        "A": "rhythm",
-        "B": "mimics",
-        "C": "lyric",
-        "D": "metonymy"
-      },
-      "answer": "A"
     },
     {
       "id": "lit-257",
@@ -72905,7 +70310,7 @@
         "C": "hubris",
         "D": "epistasis"
       },
-      "answer": "A"
+      "answer": "C"
     },
     {
       "id": "lit-263",
@@ -72935,7 +70340,7 @@
         "C": "trilogy.",
         "D": "triad"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "lit-265",
@@ -72950,7 +70355,7 @@
         "C": "anger",
         "D": "anxiety"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "lit-266",
@@ -72966,36 +70371,6 @@
         "D": "auditory"
       },
       "answer": "C"
-    },
-    {
-      "id": "lit-267",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on Literary Appreciation\n\n‘The huge sacrifice that\n\nwards off death\n\nThe big offering that\n\nprevents diseases....’\n\n( Temi Osofison: Morountodun )\n\nThe poem above can best be described as",
-      "options": {
-        "A": "epic",
-        "B": "heroic",
-        "C": "praise",
-        "D": "quatrain"
-      },
-      "answer": "D"
-    },
-    {
-      "id": "lit-268",
-      "subject": "literature",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "based on Literary Appreciation\n\nWhy blame her who denies love for the asking\n\nAnd not the Birds and Moths and Beetles\n\nThat after deep draughts from rich nectar wells\n\nFlee the drained petals to virgin flowers.\n\nThe lines above are an indictment of",
-      "options": {
-        "A": "adultery",
-        "B": "gluttony",
-        "C": "flirtation",
-        "D": "infertility"
-      },
-      "answer": "B"
     },
     {
       "id": "lit-269",
@@ -73041,21 +70416,6 @@
         "D": "African civilization."
       },
       "answer": "C"
-    },
-    {
-      "id": "lit-272",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on J.C. De Graft’s Sons and Daughters.\n\nThe play opens with a conversation between Aaron and Awere about",
-      "options": {
-        "A": "Aaron’s choice of course",
-        "B": "Maanan’s encounter with the lawyer",
-        "C": "George and Kofi",
-        "D": "Hannah and George."
-      },
-      "answer": "A"
     },
     {
       "id": "lit-273",
@@ -73130,21 +70490,6 @@
         "C": "Romeo kills Tybalt in a duel",
         "D": "Juliet has committed suicide."
       },
-      "answer": "C"
-    },
-    {
-      "id": "lit-278",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on William Shakespeare’s Romeo and Juliet.\n\nThe multiple deaths in the play serve as a punishment for",
-      "options": {
-        "A": "imposing life partner on Children",
-        "B": "treating others with hatred",
-        "C": "disobeying one’s own parents",
-        "D": "shedding kinsmen’s blood."
-      },
       "answer": "A"
     },
     {
@@ -73163,21 +70508,6 @@
       "answer": "C"
     },
     {
-      "id": "lit-280",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on George Orwell’s Nineteen Eighty-Four.\n\nThe chorus in the prologue of the play is essentially meant to",
-      "options": {
-        "A": "foreshadow the play",
-        "B": "highlight the characters",
-        "C": "estimate the actions",
-        "D": "introduce the play."
-      },
-      "answer": "B"
-    },
-    {
       "id": "lit-281",
       "subject": "literature",
       "source": "JAMB 2008",
@@ -73191,21 +70521,6 @@
         "D": "party brotherhood."
       },
       "answer": "A"
-    },
-    {
-      "id": "lit-282",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on George Orwell’s Nineteen Eighty-Four.\n\nIn the novel, Orwell attempts to",
-      "options": {
-        "A": "satirize the artificiality of a machine ‘controlled society",
-        "B": "eulogize the beauty of the socialist system",
-        "C": "condemn the disgusting hypocrisy of all communist systems",
-        "D": "laud the boundless possibilities of the human intellect."
-      },
-      "answer": "C"
     },
     {
       "id": "lit-283",
@@ -73235,7 +70550,7 @@
         "C": "investigation, propaganda and fine arts",
         "D": "economic affairs, education and propaganda."
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "lit-285",
@@ -73253,51 +70568,6 @@
       "answer": "A"
     },
     {
-      "id": "lit-286",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on Ferdinand Oyono’s The Old Man and the Medal.\n\n“ ‘ By my mother!’ said Engamba. The night rat doesn’t tell what happened to him in the dark! Men are born and die...” In the statement above, The night rat doesn’t tell what happened to him in the dark! refers to",
-      "options": {
-        "A": "the Whiteman’s treatment of Meka",
-        "B": "Meka’s treatment of the medal in the whitewashed circle",
-        "C": "people’s unwillingness to talk about how Whiteman treat them",
-        "D": "people’s freedom of expression."
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-287",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on Ferdinand Oyono’s The Old Man and the Medal.\n\nIn the novel, the expression fobreak the leg of an antelope means",
-      "options": {
-        "A": "hunting",
-        "B": "marriage",
-        "C": "fighting",
-        "D": "honeymoon."
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-288",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on Buchi Emecheta’s The Joys of Motherhood.\n\nOna has to leave her father’s house because",
-      "options": {
-        "A": "of her love for Agbadi",
-        "B": "that is the tradition",
-        "C": "her father is dead",
-        "D": "of the safety of her child."
-      },
-      "answer": "A"
-    },
-    {
       "id": "lit-289",
       "subject": "literature",
       "source": "JAMB 2008",
@@ -73310,7 +70580,7 @@
         "C": "family tradition",
         "D": "societal intrigue."
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "lit-290",
@@ -73341,21 +70611,6 @@
         "D": "hatred and bitterness."
       },
       "answer": "C"
-    },
-    {
-      "id": "lit-292",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on selected poems from Johnson, R. et al (eds.): New Poetry from Africa; Soyirvka, W. (ed.): Poems of Black Africa; Senanu, K.E. and Vincent, T. (eds.): A Selection of African Poetry; Maduka, C.T. et al: Exam Focus: Literature in English; Eruvbetine, A. E. et al (eds.): Longman Examination Guides; Nwoga, D. I. (ed.): West African Verse and Adeoti G.: Naked Soles.\n\nRubadiri’s An African Thunderstorm appeals to the readers’ sense of",
-      "options": {
-        "A": "sight and taste",
-        "B": "feeling and sight",
-        "C": "smell, taste and hearing",
-        "D": "sight, smell and hearing."
-      },
-      "answer": "B"
     },
     {
       "id": "lit-293",
@@ -73433,21 +70688,6 @@
       "answer": "C"
     },
     {
-      "id": "lit-298",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on selected poems from Johnson, R. et al (eds.): New Poetry from Africa; Soyirvka, W. (ed.): Poems of Black Africa; Senanu, K.E. and Vincent, T. (eds.): A Selection of African Poetry; Maduka, C.T. et al: Exam Focus: Literature in English; Eruvbetine, A. E. et al (eds.): Longman Examination Guides; Nwoga, D. I. (ed.): West African Verse and Adeoti G.: Naked Soles.\n\nThe attitude of the poet-persona to bats, in Lawrence’s Baf is one of",
-      "options": {
-        "A": "satisfaction",
-        "B": "reverence",
-        "C": "hatred",
-        "D": "repulsion."
-      },
-      "answer": "C"
-    },
-    {
       "id": "lit-299",
       "subject": "literature",
       "source": "JAMB 2008",
@@ -73461,21 +70701,6 @@
         "D": "complicated."
       },
       "answer": "C"
-    },
-    {
-      "id": "lit-300",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Based on selected poems from Johnson, R. et al (eds.): New Poetry from Africa; Soyirvka, W. (ed.): Poems of Black Africa; Senanu, K.E. and Vincent, T. (eds.): A Selection of African Poetry; Maduka, C.T. et al: Exam Focus: Literature in English; Eruvbetine, A. E. et al (eds.): Longman Examination Guides; Nwoga, D. I. (ed.): West African Verse and Adeoti G.: Naked Soles.\n\nIn Cope’s Sonnet VII, poetry is",
-      "options": {
-        "A": "a popular act",
-        "B": "a boring act",
-        "C": "an idle hobby",
-        "D": "a useless undertaking."
-      },
-      "answer": "D"
     },
     {
       "id": "lit-301",
@@ -73535,7 +70760,7 @@
         "C": "monologue",
         "D": "harangue."
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "lit-305",
@@ -73580,7 +70805,7 @@
         "C": "spondaic",
         "D": "dactylic."
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "lit-308",
@@ -73595,7 +70820,7 @@
         "C": "lauda",
         "D": "letrilla."
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "lit-309",
@@ -73610,22 +70835,7 @@
         "C": "metalanguage",
         "D": "metalepsis."
       },
-      "answer": "D"
-    },
-    {
-      "id": "lit-310",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "based on Literary Appreciation.\n\n‘You do not have to be brutal to be a soldier, or rather you are brutal not because you are a soldier, but because there is a sadist, a rapist, a fascist and a murderer in you who is waiting for war and army uniforms to give them expression.’ ( Festus lyayi: Heroes ) The speaker here contends that",
-      "options": {
-        "A": "soldiers are generally wicked",
-        "B": "human nature has to do with a profession",
-        "C": "soldiers are characteristically gentle",
-        "D": "the latent brutality in man finds expression in war."
-      },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "lit-311",
@@ -73641,81 +70851,6 @@
         "D": "storm."
       },
       "answer": "A"
-    },
-    {
-      "id": "lit-312",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "based on Literary Appreciation.\n\nThe image depicted is one of",
-      "options": {
-        "A": "destruction",
-        "B": "dejection",
-        "C": "happiness",
-        "D": "admiration."
-      },
-      "answer": "A"
-    },
-    {
-      "id": "lit-313",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "based on Literary Appreciation.\n\nThe tone of the poem above is",
-      "options": {
-        "A": "satiric",
-        "B": "affectionate",
-        "C": "indifferent",
-        "D": "sympathetic."
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-314",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "based on Literary Appreciation.\n\nLife, though a vanity Yet, not purposeful In drawling\nresignation Life’s spice is in strive\nFrom the extract above, the poet suggests that",
-      "options": {
-        "A": "life is full of care",
-        "B": "there can’t be life without strive",
-        "C": "life is worthwhile without care",
-        "D": "strive makes life worth living."
-      },
-      "answer": "B"
-    },
-    {
-      "id": "lit-315",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "based on Literary Appreciation.\n\nThe subject of the poem above is",
-      "options": {
-        "A": "a prostitute",
-        "B": "the lying father",
-        "C": "the son",
-        "D": "the orphan."
-      },
-      "answer": "C"
-    },
-    {
-      "id": "lit-316",
-      "subject": "literature",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "based on Literary Appreciation.\n\nThe dominant rhetorical device in the excerpt above is",
-      "options": {
-        "A": "rhyme",
-        "B": "alliteration",
-        "C": "repetition",
-        "D": "onomatopoeia."
-      },
-      "answer": "B"
     },
     {
       "id": "lit-317",
@@ -73760,7 +70895,7 @@
         "C": "free verse",
         "D": "form"
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "lit-320",
@@ -73775,7 +70910,7 @@
         "C": "audience",
         "D": "cast"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "lit-321",
@@ -73806,21 +70941,6 @@
         "D": "metonymy"
       },
       "answer": "A"
-    },
-    {
-      "id": "lit-323",
-      "subject": "literature",
-      "source": "WAEC 2015",
-      "exam": "WAEC",
-      "year": 2015,
-      "question": "Pan, O great Pan, to thee'\nThus do we sing!\nThou who keep’st chaste and free\nAs the young spring\nEver be thy honour spake\nFrom that place the morn is broke\nTo the place day doth unyoke\n\nThe rhyme scheme of the stanza is",
-      "options": {
-        "A": "abcabcc",
-        "B": "ababcdd",
-        "C": "babaccc",
-        "D": "bcbccaa"
-      },
-      "answer": "B"
     },
     {
       "id": "lit-324",
@@ -74260,21 +71380,6 @@
       "answer": "C"
     },
     {
-      "id": "geo-022",
-      "subject": "geography",
-      "source": "JAMB 2025",
-      "exam": "JAMB",
-      "year": 2025,
-      "question": "Which of the following most accurately describes the climate of coastal lands which are adjacent to cool ocean currents?",
-      "options": {
-        "A": "monsoon rainfall pattern",
-        "B": "winter rain, summer drought",
-        "C": "rain all year round",
-        "D": "summer rain, winter drought"
-      },
-      "answer": "B"
-    },
-    {
       "id": "geo-023",
       "subject": "geography",
       "source": "JAMB 2025",
@@ -74348,21 +71453,6 @@
         "D": "relative location"
       },
       "answer": "A"
-    },
-    {
-      "id": "geo-028",
-      "subject": "geography",
-      "source": "JAMB 2025",
-      "exam": "JAMB",
-      "year": 2025,
-      "question": "Which of the following phenomena is not directly related to the rotation of the Earth?",
-      "options": {
-        "A": "night and day",
-        "B": "varying duration of sunshine hours",
-        "C": "seasonal changes",
-        "D": "unequal solar radiation on the earth's surface"
-      },
-      "answer": "C"
     },
     {
       "id": "geo-029",
@@ -74785,21 +71875,6 @@
       "answer": "A"
     },
     {
-      "id": "geo-057",
-      "subject": "geography",
-      "source": "JAMB 2023",
-      "exam": "JAMB",
-      "year": 2023,
-      "question": "The coastal regions of Sierra Leone record an annual rainfall of over",
-      "options": {
-        "A": "5,000mm",
-        "B": "3000mm",
-        "C": "4,800mm",
-        "D": "6,500mm"
-      },
-      "answer": "A"
-    },
-    {
       "id": "geo-058",
       "subject": "geography",
       "source": "JAMB 2023",
@@ -75160,21 +72235,6 @@
       "answer": "A"
     },
     {
-      "id": "geo-082",
-      "subject": "geography",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Which of the following is not a form of precipitation?",
-      "options": {
-        "A": "Haze",
-        "B": "Snow",
-        "C": "Hail",
-        "D": "Fog"
-      },
-      "answer": "C"
-    },
-    {
       "id": "geo-083",
       "subject": "geography",
       "source": "JAMB 2020",
@@ -75205,21 +72265,6 @@
       "answer": "D"
     },
     {
-      "id": "geo-085",
-      "subject": "geography",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Which of the following areas is subjected to frequent earthquakes",
-      "options": {
-        "A": "South Africa",
-        "B": "The Sahara Desert",
-        "C": "The Canadian Shield",
-        "D": "Northern Australia"
-      },
-      "answer": "C"
-    },
-    {
       "id": "geo-086",
       "subject": "geography",
       "source": "JAMB 2020",
@@ -75248,21 +72293,6 @@
         "D": "5.00 am"
       },
       "answer": "B"
-    },
-    {
-      "id": "geo-088",
-      "subject": "geography",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "Large scale migration of people from one country to another may be explained by all of the following except",
-      "options": {
-        "A": "Civil war",
-        "B": "Drought",
-        "C": "Higher standard of living in the host country",
-        "D": "Oppressive home government"
-      },
-      "answer": "C"
     },
     {
       "id": "geo-089",
@@ -75325,21 +72355,6 @@
       "answer": "C"
     },
     {
-      "id": "geo-093",
-      "subject": "geography",
-      "source": "JAMB 2020",
-      "exam": "JAMB",
-      "year": 2020,
-      "question": "One of the consequences of global increase in the carbon dioxide content of the atmosphere is",
-      "options": {
-        "A": "Reduced visibility",
-        "B": "Increasing air pressure",
-        "C": "Decreasing temperature",
-        "D": "The destruction of the ozone layer"
-      },
-      "answer": "D"
-    },
-    {
       "id": "geo-094",
       "subject": "geography",
       "source": "JAMB 2020",
@@ -75382,7 +72397,7 @@
         "C": "Resting because he has less to do",
         "D": "Planting his main cash crop"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "geo-097",
@@ -75398,21 +72413,6 @@
         "D": "Sub-tropical forest"
       },
       "answer": "C"
-    },
-    {
-      "id": "geo-098",
-      "subject": "geography",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "Which of the following is a correct pair?",
-      "options": {
-        "A": "River/Cut-off",
-        "B": "Glacier/Erratic boulder",
-        "C": "Limestone/Pass",
-        "D": "Desert/Cavern"
-      },
-      "answer": "A"
     },
     {
       "id": "geo-099",
@@ -75442,22 +72442,7 @@
         "C": "Brazil",
         "D": "The U.S.S.R"
       },
-      "answer": "B"
-    },
-    {
-      "id": "geo-101",
-      "subject": "geography",
-      "source": "JAMB 2019",
-      "exam": "JAMB",
-      "year": 2019,
-      "question": "The mean annual rainfall of Station Y is",
-      "options": {
-        "A": "175.3mm",
-        "B": "54.2mm",
-        "C": "650.8mm",
-        "D": "233.5mm"
-      },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "geo-102",
@@ -75595,51 +72580,6 @@
       "answer": "B"
     },
     {
-      "id": "geo-111",
-      "subject": "geography",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "The roads in area run mainly along",
-      "options": {
-        "A": "Gentle slopes",
-        "B": "Watersheds",
-        "C": "Steep slopes",
-        "D": "Hilltop"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "geo-112",
-      "subject": "geography",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "The major human activity in the area is probably",
-      "options": {
-        "A": "Fishing",
-        "B": "Farming",
-        "C": "Ranching",
-        "D": "Lumbering"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "geo-113",
-      "subject": "geography",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "The feature marked Y is best described as",
-      "options": {
-        "A": "Pass",
-        "B": "Spur",
-        "C": "Valley",
-        "D": "Gap"
-      },
-      "answer": "A"
-    },
-    {
       "id": "geo-114",
       "subject": "geography",
       "source": "JAMB 2017",
@@ -75651,21 +72591,6 @@
         "B": "Hydromorphic soil",
         "C": "Lateritic soil",
         "D": "Ferrallitic soil"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "geo-115",
-      "subject": "geography",
-      "source": "JAMB 2017",
-      "exam": "JAMB",
-      "year": 2017,
-      "question": "The leading producers of diamond in Africa are",
-      "options": {
-        "A": "Botswana and Sierra leone",
-        "B": "South Africa and the Democratic Republic of Congo",
-        "C": "Ghana and Zambia",
-        "D": "Namibia and Botswana"
       },
       "answer": "B"
     },
@@ -75730,36 +72655,6 @@
       "answer": "B"
     },
     {
-      "id": "geo-120",
-      "subject": "geography",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "What is the approximate height of the location marked x?",
-      "options": {
-        "A": "375 meters",
-        "B": "395 meters",
-        "C": "360 meters",
-        "D": "380 meters"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "geo-121",
-      "subject": "geography",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "The length of the main road to the nearest kilometer is",
-      "options": {
-        "A": "14 kilometers",
-        "B": "20 kilometers",
-        "C": "7 kilometers",
-        "D": "10 kilometers"
-      },
-      "answer": "A"
-    },
-    {
       "id": "geo-122",
       "subject": "geography",
       "source": "JAMB 2016",
@@ -75771,21 +72666,6 @@
         "B": "Ibadan",
         "C": "Illorin",
         "D": "Bida"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "geo-123",
-      "subject": "geography",
-      "source": "JAMB 2016",
-      "exam": "JAMB",
-      "year": 2016,
-      "question": "Nigeria is the world's leading producer of",
-      "options": {
-        "A": "Columbite",
-        "B": "Palm Kernel",
-        "C": "Timber",
-        "D": "Groundnuts"
       },
       "answer": "A"
     },
@@ -75833,21 +72713,6 @@
         "D": "flood plain"
       },
       "answer": "C"
-    },
-    {
-      "id": "geo-127",
-      "subject": "geography",
-      "source": "JAMB 2015",
-      "exam": "JAMB",
-      "year": 2015,
-      "question": "The current world population is estimated at about",
-      "options": {
-        "A": "2.0 billion",
-        "B": "7.0 billion",
-        "C": "6.0 billion",
-        "D": "4.0 billion"
-      },
-      "answer": "B"
     },
     {
       "id": "geo-128",
@@ -75940,21 +72805,6 @@
       "answer": "A"
     },
     {
-      "id": "geo-134",
-      "subject": "geography",
-      "source": "JAMB 2015",
-      "exam": "JAMB",
-      "year": 2015,
-      "question": "Tropical rain forest can be conserved by the following practices except",
-      "options": {
-        "A": "agroforestry",
-        "B": "deforestation",
-        "C": "shifting cultivation",
-        "D": "crop rotation"
-      },
-      "answer": "B"
-    },
-    {
       "id": "geo-135",
       "subject": "geography",
       "source": "JAMB 2015",
@@ -75983,21 +72833,6 @@
         "D": "Sahel savanna"
       },
       "answer": "A"
-    },
-    {
-      "id": "geo-137",
-      "subject": "geography",
-      "source": "JAMB 2015",
-      "exam": "JAMB",
-      "year": 2015,
-      "question": "Which of the following resources is renewable?",
-      "options": {
-        "A": "livestock",
-        "B": "mineral",
-        "C": "forest",
-        "D": "soil"
-      },
-      "answer": "C"
     },
     {
       "id": "geo-138",
@@ -76765,21 +73600,6 @@
       "answer": "C"
     },
     {
-      "id": "geo-189",
-      "subject": "geography",
-      "source": "JAMB 2011",
-      "exam": "JAMB",
-      "year": 2011,
-      "question": "The common features of the middle course of a river are?",
-      "options": {
-        "A": "U-shaped valley and flood plains",
-        "B": "V-shaped valley and rapids",
-        "C": "broad interfluves and distributaries",
-        "D": "interlocking spurs and meanders"
-      },
-      "answer": "A"
-    },
-    {
       "id": "geo-190",
       "subject": "geography",
       "source": "JAMB 2011",
@@ -77155,21 +73975,6 @@
       "answer": "A"
     },
     {
-      "id": "geo-215",
-      "subject": "geography",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "Open traverse method is most suitable for?",
-      "options": {
-        "A": "boundary lines",
-        "B": "rugged terrains",
-        "C": "steep slopes",
-        "D": "marshy areas"
-      },
-      "answer": "A"
-    },
-    {
       "id": "geo-216",
       "subject": "geography",
       "source": "JAMB 2009",
@@ -77228,21 +74033,6 @@
         "D": "graphite and gypsum"
       },
       "answer": "B"
-    },
-    {
-      "id": "geo-220",
-      "subject": "geography",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "The portion of the land which rises higher than other areas is described as?",
-      "options": {
-        "A": "a volcanic cone",
-        "B": "an anticline hill",
-        "C": "an escarpment",
-        "D": "a block mountain"
-      },
-      "answer": "D"
     },
     {
       "id": "geo-221",
@@ -77391,21 +74181,6 @@
         "B": "Coal",
         "C": "Gas",
         "D": "Nuclear"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "geo-231",
-      "subject": "geography",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "A pie-chart shows information in?",
-      "options": {
-        "A": "percentages",
-        "B": "degrees",
-        "C": "slope angles",
-        "D": "divided bars"
       },
       "answer": "A"
     },
@@ -78010,21 +74785,6 @@
       "answer": "A"
     },
     {
-      "id": "geo-272",
-      "subject": "geography",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "The port at the Lower Niger Valley that once served as a major gateway to Nigeria's export import trade was?",
-      "options": {
-        "A": "Aboh",
-        "B": "Asaba",
-        "C": "Forcados",
-        "D": "Warri"
-      },
-      "answer": "A"
-    },
-    {
       "id": "geo-273",
       "subject": "geography",
       "source": "JAMB 2006",
@@ -78218,36 +74978,6 @@
         "D": "environmental pollution"
       },
       "answer": "B"
-    },
-    {
-      "id": "geo-286",
-      "subject": "geography",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "The dominant foreign exchange earner of Senegal is?",
-      "options": {
-        "A": "fish",
-        "B": "iron ore",
-        "C": "groundnut",
-        "D": "tourism"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "geo-287",
-      "subject": "geography",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "Recent growth in manufacturing sector of the Nigerian economy has been mostly associated with the?",
-      "options": {
-        "A": "growth of the petroleum industry",
-        "B": "increase in communication networks",
-        "C": "increase in agricultural diversification",
-        "D": "growth of the iron and steel industry"
-      },
-      "answer": "C"
     },
     {
       "id": "geo-288",
@@ -78565,21 +75295,6 @@
       "answer": "D"
     },
     {
-      "id": "geo-309",
-      "subject": "geography",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "The proportion of the earth's surface occupied by oceans is approximately?",
-      "options": {
-        "A": "87%",
-        "B": "67%",
-        "C": "97%",
-        "D": "77%"
-      },
-      "answer": "B"
-    },
-    {
       "id": "geo-310",
       "subject": "geography",
       "source": "JAMB 2004",
@@ -78712,7 +75427,7 @@
         "C": "East Africa",
         "D": "Central Africa"
       },
-      "answer": "C"
+      "answer": "A"
     },
     {
       "id": "geo-319",

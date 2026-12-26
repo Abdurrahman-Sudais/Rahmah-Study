@@ -1,0 +1,1334 @@
+{
+ "lit-001": {
+  "why": "A Midsummer Night's Dream is a comedy: confused lovers, magic and fun, ending happily in marriages.",
+  "A": "A tragedy ends in the hero's downfall.",
+  "B": "A farce is pure slapstick; this play has more depth.",
+  "D": "A tragicomedy mixes serious and comic and nearly ends in disaster."
+ },
+ "lit-002": {
+  "why": "Climax, the turning point of highest tension, is found in both tragedy and comedy.",
+  "B": "A happy ending belongs to comedy only.",
+  "C": "A tragic hero belongs to tragedy only.",
+  "D": "Alliteration is a sound device, not a dramatic term."
+ },
+ "lit-005": {
+  "why": "Senghor's \"Black Woman\" celebrates African womanhood with joy, pride and admiration.",
+  "B": "Some longing is present, but the dominant feeling is celebration.",
+  "C": "There is no hatred.",
+  "D": "There is no despair."
+ },
+ "lit-006": {
+  "why": "Drama is literature written to be acted on stage.",
+  "A": "Many plays are in prose.",
+  "C": "Novels also contain characters.",
+  "D": "Plays do contain stories."
+ },
+ "lit-007": {
+  "why": "Comparing bats to old rags shows the poet's disgust (hatred) for them.",
+  "A": "The image is unpleasant, not loving.",
+  "C": "There is no kindness in it.",
+  "D": "The poet rejects bats."
+ },
+ "lit-010": {
+  "why": "Catherine said marrying Heathcliff would degrade her because of his low social position.",
+  "B": "Heathcliff is not blind.",
+  "C": "Lack of education is part of it, but class is the reason given.",
+  "D": "Heathcliff is not her cousin; he is an adopted foundling."
+ },
+ "lit-011": {
+  "why": "Revenge (vengeance) drives Heathcliff and is a universal theme of the novel.",
+  "B": "Inheritance is a plot device, not the universal theme asked.",
+  "C": "Religious hypocrisy is minor (Joseph).",
+  "D": "Marriage is present but vengeance dominates."
+ },
+ "lit-012": {
+  "why": "The theme is the main idea or central preoccupation of a work.",
+  "B": "Interesting issues are not necessarily the theme.",
+  "C": "Different views is not the definition.",
+  "D": "Psychological issues are only one kind of content."
+ },
+ "lit-013": {
+  "why": "\"I\" narration means the narrator takes part in the story: participant (first person) point of view.",
+  "A": "An omniscient narrator is outside the story and knows all.",
+  "B": "Flashback is a time device.",
+  "C": "Foreshadowing hints at future events."
+ },
+ "lit-014": {
+  "why": "The gold coins turn out to be brass tokens advertising a car brand.",
+  "A": "They are not chocolate.",
+  "B": "They are not wooden.",
+  "D": "They are not pennies."
+ },
+ "lit-015": {
+  "why": "The narrator gives his speech at a gathering of the town's leading white men in the ballroom of the leading hotel.",
+  "A": "It is not at the town hall.",
+  "B": "It is a smoker for leading men, but held in the hotel ballroom.",
+  "C": "It is not a restaurant."
+ },
+ "lit-016": {
+  "why": "After the free-for-all, the narrator must fight Tatlock, the biggest boy, one on one.",
+  "B": "Jack is the Brotherhood leader later in the novel.",
+  "C": "The MC runs the event.",
+  "D": "He fights Tatlock, not a friend."
+ },
+ "lit-017": {
+  "why": "The narrator dreams that his grandfather shows him a paper reading \"Keep This Nigger-Boy Running\".",
+  "A": "Tatlock is the boy he fights.",
+  "B": "His father is not involved.",
+  "D": "Mr. Norton is the trustee he drives."
+ },
+ "lit-018": {
+  "why": "He takes Mr. Norton to the Golden Day, a bar and brothel for black veterans.",
+  "B": "The name is Golden Day.",
+  "C": "The name is Golden Day.",
+  "D": "Halley runs the Golden Day, but that is not its name."
+ },
+ "lit-019": {
+  "why": "The narrator moves through deceptions and illusions until he sees the truth about himself.",
+  "B": "This is not the main concern.",
+  "C": "Race relations are a setting for the search for identity.",
+  "D": "This is too general."
+ },
+ "lit-021": {
+  "why": "Puck mocks the lovers' foolish, exaggerated behaviour.",
+  "A": "He is mocking, not just describing.",
+  "B": "He is not praising love.",
+  "D": "There is no religious sense."
+ },
+ "lit-023": {
+  "why": "Theseus says he won Hippolyta by war but will now marry her with celebration: he will win her love in a gentler way.",
+  "A": "He is not making trouble.",
+  "B": "This is not the meaning.",
+  "C": "He is not to be injured."
+ },
+ "lit-027": {
+  "why": "The last stanza ends with two rhyming lines, forming a couplet.",
+  "A": "An octave has eight lines.",
+  "B": "A quatrain has four lines.",
+  "D": "A sestet has six lines."
+ },
+ "lit-028": {
+  "why": "\"Black Woman\" celebrates African beauty and identity, a key Negritude poem.",
+  "A": "It is not a dramatic poem.",
+  "B": "It does not tell a story.",
+  "C": "Length is not its classification."
+ },
+ "lit-032": {
+  "why": "Rhythm and imagery are central to poetry.",
+  "A": "This makes no sense for poetry.",
+  "B": "Plot belongs to narrative.",
+  "D": "Plot and character belong to prose and drama."
+ },
+ "lit-033": {
+  "why": "Foreshadowing hints at events that will happen later.",
+  "B": "Rising action builds toward the climax.",
+  "C": "A flashback goes back in time.",
+  "D": "A parody imitates for fun."
+ },
+ "lit-034": {
+  "why": "A flat character embodies one quality and does not change.",
+  "A": "Round characters are complex.",
+  "B": "Allegories are full of flat characters.",
+  "C": "Flat characters do not grow."
+ },
+ "lit-035": {
+  "why": "Hubris is the excessive pride that destroys the tragic hero.",
+  "A": "Tragedy is the genre.",
+  "B": "Nemesis is the punishment.",
+  "C": "Catharsis is the audience's emotional release."
+ },
+ "lit-036": {
+  "why": "Farce is exaggerated comic drama.",
+  "A": "Farce is not serious.",
+  "B": "Satire mocks vices; farce aims at laughs.",
+  "D": "Farce is not tragic."
+ },
+ "lit-038": {
+  "why": "A novel is a long fictional prose narrative, often realistic.",
+  "A": "A diary is a personal record.",
+  "C": "A novella is shorter.",
+  "D": "A short story is short."
+ },
+ "lit-040": {
+  "why": "\"Piano and Drums\" shows the poet torn between African and Western cultures.",
+  "A": "It is about cultures, not just norms.",
+  "B": "Villages are not the issue.",
+  "C": "Families are not the issue."
+ },
+ "lit-041": {
+  "why": "Awoonor uses sewing and dress-making images, like stitching the new to the old.",
+  "B": "New life is not the dominant image.",
+  "C": "Tradition and modernity is the theme, not the imagery.",
+  "D": "Flags are not the imagery."
+ },
+ "lit-043": {
+  "why": "Saying the land \"is\" a giant whale is a direct comparison: a metaphor.",
+  "A": "Personification gives human traits.",
+  "C": "Irony is saying the opposite.",
+  "D": "Euphemism softens harsh words."
+ },
+ "lit-046": {
+  "why": "\"Shall I compare thee to a summer's day?\" opens Shakespeare's Sonnet 18.",
+  "B": "A sestet is six lines.",
+  "C": "A quatrain is four lines.",
+  "D": "An octave is eight lines."
+ },
+ "lit-047": {
+  "why": "In \"Crossing the Bar\" the tide \"seems asleep\": giving it human qualities is personification.",
+  "A": "There is no parallel structure.",
+  "B": "It is not an allegory.",
+  "D": "Nothing is repeated."
+ },
+ "lit-050": {
+  "why": "Bigger accuses Gus of being afraid to rob Blum's delicatessen.",
+  "A": "Jack is another friend.",
+  "B": "Dalton is his employer.",
+  "D": "Mary is Dalton's daughter."
+ },
+ "lit-051": {
+  "why": "Bigger burns Mary's body in the Daltons' furnace.",
+  "A": "There is no lagoon.",
+  "B": "Not the street.",
+  "D": "Not a pit."
+ },
+ "lit-055": {
+  "why": "Mama puts a down payment on a house with part of the insurance money from her husband's death.",
+  "A": "Lawyers are not involved.",
+  "C": "The money is insurance, not savings.",
+  "D": "Agents are not the source."
+ },
+ "lit-056": {
+  "why": "Tony Lumpkin steals the casket of Constance Neville's jewels.",
+  "A": "Kate's jewels are not taken.",
+  "B": "Mrs Hardcastle keeps the jewels, but they belong to Constance.",
+  "C": "Miss Hardcastle is Kate."
+ },
+ "lit-057": {
+  "why": "Bianca says this to Cassio, angry about the handkerchief.",
+  "A": "Othello watches in hiding.",
+  "B": "Iago is present but does not speak this.",
+  "D": "Cassio is spoken to."
+ },
+ "lit-058": {
+  "why": "Cassio replies to Bianca.",
+  "A": "Iago is watching.",
+  "C": "Othello is hiding.",
+  "D": "Lodovico arrives later."
+ },
+ "lit-059": {
+  "why": "Act 4 Scene 1 is set in Cyprus, before the castle.",
+  "B": "It is outdoors.",
+  "C": "It is not the seaport.",
+  "D": "It is not near the quay."
+ },
+ "lit-062": {
+  "why": "Roderigo says this before attacking Cassio, persuaded by Iago.",
+  "A": "Othello is not in the scene.",
+  "B": "Iago persuaded him.",
+  "C": "Desdemona is not there."
+ },
+ "lit-063": {
+  "why": "Roderigo speaks while Iago stands by after giving him his \"reasons\".",
+  "A": "Cassio is the target.",
+  "C": "Roderigo is the speaker.",
+  "D": "Othello is not there."
+ },
+ "lit-065": {
+  "why": "Desdemona says this while waiting anxiously for Othello's ship.",
+  "A": "Iago is joking then.",
+  "C": "Othello has not arrived.",
+  "D": "Cassio is not the speaker."
+ },
+ "lit-066": {
+  "why": "In an allegory, characters and events stand as symbols for ideas.",
+  "A": "\"Characteristics\" are traits.",
+  "C": "A metaphor is one comparison.",
+  "D": "Parallelism is repeated structure."
+ },
+ "lit-067": {
+  "why": "Characterisation is how the writer reveals characters to the reader.",
+  "A": "The writer's opinion is not the term.",
+  "C": "This describes characters, not the technique.",
+  "D": "The reader's opinion is not the term."
+ },
+ "lit-068": {
+  "why": "An aside is spoken for the audience, unheard by other characters.",
+  "B": "A soliloquy is spoken alone on stage.",
+  "C": "Acoustics is sound in a hall.",
+  "D": "Tone is attitude."
+ },
+ "lit-069": {
+  "why": "Metre is a regular pattern of rhythm in verse.",
+  "A": "Allegory is symbolic story.",
+  "B": "Assonance repeats vowel sounds.",
+  "D": "Onomatopoeia imitates sounds."
+ },
+ "lit-070": {
+  "why": "Drama directly imitates human actions through acting.",
+  "B": "Comedy is a type of drama.",
+  "C": "Prose narrates.",
+  "D": "Poetry expresses."
+ },
+ "lit-071": {
+  "why": "A fable uses animals or things as characters to teach a moral.",
+  "A": "This is not the definition.",
+  "C": "Setting is not the defining feature.",
+  "D": "Fables are usually prose."
+ },
+ "lit-072": {
+  "why": "An oxymoron joins two contrasting words, like \"sweet sorrow\".",
+  "A": "Euphemism softens.",
+  "B": "Synecdoche uses a part for the whole.",
+  "C": "Catharsis is emotional release."
+ },
+ "lit-073": {
+  "why": "Caricature exaggerates features to ridicule.",
+  "A": "It distorts rather than describes.",
+  "B": "Exposing is part, but ridicule is the aim.",
+  "C": "Emphasis is the method."
+ },
+ "lit-074": {
+  "why": "Marlow is shy and tongue-tied with refined young ladies, but bold with barmaids.",
+  "B": "He is at ease with bold women.",
+  "C": "He is fine with gentlemen.",
+  "D": "This is not the point."
+ },
+ "lit-076": {
+  "why": "Dreams, hopes and plans drive every character in A Raisin in the Sun.",
+  "B": "Ageing is not a main theme.",
+  "C": "Mortality is not a main theme.",
+  "D": "Death is not a main theme."
+ },
+ "lit-080": {
+  "why": "Whitehead gets the villagers drunk to dull their awareness.",
+  "A": "Happiness is not the method.",
+  "B": "This is not a word that fits.",
+  "D": "Keeping them busy is not the method."
+ },
+ "lit-081": {
+  "why": "Mary is the only child of the wealthy Mr and Mrs Dalton.",
+  "A": "Jack is Bigger's friend.",
+  "B": "Gus is Bigger's friend.",
+  "D": "There are no Morgans as her parents."
+ },
+ "lit-098": {
+  "why": "The speaker imagines the birches were bent by a boy swinging on them.",
+  "A": "No monkey is imagined.",
+  "B": "The poem says a boy.",
+  "D": "The man is the adult speaker remembering."
+ },
+ "lit-100": {
+  "why": "\"Shall I compare thee to a summer's day?\" is a rhetorical question: no answer is expected.",
+  "A": "The comparison follows, but the line itself is a question.",
+  "B": "There is no irony.",
+  "D": "Iambic describes the metre, not the device."
+ },
+ "lit-101": {
+  "why": "Pathos is the quality that makes the audience feel pity.",
+  "A": "A pyrrhic is a metrical foot.",
+  "B": "Props are stage objects.",
+  "D": "Parody is mocking imitation."
+ },
+ "lit-102": {
+  "why": "Catharsis is the purging of pity and fear.",
+  "B": "Catastrophe is the final disaster.",
+  "C": "An epilogue is a closing speech.",
+  "D": "Exposition introduces the story."
+ },
+ "lit-103": {
+  "why": "A soliloquy is a speech by a character alone on stage.",
+  "B": "An aside is a brief remark to the audience with others present.",
+  "C": "Apostrophe addresses an absent person or thing.",
+  "D": "Dialogue is between characters."
+ },
+ "lit-104": {
+  "why": "Plot is the arrangement of events linked by cause and effect (\"casual\" is a misprint for causal).",
+  "A": "Character delineation is characterisation.",
+  "C": "Resolution is one part of the plot.",
+  "D": "Poetic justice is an outcome."
+ },
+ "lit-105": {
+  "why": "Tone and mood create the atmosphere of a poem.",
+  "A": "Locale is place.",
+  "C": "Setting is time and place.",
+  "D": "Space is not the term."
+ },
+ "lit-106": {
+  "why": "Comic relief is a funny incident placed within a serious situation to ease tension.",
+  "A": "Comedy is a whole genre.",
+  "C": "Tragicomedy is a whole play mixing both.",
+  "D": "A tragic hero is a character."
+ },
+ "lit-107": {
+  "why": "A flat character is underdeveloped, with one or two traits.",
+  "B": "Round characters change.",
+  "C": "Death is not the point.",
+  "D": "This is not the definition."
+ },
+ "lit-108": {
+  "why": "Dramatis personae is the list of characters in a play.",
+  "B": "Order of appearance is not the meaning.",
+  "C": "The cast list names actors.",
+  "D": "These are two roles."
+ },
+ "lit-109": {
+  "why": "An epilogue is the closing speech of a play.",
+  "A": "A prologue opens the play.",
+  "C": "A dirge is a funeral song.",
+  "D": "A monologue is a long speech."
+ },
+ "lit-111": {
+  "why": "The Duke of Venice says this to comfort Brabantio after Desdemona chooses Othello.",
+  "A": "Brabantio is being spoken to.",
+  "C": "Montano is in Cyprus.",
+  "D": "Lodovico appears later."
+ },
+ "lit-112": {
+  "why": "The Duke is speaking to Brabantio.",
+  "A": "Montano is not present.",
+  "B": "Iago does not reply here.",
+  "C": "Roderigo is not addressed."
+ },
+ "lit-113": {
+  "why": "Act 1 Scene 3 takes place in the Venetian council chamber.",
+  "B": "The street is Act 1 Scene 1.",
+  "C": "This is Act 1 Scene 2.",
+  "D": "Cyprus comes in Act 2."
+ },
+ "lit-114": {
+  "why": "\"These lovers\" are Othello and Desdemona.",
+  "A": "Iago and Emilia are married but not discussed.",
+  "B": "Cassio and Bianca are later.",
+  "C": "Roderigo only wishes for Desdemona."
+ },
+ "lit-115": {
+  "why": "\"Lay a sentence\" means offer a wise saying or advice.",
+  "A": "He is not judging guilt.",
+  "B": "He is not criticising.",
+  "D": "Politeness is not the meaning."
+ },
+ "lit-116": {
+  "why": "Parental irresponsibility, which drives children like Fofo onto the streets, is a theme of Faceless.",
+  "B": "This is not a theme.",
+  "C": "This is not a theme.",
+  "D": "Class is present, but parental neglect is central."
+ },
+ "lit-120": {
+  "why": "Mrs Thomas shouts at her sons Bigger and Buddy.",
+  "A": "Jack is a friend.",
+  "B": "Dalton is the employer.",
+  "C": "Peggy is the Daltons' cook."
+ },
+ "lit-123": {
+  "why": "\"It\" refers to the cocaine matter he is playing down.",
+  "A": "The topic is cocaine.",
+  "B": "This is not the topic.",
+  "C": "It is the cocaine case itself."
+ },
+ "lit-126": {
+  "why": "She Stoops to Conquer is a \"laughing comedy\", Goldsmith's answer to sentimental comedy.",
+  "A": "It is not tragic.",
+  "B": "It is not tragic.",
+  "D": "It is a comedy, but \"laughing comedy\" is the exact type."
+ },
+ "lit-127": {
+  "why": "Tony steals the casket of Constance's jewels.",
+  "A": "Not clothes.",
+  "C": "Not books.",
+  "D": "Not letters."
+ },
+ "lit-128": {
+  "why": "The title comes from Langston Hughes' poem \"Harlem\" (\"misspelt Hadem\"): \"a raisin in the sun\".",
+  "B": "The poem is Harlem.",
+  "C": "The poem is Harlem.",
+  "D": "The poem is Harlem."
+ },
+ "lit-129": {
+  "why": "The Youngers are moving to a house in a white neighbourhood (Clybourne Park).",
+  "B": "It is a white area.",
+  "C": "It is a neighbourhood, not the outskirts.",
+  "D": "They already live in the city."
+ },
+ "lit-135": {
+  "why": "\"Piano and Drums\" reflects the struggle between two cultures, African and Western.",
+  "A": "Stanzas are not the point.",
+  "B": "Struggles is too general.",
+  "D": "Ghana is in Africa; this is not the contrast."
+ },
+ "lit-136": {
+  "why": "\"Crossing the Bar\" is about death and hope of meeting God.",
+  "B": "Not the themes.",
+  "C": "Not the themes.",
+  "D": "Not the themes."
+ },
+ "lit-137": {
+  "why": "Frost suggests that adult life can be hard, like a pathless wood.",
+  "A": "Childhood is shown as carefree.",
+  "B": "Youth is not the focus.",
+  "D": "Society is not the focus."
+ },
+ "lit-138": {
+  "why": "\"The School Boy\" is spoken by a character: a dramatic monologue.",
+  "B": "A plain monologue is any long speech.",
+  "C": "An aside is a stage device.",
+  "D": "This is a dramatic genre."
+ },
+ "lit-139": {
+  "why": "George Herbert wrote \"The Pulley\".",
+  "A": "Shakespeare did not.",
+  "C": "Blake did not.",
+  "D": "Hallowell did not."
+ },
+ "lit-140": {
+  "why": "\"The Proud King\" shows pride and the vanity of power and wealth.",
+  "A": "Not this.",
+  "C": "Not this.",
+  "D": "Not this."
+ },
+ "lit-141": {
+  "why": "A character who stays unchanged is a flat character.",
+  "B": "A stereotype is a type, not the standard term.",
+  "C": "A round character changes.",
+  "D": "This is not a term."
+ },
+ "lit-143": {
+  "why": "A play is drama because it is meant to be acted on stage.",
+  "A": "Novels also have characters.",
+  "B": "Plays contain stories.",
+  "C": "Plays can be read."
+ },
+ "lit-144": {
+  "why": "Wole Soyinka is best known for his plays.",
+  "A": "Achebe is a novelist.",
+  "B": "Ekwensi is a novelist.",
+  "C": "J.P. Clark is mostly known as a poet."
+ },
+ "lit-146": {
+  "why": "Point of view is the angle from which a story is told.",
+  "B": "Not a term.",
+  "C": "Storyline is the plot.",
+  "D": "An aside is a stage device."
+ },
+ "lit-147": {
+  "why": "A lyric expresses the poet's own personal feelings.",
+  "A": "Lyrics were once sung, but this is not essential.",
+  "B": "Not required.",
+  "C": "Not required."
+ },
+ "lit-148": {
+  "why": "Constance knows Marlow through his friend Mr Hastings.",
+  "B": "Neville is Constance herself.",
+  "C": "Hardcastle does not know him.",
+  "D": "Mrs Hardcastle does not know him."
+ },
+ "lit-151": {
+  "why": "Appearance and reality is a theme: Marlow mistakes the house for an inn and Kate for a barmaid.",
+  "B": "Not a theme.",
+  "C": "Not a theme.",
+  "D": "Not a theme."
+ },
+ "lit-153": {
+  "why": "A burlesque imitates another work in a distorted, mocking way.",
+  "A": "Metonymy names one thing by another.",
+  "C": "Not a term.",
+  "D": "Not a term."
+ },
+ "lit-154": {
+  "why": "A refrain is a line repeated throughout a poem.",
+  "A": "A chorus is a group of singers.",
+  "C": "Repetition is general.",
+  "D": "A prologue opens a play."
+ },
+ "lit-155": {
+  "why": "Aristotle says a tragic hero arouses pity and fear (terror).",
+  "B": "Sympathy is close to pity, the other half.",
+  "C": "Frustration is not the pair.",
+  "D": "Horror is too extreme."
+ },
+ "lit-156": {
+  "why": "Farce thrives on absurd situations.",
+  "A": "Not big events.",
+  "B": "Not premonition.",
+  "D": "Incidents are too general."
+ },
+ "lit-157": {
+  "why": "Stream of consciousness presents thoughts as they flow, unordered.",
+  "A": "Not a term.",
+  "B": "Not a term.",
+  "D": "Not a term."
+ },
+ "lit-158": {
+  "why": "Verbal irony is saying the opposite of what one means.",
+  "A": "This is closer to dramatic irony.",
+  "B": "This is a dilemma.",
+  "D": "This is the opposite."
+ },
+ "lit-159": {
+  "why": "An oxymoron joins contrasting ideas.",
+  "B": "Euphemism softens.",
+  "C": "Synecdoche uses a part for a whole.",
+  "D": "Catharsis is emotional release."
+ },
+ "lit-160": {
+  "why": "Metre is regular rhythm in verse.",
+  "B": "Assonance repeats vowels.",
+  "C": "Allegory is symbolic story.",
+  "D": "Onomatopoeia imitates sounds."
+ },
+ "lit-161": {
+  "why": "Of the options, blank verse is the unrhymed form (strictly, unrhymed iambic pentameter).",
+  "A": "Traditional poems may rhyme.",
+  "B": "Ballads usually rhyme.",
+  "C": "Lyrics often rhyme."
+ },
+ "lit-162": {
+  "why": "Wit is a clever remark meant to amuse and surprise.",
+  "B": "A tercet is three lines.",
+  "C": "Hyperbole is exaggeration.",
+  "D": "A limerick is a five line poem."
+ },
+ "lit-163": {
+  "why": "Greed and ambition drive Maligu, Soko and Whitehead.",
+  "B": "Not the main theme.",
+  "C": "Not the main theme.",
+  "D": "Not a theme."
+ },
+ "lit-169": {
+  "why": "Woye, Yaremi's grandson, learns the value of hard work and diligence from his grandmother Yaremi.",
+  "A": "Ajumobi is Yaremi's dead husband.",
+  "C": "Wura is another widow, not Woye's teacher.",
+  "D": "The Oba is not the one who teaches him."
+ },
+ "lit-170": {
+  "why": "Native Son is set in Chicago's South Side in the 1930s.",
+  "B": "Atlanta is not the setting.",
+  "C": "Miami is not the setting.",
+  "D": "Houston is not the setting."
+ },
+ "lit-171": {
+  "why": "At the Regal Theatre, Bigger looks at the posters while Jack buys the tickets.",
+  "A": "This is not something that can be bought.",
+  "C": "They do not buy clocks.",
+  "D": "A chauffeur is Bigger's later job."
+ },
+ "lit-173": {
+  "why": "Faceless is set in Accra, Ghana, among its street children.",
+  "A": "Rumumasi is not the setting.",
+  "B": "Agbogbloshie is a district within Accra, but the city setting is Accra.",
+  "D": "The novel is not set in Kenya."
+ },
+ "lit-175": {
+  "why": "Walter wants to invest in a liquor store with his friends Willy Harris and Bobo.",
+  "B": "Ruth and Beneatha are his family, not his partners.",
+  "C": "Asagai is Beneatha's suitor.",
+  "D": "George is Beneatha's suitor, and Walter himself is the speaker."
+ },
+ "lit-176": {
+  "why": "Iago speaks these lines, pretending reluctance while planting jealousy in Othello.",
+  "A": "Othello is the one being worked on.",
+  "B": "Desdemona does not say this.",
+  "D": "Emilia does not say this."
+ },
+ "lit-177": {
+  "why": "Being \"caught between the anvil and the hammer\" is a metaphor for being trapped between two pressures (tradition and colonial culture).",
+  "A": "No human qualities are given to objects here.",
+  "C": "Satire mocks; this is an image.",
+  "D": "Antonymy is the use of opposites."
+ },
+ "lit-178": {
+  "why": "Diop's \"Vanity\" warns Africans against neglecting their past and roots, the voices of their ancestors.",
+  "B": "The poem looks back, not forward.",
+  "C": "This is too general.",
+  "D": "Culture is related, but the poem stresses the past and roots."
+ },
+ "lit-179": {
+  "why": "\"Piano and Drums\" shows the conflict between African tradition (drums) and Western culture (piano).",
+  "B": "Modernity is one side of the conflict.",
+  "C": "Love is not the theme.",
+  "D": "There is no community dispute."
+ },
+ "lit-180": {
+  "why": "Saying tests \"have nothing to show\" gives tests a human ability, which is personification.",
+  "A": "No direct comparison is made.",
+  "C": "There is no irony here.",
+  "D": "Metonymy substitutes a related word."
+ },
+ "lit-182": {
+  "why": "\"Crossing the Bar\" has sixteen lines arranged in four stanzas of four lines each.",
+  "A": "There are four stanzas, not two.",
+  "B": "There are four stanzas, not three.",
+  "C": "There are four stanzas, not six."
+ },
+ "lit-183": {
+  "why": "\"The Pulley\" is about God and man: God withholds rest so that man will turn back to Him.",
+  "B": "The environment is not the subject.",
+  "C": "Nature is not the subject.",
+  "D": "This is not meaningful."
+ },
+ "lit-185": {
+  "why": "Sonnet 18 is written in fourteen lines of iambic pentameter.",
+  "B": "A sonnet is the form; the lines are iambic pentameter.",
+  "C": "This is a theme, not a metre.",
+  "D": "This is a theme, not a metre."
+ },
+ "lit-189": {
+  "why": "Aunt represents tradition in the play, opposing the children's modern career choices.",
+  "A": "Mrs B is not the traditional voice.",
+  "B": "Hannah is not the traditional voice.",
+  "C": "Maanan represents the modern young generation."
+ },
+ "lit-190": {
+  "why": "The play is set in James Ofosu's house.",
+  "A": "It is not set on the street.",
+  "B": "George is a son, not the household head.",
+  "C": "Aunt visits; it is not her house."
+ },
+ "lit-191": {
+  "why": "The Friar calls Romeo's killing of Tybalt a deadly sin, which the Prince punished with banishment instead of death.",
+  "A": "Juliet's death comes later.",
+  "B": "Romeo's death comes later.",
+  "C": "Paris dies later."
+ },
+ "lit-192": {
+  "why": "Romeo and Juliet is mostly written in blank verse (unrhymed iambic pentameter).",
+  "B": "Free verse has no regular metre.",
+  "C": "Metre is a feature, not a form.",
+  "D": "A foot is a unit of metre."
+ },
+ "lit-193": {
+  "why": "Juliet says this about Romeo after learning he killed Tybalt.",
+  "A": "Juliet is the speaker.",
+  "C": "Tybalt is the one killed.",
+  "D": "Benvolio is not meant."
+ },
+ "lit-194": {
+  "why": "The play is set in Verona.",
+  "A": "Athens is the setting of A Midsummer Night's Dream.",
+  "C": "Padua is the setting of The Taming of the Shrew.",
+  "D": "Venice is the setting of Othello."
+ },
+ "lit-195": {
+  "why": "Romeo is banished because he kills Tybalt in a street fight.",
+  "B": "The marriage is secret and is not the cause.",
+  "C": "Attending the party is not the cause.",
+  "D": "He kills Paris later, at the tomb."
+ },
+ "lit-197": {
+  "why": "The medicine man links the lump to the slave woman buried with Agbadi's wife; Nnu Ego is her reincarnation.",
+  "A": "The lump is a mark, not perfection.",
+  "C": "This is not the explanation.",
+  "D": "This is too vague."
+ },
+ "lit-198": {
+  "why": "Poverty and hunger constantly follow Nnaife's family in Lagos.",
+  "A": "They lack happiness.",
+  "C": "These are present but not constant companions.",
+  "D": "This is not the keyed description."
+ },
+ "lit-200": {
+  "why": "The colonialists treat Africans with disdain (contempt), as Meka finds out.",
+  "A": "They are not gentle.",
+  "C": "They are not indifferent; they look down on them.",
+  "D": "They do not honour them."
+ },
+ "lit-201": {
+  "why": "Ironically, the Ministry of Peace deals with war.",
+  "A": "It is not about instruments.",
+  "B": "Weapons are part of war, but war is its concern.",
+  "D": "Reconciliation is the opposite."
+ },
+ "lit-202": {
+  "why": "The novel is about totalitarian dictatorship.",
+  "B": "Exploitation is part of it.",
+  "C": "There is no justice.",
+  "D": "Class is secondary."
+ },
+ "lit-203": {
+  "why": "Winston begins his rebellion by keeping a private diary.",
+  "A": "That comes later.",
+  "C": "The affair comes later.",
+  "D": "He does not spy."
+ },
+ "lit-204": {
+  "why": "O'Brien says the Party seeks power entirely for its own sake.",
+  "A": "Not for the nation.",
+  "C": "Not for its members.",
+  "D": "Not for the people."
+ },
+ "lit-205": {
+  "why": "A farce aims at exaggerated, excessive laughter.",
+  "A": "A tragi-comedy mixes tragedy and comedy.",
+  "B": "Comedy is lighter.",
+  "D": "Satire mocks in order to correct."
+ },
+ "lit-206": {
+  "why": "Both comedy and tragedy build to a climax.",
+  "A": "Tragedies end unhappily.",
+  "C": "Comedies have no tragic hero.",
+  "D": "Stanzas belong to poetry."
+ },
+ "lit-207": {
+  "why": "A eulogy is a formal speech or writing of praise.",
+  "A": "A premiere is a first showing.",
+  "C": "An anthology is a collection.",
+  "D": "A lampoon mocks."
+ },
+ "lit-208": {
+  "why": "In first person narration, the hero tells his own story using \"I\".",
+  "A": "Objective narration stays outside the characters.",
+  "B": "Subjective is not the term.",
+  "D": "Third person uses \"he\" or \"she\"."
+ },
+ "lit-209": {
+  "why": "Setting is the physical, historical or cultural background of a work.",
+  "A": "An episode is an incident.",
+  "B": "Plot is the sequence of events.",
+  "C": "Time is one part of setting."
+ },
+ "lit-210": {
+  "why": "An episodic plot is made of loosely linked incidents rather than strict chronology.",
+  "A": "Open-ended describes the ending.",
+  "B": "Circular ends where it began.",
+  "D": "An organic plot is tightly connected."
+ },
+ "lit-211": {
+  "why": "A pun is a play on words.",
+  "A": "Placing opposites together is antithesis.",
+  "B": "This is juxtaposition.",
+  "D": "This is syntax."
+ },
+ "lit-212": {
+  "why": "A narrative poem tells a story.",
+  "A": "Summarising is not the aim.",
+  "B": "Describing is descriptive poetry.",
+  "C": "Preaching is didactic."
+ },
+ "lit-213": {
+  "why": "A travelogue recounts experiences on a journey.",
+  "B": "An autobiography is a whole life story.",
+  "C": "A catalogue is a list.",
+  "D": "A memoir covers memories, not a journey."
+ },
+ "lit-214": {
+  "why": "Satire uses irony to mock.",
+  "A": "Epigrams are witty sayings.",
+  "B": "Synecdoche uses a part for the whole.",
+  "D": "Onomatopoeia imitates sounds."
+ },
+ "lit-215": {
+  "why": "The threat of a \"court martial\" shows the person addressed is a soldier.",
+  "B": "Students are not court martialled.",
+  "C": "Servants are not court martialled.",
+  "D": "Lawyers are not court martialled."
+ },
+ "lit-216": {
+  "why": "The insults show the speaker is enraged.",
+  "B": "He is not careless.",
+  "C": "He is not elated.",
+  "D": "He is not happy."
+ },
+ "lit-217": {
+  "why": "Weeping farmers and a suicide convey sadness.",
+  "B": "The mood is grief, not frustration.",
+  "C": "Sympathy is the reader's response.",
+  "D": "There is no dilemma."
+ },
+ "lit-218": {
+  "why": "first/warmer/worse/former gives the pattern abab.",
+  "A": "The pattern is abab.",
+  "B": "The pattern is abab.",
+  "D": "The pattern is abab."
+ },
+ "lit-219": {
+  "why": "The earth moving and mountains heaving describe an earthquake.",
+  "A": "A storm is not described.",
+  "B": "Sea waves are not described.",
+  "C": "Houses fall as a result."
+ },
+ "lit-220": {
+  "why": "Shadows stand for a period of suffering that the laughter pierces.",
+  "A": "Famine is not meant.",
+  "B": "The past, not the future, is meant.",
+  "D": "Abstract ideas are not meant."
+ },
+ "lit-221": {
+  "why": "\"Don't panic. Be calm\" shows a calm, confident speaker.",
+  "A": "The speaker gives hope.",
+  "B": "The speaker sounds sure.",
+  "C": "The speaker is not afraid."
+ },
+ "lit-222": {
+  "why": "Owen's \"Futility\" mourns a dead soldier, so it is an elegy.",
+  "A": "It is lyrical, but its type is elegy.",
+  "B": "An epic is a long heroic poem.",
+  "C": "It has 14 lines but does not follow a sonnet scheme."
+ },
+ "lit-223": {
+  "why": "\"Futility\" asks why life was created at all if it ends like this: the futility of life.",
+  "B": "This is not the theme.",
+  "C": "Creation is questioned, not celebrated.",
+  "D": "Vanity is close, but futility is the theme."
+ },
+ "lit-224": {
+  "why": "farce/crutch/place/much rhymes abab.",
+  "A": "The pattern is abab.",
+  "C": "The pattern is abab.",
+  "D": "The pattern is abab."
+ },
+ "lit-228": {
+  "why": "James and Lawyer B fall out over betrayal of trust: Lawyer B made advances to James's daughter.",
+  "B": "Education is not the cause.",
+  "C": "Work is not the cause.",
+  "D": "They are not family."
+ },
+ "lit-229": {
+  "why": "\"Permanent bloom of ugly paper flowers\" joins opposite ideas: an oxymoron.",
+  "A": "There is no suspense.",
+  "B": "It is not a question.",
+  "D": "It is not an allegory."
+ },
+ "lit-231": {
+  "why": "Juliet is impatient because her marriage to Romeo has not yet been consummated.",
+  "A": "Tybalt's death comes later in the day.",
+  "B": "The Paris match is arranged later.",
+  "C": "She is already married."
+ },
+ "lit-232": {
+  "why": "\"As is the night before some festival\" makes a comparison with \"as\": a simile.",
+  "A": "There is no euphemism.",
+  "C": "There is no sarcasm.",
+  "D": "There is no bathos."
+ },
+ "lit-233": {
+  "why": "Dreams and foreboding (premonitions) build the tragic atmosphere.",
+  "B": "Fights are events, not the atmosphere device.",
+  "C": "There are no wars.",
+  "D": "This is vague."
+ },
+ "lit-234": {
+  "why": "The balcony scene in Act 2 shows idealistic love.",
+  "A": "At the party they meet, but the ideal love is the balcony.",
+  "B": "The tomb is tragic.",
+  "C": "The brawl is violent."
+ },
+ "lit-236": {
+  "why": "Repression is a central theme.",
+  "A": "Colonialism is not the theme.",
+  "C": "Senility is not the theme.",
+  "D": "Destruction is vague."
+ },
+ "lit-237": {
+  "why": "Newspeak was devised to serve the ideological needs of Ingsoc by making disloyal thought impossible.",
+  "B": "This is vague.",
+  "C": "It narrows expression.",
+  "D": "It limits words in order to control thought."
+ },
+ "lit-239": {
+  "why": "Nti uses \"the uncircumcised\" for the whites, the colonialists.",
+  "A": "Nua and Mvondo are Africans.",
+  "C": "The people of Doum are Africans.",
+  "D": "This is too narrow."
+ },
+ "lit-240": {
+  "why": "Meka's two sons died fighting for the French colonialists in the war.",
+  "A": "Not for independence.",
+  "C": "Not for the church.",
+  "D": "This is garbled."
+ },
+ "lit-241": {
+  "why": "Africanness shows in the setting and characterisation.",
+  "B": "These are secondary.",
+  "C": "These are secondary.",
+  "D": "These are secondary."
+ },
+ "lit-242": {
+  "why": "Milk dripping from her breasts after her baby's death drives her to run to her chi.",
+  "A": "This is not the trigger.",
+  "B": "She is not pregnant then.",
+  "C": "The chi does not call her."
+ },
+ "lit-243": {
+  "why": "Physical prowess decided a man's standing in Agbadi's society.",
+  "A": "Oratory is not it.",
+  "C": "This is garbled.",
+  "D": "Altruism is not it."
+ },
+ "lit-244": {
+  "why": "The speaker narrowly escaped being knocked down.",
+  "A": "This is not it.",
+  "C": "This is not it.",
+  "D": "This is not it."
+ },
+ "lit-245": {
+  "why": "The thorn symbolises suffering.",
+  "A": "Not victory.",
+  "B": "Bleakness is close, but suffering is keyed.",
+  "C": "Not destruction."
+ },
+ "lit-246": {
+  "why": "Pregnant (rain filled) clouds imply fertility.",
+  "A": "Not uncertainty.",
+  "B": "The storm is not calm.",
+  "C": "Not disbelief."
+ },
+ "lit-247": {
+  "why": "The sunset refers to old age.",
+  "A": "This is not it.",
+  "C": "This is not it.",
+  "D": "This is not it."
+ },
+ "lit-251": {
+  "why": "Marvell's persona argues that time is short, so his mistress should not delay love. The poem is about human nature and the value of time.",
+  "A": "This is not the poem's aim.",
+  "B": "Labour is not the subject.",
+  "C": "There is no religious adventure."
+ },
+ "lit-253": {
+  "why": "The first stanza of \"Journey of the Magi\" describes the hardships and hazards of the journey.",
+  "B": "There is no fortune.",
+  "C": "Faith is questioned later.",
+  "D": "This is vague."
+ },
+ "lit-255": {
+  "why": "Enjambment is when a sentence runs from one line into the next without a pause.",
+  "A": "Rhyme scheme is the pattern of rhymes.",
+  "C": "End rhyme is rhyme at the ends of lines.",
+  "D": "Pathos is the quality of arousing pity."
+ },
+ "lit-257": {
+  "why": "A parody imitates a work in order to ridicule it.",
+  "A": "Mimesis is imitation of reality.",
+  "B": "Performance is acting.",
+  "C": "Mockery is general, not a literary form."
+ },
+ "lit-258": {
+  "why": "Mime is communicating through gestures without words.",
+  "A": "Burlesque is mocking exaggeration.",
+  "B": "A soliloquy is a speech to oneself.",
+  "D": "Melodrama is exaggerated emotion."
+ },
+ "lit-259": {
+  "why": "An epigram is a short, witty saying.",
+  "A": "A limerick is a five line comic poem.",
+  "B": "A tercet is a three line stanza.",
+  "D": "Litotes is understatement."
+ },
+ "lit-260": {
+  "why": "Synecdoche uses a part to stand for the whole, like \"hands\" for workers.",
+  "A": "Synaesthesia mixes the senses.",
+  "C": "Metonymy uses a related thing, not a part.",
+  "D": "An allegory is an extended symbolic story."
+ },
+ "lit-261": {
+  "why": "Parallelism places elements of equal importance in similar structures.",
+  "A": "Repetition repeats words.",
+  "B": "A paradox seems contradictory.",
+  "C": "A refrain is a repeated line."
+ },
+ "lit-262": {
+  "why": "Hubris is the excessive pride that brings a tragic hero down.",
+  "A": "Hamartia is the hero's tragic flaw or error in general.",
+  "B": "Catharsis is the audience's emotional release.",
+  "D": "Epistasis is not the term."
+ },
+ "lit-263": {
+  "why": "A spondee has two stressed syllables.",
+  "B": "A trochee is stressed then unstressed.",
+  "C": "An anapest is two unstressed then one stressed.",
+  "D": "An iamb is unstressed then stressed."
+ },
+ "lit-264": {
+  "why": "A triad is a group of three stanzas in a Greek ode (strophe, antistrophe, epode).",
+  "A": "A triplet is three rhyming lines.",
+  "B": "A triolet is an eight line poem.",
+  "C": "A trilogy is three related works."
+ },
+ "lit-265": {
+  "why": "Biokun has gone back to a shrine he used to mock, trying everything to save her: desperation.",
+  "B": "Frustration is close, but he is acting out of desperation.",
+  "C": "He is not angry.",
+  "D": "Anxiety is present, but desperation is stronger."
+ },
+ "lit-266": {
+  "why": "\"Touching other roots\" appeals to the sense of touch: tactile imagery.",
+  "A": "Olfactory imagery is about smell.",
+  "B": "Visual imagery is about sight.",
+  "D": "Auditory imagery is about sound."
+ },
+ "lit-269": {
+  "why": "\"tell\" and \"spell\" (and \"strong\" and \"along\") rhyme, so the sound device is rhyme.",
+  "B": "Alliteration is not dominant.",
+  "C": "Emphasis is not a sound device.",
+  "D": "Assonance is not dominant."
+ },
+ "lit-270": {
+  "why": "An allusion refers to something outside the work, such as history or myth.",
+  "B": "Diversion is not the term.",
+  "C": "Inversion reverses word order.",
+  "D": "Imagery appeals to the senses."
+ },
+ "lit-271": {
+  "why": "Fosuwa stands for the old order and tradition.",
+  "A": "She is not the new culture.",
+  "B": "She is a woman, not patriarchy.",
+  "D": "This is not the keyed answer."
+ },
+ "lit-273": {
+  "why": "The \"whole business\" is the children's career choice, which their father opposes.",
+  "A": "It is not a marriage proposal.",
+  "C": "It is not a business deal.",
+  "D": "It is not politics."
+ },
+ "lit-274": {
+  "why": "The central conflict is generational: father against children.",
+  "A": "It is not religious.",
+  "B": "It is not romantic.",
+  "D": "It is not communal."
+ },
+ "lit-275": {
+  "why": "The change comes when James lets Aaron and Maanan study what they want.",
+  "B": "This is a cause of change, not the change.",
+  "C": "This is not the turn.",
+  "D": "This is the opposite."
+ },
+ "lit-276": {
+  "why": "Mercutio refers to his imminent death after being stabbed.",
+  "A": "There is no retirement.",
+  "C": "This is too general.",
+  "D": "There is no temper here."
+ },
+ "lit-277": {
+  "why": "Romeo dies because Friar Lawrence's letter explaining the plan never reaches him, so he believes Juliet is dead.",
+  "B": "Juliet never marries Paris.",
+  "C": "Killing Tybalt leads to banishment, not to his death directly.",
+  "D": "Juliet kills herself after Romeo dies."
+ },
+ "lit-279": {
+  "why": "Juliet grieves mainly over Romeo's banishment.",
+  "A": "Tybalt's death grieves her less.",
+  "B": "This comes later.",
+  "D": "This is not her grief."
+ },
+ "lit-281": {
+  "why": "Big Brother stands for totalitarian authority.",
+  "B": "He is not benevolent.",
+  "C": "He is not revolutionary.",
+  "D": "This is not it."
+ },
+ "lit-283": {
+  "why": "Winston starts rebelling by keeping a private diary.",
+  "A": "He buys no arms.",
+  "C": "There is no law to oppose openly.",
+  "D": "He educates no one."
+ },
+ "lit-284": {
+  "why": "The Ministry of Truth handles news, entertainment, education and the fine arts (and falsifies records).",
+  "B": "War belongs to the Ministry of Peace.",
+  "C": "Investigation is not its concern.",
+  "D": "Economic affairs belong to the Ministry of Plenty."
+ },
+ "lit-285": {
+  "why": "After the ceremony, Meka is humiliated by the whites, which disillusions him.",
+  "B": "He becomes dissatisfied.",
+  "C": "This is not what the events confirm.",
+  "D": "This is not what they confirm."
+ },
+ "lit-289": {
+  "why": "Nnaife is forced into the army, showing British colonial oppression.",
+  "A": "It is not family conflict.",
+  "C": "It is not tradition.",
+  "D": "It is not intrigue."
+ },
+ "lit-290": {
+  "why": "Told she will have no child, Nnu Ego falls into despair.",
+  "A": "She is not indifferent.",
+  "C": "She is not apathetic.",
+  "D": "She does not feel hope."
+ },
+ "lit-291": {
+  "why": "\"Naked Soles\" is about suffering and despair.",
+  "A": "This is not it.",
+  "B": "This is part of it.",
+  "D": "This is not it."
+ },
+ "lit-293": {
+  "why": "The experts disagree and the test says negative: a contradiction.",
+  "B": "This is not shown.",
+  "C": "This is not shown.",
+  "D": "This is not shown."
+ },
+ "lit-294": {
+  "why": "Kunene sees freedom as the work of successive generations.",
+  "A": "Not only the old.",
+  "B": "Not only the new.",
+  "C": "Not only the present."
+ },
+ "lit-295": {
+  "why": "Launko suggests that war leaves many problems behind.",
+  "A": "It does not solve everything.",
+  "B": "This is not suggested.",
+  "D": "This is not suggested."
+ },
+ "lit-296": {
+  "why": "The persona discourages isolation and values company.",
+  "A": "He encourages togetherness.",
+  "B": "Hatred is not the focus.",
+  "D": "Poverty is not the focus."
+ },
+ "lit-297": {
+  "why": "\"To His Coy Mistress\" is written in rhyming couplets of tetrameter, usually classed as heroic couplets in exams.",
+  "A": "The rhymes are not alternate.",
+  "B": "It rhymes, so it is not blank verse.",
+  "D": "There are no middle rhymes."
+ },
+ "lit-299": {
+  "why": "Eliot's language in \"Journey of the Magi\" is generally simple.",
+  "A": "It is not difficult.",
+  "B": "It is not complex.",
+  "D": "It is not complicated."
+ },
+ "lit-301": {
+  "why": "An interlude is a short performance in the interval of a play.",
+  "B": "A play before the main one is a curtain raiser.",
+  "C": "After the main one is an afterpiece.",
+  "D": "This is a dialogue."
+ },
+ "lit-302": {
+  "why": "An epic includes myth: gods and supernatural events.",
+  "A": "A ballad is a separate form.",
+  "B": "A lyric is a separate form.",
+  "D": "Dialogue is not defining."
+ },
+ "lit-303": {
+  "why": "Farce has comic and exaggerated actions.",
+  "A": "This is tragicomedy.",
+  "C": "This is absurd drama.",
+  "D": "This is tragedy with comic relief."
+ },
+ "lit-304": {
+  "why": "A saga is a long story of many complicated events.",
+  "B": "A discourse is a discussion.",
+  "C": "A monologue is one person speaking.",
+  "D": "A harangue is a rant."
+ },
+ "lit-305": {
+  "why": "An oxymoron places contrasting words side by side, like \"cruel kindness\".",
+  "A": "They are close, not far apart.",
+  "B": "They contrast, but the defining point is placing them together.",
+  "D": "They are opposite in meaning."
+ },
+ "lit-306": {
+  "why": "A refrain is a line repeated through a poem.",
+  "A": "A chorus is a group in drama, or sung lines.",
+  "C": "Repetition is general.",
+  "D": "A prologue is an introduction."
+ },
+ "lit-307": {
+  "why": "Limericks use anapestic metre.",
+  "B": "The metre is not trochaic.",
+  "C": "The metre is not spondaic.",
+  "D": "The metre is not dactylic."
+ },
+ "lit-308": {
+  "why": "A lay is a short narrative or lyric poem meant to be sung.",
+  "A": "A leich is not the term.",
+  "C": "A lauda is a hymn of praise.",
+  "D": "A letrilla is a Spanish form."
+ },
+ "lit-309": {
+  "why": "Metanoia is making a statement and then withdrawing or correcting it.",
+  "B": "Metaphysical is a school of poetry.",
+  "C": "Metalanguage is language about language.",
+  "D": "Metalepsis is a far fetched metonymy."
+ },
+ "lit-311": {
+  "why": "The earth moving and mountains heaving describe an earthquake.",
+  "B": "It is natural, not demolition.",
+  "C": "There is no water.",
+  "D": "There is no wind."
+ },
+ "lit-317": {
+  "why": "A soliloquy is a character speaking their thoughts alone on stage.",
+  "A": "A monologue can be addressed to others.",
+  "B": "An aside is a brief remark to the audience.",
+  "D": "An epilogue ends the play."
+ },
+ "lit-318": {
+  "why": "Repetition is used mainly for emphasis.",
+  "A": "Rhyme is a different device.",
+  "B": "Suspense is built in other ways.",
+  "C": "Allusion is reference."
+ },
+ "lit-319": {
+  "why": "Form is the pattern or structure of a poem, apart from its content.",
+  "A": "A limerick is one form.",
+  "B": "Metre is rhythm.",
+  "C": "Free verse is one form."
+ },
+ "lit-320": {
+  "why": "The performers in a play make up the cast.",
+  "A": "A chorus is one group.",
+  "B": "Characters are roles, not performers.",
+  "C": "The audience watches."
+ },
+ "lit-321": {
+  "why": "Addressing Pan directly (\"O great Pan\") is apostrophe.",
+  "A": "Appellation is naming.",
+  "C": "There is no euphemism.",
+  "D": "It is not a lament."
+ },
+ "lit-322": {
+  "why": "Pan, the Greek god, is an allusion to mythology.",
+  "B": "Pan is referred to, not used as a symbol.",
+  "C": "There is no irony.",
+  "D": "There is no metonymy."
+ },
+ "lit-324": {
+  "why": "A trochee is a stressed syllable followed by an unstressed one.",
+  "A": "An iamb is the reverse.",
+  "B": "A spondee has two stresses.",
+  "D": "A dactyl is one stressed then two unstressed."
+ },
+ "lit-325": {
+  "why": "Setting is where (and when) the action takes place.",
+  "B": "Narrative technique is how a story is told.",
+  "C": "Point of view is who tells it.",
+  "D": "Characterisation is how people are drawn."
+ },
+ "lit-326": {
+  "why": "A ballad is a narrative poem.",
+  "A": "It is not mainly descriptive.",
+  "B": "It is not drama.",
+  "C": "It is not pastoral."
+ },
+ "lit-327": {
+  "why": "A Shakespearean sonnet begins abab.",
+  "A": "There is no abcd.",
+  "B": "abba is Petrarchan.",
+  "D": "cdcd is the second quatrain."
+ },
+ "lit-328": {
+  "why": "An allegory uses characters to represent abstract ideas.",
+  "A": "An epic is heroic.",
+  "B": "A legend is a traditional story.",
+  "D": "Satire mocks."
+ },
+ "lit-329": {
+  "why": "Imagery appeals to the senses.",
+  "B": "It does not develop plot.",
+  "C": "It clarifies.",
+  "D": "It clarifies meaning."
+ },
+ "lit-330": {
+  "why": "The two lines repeat the same structure: parallelism.",
+  "A": "It is not a soliloquy.",
+  "C": "It is not dialogue.",
+  "D": "The ideas agree rather than contrast."
+ },
+ "lit-331": {
+  "why": "\"Heads\" stands for leaders: a part for the whole, synecdoche.",
+  "B": "There is no inversion.",
+  "C": "An epithet is a descriptive phrase.",
+  "D": "A conceit is an extended metaphor."
+ }
+}

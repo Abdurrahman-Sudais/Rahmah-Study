@@ -1,0 +1,1790 @@
+{
+ "geo-001": {
+  "why": "A plateau is a raised area of land with a fairly flat top, like the Jos Plateau.",
+  "A": "A deep valley between mountains is a gorge or valley.",
+  "B": "Low land below sea level is a depression.",
+  "D": "A narrow strip joining two land areas is an isthmus."
+ },
+ "geo-002": {
+  "why": "Fast population growth puts pressure on schools, hospitals, water and housing.",
+  "B": "Unemployment usually rises.",
+  "C": "Housing demand rises.",
+  "D": "Amenities become overstretched, not improved."
+ },
+ "geo-003": {
+  "why": "At 1:50,000, 1 cm on the map is 50,000 cm (0.5 km) on the ground. So 2 cm is 1 km.",
+  "A": "5 km would need a scale of 1:250,000.",
+  "B": "500 m is what 1 cm represents.",
+  "C": "2 km would need a scale of 1:100,000."
+ },
+ "geo-004": {
+  "why": "The ECOWAS Commission's headquarters is in Abuja, Nigeria.",
+  "B": "Lagos was the old capital of Nigeria.",
+  "C": "Accra is Ghana's capital.",
+  "D": "Dakar is Senegal's capital."
+ },
+ "geo-005": {
+  "why": "Savanna has tall grasses with scattered trees.",
+  "A": "Thorny bushes and cacti are desert or semi-desert plants.",
+  "B": "Swamps and mangroves are coastal.",
+  "C": "Dense evergreen forest is the rainforest."
+ },
+ "geo-006": {
+  "why": "Rivers are routes for transport, so settlements often line up along them.",
+  "B": "Fertile soil attracts farming but does not cause a line pattern.",
+  "C": "Building materials are not the main reason.",
+  "D": "Security leads to hilltop or nucleated settlements."
+ },
+ "geo-007": {
+  "why": "Equatorial forests have many tree species mixed together, so useful trees are scattered and costly to harvest.",
+  "A": "The region has plenty of trees.",
+  "B": "There are many rivers.",
+  "D": "It is hot, not cold."
+ },
+ "geo-008": {
+  "why": "Ranging poles mark points so the chain can be laid along straight lines.",
+  "A": "Area is calculated afterwards.",
+  "B": "The chain or tape measures distance.",
+  "D": "Data is recorded in a field book."
+ },
+ "geo-009": {
+  "why": "The camel is the main transport in the Sahara because it survives heat and little water.",
+  "A": "Railways are few in the desert.",
+  "C": "Bicycles cannot cross sand dunes easily.",
+  "D": "Canoes need water."
+ },
+ "geo-010": {
+  "why": "Laterite forms in tropical regions with alternating wet and dry seasons, where leaching leaves iron and aluminium.",
+  "A": "Temperate grasslands have chernozem soils.",
+  "C": "Deserts have sandy soils.",
+  "D": "Polar regions have frozen ground."
+ },
+ "geo-011": {
+  "why": "Mount Kilimanjaro in Tanzania (5,895 m) is Africa's highest mountain.",
+  "A": "Mount Cameroon is about 4,040 m.",
+  "B": "The Atlas is a range, lower than Kilimanjaro.",
+  "C": "Mount Kenya is about 5,199 m."
+ },
+ "geo-012": {
+  "why": "Gas flaring burns gas into the air, releasing smoke and greenhouse gases: air pollution.",
+  "B": "It does not cause water scarcity.",
+  "C": "It does not cause erosion.",
+  "D": "Noise is minor."
+ },
+ "geo-013": {
+  "why": "In deserts, with little vegetation and loose sand, wind is the main agent of erosion.",
+  "A": "Glaciers are found in cold regions.",
+  "B": "Running water is rare in deserts.",
+  "C": "Waves work on coasts."
+ },
+ "geo-014": {
+  "why": "A conurbation forms when two or more towns grow and merge into one built up area.",
+  "A": "An isolated town is not a conurbation.",
+  "C": "A village is rural.",
+  "D": "A planned city is not defined by merging."
+ },
+ "geo-015": {
+  "why": "Removing trees exposes soil to erosion and drying, encouraging desert encroachment.",
+  "A": "Soil fertility falls.",
+  "C": "Rainfall tends to fall.",
+  "D": "Forest cover falls."
+ },
+ "geo-016": {
+  "why": "A stack is a pillar of rock left after waves erode a headland.",
+  "B": "A spit is formed by deposition.",
+  "C": "A beach is formed by deposition.",
+  "D": "A mud flat is formed by deposition."
+ },
+ "geo-017": {
+  "why": "Chain surveys measure distances directly and give more accurate results over small areas.",
+  "A": "Neither needs a base map in this sense.",
+  "C": "Chain surveys can also have closing errors.",
+  "D": "The prismatic compass is more portable."
+ },
+ "geo-018": {
+  "why": "Java is one of the most densely populated islands in the world. The others are sparsely populated.",
+  "B": "The Amazon forest is thinly populated.",
+  "C": "Hot deserts are thinly populated.",
+  "D": "Antarctica has almost no people."
+ },
+ "geo-019": {
+  "why": "Dairy farming thrives near big cities because milk is perishable and the market is close.",
+  "B": "Grain farming needs large land far from cities.",
+  "C": "Ranching needs large areas.",
+  "D": "Fish farming is not the typical belt around cities."
+ },
+ "geo-020": {
+  "why": "Drumlins are smooth egg shaped hills of glacial material.",
+  "A": "Arêtes are sharp ridges.",
+  "C": "Moraines are ridges of debris.",
+  "D": "Eskers are long winding ridges of sand and gravel."
+ },
+ "geo-021": {
+  "why": "Gold is Ghana's most important mineral; the country was called the Gold Coast.",
+  "A": "Bauxite is mined but less important.",
+  "B": "Diamonds are mined but less important.",
+  "D": "Iron ore is not major."
+ },
+ "geo-023": {
+  "why": "Chemical weathering is fastest where it is hot and humid, as in the tropics.",
+  "B": "Low temperatures slow chemical reactions.",
+  "C": "Aridity means little water for reactions.",
+  "D": "Low humidity slows chemical weathering."
+ },
+ "geo-024": {
+  "why": "Medical advances and better hygiene cut death rates sharply in the twentieth century.",
+  "A": "Food helped, but falling death rates were the main cause.",
+  "B": "The slave trade ended in the nineteenth century.",
+  "D": "Birth rates did not rise rapidly."
+ },
+ "geo-025": {
+  "why": "Mixed farming is growing crops and keeping animals on the same farm.",
+  "B": "This is mixed cropping.",
+  "C": "This is only livestock.",
+  "D": "This is mixed cropping of cereals."
+ },
+ "geo-026": {
+  "why": "Canada (the Prairies) is a major commercial grain producer.",
+  "A": "Spain is not a major grain exporter.",
+  "C": "Kenya is known for tea and coffee.",
+  "D": "Nigeria's grain farming is mostly subsistence."
+ },
+ "geo-027": {
+  "why": "The Abney level measures angles of slope (inclination).",
+  "B": "Area is calculated, not measured with it.",
+  "C": "Spot heights come from levelling.",
+  "D": "Location uses a compass or GPS."
+ },
+ "geo-029": {
+  "why": "A megalopolis is a huge region formed by several merging cities and conurbations.",
+  "A": "A conurbation is smaller.",
+  "B": "A city is smaller.",
+  "D": "An agglomeration is smaller."
+ },
+ "geo-030": {
+  "why": "Ajaokuta is located near iron ore at Itakpe and coal at Okaba and Orukpa.",
+  "A": "Ewekoro limestone is far away in Ogun State.",
+  "B": "Ewekoro is not the main factor.",
+  "D": "These are not the main factors."
+ },
+ "geo-031": {
+  "why": "Towns are centres of manufacturing (secondary) and services (tertiary).",
+  "A": "Rural areas are mainly primary.",
+  "B": "Primary activities are rural.",
+  "D": "Primary activities do not dominate towns."
+ },
+ "geo-032": {
+  "why": "Lack of storage causes large post harvest losses in Nigeria.",
+  "A": "Fertiliser use is not the problem.",
+  "B": "Labour is plentiful.",
+  "D": "Forest is not the main problem."
+ },
+ "geo-033": {
+  "why": "Sedimentary rocks form in layers from older rock particles and organic remains.",
+  "A": "Intrusive rocks cool from magma underground.",
+  "C": "Metamorphic rocks are changed by heat and pressure.",
+  "D": "Igneous rocks form from magma."
+ },
+ "geo-034": {
+  "why": "The North Central Highlands (High Plains of Hausaland) cover about a fifth of Nigeria and are dotted with granite hills (inselbergs).",
+  "A": "The North Eastern Highlands are smaller.",
+  "B": "The Cross River basin is lowland.",
+  "C": "The Western Highlands are smaller."
+ },
+ "geo-035": {
+  "why": "The solar system has the Sun and eight planets (Pluto was reclassified in 2006).",
+  "A": "Nine was the old count.",
+  "B": "There are eight.",
+  "C": "There are eight."
+ },
+ "geo-036": {
+  "why": "On 21 June the Northern Hemisphere is tilted towards the Sun, so days are longer and nights shorter.",
+  "A": "This happens in December.",
+  "B": "Both cannot be longer.",
+  "D": "Twilight is not the effect."
+ },
+ "geo-037": {
+  "why": "Mining is local and affects few areas, so it least influences Nigeria's overall population density.",
+  "A": "Tsetse flies keep people away from large areas.",
+  "C": "Fertile land attracts dense settlement.",
+  "D": "Thick forest limits settlement."
+ },
+ "geo-038": {
+  "why": "Djibouti is in the Horn of Africa, with Somalia, Ethiopia and Eritrea.",
+  "A": "Kenya is in East Africa.",
+  "C": "Chad is in Central Africa.",
+  "D": "Swaziland (Eswatini) is in Southern Africa."
+ },
+ "geo-039": {
+  "why": "Mediterranean climate is found on western margins between 30° and 40° north and south.",
+  "A": "China type is on eastern margins.",
+  "C": "Sudan savanna is tropical.",
+  "D": "Monsoon is in South and East Asia."
+ },
+ "geo-040": {
+  "why": "London to Moscow to Baghdad crosses land, so it is not a sea route.",
+  "A": "This crosses the Atlantic.",
+  "B": "This goes round the Cape.",
+  "C": "This uses the Suez Canal."
+ },
+ "geo-041": {
+  "why": "Deserts have loose dry sand and little vegetation, so wind easily moves materials.",
+  "A": "Strong winds also occur in humid areas.",
+  "B": "Temperature does not explain it.",
+  "D": "This is a cause of dryness, not the direct reason."
+ },
+ "geo-042": {
+  "why": "Cement raw materials (limestone) are bulky and heavy, so factories are near the source.",
+  "A": "Capital is mobile.",
+  "C": "Cement loses weight in making, so raw material location matters more.",
+  "D": "Labour is not the main factor."
+ },
+ "geo-043": {
+  "why": "Fold mountains form when compression squeezes rock layers into folds, like the Alps.",
+  "A": "Block mountains come from tension and faulting.",
+  "B": "Residual mountains are left by erosion.",
+  "C": "Volcanic mountains are built by eruptions."
+ },
+ "geo-044": {
+  "why": "Settlements are classified as rural or urban mainly by their functions.",
+  "A": "Age is not the criterion.",
+  "C": "Site is the land it stands on.",
+  "D": "Location is where it is."
+ },
+ "geo-045": {
+  "why": "The Amazon rainforest is called the selvas.",
+  "A": "Llanos are grasslands of Venezuela.",
+  "B": "Campos are grasslands of Brazil.",
+  "D": "Pampas are grasslands of Argentina."
+ },
+ "geo-046": {
+  "why": "A river's regime is the seasonal change in the volume of water it carries.",
+  "B": "Overflowing is flooding.",
+  "C": "Load is sediment carried.",
+  "D": "Rate of flow is velocity."
+ },
+ "geo-047": {
+  "why": "Petroleum is Nigeria's major export.",
+  "A": "Cocoa was the leading export before oil.",
+  "C": "Coal is minor.",
+  "D": "Cotton is minor."
+ },
+ "geo-048": {
+  "why": "The Dead Sea is one of the saltiest water bodies on Earth.",
+  "B": "The Mediterranean is salty but much less so.",
+  "C": "The Red Sea is salty but much less so.",
+  "D": "The open ocean is less salty."
+ },
+ "geo-049": {
+  "why": "A confluence town grows where two rivers meet, like Lokoja.",
+  "A": "A nodal town is where routes meet.",
+  "B": "A linear settlement stretches along a line.",
+  "C": "Nucleated describes clustering."
+ },
+ "geo-050": {
+  "why": "Intermontane plateaux are enclosed by fold mountains.",
+  "A": "Dissected plateaux are cut by rivers.",
+  "B": "Tectonic is a general term.",
+  "D": "Piedmont plateaux lie at the foot of mountains."
+ },
+ "geo-051": {
+  "why": "Coal forms from plant remains, so it is organically formed.",
+  "B": "Grit is mechanically formed.",
+  "C": "Shale is mechanically formed.",
+  "D": "Gypsum is chemically formed."
+ },
+ "geo-052": {
+  "why": "Kossou Dam is on the Bandama River in Côte d'Ivoire.",
+  "A": "The Nile has the Aswan Dam.",
+  "B": "The Volta has the Akosombo Dam.",
+  "D": "The Cunene has dams in Angola and Namibia."
+ },
+ "geo-053": {
+  "why": "Rural settlements are mainly agricultural.",
+  "A": "Commerce is mainly urban.",
+  "B": "Industry is mainly urban.",
+  "C": "Administration is mainly urban."
+ },
+ "geo-054": {
+  "why": "An isohaline joins points of equal salinity.",
+  "A": "An isopleth is a general term for lines of equal value.",
+  "B": "An isopach shows equal thickness.",
+  "C": "An isobar shows equal pressure."
+ },
+ "geo-055": {
+  "why": "The Western zone, especially Lagos, has the most industries in Nigeria.",
+  "A": "The South East has fewer.",
+  "B": "The North Central has fewer.",
+  "D": "The Mid West has fewer."
+ },
+ "geo-056": {
+  "why": "Frost action is physical (mechanical) weathering.",
+  "B": "Hydrolysis is chemical.",
+  "C": "Oxidation is chemical.",
+  "D": "Carbonation is chemical."
+ },
+ "geo-058": {
+  "why": "Trade within a country is internal (home) trade.",
+  "A": "International trade is between countries.",
+  "B": "Barter is exchange of goods without money.",
+  "C": "Foreign trade is between countries."
+ },
+ "geo-059": {
+  "why": "Insufficient food is a disadvantage of overpopulation, not an advantage.",
+  "A": "Quick spread of information is an advantage.",
+  "B": "More social interaction is an advantage.",
+  "C": "A large labour force is an advantage."
+ },
+ "geo-060": {
+  "why": "Migration is moving from one place to another to live, permanently or for a time.",
+  "A": "Transport moves people and goods but is not settlement.",
+  "B": "Civilisation is cultural development.",
+  "D": "Urbanisation is growth of towns."
+ },
+ "geo-061": {
+  "why": "Density = population ÷ area = 10,000,000 ÷ 200,000 = 50 people per km².",
+  "B": "2,000 divides wrongly.",
+  "C": "200 is wrong.",
+  "D": "20 is wrong."
+ },
+ "geo-062": {
+  "why": "Shorter work hours do not raise the birth rate.",
+  "A": "Early marriage raises birth rates.",
+  "C": "Polygamy raises birth rates.",
+  "D": "Banning abortion raises birth rates."
+ },
+ "geo-063": {
+  "why": "Lokoja-Ajaokuta is the least industrialised of these zones.",
+  "B": "Lagos-Ikeja is the most industrialised.",
+  "C": "Port Harcourt-Aba is heavily industrialised.",
+  "D": "Kaduna-Zaria is industrialised."
+ },
+ "geo-064": {
+  "why": "The Eastern Scarpland is upland, not lowland.",
+  "A": "The Chad Basin is lowland.",
+  "C": "The coastal plain is lowland.",
+  "D": "The Niger-Benue trough is lowland."
+ },
+ "geo-065": {
+  "why": "The tropical maritime air mass (south west monsoon) brings rain from the Atlantic.",
+  "A": "These are not the rain bringing winds here.",
+  "B": "Breezes are local.",
+  "C": "The tropical continental air mass brings the dry harmattan."
+ },
+ "geo-066": {
+  "why": "There is no \"South Atlantic Basin\" among Nigeria's river basins.",
+  "A": "The Cross River basin exists.",
+  "B": "The Niger basin exists.",
+  "D": "The Sokoto basin exists."
+ },
+ "geo-067": {
+  "why": "Tin mining on the Jos Plateau left pits and degraded land.",
+  "A": "Tin is not mined there.",
+  "B": "Tin is not mined there.",
+  "D": "Tin is not mined at Obudu."
+ },
+ "geo-068": {
+  "why": "Tropical forests lack pure stands: useful trees are scattered, raising costs.",
+  "A": "Labour is available.",
+  "B": "There are many rivers.",
+  "D": "Timber quality is high."
+ },
+ "geo-069": {
+  "why": "Monadnock is a residual mountain left by erosion, not a volcano.",
+  "A": "Cotopaxi is a volcano.",
+  "B": "Merapi is a volcano.",
+  "C": "Fuji is a volcano."
+ },
+ "geo-070": {
+  "why": "Land reclamation, including replanting, can improve the atmosphere.",
+  "A": "Chemicals pollute.",
+  "C": "Mining and construction pollute.",
+  "D": "Cutting trees harms the atmosphere."
+ },
+ "geo-071": {
+  "why": "Shale is a sedimentary rock formed from mud.",
+  "A": "Graphite is metamorphic.",
+  "C": "Marble is metamorphic.",
+  "D": "Schist is metamorphic."
+ },
+ "geo-072": {
+  "why": "Storms are weather events, not landform producing agents.",
+  "A": "Waves shape coasts.",
+  "B": "Rivers carve valleys.",
+  "D": "Glaciers carve valleys."
+ },
+ "geo-073": {
+  "why": "Towns supply rural areas with manufactured goods.",
+  "A": "Raw materials go from rural to urban.",
+  "B": "Herbs come from rural areas.",
+  "C": "Food comes from rural areas."
+ },
+ "geo-074": {
+  "why": "Straining trade relations is not a benefit.",
+  "A": "Specialisation is a benefit.",
+  "B": "Competition is a benefit.",
+  "D": "Development is a benefit."
+ },
+ "geo-075": {
+  "why": "Seasons are caused by the Earth's revolution and tilt, not rotation.",
+  "A": "Rotation causes day and night.",
+  "C": "Rotation deflects winds.",
+  "D": "Rotation deflects currents."
+ },
+ "geo-076": {
+  "why": "Inadequate capital would discourage industry; the US has plenty.",
+  "A": "A large market attracts industry.",
+  "B": "Resources attract industry.",
+  "D": "Technology attracts industry."
+ },
+ "geo-077": {
+  "why": "Pastoral farming is rearing animals only, common in the northern savanna.",
+  "A": "Mixed farming includes crops.",
+  "B": "\"Animal farming\" is not the term.",
+  "D": "Intensive farming uses small land heavily."
+ },
+ "geo-078": {
+  "why": "The mesosphere is a layer of the atmosphere, not a sphere of the earth's outer structure.",
+  "B": "The atmosphere is part.",
+  "C": "The biosphere is part.",
+  "D": "The hydrosphere is part."
+ },
+ "geo-079": {
+  "why": "The atmosphere provides oxygen for respiration.",
+  "A": "Water comes from the hydrosphere.",
+  "C": "Timber comes from the biosphere.",
+  "D": "Roads are built on land."
+ },
+ "geo-080": {
+  "why": "From the surface: sial, sima, mantle, core.",
+  "A": "The order is wrong.",
+  "B": "The order is wrong.",
+  "C": "This is reversed."
+ },
+ "geo-081": {
+  "why": "Halving the map's size halves every length on it, so 1 cm now covers twice the distance: 1:100,000.",
+  "B": "1:750,000 has no link to halving.",
+  "C": "1:200,000 would be a quarter size.",
+  "D": "1:25,000 would be an enlargement."
+ },
+ "geo-083": {
+  "why": "Chalk is made of the skeletons of tiny sea plants and animals.",
+  "A": "Granite is igneous.",
+  "C": "Slate is metamorphic.",
+  "D": "Sandstone is made of sand grains."
+ },
+ "geo-084": {
+  "why": "Colour is the first thing you notice in a soil profile.",
+  "A": "Structure needs closer inspection.",
+  "B": "Moisture needs touch.",
+  "C": "Texture needs touch."
+ },
+ "geo-086": {
+  "why": "Brazil has a large population of African descent, from the slave trade.",
+  "B": "Spain has few.",
+  "C": "Canada has fewer.",
+  "D": "Chile has few."
+ },
+ "geo-087": {
+  "why": "The difference is 105°, which is 7 hours (15° per hour). 75°E is east, so it is ahead: 7.00 pm.",
+  "A": "7 am subtracts instead of adding.",
+  "C": "5 pm uses the wrong difference.",
+  "D": "5 am uses the wrong difference and direction."
+ },
+ "geo-089": {
+  "why": "Towns arise mainly as centres of non primary activities: trade, industry and services.",
+  "A": "Tourism is not the main origin.",
+  "C": "Social contact is a result.",
+  "D": "Transport is one factor."
+ },
+ "geo-090": {
+  "why": "Each degree of latitude is about 111 km. 5° × 111 = 555 km, about 560 km.",
+  "B": "680 km is too far.",
+  "C": "500 km is too short.",
+  "D": "620 km is too far."
+ },
+ "geo-091": {
+  "why": "A dot map shows how things like cattle are spread across an area.",
+  "A": "Isopleths show continuous values like rainfall.",
+  "B": "Pie charts show shares, not spread.",
+  "C": "Proportional circles show totals per place."
+ },
+ "geo-092": {
+  "why": "Solution widens joints in limestone into grikes, leaving blocks called clints.",
+  "A": "Cliffs and dry valleys are different features.",
+  "B": "Caves come later.",
+  "D": "Stalactites form inside caves later."
+ },
+ "geo-094": {
+  "why": "Good roads link regions so goods can be traded, promoting development.",
+  "A": "Jobs for drivers are minor.",
+  "C": "Fuel use may not fall.",
+  "D": "This is minor."
+ },
+ "geo-095": {
+  "why": "Loess is a deposit of fine wind blown silt.",
+  "B": "A bajada is a slope of deposits at mountain feet.",
+  "C": "A barchan is a crescent dune.",
+  "D": "A seif is a long ridge dune."
+ },
+ "geo-096": {
+  "why": "By June the rains have started in the Sudan savanna, so farmers are planting their main crops. Clearing is done before the rains.",
+  "A": "Fishing festivals are not typical then.",
+  "B": "Land is cleared in the dry season before June.",
+  "C": "June is a busy farming month."
+ },
+ "geo-097": {
+  "why": "Bamboo, mahogany, lianas, obeche, raphia and tree ferns all grow in tropical forest.",
+  "A": "Coniferous forests have pines.",
+  "B": "Monsoon forests differ.",
+  "D": "Sub-tropical forests differ."
+ },
+ "geo-099": {
+  "why": "The Akwapim Hills in Ghana are folded structures.",
+  "A": "The Jos Plateau is volcanic and basement rock.",
+  "C": "The Adamawa Highlands are block and volcanic.",
+  "D": "The Rift is formed by faulting."
+ },
+ "geo-100": {
+  "why": "Canada and Russia (the former USSR) have the largest coniferous forests.",
+  "A": "The USA has less.",
+  "B": "New Zealand is small.",
+  "C": "Brazil has tropical forest."
+ },
+ "geo-102": {
+  "why": "The world's great mountain belts, like the Alps and Himalayas, were formed by folding.",
+  "A": "Weathering wears mountains down.",
+  "B": "Wind erodes.",
+  "D": "Deposition builds plains."
+ },
+ "geo-103": {
+  "why": "On 25 December the Southern Hemisphere has summer, so 45°S has the longest day.",
+  "A": "The equator always has 12 hours.",
+  "C": "45°N is in winter.",
+  "D": "30°N is in winter."
+ },
+ "geo-104": {
+  "why": "OPEC deals in petroleum (mineral oil).",
+  "A": "Coffee has its own organisation.",
+  "B": "Iron and steel are not OPEC goods.",
+  "C": "Vegetable oil is not OPEC's."
+ },
+ "geo-105": {
+  "why": "Dodoma is Tanzania's capital; Abuja is Nigeria's.",
+  "B": "Warri is an oil town.",
+  "C": "Lagos was the old capital.",
+  "D": "Port Harcourt is an oil city."
+ },
+ "geo-106": {
+  "why": "Cuba lacks iron ore and coal, so it has the least steel potential.",
+  "A": "India has iron and coal.",
+  "C": "Japan has a huge steel industry.",
+  "D": "Germany has a huge steel industry."
+ },
+ "geo-107": {
+  "why": "Cassiterite is tin ore, a non fuel mineral.",
+  "A": "Lignite is a fuel.",
+  "B": "Peat is a fuel.",
+  "D": "Petroleum is a fuel."
+ },
+ "geo-108": {
+  "why": "Ogun State is a major kola nut producer.",
+  "A": "Plateau is not.",
+  "B": "Bendel is not.",
+  "C": "Rivers is not."
+ },
+ "geo-109": {
+  "why": "Pulpwood comes mainly from soft coniferous trees.",
+  "A": "Desert plants are not used.",
+  "B": "Rainforest trees are hardwoods.",
+  "D": "Broadleaf trees are hardwoods."
+ },
+ "geo-110": {
+  "why": "Kenya and Tanzania draw tourists mainly with wildlife in their savanna parks.",
+  "A": "Leaders are not the draw.",
+  "C": "Culture is secondary.",
+  "D": "Scenery is secondary."
+ },
+ "geo-114": {
+  "why": "Hydromorphic soils are waterlogged dark soils of valley bottoms.",
+  "A": "Podzols form in cool regions.",
+  "C": "Laterites form in wet and dry tropics.",
+  "D": "Ferrallitic soils are red tropical soils."
+ },
+ "geo-116": {
+  "why": "The difference is 60°, which is 4 hours (15° per hour).",
+  "A": "5 hours needs 75°.",
+  "C": "3 hours needs 45°.",
+  "D": "2 hours needs 30°."
+ },
+ "geo-117": {
+  "why": "Cairo, Egypt's capital, is Africa's most densely populated capital city.",
+  "B": "Dakar is smaller.",
+  "C": "Cape Town is not the main capital.",
+  "D": "Abuja is less dense."
+ },
+ "geo-118": {
+  "why": "Coal is mainly carbon.",
+  "A": "Iron is not its main part.",
+  "B": "Quartz is a mineral.",
+  "C": "Clay is soil."
+ },
+ "geo-119": {
+  "why": "Lake Malawi lies in the Rift Valley, formed by faulting.",
+  "A": "Lake Victoria lies in a downwarped basin.",
+  "C": "Lake Superior is glacial.",
+  "D": "Lake Kariba is man made."
+ },
+ "geo-122": {
+  "why": "Enugu grew in colonial times as a coal town; the others are pre colonial.",
+  "B": "Ibadan is pre colonial.",
+  "C": "Ilorin is pre colonial.",
+  "D": "Bida is pre colonial."
+ },
+ "geo-124": {
+  "why": "Cellophane is man made, not natural.",
+  "A": "Rubber is natural.",
+  "B": "Soil is natural.",
+  "C": "Water is natural."
+ },
+ "geo-125": {
+  "why": "The Vosges are block mountains, not fold mountains.",
+  "A": "The Himalayas are fold mountains.",
+  "B": "The Rockies are fold mountains.",
+  "C": "The Andes are fold mountains."
+ },
+ "geo-126": {
+  "why": "Erosional plains are worn down and not especially fertile.",
+  "A": "Loess plains are fertile.",
+  "B": "Alluvial plains are fertile.",
+  "D": "Flood plains are fertile."
+ },
+ "geo-128": {
+  "why": "Soil factors are edaphic factors.",
+  "A": "Topographic factors are relief.",
+  "B": "Climatic factors are weather.",
+  "C": "Biotic factors are living things."
+ },
+ "geo-129": {
+  "why": "Alternate wetting and drying is physical weathering.",
+  "A": "Solution is chemical.",
+  "B": "Oxidation is chemical.",
+  "D": "Carbonation is chemical."
+ },
+ "geo-130": {
+  "why": "The axis makes about 66.5° with the plane of the ecliptic (23.5° from the perpendicular).",
+  "B": "23.5° is the tilt from the perpendicular.",
+  "C": "90° would mean no tilt.",
+  "D": "180° is meaningless here."
+ },
+ "geo-131": {
+  "why": "West Africa lies roughly between 4°N and 20°N.",
+  "B": "This is too narrow.",
+  "C": "This is too narrow.",
+  "D": "This is too narrow."
+ },
+ "geo-132": {
+  "why": "Wheat is grown on large farms but not in tropical plantations.",
+  "A": "Rubber is a plantation crop.",
+  "C": "Cocoa is a plantation crop.",
+  "D": "Oil palm is a plantation crop."
+ },
+ "geo-133": {
+  "why": "An organism's position in a food chain is its trophic level.",
+  "B": "Energy level is not the term.",
+  "C": "Feeding level is not the term.",
+  "D": "Habitat is where it lives."
+ },
+ "geo-135": {
+  "why": "Growth rate is the net change in a population's numbers per unit of time.",
+  "A": "This is mortality.",
+  "B": "This is frequency.",
+  "C": "This is density."
+ },
+ "geo-136": {
+  "why": "Buttress roots support tall rainforest trees.",
+  "B": "Guinea savanna trees are shorter.",
+  "C": "Sudan savanna trees are shorter.",
+  "D": "Sahel trees are small."
+ },
+ "geo-138": {
+  "why": "The solar system has the Sun and eight planets.",
+  "A": "There are eight.",
+  "C": "Nine was the old count.",
+  "D": "There are eight."
+ },
+ "geo-139": {
+  "why": "Chain surveying is based on measuring distances.",
+  "A": "Compass surveys measure angles.",
+  "B": "Levelling measures heights.",
+  "C": "Depths are not measured."
+ },
+ "geo-140": {
+  "why": "Mercury, nearest the Sun, orbits in about 88 days.",
+  "A": "Saturn takes about 29 years.",
+  "B": "Jupiter takes about 12 years.",
+  "D": "Earth takes a year."
+ },
+ "geo-141": {
+  "why": "Mercury has the shortest orbit, about 88 days.",
+  "A": "Saturn takes about 29 years.",
+  "B": "Jupiter takes about 12 years.",
+  "D": "Earth takes a year."
+ },
+ "geo-142": {
+  "why": "Shale forms mainly from clay particles.",
+  "A": "Sand forms sandstone.",
+  "C": "Quartz forms sandstone.",
+  "D": "Calcite forms limestone."
+ },
+ "geo-143": {
+  "why": "Organic sedimentary rocks form from remains of living things.",
+  "A": "This is chemical formation.",
+  "B": "Pressure forms metamorphic rocks.",
+  "D": "Plant matter is one source, but the full answer is living remains."
+ },
+ "geo-144": {
+  "why": "A batholith is a huge mass of magma that cooled underground.",
+  "A": "Cinder is volcanic debris.",
+  "C": "A composite cone is a volcano.",
+  "D": "A geyser is a hot spring."
+ },
+ "geo-145": {
+  "why": "Wind is an agent of denudation (erosion).",
+  "A": "Insolation is heating.",
+  "C": "Energy is not an agent.",
+  "D": "Gravity drives mass movement but wind is the agent named."
+ },
+ "geo-146": {
+  "why": "Sedimentary rocks are layered in strata.",
+  "A": "Metamorphic rocks may be banded but not stratified.",
+  "B": "Volcanic rocks are igneous.",
+  "D": "Igneous rocks are not layered."
+ },
+ "geo-147": {
+  "why": "The Red Sea has the highest salinity of these, due to strong evaporation.",
+  "A": "The Caspian is less salty.",
+  "B": "The Mediterranean is less salty.",
+  "C": "The Baltic is fresh-ish."
+ },
+ "geo-148": {
+  "why": "Lakes in hot deserts dry up seasonally.",
+  "B": "Humid areas keep water.",
+  "C": "High altitudes are cool.",
+  "D": "Cool regions have less evaporation."
+ },
+ "geo-149": {
+  "why": "Precipitation is an element of weather.",
+  "A": "Thunder is a phenomenon.",
+  "B": "A breeze is a type of wind.",
+  "C": "Latitude is a factor of climate."
+ },
+ "geo-150": {
+  "why": "An isotherm joins places of equal temperature.",
+  "A": "Isobars join equal pressure.",
+  "C": "Isohyets join equal rainfall.",
+  "D": "Isoline is the general term."
+ },
+ "geo-151": {
+  "why": "The Amazon forest is called the selvas.",
+  "A": "Pampas are grasslands.",
+  "B": "Coniferous forest is cold.",
+  "D": "A vale is a valley."
+ },
+ "geo-152": {
+  "why": "In a closed traverse, bearings are taken at each point with back bearings as a check.",
+  "B": "Back bearings are needed.",
+  "C": "Plotting is not the check.",
+  "D": "This is not the principle."
+ },
+ "geo-153": {
+  "why": "The Earth's equatorial circumference is about 40,075 km, nearest 40,084 km.",
+  "A": "This is half.",
+  "B": "This is too small.",
+  "D": "This is too large."
+ },
+ "geo-154": {
+  "why": "Granite is hard and durable, good for roads and buildings.",
+  "A": "Limestone is softer.",
+  "B": "Basalt is used but granite is keyed.",
+  "D": "Graphite is soft."
+ },
+ "geo-155": {
+  "why": "Compression forms fold mountains.",
+  "A": "Block mountains form by faulting.",
+  "C": "Residual mountains are left by erosion.",
+  "D": "Volcanic mountains form by eruption."
+ },
+ "geo-156": {
+  "why": "Low rainfall (with high evaporation) and little river inflow make the Mediterranean saltier.",
+  "A": "Soils are not the reason.",
+  "C": "Heat helps, but low rainfall is keyed.",
+  "D": "Fossils are not the reason."
+ },
+ "geo-157": {
+  "why": "A sundial shows the Sun's position, which gives the time.",
+  "A": "Amount of sunshine uses a sunshine recorder.",
+  "B": "Duration uses a Campbell-Stokes recorder.",
+  "D": "Intensity uses other instruments."
+ },
+ "geo-158": {
+  "why": "Pine, fir, larch and spruce are coniferous trees.",
+  "A": "Deciduous trees shed leaves.",
+  "B": "Equatorial trees are broadleaf.",
+  "D": "Mangroves are coastal."
+ },
+ "geo-159": {
+  "why": "Soil is made of minerals, organic matter, water and air.",
+  "A": "Texture and structure are properties.",
+  "B": "Texture is a property.",
+  "D": "Texture is a property."
+ },
+ "geo-160": {
+  "why": "Absolute humidity is the actual water vapour in grams per cubic metre.",
+  "A": "Humidity is the general term.",
+  "B": "Not the term.",
+  "C": "Relative humidity is a percentage."
+ },
+ "geo-161": {
+  "why": "Laterisation happens in hot, wet tropics.",
+  "B": "Podzolisation happens in cool climates.",
+  "C": "Calcification happens in dry grasslands.",
+  "D": "Salinisation happens in arid areas."
+ },
+ "geo-162": {
+  "why": "Water (as rain and vapour) is an atmospheric resource.",
+  "B": "Coal is a mineral.",
+  "C": "Tin is a mineral.",
+  "D": "Petroleum is a mineral."
+ },
+ "geo-163": {
+  "why": "Igneous and sedimentary rocks differ in origin and appearance.",
+  "B": "Shape and size are not the difference.",
+  "C": "Density varies.",
+  "D": "Area is not a property."
+ },
+ "geo-164": {
+  "why": "A national census counts the whole population.",
+  "A": "A survey samples.",
+  "B": "Birth rate is not a total.",
+  "C": "These are rates."
+ },
+ "geo-165": {
+  "why": "Deforestation is cutting down forests without replanting.",
+  "A": "Afforestation is planting.",
+  "C": "Bush clearing is smaller scale.",
+  "D": "Bush burning uses fire."
+ },
+ "geo-166": {
+  "why": "An ecosystem is recognised by the reciprocal (two way) relationships between its living and non-living parts: each depends on and affects the others.",
+  "B": "Parts of an ecosystem are interdependent, not independent.",
+  "C": "Complexity alone does not define an ecosystem.",
+  "D": "Adaptation is a feature of organisms, not the test for an ecosystem."
+ },
+ "geo-167": {
+  "why": "Before colonial rule, epidemic diseases such as smallpox and sleeping sickness kept Africa's death rate high and slowed population growth.",
+  "A": "Wars killed people, but disease killed far more.",
+  "B": "Famines were local and occasional.",
+  "D": "Natural hazards were less important than disease."
+ },
+ "geo-168": {
+  "why": "Chain survey works best on flat, open land (plains), where the chain can be laid straight.",
+  "A": "Rocks make chaining difficult.",
+  "C": "Embankments are uneven.",
+  "D": "Irregular slopes make measurement inaccurate."
+ },
+ "geo-169": {
+  "why": "The upper crust is called SIAL because it is made mainly of silica (Si) and aluminium (Al).",
+  "A": "Silica and magnesium (SIMA) form the lower crust.",
+  "C": "Calcium is not a main component.",
+  "D": "Magnesium and calcium are not the main components."
+ },
+ "geo-170": {
+  "why": "Sandstone forms when sand grains (clastic particles) are deposited and compressed.",
+  "A": "Anthracite is coal formed from plant remains.",
+  "C": "Limestone is formed mainly from shells and calcium carbonate.",
+  "D": "Mudstone is also clastic, but sandstone is the classic example keyed."
+ },
+ "geo-171": {
+  "why": "Basalt forms when lava erupts onto the surface and cools quickly, so it is extrusive igneous rock.",
+  "A": "Lignite is a soft coal.",
+  "B": "Granite cools slowly underground.",
+  "C": "Slate is metamorphosed shale."
+ },
+ "geo-172": {
+  "why": "Sedimentary rocks are made from fragments of older rocks that were worn down, deposited and compacted.",
+  "A": "Metamorphic rocks are changed by heat and pressure.",
+  "B": "Intrusive igneous rocks form from magma underground.",
+  "D": "Extrusive igneous rocks form from lava."
+ },
+ "geo-173": {
+  "why": "An ox-bow lake forms in a river valley when a meander is cut off on the flood plain.",
+  "A": "Crater lakes form in volcanoes.",
+  "B": "Karst areas have sinkholes and caves.",
+  "D": "An oasis is fed by underground water."
+ },
+ "geo-174": {
+  "why": "Wave refraction is the bending of wave fronts as they enter shallow water near the shore.",
+  "B": "Tidal movement is caused by the moon.",
+  "C": "Drift is movement of material along the shore.",
+  "D": "Retrogradation is the wearing back of a coast."
+ },
+ "geo-175": {
+  "why": "Tropical cyclones over the China Sea are called typhoons.",
+  "A": "Thunderstorms are smaller and local.",
+  "B": "Tornadoes are small, intense storms over land.",
+  "D": "Temperate thunderstorms are not tropical cyclones."
+ },
+ "geo-176": {
+  "why": "The tropical continental (savanna) climate has a wet season and a dry season each year.",
+  "A": "Diurnal range varies with the season.",
+  "B": "Clouds are common in the wet season.",
+  "C": "Constant temperature describes the equatorial climate."
+ },
+ "geo-177": {
+  "why": "Xerophytes are plants adapted to drought, such as cacti.",
+  "A": "Hydrophytes live in water.",
+  "B": "Mesophytes need moderate water.",
+  "C": "Tropophytes change with wet and dry seasons."
+ },
+ "geo-178": {
+  "why": "In ferruginous soils, iron and aluminium oxides wash down and accumulate in the B horizon.",
+  "A": "Eluviation (removal) happens in the A horizon.",
+  "B": "Organic matter is concentrated in the A horizon.",
+  "D": "Parent material dominates the C horizon."
+ },
+ "geo-179": {
+  "why": "Soil texture depends on the proportions of sand, silt and clay.",
+  "A": "Humus is organic matter, not a texture particle.",
+  "B": "Stones are not part of the texture classes.",
+  "D": "Quartz is a mineral, not a size class."
+ },
+ "geo-180": {
+  "why": "The oceans' greatest economic use is for shipping and transport.",
+  "A": "Sea water must be desalinated to drink.",
+  "B": "Bathing is minor.",
+  "D": "Recreation is minor compared with transport."
+ },
+ "geo-181": {
+  "why": "Large land ecosystems, like deserts and rainforests, are called biomes.",
+  "B": "Biomass is the total mass of living matter.",
+  "C": "Grasslands are one type of biome.",
+  "D": "Boreal forests are one type of biome."
+ },
+ "geo-182": {
+  "why": "Global warming melts ice caps and glaciers, raising sea level.",
+  "B": "Corrosion is caused by moisture and acids.",
+  "C": "Warming does not raise atmospheric pressure.",
+  "D": "Population growth is not caused by warming."
+ },
+ "geo-183": {
+  "why": "Reducing the map to a quarter of its length makes 1 cm stand for four times as much ground: 40,000 × 4 = 1:160,000.",
+  "A": "1:10,000 would be enlarging the map.",
+  "B": "1:50,000 has no link to a quarter.",
+  "D": "1:200,000 multiplies by 5."
+ },
+ "geo-184": {
+  "why": "An optical square is used to set out right angles in a survey.",
+  "A": "A ranging pole marks stations.",
+  "C": "A measuring rod measures length.",
+  "D": "An Abney level measures slope angles."
+ },
+ "geo-185": {
+  "why": "A great circle divides the earth into two equal halves; the equator is one.",
+  "B": "The earth is a sphere, not a circle on it.",
+  "C": "66½° is a small circle (Arctic Circle).",
+  "D": "23½° is a small circle (Tropic of Cancer)."
+ },
+ "geo-186": {
+  "why": "Shale, under heat and pressure, becomes slate.",
+  "B": "Marble comes from limestone.",
+  "C": "Quartzite comes from sandstone.",
+  "D": "Gneiss comes from granite."
+ },
+ "geo-187": {
+  "why": "Arenaceous rocks are made of sand, like sandstone.",
+  "A": "Argillaceous rocks are clay rocks, like shale.",
+  "B": "Calcareous rocks contain calcium carbonate, like limestone.",
+  "C": "Carbonaceous rocks contain carbon, like coal."
+ },
+ "geo-188": {
+  "why": "A karst valley (polje or uvala) forms late, when many sinkholes join.",
+  "A": "Terra rossa is red soil in karst areas.",
+  "B": "Sinkholes form early.",
+  "D": "A karst window is a minor feature."
+ },
+ "geo-190": {
+  "why": "Carbonation is chemical weathering: rainwater with carbon dioxide dissolves limestone.",
+  "A": "Fragmentation is physical breaking.",
+  "B": "Exfoliation is physical peeling due to temperature change.",
+  "D": "Shattering is physical."
+ },
+ "geo-191": {
+  "why": "Ocean currents affect coastal climate when winds blow onshore, carrying the current's warmth or coolness inland.",
+  "A": "Offshore winds keep the effect at sea.",
+  "C": "Without winds the effect is small.",
+  "D": "Flooding is not how currents affect climate."
+ },
+ "geo-192": {
+  "why": "A wind vane shows wind direction.",
+  "A": "An anemometer measures speed.",
+  "B": "\"Type\" is not measured.",
+  "C": "The Beaufort scale estimates force."
+ },
+ "geo-193": {
+  "why": "Heavy rain spread all year and steady high temperature (27°C) describe the tropical humid (equatorial) climate.",
+  "A": "Wet and dry has a long dry season.",
+  "B": "Monsoon climates have a marked dry season.",
+  "D": "Mediterranean climates have dry summers and are cooler."
+ },
+ "geo-194": {
+  "why": "Coniferous forests have acidic soils (podzols) because needle litter is acidic.",
+  "A": "Sahel soils are sandy and not markedly acidic.",
+  "C": "Temperate grassland soils are rich and alkaline.",
+  "D": "Steppe soils are alkaline."
+ },
+ "geo-195": {
+  "why": "When all pores, large and small, are full of water, the soil is waterlogged.",
+  "A": "Leached means nutrients washed out.",
+  "B": "At field capacity the large pores have drained.",
+  "D": "Eroded means soil removed."
+ },
+ "geo-196": {
+  "why": "Intrazonal soils are mature but shaped mainly by local factors such as relief and drainage.",
+  "A": "Zonal soils reflect climate mainly.",
+  "C": "Azonal soils are young and lack horizons.",
+  "D": "Alluvial soils are azonal deposits."
+ },
+ "geo-197": {
+  "why": "Nuclear energy uses uranium, a mineral that cannot be replaced.",
+  "A": "Wind is renewable.",
+  "B": "Solar is renewable.",
+  "C": "Hydro is renewable."
+ },
+ "geo-198": {
+  "why": "Pollution is introducing harmful materials into the environment.",
+  "B": "Combustion is burning.",
+  "C": "Transpiration is water loss from plants.",
+  "D": "Evaporation is water turning to vapour."
+ },
+ "geo-199": {
+  "why": "Contours forming V shapes that point upslope (towards higher ground) show a valley.",
+  "B": "A ridge shows long, high contours.",
+  "C": "A saddle is a low point between hills.",
+  "D": "A spur's V points downslope."
+ },
+ "geo-200": {
+  "why": "A prismatic compass is for compass traverse, not chain survey.",
+  "A": "Arrows mark chain lengths.",
+  "B": "Gunter's chain is the main tool.",
+  "C": "Ranging poles mark stations."
+ },
+ "geo-201": {
+  "why": "Rocks are grouped by origin (how they formed) and appearance into igneous, sedimentary and metamorphic.",
+  "A": "Age is not the basis.",
+  "C": "Age is not the basis.",
+  "D": "Colour is not the basis."
+ },
+ "geo-202": {
+  "why": "Limestone is calcareous: made of calcium carbonate.",
+  "A": "Shale is argillaceous.",
+  "B": "Granite is igneous.",
+  "C": "Lignite is carbonaceous."
+ },
+ "geo-203": {
+  "why": "Coal is made mainly of carbon from ancient plant remains.",
+  "B": "Iron is not its main part.",
+  "C": "Clay is not its main part.",
+  "D": "Quartz is not its main part."
+ },
+ "geo-204": {
+  "why": "A yardang is a ridge carved by wind erosion.",
+  "A": "A seif is a dune formed by deposition.",
+  "B": "A barchan is a dune formed by deposition.",
+  "C": "A playa is a dry lake bed."
+ },
+ "geo-205": {
+  "why": "Currents flowing from the equator towards the poles (low to high latitude) are warm currents.",
+  "A": "Cold currents flow towards the equator.",
+  "C": "Tidal waves are not currents.",
+  "D": "Cool currents flow towards the equator."
+ },
+ "geo-206": {
+  "why": "Temperature falls about 6.5°C per 1000 m. Over 2000 m that is 13°C, so 10 − 13 = −3°C.",
+  "A": "11.2°C would be warmer than sea level.",
+  "C": "5.8°C uses too small a lapse rate.",
+  "D": "8.8°C uses too small a lapse rate."
+ },
+ "geo-207": {
+  "why": "A big difference between dry and wet bulb readings means fast evaporation, so the air is dry (little water vapour).",
+  "B": "Cloudiness is not shown.",
+  "C": "Stability is not shown.",
+  "D": "Evaporation is fast, not stopped."
+ },
+ "geo-208": {
+  "why": "Iroko, mahogany and obeche are hardwoods of the tropical rainforest.",
+  "A": "Mediterranean trees are olive and cork oak.",
+  "B": "Coniferous trees are pine and spruce.",
+  "D": "Savanna trees are baobab and shea."
+ },
+ "geo-209": {
+  "why": "The B horizon collects iron, aluminium and clay washed down from above.",
+  "A": "C horizon is weathered parent rock.",
+  "B": "D horizon is bedrock.",
+  "C": "A horizon is topsoil, losing these materials."
+ },
+ "geo-210": {
+  "why": "Soil is made of minerals, organic matter, air and water. Water is a component.",
+  "A": "Structure is a property.",
+  "B": "Texture is a property.",
+  "D": "Plasticity is a property."
+ },
+ "geo-211": {
+  "why": "Solid minerals cannot be replaced once used.",
+  "A": "Wind is renewable.",
+  "B": "Water is renewable.",
+  "C": "Solar radiation is renewable."
+ },
+ "geo-212": {
+  "why": "The land ecosystem involves the lithosphere, biosphere, hydrosphere and atmosphere.",
+  "B": "Oceans are not land.",
+  "C": "This misses the lithosphere.",
+  "D": "These are features, not spheres."
+ },
+ "geo-213": {
+  "why": "Warming expands sea water and melts ice, raising ocean volume.",
+  "B": "Pressure does not rise.",
+  "C": "Emissions cause warming, not the reverse.",
+  "D": "This is uncertain; rising sea is the clear effect."
+ },
+ "geo-214": {
+  "why": "Density = 69,000,000 ÷ 300,000 = 230 people per km².",
+  "B": "240 is a division error.",
+  "C": "210 is a division error.",
+  "D": "220 is a division error."
+ },
+ "geo-216": {
+  "why": "The earth's rotation causes day and night.",
+  "A": "Seasons come from revolution.",
+  "B": "Varying day length comes from revolution and tilt.",
+  "C": "Changing sun height comes from revolution."
+ },
+ "geo-217": {
+  "why": "The longitude difference is 90°, so 6 hours. Nigeria is east, so ahead: 5 pm + 6 h = 11 pm.",
+  "A": "This subtracts instead of adding.",
+  "C": "This uses the wrong difference.",
+  "D": "This is wrong in hours and direction."
+ },
+ "geo-218": {
+  "why": "Anthracite is the hardest coal: shiny, carbon rich and nearly smokeless.",
+  "A": "Peat is soft and smoky.",
+  "B": "Rhyolite is volcanic rock.",
+  "C": "Marble is metamorphic limestone."
+ },
+ "geo-219": {
+  "why": "Limestone becomes marble and clay (shale) becomes slate.",
+  "A": "Gneiss comes from granite.",
+  "C": "Graphite comes from coal.",
+  "D": "Gypsum is sedimentary."
+ },
+ "geo-221": {
+  "why": "A seif is a long dune made by wind deposition.",
+  "A": "Rivers do not form seifs.",
+  "B": "Seifs are deposits, not erosion.",
+  "C": "Seifs are not marine."
+ },
+ "geo-222": {
+  "why": "A plug dome is built by thick lava from a volcano.",
+  "B": "Trenches form at plate boundaries.",
+  "C": "Fold mountains come from compression.",
+  "D": "Rift valleys come from faulting."
+ },
+ "geo-223": {
+  "why": "The Pacific is the largest ocean.",
+  "A": "The Atlantic is second.",
+  "B": "The Indian is third.",
+  "C": "The Arctic is smallest."
+ },
+ "geo-224": {
+  "why": "Clouds are classified by form, height and appearance.",
+  "A": "Colour is not the basis.",
+  "B": "Width is not the basis.",
+  "C": "Movement is not the basis."
+ },
+ "geo-225": {
+  "why": "A hygrometer measures relative humidity.",
+  "A": "A rain gauge measures rainfall.",
+  "B": "A wind vane shows direction.",
+  "D": "A sunshine recorder measures sunshine."
+ },
+ "geo-226": {
+  "why": "Dew point is the temperature at which saturated air condenses.",
+  "A": "Freezing point is where water freezes.",
+  "C": "This is not a term.",
+  "D": "Boiling point is where water boils."
+ },
+ "geo-227": {
+  "why": "Spruce, pine and fir are conifers.",
+  "A": "Savanna has baobab and acacia.",
+  "C": "Mediterranean has olive and cork.",
+  "D": "Tropical forest has hardwoods."
+ },
+ "geo-228": {
+  "why": "In the humid tropics, heavy rain and heat cause laterisation.",
+  "A": "Podzolisation is in cool climates.",
+  "B": "Calcification is in dry grasslands.",
+  "D": "Salinisation is in arid areas."
+ },
+ "geo-229": {
+  "why": "Intrazonal soils are strongly shaped by local factors, including parent material.",
+  "A": "Mineral soils is too general.",
+  "B": "Zonal soils reflect climate.",
+  "D": "Azonal soils are young and undeveloped."
+ },
+ "geo-230": {
+  "why": "Solar power is renewable.",
+  "B": "Coal is fossil fuel.",
+  "C": "Gas is fossil fuel.",
+  "D": "Nuclear uses uranium."
+ },
+ "geo-232": {
+  "why": "Offsets (side measurements to features) are taken in both chain and compass surveys.",
+  "A": "Baselines are for chain surveys.",
+  "B": "Bearings are for compass surveys.",
+  "C": "Bearings are for compass surveys."
+ },
+ "geo-233": {
+  "why": "The biosphere is the zone of life.",
+  "A": "The atmosphere is air.",
+  "B": "The lithosphere is rock.",
+  "D": "The hydrosphere is water."
+ },
+ "geo-234": {
+  "why": "Great heat and pressure make metamorphic rocks like gneiss.",
+  "A": "Limestone is sedimentary.",
+  "B": "Granite is igneous.",
+  "D": "Clay is sedimentary."
+ },
+ "geo-235": {
+  "why": "Sedimentary rocks are in layers (strata).",
+  "B": "Joints occur in all rocks.",
+  "C": "Many rocks are compact.",
+  "D": "Igneous rocks are crystalline."
+ },
+ "geo-236": {
+  "why": "Rocks crack under compression (squeezing) and tension (pulling).",
+  "A": "Movements is vague.",
+  "B": "Joints and faults are the cracks.",
+  "D": "These are the results."
+ },
+ "geo-237": {
+  "why": "A moraine is a deposit left by a glacier.",
+  "A": "A cirque is erosional.",
+  "C": "An arete is erosional.",
+  "D": "A hanging valley is erosional."
+ },
+ "geo-238": {
+  "why": "Fold mountains form by large scale mountain building (orogeny).",
+  "A": "Block mountains come from faulting.",
+  "B": "Volcanic mountains come from eruptions.",
+  "D": "Residual mountains remain after erosion."
+ },
+ "geo-239": {
+  "why": "Currents affect the coast when winds blow onshore.",
+  "A": "Not only in summer.",
+  "B": "Not only in winter.",
+  "D": "Offshore winds keep the effect at sea."
+ },
+ "geo-240": {
+  "why": "The East Australian current carries warm water south.",
+  "B": "The California current is cold.",
+  "C": "The Peruvian current is cold.",
+  "D": "The Antarctic drift is cold."
+ },
+ "geo-241": {
+  "why": "An anemometer measures wind speed.",
+  "A": "A wind vane shows direction.",
+  "B": "A wind rose is a diagram.",
+  "D": "A thermometer measures temperature."
+ },
+ "geo-242": {
+  "why": "Mediterranean climates have dry summers and wet winters.",
+  "A": "Equatorial has rain all year.",
+  "B": "Monsoon has wet summers.",
+  "C": "Cool temperate has rain all year."
+ },
+ "geo-243": {
+  "why": "°C = (°F − 32) × 5 ÷ 9 = (68 − 32) × 5 ÷ 9 = 20°C.",
+  "A": "8 is wrong.",
+  "B": "48 forgets the formula.",
+  "C": "36 forgets to multiply."
+ },
+ "geo-244": {
+  "why": "Ferruginous soils have iron concretions in the B horizon.",
+  "B": "Clay is in the B horizon.",
+  "C": "Horizons are moderately developed.",
+  "D": "Organic matter is low."
+ },
+ "geo-245": {
+  "why": "Lateritic soils are rich in iron and aluminium oxides.",
+  "A": "This is wrong.",
+  "B": "This is wrong.",
+  "C": "These are leached out."
+ },
+ "geo-246": {
+  "why": "Gypsum is added to cement to control how fast it sets.",
+  "A": "Talc is used in powders and paints.",
+  "B": "Coal is a fuel, not a cement ingredient.",
+  "D": "Quartzite is a hard metamorphic rock."
+ },
+ "geo-247": {
+  "why": "Ranging poles line up three or more points along a straight survey line.",
+  "A": "Closure errors are corrected by calculation.",
+  "B": "Offsets are measured with tapes.",
+  "C": "The base line length is measured with the chain."
+ },
+ "geo-248": {
+  "why": "Equally spaced contours show an even slope.",
+  "B": "Concentric contours show a hill or depression.",
+  "C": "Closely spaced contours show a steep slope.",
+  "D": "Irregular spacing shows an uneven slope."
+ },
+ "geo-249": {
+  "why": "Inselbergs are dome shaped rock hills left by deep chemical weathering in tropical Africa.",
+  "A": "Volcanic rocks come from eruptions.",
+  "B": "Escarpments are long steep slopes.",
+  "C": "A scarp is a steep face."
+ },
+ "geo-250": {
+  "why": "Kenya and Tanzania, along the Rift Valley, have Africa's greatest volcanic areas, including Kilimanjaro and Mount Kenya.",
+  "A": "Ethiopia has some volcanoes, but Sudan has few.",
+  "B": "The Maghrib has fold mountains.",
+  "D": "Mount Cameroon is volcanic, but the region is smaller."
+ },
+ "geo-251": {
+  "why": "The South West, especially Lagos, is highly urbanised with many industries and jobs.",
+  "B": "Being coastal is not the main pull.",
+  "C": "Petroleum is in the South South.",
+  "D": "Agriculture is not the main pull."
+ },
+ "geo-252": {
+  "why": "The Strait of Gibraltar separates Morocco from Spain.",
+  "A": "The Cape is at Africa's southern tip.",
+  "B": "The Suez Canal separates Africa from Asia.",
+  "D": "The Canary Islands are an island group."
+ },
+ "geo-253": {
+  "why": "Chappal Waddi, Nigeria's highest peak, is in the Adamawa highlands area (Gotel Mountains).",
+  "A": "The Oban Hills are lower.",
+  "B": "The Western Uplands are lower.",
+  "D": "The Jos Plateau is lower."
+ },
+ "geo-254": {
+  "why": "Removing forest cover exposes soil to heavy rain, causing soil erosion.",
+  "B": "Logging does not mainly cause pollution.",
+  "C": "Run-off increases, not decreases.",
+  "D": "Prices are not the main effect."
+ },
+ "geo-255": {
+  "why": "Badeggi, in Niger State, is known for paddy rice and the National Cereals Research Institute.",
+  "A": "The Enugu scarp is not a rice area.",
+  "B": "Obudu is a cattle ranch area.",
+  "D": "Kaduna is not the noted rice centre."
+ },
+ "geo-256": {
+  "why": "Market gardening grows vegetables intensively on small plots near towns.",
+  "A": "Pastoral farming is extensive.",
+  "B": "Crop rotation is a practice, not a system.",
+  "D": "Mixed farming is not necessarily intensive."
+ },
+ "geo-257": {
+  "why": "The cold Benguela current flows along the coast of South Africa, Namibia and southern Angola, making it dry.",
+  "A": "The Mozambique current is on the east coast.",
+  "C": "The Canary current is in North West Africa.",
+  "D": "The South Equatorial current flows west along the equator."
+ },
+ "geo-258": {
+  "why": "Klerksdorp is a major gold mining centre in South Africa.",
+  "A": "Kimberley is known for diamonds.",
+  "B": "Kuruman is known for iron and manganese.",
+  "C": "Newcastle is known for coal and steel."
+ },
+ "geo-259": {
+  "why": "Nigeria supplies electricity to Niger Republic.",
+  "A": "Côte d'Ivoire is not connected to Nigeria's grid.",
+  "B": "Ghana is not connected to Nigeria's grid.",
+  "C": "Mauritania is far away."
+ },
+ "geo-260": {
+  "why": "The cool, fertile East African highlands are good for farming.",
+  "B": "Transport is not the main attraction.",
+  "C": "Education is not the attraction.",
+  "D": "Tourism is not why settlers came."
+ },
+ "geo-261": {
+  "why": "The Niger-Benue trough is covered with alluvial soils deposited by the rivers.",
+  "A": "Sandy soils are in the north.",
+  "B": "Clay is part of alluvium.",
+  "D": "Loam is a texture, not the soil type keyed."
+ },
+ "geo-262": {
+  "why": "Shale is argillaceous: made of clay.",
+  "A": "Chalk is calcareous.",
+  "B": "Coal is carbonaceous.",
+  "C": "Graphite is metamorphic carbon."
+ },
+ "geo-263": {
+  "why": "A high hill between two places blocks the view between them.",
+  "A": "A trench is low.",
+  "B": "A valley is low.",
+  "D": "A river is flat."
+ },
+ "geo-264": {
+  "why": "Every survey starts with reconnaissance: an initial look over the area.",
+  "A": "Coordinates are not used in chain survey.",
+  "C": "Aerial photography is not always used.",
+  "D": "Triangulation is one method only."
+ },
+ "geo-265": {
+  "why": "Nigerian coal at Enugu was mined by adits (horizontal tunnels into hillsides).",
+  "A": "Resurgence is not a mining method.",
+  "B": "Open cast is surface mining.",
+  "C": "\"Mechanised\" is not a method."
+ },
+ "geo-266": {
+  "why": "Bakolori, Kachera and Goronyo are irrigation projects on the Sokoto plains.",
+  "B": "These are not in the north east.",
+  "C": "These are not on the Hausa plateau.",
+  "D": "The Chad Basin has other projects."
+ },
+ "geo-267": {
+  "why": "Niger Republic is a major uranium producer.",
+  "A": "Copper is not a main product.",
+  "B": "Iron ore is not a main product.",
+  "C": "Crude oil is minor."
+ },
+ "geo-268": {
+  "why": "People live where the land is favourable and jobs are available.",
+  "A": "History is less important.",
+  "B": "Migration follows prosperity.",
+  "C": "Inertia is a weak factor."
+ },
+ "geo-269": {
+  "why": "Cold currents offshore cool the air and reduce rainfall in the Horn of Africa.",
+  "A": "Warm currents bring moisture.",
+  "B": "This is not the main reason.",
+  "D": "Highlands get more rain."
+ },
+ "geo-270": {
+  "why": "Colonial railways were built to carry raw materials and minerals to ports for export.",
+  "A": "This is part of the aim.",
+  "B": "Farmers' travel was not the aim.",
+  "D": "They did not link all areas."
+ },
+ "geo-271": {
+  "why": "Benin, Algeria, Côte d'Ivoire and Chad all speak French officially.",
+  "B": "Libya is Arabic, Angola Portuguese, Namibia English.",
+  "C": "Mozambique is Portuguese.",
+  "D": "Egypt and Sudan are not francophone."
+ },
+ "geo-273": {
+  "why": "Côte d'Ivoire has good stands of timber and rivers to float logs.",
+  "A": "Waterways help, but timber stands are key.",
+  "B": "Indigenous methods are not the reason.",
+  "D": "Roads are not the main factor."
+ },
+ "geo-274": {
+  "why": "The moist maritime and dry continental air masses bring the wet and dry seasons.",
+  "A": "Humidity changes, but seasons alternate.",
+  "B": "This is not the main effect.",
+  "D": "The order is wet then dry in the keyed answer."
+ },
+ "geo-275": {
+  "why": "Nigeria's first refinery was opened at Alesa-Eleme, Port Harcourt, in 1965.",
+  "A": "Kaduna came in 1980.",
+  "B": "Ekpan (Warri) came in 1978.",
+  "C": "Warri came in 1978."
+ },
+ "geo-276": {
+  "why": "Conglomerate forms from pebbles cemented together: a mechanically formed rock.",
+  "A": "Chalk is organically formed.",
+  "B": "Dolomite is chemically formed.",
+  "C": "Coal is organically formed."
+ },
+ "geo-277": {
+  "why": "Altitude strongly affects temperature: it falls about 6.5°C per 1000 m.",
+  "B": "Currents affect coastal places only.",
+  "C": "Winds have a smaller effect.",
+  "D": "Distance from sea affects range more than mean."
+ },
+ "geo-278": {
+  "why": "Laterite is rich in iron and aluminium compounds.",
+  "A": "Brown soils are temperate.",
+  "C": "Chernozem is rich black grassland soil.",
+  "D": "Podzol is acidic and leached."
+ },
+ "geo-279": {
+  "why": "Similar triangles help survey around obstacles, like rivers.",
+  "B": "Slope uses a clinometer.",
+  "C": "Ranging poles keep lines straight.",
+  "D": "Area is calculated separately."
+ },
+ "geo-280": {
+  "why": "A linear scale lets users measure distances and areas on a map.",
+  "A": "Maps do not show volumes.",
+  "C": "Maps do not show volumes; directions use a compass.",
+  "D": "Direction is not from the scale."
+ },
+ "geo-281": {
+  "why": "The Atlas Mountains lie mainly in Morocco.",
+  "A": "Egypt has no Atlas.",
+  "C": "Algeria has part, but most is in Morocco.",
+  "D": "Libya has no Atlas."
+ },
+ "geo-282": {
+  "why": "Coal found at the Udi Hills led to the founding of Enugu.",
+  "B": "Okigwe was not founded by coal.",
+  "C": "Awka was not founded by coal.",
+  "D": "Onitsha is a river port."
+ },
+ "geo-283": {
+  "why": "Cairo, Lagos, Kinshasa and Johannesburg each have over a million people.",
+  "A": "Banjul is small.",
+  "B": "This set is not all keyed as cities over one million.",
+  "C": "Bulawayo and Mombasa are smaller."
+ },
+ "geo-284": {
+  "why": "Inselbergs occur on the Basement Complex of ancient crystalline rocks.",
+  "A": "Cretaceous rocks are sedimentary.",
+  "B": "Recent deposits are soft.",
+  "C": "Cretaceous rocks are sedimentary."
+ },
+ "geo-285": {
+  "why": "Overgrazing, over-farming and fuelwood cutting (pressure on land) are the main causes of desertification.",
+  "A": "Heat is a natural factor.",
+  "C": "Low rain is a natural factor.",
+  "D": "Pollution is not the main cause."
+ },
+ "geo-288": {
+  "why": "The Jama'are, Gongola and Kaduna rivers rise on the Jos Plateau.",
+  "A": "The Chalawa and Kano rise elsewhere.",
+  "B": "The Rima and Katsina-Ala rise elsewhere.",
+  "C": "The Sokoto rises elsewhere."
+ },
+ "geo-289": {
+  "why": "South Africa and Lesotho have temperate grasslands (veld).",
+  "A": "Morocco has Mediterranean vegetation.",
+  "B": "Malawi has savanna.",
+  "C": "Zambia has savanna."
+ },
+ "geo-290": {
+  "why": "The equatorial low pressure belt is called the doldrums.",
+  "A": "Easterlies are winds.",
+  "C": "Fronts are boundaries of air masses.",
+  "D": "Horse latitudes are subtropical highs."
+ },
+ "geo-291": {
+  "why": "Among the options, carbon (IV) oxide (carbon dioxide) is the most common greenhouse gas.",
+  "A": "CFCs are in small amounts.",
+  "B": "Carbon (II) oxide is not a main greenhouse gas.",
+  "C": "Hydrogen bromide is not a greenhouse gas."
+ },
+ "geo-292": {
+  "why": "Water, plants and soils can be renewed.",
+  "A": "Iron ore is non renewable.",
+  "B": "Gold is non renewable.",
+  "D": "Minerals are non renewable."
+ },
+ "geo-293": {
+  "why": "Climax vegetation is the stable stage reached when left undisturbed.",
+  "A": "An ecosystem is the whole system.",
+  "B": "A community is a group of species.",
+  "C": "A trophic level is a feeding level."
+ },
+ "geo-294": {
+  "why": "A crystalline mineral has atoms arranged in a regular pattern.",
+  "A": "Location is not the definition.",
+  "B": "This repeats the word.",
+  "D": "Vertical is not the pattern."
+ },
+ "geo-295": {
+  "why": "Pacing is the simplest quick way to measure distance.",
+  "B": "Taping is slower but accurate.",
+  "C": "Chaining needs equipment.",
+  "D": "A compass measures direction."
+ },
+ "geo-296": {
+  "why": "Tin mining has left pits and spoil heaps on the Jos Plateau.",
+  "A": "Tin is not mined there.",
+  "B": "Tin is not mined there.",
+  "D": "Obudu is a cattle area."
+ },
+ "geo-297": {
+  "why": "The Niger Delta shows white sandy beaches, salt water swamps and mangroves.",
+  "A": "Tall trees are inland.",
+  "B": "Red sands are not typical.",
+  "C": "Red sands are not typical."
+ },
+ "geo-298": {
+  "why": "Producing countries have few steel industries, so they use little iron ore and export it.",
+  "A": "Transport helps, but low use is the reason.",
+  "C": "Furnaces can be built.",
+  "D": "Quality varies."
+ },
+ "geo-299": {
+  "why": "Shifting cultivation is the oldest farming system and now survives only in remote areas.",
+  "A": "Mixed farming is newer.",
+  "C": "Market gardening is modern.",
+  "D": "Bush fallowing replaced shifting cultivation."
+ },
+ "geo-300": {
+  "why": "Like the EU, ECOWAS allows free movement of people among members.",
+  "A": "There is no unified security arrangement like the EU's.",
+  "B": "Border policing is national.",
+  "D": "ECOWAS has no single currency yet."
+ },
+ "geo-301": {
+  "why": "Lake Chad and Lake Turkana have no outlet to the sea: inland drainage.",
+  "A": "Lake Edward drains to the Nile.",
+  "B": "Lake Victoria drains to the Nile.",
+  "D": "Lake Malawi drains to the Zambezi."
+ },
+ "geo-302": {
+  "why": "The Mambilla Plateau is among Nigeria's highest lands.",
+  "B": "The Oban Hills are lower.",
+  "C": "The north central plateau is lower.",
+  "D": "The Western Highlands are lower."
+ },
+ "geo-303": {
+  "why": "Slow industrial growth means too few jobs for city dwellers.",
+  "A": "Laziness is not a valid reason.",
+  "B": "Youth numbers matter, but slow industry is the cause keyed.",
+  "C": "Skills would reduce unemployment."
+ },
+ "geo-304": {
+  "why": "Sapele, near the forests, handles most timber exports.",
+  "B": "Warri handles oil.",
+  "C": "Port Harcourt handles oil.",
+  "D": "Lagos handles general cargo."
+ },
+ "geo-305": {
+  "why": "Oil transformed Libya's economy and development.",
+  "A": "Gabon also gained, but Libya is keyed.",
+  "C": "Algeria also gained, but Libya is keyed.",
+  "D": "Ghana's oil is recent."
+ },
+ "geo-306": {
+  "why": "Kaduna has long been a major textile centre in Nigeria.",
+  "A": "Aba has some textiles.",
+  "B": "Oyo is not a textile hub.",
+  "D": "Kano has textiles, but Kaduna is keyed."
+ },
+ "geo-307": {
+  "why": "The Namib coast is very dry (low rainfall), so few people live there.",
+  "A": "Slave trade was elsewhere.",
+  "C": "Relief is not the main factor.",
+  "D": "Disease is not the main factor."
+ },
+ "geo-308": {
+  "why": "The Zambezi, Nile, Volta and Niger all form deltas at their mouths.",
+  "A": "The Orange has no delta.",
+  "B": "The Zaire has an estuary.",
+  "C": "The Senegal has no large delta."
+ },
+ "geo-310": {
+  "why": "In tropical forests, trees grow in layers competing for light.",
+  "B": "Shade is the result.",
+  "C": "Water is plentiful.",
+  "D": "Food is not the factor."
+ },
+ "geo-311": {
+  "why": "Climate is the average weather over a long period, taken here as about 35 years.",
+  "A": "10 years is too short.",
+  "B": "15 years is too short.",
+  "D": "20 years is shorter than the period keyed."
+ },
+ "geo-312": {
+  "why": "Igneous rocks form when molten magma cools and becomes solid.",
+  "B": "This is melting.",
+  "C": "Deposition forms sedimentary rocks.",
+  "D": "This is not a process."
+ },
+ "geo-313": {
+  "why": "Temperature measures the degree of heat.",
+  "A": "This is vague.",
+  "B": "Coolness is not measured.",
+  "D": "Emission is not temperature."
+ },
+ "geo-314": {
+  "why": "An isotherm joins places of equal temperature.",
+  "A": "Isohels join equal sunshine.",
+  "B": "Isohyets join equal rainfall.",
+  "C": "Isobars join equal pressure."
+ },
+ "geo-315": {
+  "why": "The Nile is Africa's longest river.",
+  "B": "The Niger is third.",
+  "C": "The Benue is a tributary.",
+  "D": "The Zambezi is shorter."
+ },
+ "geo-316": {
+  "why": "An isobar joins places of equal pressure.",
+  "A": "Equal humidity is not isobar.",
+  "B": "Isohyets join rainfall.",
+  "D": "Isotherms join temperature."
+ },
+ "geo-317": {
+  "why": "Topographic maps are detailed, accurate drawings of surface features.",
+  "A": "This is incomplete.",
+  "B": "They are drawings, not features.",
+  "D": "Grids are part of them."
+ },
+ "geo-318": {
+  "why": "Lesotho is a small kingdom completely surrounded by South Africa, in Southern Africa.",
+  "B": "It is not in West Africa.",
+  "C": "It is not in East Africa.",
+  "D": "It is not in Central Africa."
+ },
+ "geo-319": {
+  "why": "Weathering is the breaking down of rocks in place.",
+  "A": "Formation is the opposite.",
+  "C": "Deformation is folding and faulting.",
+  "D": "Accumulation is deposition."
+ },
+ "geo-320": {
+  "why": "Map scale is the ratio of map distance to ground distance.",
+  "A": "A drawing board is not a map.",
+  "C": "A tape is not a map.",
+  "D": "A ruler is not a map."
+ },
+ "geo-321": {
+  "why": "Minna is the capital of Niger State.",
+  "A": "Gusau is Zamfara's capital.",
+  "B": "Yola is Adamawa's capital.",
+  "C": "Makurdi is Benue's capital."
+ },
+ "geo-322": {
+  "why": "A valley is low land between hills.",
+  "A": "Highland between hills is wrong.",
+  "C": "Rock is not a valley.",
+  "D": "Trees are irrelevant."
+ },
+ "geo-323": {
+  "why": "Nigeria's total area is about 923,768 km².",
+  "B": "This is 100,000 too small.",
+  "C": "This is too small.",
+  "D": "This is too small."
+ },
+ "geo-324": {
+  "why": "A lake is a large body of water surrounded by land.",
+  "A": "Forest is not required.",
+  "C": "Rocks are not required.",
+  "D": "That would be part of a sea."
+ },
+ "geo-325": {
+  "why": "Nigeria has 774 local government areas.",
+  "A": "574 is wrong.",
+  "B": "674 is wrong.",
+  "D": "874 is wrong."
+ }
+}

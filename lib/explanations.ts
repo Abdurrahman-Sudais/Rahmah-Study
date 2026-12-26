@@ -18,6 +18,10 @@ const FILES: Partial<Record<Subject, () => Promise<{ default: Table }>>> = {
   commerce: () => import('@/data/explanations/commerce.json'),
   crs: () => import('@/data/explanations/crs.json'),
   civic_education: () => import('@/data/explanations/civic_education.json'),
+  government: () => import('@/data/explanations/government.json'),
+  geography: () => import('@/data/explanations/geography.json'),
+  literature: () => import('@/data/explanations/literature.json'),
+  accounting: () => import('@/data/explanations/accounting.json'),
 }
 
 /** Question ids start with their subject's prefix: bio-001, chem-001, cs-001, eng-001, math-001, phy-001. */

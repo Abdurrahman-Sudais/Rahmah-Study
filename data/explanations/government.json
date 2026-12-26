@@ -1,0 +1,1796 @@
+{
+ "gov-001": {
+  "why": "In 1976 the Murtala/Obasanjo regime increased Nigeria's states from 12 to 19.",
+  "A": "Nigeria never had 41 states.",
+  "C": "19 to 21 happened under Babangida in 1987.",
+  "D": "30 to 36 happened under Abacha in 1996."
+ },
+ "gov-002": {
+  "why": "The 1976 reform gave all local governments a uniform structure and functions across the country, and recognised them as a tier of government.",
+  "A": "Sole administrators were used under military rule, not the reform's legacy.",
+  "B": "Caretaker committees replace elected councils; they were not the reform's aim.",
+  "D": "The reform did make local government the third tier, but the keyed legacy is uniformity."
+ },
+ "gov-003": {
+  "why": "Permanence, neutrality and anonymity let civil servants serve any government professionally, which improves efficiency.",
+  "B": "Loyalty to a party would break neutrality.",
+  "C": "It is not about preventing opposition.",
+  "D": "It is not about creating an elite."
+ },
+ "gov-004": {
+  "why": "OPEC's main aim is to coordinate and unify the petroleum policies of member countries.",
+  "A": "Prices are influenced, but OPEC does not set them alone.",
+  "C": "OPEC does not discipline countries.",
+  "D": "OPEC serves oil exporters."
+ },
+ "gov-005": {
+  "why": "The Nigerian Youth Movement (NYM) defeated the NNDP in the Lagos elections of 1938.",
+  "A": "The AG was formed in 1951.",
+  "B": "The NCNC was formed in 1944.",
+  "C": "The NPC was formed in 1951."
+ },
+ "gov-006": {
+  "why": "Naturalisation is how a foreigner of good character who has lived in a country for some years becomes a citizen.",
+  "A": "Dual nationals already have citizenship.",
+  "B": "Short term visitors do not qualify.",
+  "D": "People born abroad to citizens get citizenship by descent."
+ },
+ "gov-007": {
+  "why": "Nigeria led ECOMOG mainly to restore peace and stability in West Africa (Liberia, Sierra Leone).",
+  "B": "Chairmanship is not the reason.",
+  "C": "Democracy was an aim, but peace came first.",
+  "D": "Membership alone does not explain her leading role."
+ },
+ "gov-009": {
+  "why": "A tax law is a public bill because it affects the whole population.",
+  "A": "Private member's bills come from individual legislators.",
+  "B": "There is no such category.",
+  "C": "Courts do not originate bills."
+ },
+ "gov-010": {
+  "why": "The president signs (assents to) bills passed by the legislature, so the executive takes part in law making. Separation is not absolute.",
+  "A": "Emergency powers do not show overlap of law making.",
+  "B": "Impeachment is by the legislature, not the court.",
+  "D": "Courts declare laws void, not the president."
+ },
+ "gov-011": {
+  "why": "The Igbo system was acephalous: there was no central king or head.",
+  "A": "Oyo had the Alaafin.",
+  "C": "Hausa/Fulani had the Emir.",
+  "D": "Benin had the Oba."
+ },
+ "gov-012": {
+  "why": "The rule of law means both rulers and ruled are subject to the same laws.",
+  "A": "Constitutionalism is government limited by a constitution.",
+  "B": "Rule by decree is military rule.",
+  "C": "Constitutional democracy is a form of government."
+ },
+ "gov-013": {
+  "why": "The Third Republic had two parties: the SDP and NRC.",
+  "A": "There were parties.",
+  "B": "There was more than one.",
+  "D": "Only two were allowed."
+ },
+ "gov-014": {
+  "why": "The legislature controls delegated legislation by reviewing and cancelling rules made under it.",
+  "A": "Ministers make the rules.",
+  "C": "The executive makes the rules.",
+  "D": "Courts can also control it, but legislative control is keyed."
+ },
+ "gov-015": {
+  "why": "Equality before the law is a basic feature of the rule of law.",
+  "A": "Trials must be public and fair.",
+  "B": "Executive power must be limited.",
+  "C": "The judiciary must be independent."
+ },
+ "gov-016": {
+  "why": "Public opinion is the collective view of citizens on a public matter.",
+  "A": "Group opinion is one group's view.",
+  "B": "Electoral opinion is not a term.",
+  "D": "Collective responsibility is a cabinet principle."
+ },
+ "gov-017": {
+  "why": "Public corporations do better when politicians do not interfere in their management.",
+  "A": "More jobs can mean overstaffing.",
+  "B": "Redeployment does not raise productivity.",
+  "C": "Longer hours is not the answer."
+ },
+ "gov-018": {
+  "why": "The Waziri was the Prime Minister in the Hausa/Fulani emirate system.",
+  "A": "The Sarki is the king.",
+  "C": "The Galadima administered the capital.",
+  "D": "The Madawaki commanded the army."
+ },
+ "gov-019": {
+  "why": "The NPA is a public corporation: owned by government but run like a business.",
+  "A": "The civil service runs ministries.",
+  "B": "Public service is the broad term.",
+  "D": "\"Maritime corporation\" is not a category."
+ },
+ "gov-020": {
+  "why": "The state directly teaches political values through schools (civic education, the curriculum).",
+  "A": "Churches are private bodies.",
+  "C": "Peer groups are informal.",
+  "D": "Mass media are mostly private."
+ },
+ "gov-021": {
+  "why": "The NYM spread its message mainly through newspapers like the Daily Service.",
+  "A": "Protests were not its main tool.",
+  "C": "Radio was limited then.",
+  "D": "Strikes were not its main tool."
+ },
+ "gov-022": {
+  "why": "The Clifford Constitution of 1922 introduced the elective principle, which led to the first political parties, like Macaulay's NNDP in 1923.",
+  "A": "Lyttelton came in 1954.",
+  "B": "Macpherson came in 1951.",
+  "C": "Richards came in 1946."
+ },
+ "gov-023": {
+  "why": "Citizen participation is a basic principle of democracy.",
+  "A": "Centralised decisions go against democracy.",
+  "B": "Censorship goes against democracy.",
+  "D": "Authoritarianism is the opposite."
+ },
+ "gov-024": {
+  "why": "Academic journals are read by few and are not a main source of public opinion.",
+  "A": "Polls measure opinion.",
+  "C": "Social media shapes opinion.",
+  "D": "Parties shape opinion."
+ },
+ "gov-025": {
+  "why": "In a parliamentary system, the head of government (prime minister) is the leader of the majority party in parliament.",
+  "A": "He is not directly elected by the people.",
+  "C": "The judiciary does not appoint him.",
+  "D": "The head of state formally appoints him, but he must lead the majority."
+ },
+ "gov-026": {
+  "why": "Indigenisation was introduced by the Gowon regime in 1972.",
+  "B": "Obasanjo continued it in 1977.",
+  "C": "Babangida came later.",
+  "D": "Abacha came later."
+ },
+ "gov-028": {
+  "why": "Amendments must be approved by the National Assembly (with two thirds of state assemblies).",
+  "A": "INEC conducts elections.",
+  "C": "The president's assent is not the key requirement.",
+  "D": "The Supreme Court interprets."
+ },
+ "gov-029": {
+  "why": "Nigeria followed a policy of non-alignment during the Cold War.",
+  "A": "She did not formally align with the US.",
+  "C": "Nigeria opposed colonialism.",
+  "D": "She did not align with the USSR."
+ },
+ "gov-030": {
+  "why": "The Nigeria Independence Act 1960, passed by the British Parliament, granted independence.",
+  "A": "Lancaster House concerned other colonies.",
+  "B": "The Atlantic Charter was a 1941 declaration.",
+  "D": "The UN declaration came after Nigeria's independence."
+ },
+ "gov-031": {
+  "why": "The right to vote belongs only to citizens; the others are human rights for all.",
+  "A": "Education is a general right.",
+  "C": "Privacy is a general right.",
+  "D": "Property is a general right."
+ },
+ "gov-032": {
+  "why": "In a parliamentary system the executive (cabinet) is drawn from and sits in parliament: the two are fused.",
+  "A": "The judiciary does not control it.",
+  "C": "The executive is not directly elected.",
+  "D": "Separation describes a presidential system."
+ },
+ "gov-033": {
+  "why": "Public corporations in Nigeria depend mainly on government allocations.",
+  "B": "Foreign aid is not the main source.",
+  "C": "Revenue helps, but most rely on government.",
+  "D": "Donations are not a source."
+ },
+ "gov-034": {
+  "why": "Pressure groups may push their own interests above the general public's.",
+  "A": "Not all represent the wealthy.",
+  "B": "They do influence policy.",
+  "D": "Most use peaceful methods."
+ },
+ "gov-035": {
+  "why": "The Oba (Alaafin in Oyo) was the highest authority in the Yoruba system.",
+  "A": "The Ogboni was a secret society that checked power.",
+  "C": "The Oyomesi were kingmakers.",
+  "D": "The Balogun was a war chief."
+ },
+ "gov-036": {
+  "why": "Nigerian federalism aims at unity in diversity: many groups under one nation.",
+  "B": "Sectional development is a risk.",
+  "C": "This is not the aim.",
+  "D": "Colonial rule ended."
+ },
+ "gov-037": {
+  "why": "A party must have its headquarters in the Federal Capital Territory.",
+  "A": "This is not a constitutional requirement.",
+  "B": "This is not the wording.",
+  "C": "This is not the wording."
+ },
+ "gov-038": {
+  "why": "The UN Security Council has five permanent members: US, UK, France, Russia and China.",
+  "B": "There are five.",
+  "C": "There are five.",
+  "D": "There are five."
+ },
+ "gov-039": {
+  "why": "The legislature oversees the executive (oversight).",
+  "A": "The judiciary interprets laws.",
+  "B": "The executive is overseen.",
+  "C": "The court is the judiciary."
+ },
+ "gov-040": {
+  "why": "Before the OAU, Nigeria belonged to the moderate Monrovia group.",
+  "A": "Casablanca was the radical group.",
+  "C": "Nigeria was not in that group.",
+  "D": "Brazzaville was mostly French speaking states."
+ },
+ "gov-041": {
+  "why": "Voting is a political right.",
+  "A": "Free speech is a civil right.",
+  "B": "Employment is an economic right.",
+  "D": "Life is a civil right."
+ },
+ "gov-042": {
+  "why": "Under the rule of law, every accused must have a fair hearing.",
+  "A": "This is not a feature.",
+  "B": "An accused is presumed innocent.",
+  "D": "An accused is presumed innocent until proven guilty."
+ },
+ "gov-044": {
+  "why": "An absolute majority means winning more than half of the votes.",
+  "A": "Plurality means simply the most votes.",
+  "B": "PR shares seats by vote share.",
+  "D": "This is not a term."
+ },
+ "gov-045": {
+  "why": "A society is a large group of people with varied interests and complex relations.",
+  "A": "A union is an organisation.",
+  "B": "An association is a narrower group.",
+  "D": "A state has a government and territory."
+ },
+ "gov-046": {
+  "why": "Feudalism is a system based on land ownership, with lords and serfs.",
+  "A": "Monarchy is rule by a king.",
+  "B": "Fascism is a dictatorship.",
+  "D": "Communalism is shared ownership."
+ },
+ "gov-047": {
+  "why": "In 1963 Tafawa Balewa was Prime Minister (head of government); Azikiwe was President (head of state).",
+  "A": "Azikiwe was head of state.",
+  "B": "Gowon came in 1966.",
+  "D": "Ironsi came in 1966."
+ },
+ "gov-048": {
+  "why": "Gowon created 12 states in May 1967.",
+  "B": "Ojukwu led Biafra.",
+  "C": "Effiong was Ojukwu's deputy.",
+  "D": "Balewa died in 1966."
+ },
+ "gov-049": {
+  "why": "Plutocracy is government by the wealthy.",
+  "A": "Democracy is by the people.",
+  "C": "Oligarchy is by a few.",
+  "D": "Aristocracy is by the best (nobles)."
+ },
+ "gov-050": {
+  "why": "Ibrahim Gambari served the UN Secretary General as Special Adviser on Africa.",
+  "A": "Not security matters.",
+  "C": "Not this.",
+  "D": "Not this."
+ },
+ "gov-051": {
+  "why": "Venezuela was a founding member of OPEC in 1960 (with Iran, Iraq, Kuwait, Saudi Arabia).",
+  "A": "Indonesia joined later.",
+  "B": "Algeria joined later.",
+  "D": "Nigeria joined in 1971."
+ },
+ "gov-052": {
+  "why": "The Code of Conduct Bureau ensures accountability of public officers, including asset declaration.",
+  "A": "It does not give police powers.",
+  "C": "It does not discipline judges.",
+  "D": "It does not protect officers from the press."
+ },
+ "gov-053": {
+  "why": "The coups of January 1966 and December 1983 overthrew civilian governments.",
+  "A": "February 1976 was a failed coup against a military regime.",
+  "B": "July 1966 and August 1985 toppled military regimes.",
+  "C": "July 1975 toppled a military regime."
+ },
+ "gov-054": {
+  "why": "Under the 1999 Constitution, state Houses of Assembly create local governments.",
+  "B": "The National Assembly only ratifies.",
+  "C": "The deputy governor has no such power.",
+  "D": "The Presidency has no such power."
+ },
+ "gov-055": {
+  "why": "The 1979 Constitution first included the Fundamental Objectives and Directive Principles.",
+  "A": "1999 copied it.",
+  "C": "1960 did not have it.",
+  "D": "1989 came later."
+ },
+ "gov-056": {
+  "why": "Motor park fees are levies charged by local governments.",
+  "A": "Income tax is on earnings.",
+  "B": "User charge is close, but levy is keyed.",
+  "C": "Fines are penalties."
+ },
+ "gov-057": {
+  "why": "The 1950 Ibadan General Conference reviewed the Richards Constitution, leading to the Macpherson Constitution.",
+  "B": "Macpherson was the result.",
+  "C": "Clifford was 1922.",
+  "D": "Lyttelton was 1954."
+ },
+ "gov-058": {
+  "why": "Without the rule of law, human rights are abused.",
+  "B": "Apathy is not the direct effect.",
+  "C": "Corruption may rise, but rights abuse is the main effect.",
+  "D": "Treason is a crime."
+ },
+ "gov-059": {
+  "why": "A constitution is the legal basis on which a country is governed.",
+  "A": "Lawyers may draft it, but this is not the definition.",
+  "B": "Decrees are military laws.",
+  "D": "This is false."
+ },
+ "gov-060": {
+  "why": "Oligarchy is rule by a few in their own interest.",
+  "B": "A dictatorship is rule by one.",
+  "C": "Aristocracy is rule by the best for all.",
+  "D": "Monarchy is rule by a king."
+ },
+ "gov-061": {
+  "why": "The judiciary interprets the law.",
+  "A": "The executive implements laws.",
+  "B": "The legislature makes laws.",
+  "C": "Courts sentence, but their main role is interpretation."
+ },
+ "gov-062": {
+  "why": "The NUC was set up by an Act, not by the 1979 Constitution.",
+  "A": "The Police Service Commission is in it.",
+  "C": "FEDECO is in it.",
+  "D": "The Population Commission is in it."
+ },
+ "gov-063": {
+  "why": "Local Government Councils collect rates.",
+  "A": "The Ministry handles state revenue.",
+  "B": "Inland Revenue handles taxes.",
+  "C": "Traditional councils do not collect rates."
+ },
+ "gov-064": {
+  "why": "In a democracy, sovereignty belongs to the people (the community).",
+  "B": "Officials hold power for the people.",
+  "C": "Judges interpret laws.",
+  "D": "The Head of State serves the people."
+ },
+ "gov-065": {
+  "why": "ECOWAS is used as the confederal example: members keep sovereignty while cooperating.",
+  "A": "Nigeria is a federation.",
+  "C": "Switzerland is called a confederation but works as a federation.",
+  "D": "The USA is a federation."
+ },
+ "gov-066": {
+  "why": "A public bill affects the whole population.",
+  "A": "A private bill affects individuals.",
+  "B": "A decree is a military law.",
+  "C": "An appropriation bill is the budget."
+ },
+ "gov-067": {
+  "why": "Fascism began in Italy under Mussolini.",
+  "A": "France was not the origin.",
+  "B": "Germany had Nazism, which came later.",
+  "D": "China had communism."
+ },
+ "gov-068": {
+  "why": "Montesquieu clearly formulated separation of powers in The Spirit of the Laws (1748).",
+  "A": "Bodin wrote on sovereignty.",
+  "B": "Austin wrote on law.",
+  "D": "Bryce wrote on constitutions."
+ },
+ "gov-069": {
+  "why": "Fascism holds power through total control of the state's instruments of force.",
+  "A": "Monarchy is rule by a king.",
+  "B": "Oligarchy is rule by a few.",
+  "C": "Capitalism is an economic system."
+ },
+ "gov-070": {
+  "why": "Britain revoked the Royal Niger Company's charter and took over direct administration on 1 January 1900.",
+  "A": "1861 is when Lagos was annexed.",
+  "C": "1906 is when Lagos and the South merged.",
+  "D": "1914 is amalgamation."
+ },
+ "gov-074": {
+  "why": "A writ of mandamus orders a lower court or public body to perform its duty.",
+  "B": "The great writ is habeas corpus.",
+  "C": "There is no writ of ombudsman.",
+  "D": "Mandamus is correct."
+ },
+ "gov-075": {
+  "why": "Aristocracy means rule by the best.",
+  "A": "Democracy is by the people.",
+  "C": "Timocracy is by property owners.",
+  "D": "Plutocracy is by the wealthy."
+ },
+ "gov-078": {
+  "why": "Political parties serve as platforms for representing interests.",
+  "A": "This is too broad.",
+  "B": "Parties do not represent everyone.",
+  "C": "This is not their role."
+ },
+ "gov-079": {
+  "why": "A party has a national outlook when its membership cuts across ethnic lines.",
+  "A": "Ethnic parties lack it.",
+  "C": "Registration does not create it.",
+  "D": "Famous leaders do not create it."
+ },
+ "gov-080": {
+  "why": "Debate on a bill's principles begins at the second reading.",
+  "A": "The third reading is the final vote.",
+  "B": "The first reading just introduces it.",
+  "C": "The committee examines details after debate."
+ },
+ "gov-083": {
+  "why": "Between 1960 and 1980 Nigeria was parliamentary (1960 to 1966), unitary under Ironsi (1966), and federal. It was never confederal.",
+  "A": "Decree 34 of 1966 made Nigeria unitary.",
+  "B": "Nigeria has been federal most of the time.",
+  "D": "1960 to 1966 was parliamentary."
+ },
+ "gov-084": {
+  "why": "Herbert Macaulay's NNDP, formed in 1923, was Nigeria's first political party.",
+  "A": "The AG was formed in 1951.",
+  "B": "The NPC was formed in 1951.",
+  "C": "The NCNC was formed in 1944."
+ },
+ "gov-085": {
+  "why": "Government's primary function is to maintain law and order.",
+  "A": "Schools and hospitals are welfare services.",
+  "B": "Transport is a service.",
+  "C": "Campaigns are party activities."
+ },
+ "gov-086": {
+  "why": "Good government needs both a good constitution and good people to run it.",
+  "A": "Bad operators ruin a good constitution.",
+  "B": "A bad constitution limits good operators.",
+  "D": "Illegitimate government is not good government."
+ },
+ "gov-087": {
+  "why": "Democracy means majority rule with protection of minority rights.",
+  "B": "This is the opposite.",
+  "C": "This is plutocracy.",
+  "D": "The number of parties is not the principle."
+ },
+ "gov-088": {
+  "why": "Legal authority comes from the people through elections.",
+  "A": "Gun power is force, not legal authority.",
+  "B": "Economic power is not legal authority.",
+  "C": "Minority power is not a source."
+ },
+ "gov-089": {
+  "why": "The executive initiates most bills and sends them to the legislature.",
+  "A": "The House considers bills.",
+  "C": "The Senate considers bills.",
+  "D": "The judiciary interprets laws."
+ },
+ "gov-090": {
+  "why": "Democracies restrict participation by age, such as a minimum voting age.",
+  "A": "Religious restrictions are undemocratic.",
+  "C": "Sex restrictions are undemocratic.",
+  "D": "Class restrictions are undemocratic."
+ },
+ "gov-091": {
+  "why": "Disenfranchisement is denying someone the right to vote.",
+  "A": "Qualification is the opposite.",
+  "B": "This is disqualification of candidates.",
+  "D": "This is enfranchisement."
+ },
+ "gov-092": {
+  "why": "The right to life can be limited when a court sentences a convicted person to death.",
+  "A": "This is not a limitation.",
+  "C": "The executive does not limit it arbitrarily.",
+  "D": "Government cannot take life arbitrarily."
+ },
+ "gov-093": {
+  "why": "Tourism is not an agent of political socialisation.",
+  "B": "Mass media is an agent.",
+  "C": "Peer group is an agent.",
+  "D": "Universities are agents."
+ },
+ "gov-094": {
+  "why": "Political sovereignty belongs to the people (electorate).",
+  "B": "Government holds legal power on behalf of the people.",
+  "C": "The military does not hold it in a democracy.",
+  "D": "Parliament holds legal sovereignty."
+ },
+ "gov-095": {
+  "why": "The right to life is the foremost right; without it, other rights mean nothing.",
+  "A": "Religious freedom is important but comes after life.",
+  "B": "There is no such fundamental right.",
+  "D": "Privacy is a lesser right."
+ },
+ "gov-096": {
+  "why": "Aristocracy's merit is that the best and most able citizens govern.",
+  "A": "Military experience is not required.",
+  "C": "This describes oligarchy.",
+  "D": "This describes democracy."
+ },
+ "gov-097": {
+  "why": "Propaganda is a tool used to carry out foreign policy.",
+  "A": "Cultural integration is not a strategy.",
+  "B": "Elections are domestic.",
+  "C": "Representation is domestic."
+ },
+ "gov-098": {
+  "why": "SAP was introduced by the Babangida regime in 1986.",
+  "B": "Obasanjo was earlier.",
+  "C": "Buhari was earlier.",
+  "D": "Abacha came later."
+ },
+ "gov-099": {
+  "why": "ECOWAS operates through commissions, such as the ECOWAS Commission.",
+  "A": "There are councils, but the operating structure is commissions.",
+  "B": "Panels are not its structure.",
+  "C": "Committees are not its main structure."
+ },
+ "gov-100": {
+  "why": "Local governments lack trained staff more than the other tiers.",
+  "A": "The federal government has more trained staff.",
+  "B": "States have more trained staff.",
+  "C": "Regions no longer exist."
+ },
+ "gov-101": {
+  "why": "Sovereignty is the supreme power of a state.",
+  "A": "Authority is legitimate power.",
+  "B": "Power is the ability to influence.",
+  "D": "Legitimacy is acceptance."
+ },
+ "gov-102": {
+  "why": "A party's popularity rests on its manifesto: what it promises.",
+  "A": "The constitution is internal.",
+  "C": "Ideology matters, but voters judge the manifesto.",
+  "D": "Branches help reach."
+ },
+ "gov-103": {
+  "why": "A collegiate executive rotates leadership among members.",
+  "A": "Single executive is one leader.",
+  "B": "Dual executive has two.",
+  "C": "Multi executive is not the term."
+ },
+ "gov-104": {
+  "why": "A rigid constitution is written and hard to amend.",
+  "A": "Flexible means easy.",
+  "C": "Unwritten constitutions are usually flexible.",
+  "D": "It cannot be both."
+ },
+ "gov-105": {
+  "why": "The UN's political achievement is promoting international peace and security.",
+  "A": "Economic development is through agencies.",
+  "B": "Education is through UNESCO.",
+  "D": "Democracy is not its main aim."
+ },
+ "gov-106": {
+  "why": "The Clifford Constitution of 1922 introduced the elective principle.",
+  "A": "Richards was 1946.",
+  "B": "Macpherson was 1951.",
+  "C": "Lyttelton was 1954."
+ },
+ "gov-107": {
+  "why": "The Land Use Decree of 1978 vested land in each state government.",
+  "B": "The federal government holds land in the FCT only.",
+  "C": "Local governments handle rural land under the state.",
+  "D": "Chiefs lost control."
+ },
+ "gov-108": {
+  "why": "France gave Biafra moral support and supplies during the war.",
+  "A": "Britain supported Nigeria.",
+  "B": "The US was neutral.",
+  "C": "China gave little support."
+ },
+ "gov-109": {
+  "why": "Gowon created 12 states in 1967.",
+  "A": "There were 4 regions.",
+  "C": "19 states came in 1976.",
+  "D": "21 states came in 1987."
+ },
+ "gov-110": {
+  "why": "Decree 34 abolished federalism and made Nigeria unitary.",
+  "A": "It was not about poverty.",
+  "C": "This was a criticism, but the main issue was ending federalism.",
+  "D": "This is not the reason."
+ },
+ "gov-111": {
+  "why": "The Mid-Western Region was created in 1963.",
+  "A": "1961 is wrong.",
+  "B": "1962 is wrong.",
+  "D": "1964 is wrong."
+ },
+ "gov-112": {
+  "why": "Revenue allocation is a major and contentious issue in Nigerian federalism.",
+  "A": "Poverty is a general problem.",
+  "B": "Education is a general issue.",
+  "C": "Health is a general issue."
+ },
+ "gov-113": {
+  "why": "A constitution is a guide to how a country should be governed.",
+  "A": "It is not just paper.",
+  "C": "It covers more than leaders' duties.",
+  "D": "This is incomplete."
+ },
+ "gov-114": {
+  "why": "Rule of law means nobody is above the law and everyone is equal before it.",
+  "A": "This is part of it.",
+  "B": "This is part of it.",
+  "C": "This is false."
+ },
+ "gov-115": {
+  "why": "The United Kingdom uses the cabinet (parliamentary) system.",
+  "A": "France has a semi-presidential system.",
+  "C": "The US is presidential.",
+  "D": "The USSR was a one party state."
+ },
+ "gov-116": {
+  "why": "Lord Lugard introduced indirect rule in Northern Nigeria.",
+  "A": "Margery Perham wrote about it.",
+  "B": "Cameron reformed it in the 1930s.",
+  "D": "Richards came later."
+ },
+ "gov-117": {
+  "why": "Assimilation aimed to turn Africans into French people in culture and way of life.",
+  "A": "This is not the aim.",
+  "B": "Education was a tool.",
+  "D": "This is not the aim."
+ },
+ "gov-118": {
+  "why": "A state needs population, territory, government and sovereignty.",
+  "A": "These are institutions.",
+  "C": "These are tiers.",
+  "D": "These are institutions."
+ },
+ "gov-120": {
+  "why": "In 1914 Lugard amalgamated Northern and Southern Nigeria.",
+  "A": "British rule began earlier.",
+  "B": "World War I also began, but the Nigerian event is amalgamation.",
+  "D": "The railway was not completed then."
+ },
+ "gov-121": {
+  "why": "Oba Ovonramwen of Benin resisted the British and was deported to Calabar in 1897.",
+  "A": "Kosoko was removed from Lagos.",
+  "B": "Dosunmu ceded Lagos.",
+  "D": "Jaja was deported to the West Indies."
+ },
+ "gov-122": {
+  "why": "Warrant chiefs ran local administration for the British in the East.",
+  "B": "This is not their main function.",
+  "C": "This is not their main function.",
+  "D": "This was part of administration."
+ },
+ "gov-123": {
+  "why": "Lord Lugard was the first Governor-General of Nigeria (1914).",
+  "B": "Azikiwe was the first indigenous Governor-General.",
+  "C": "Robertson was the last colonial Governor-General.",
+  "D": "Ironsi was a military head of state."
+ },
+ "gov-124": {
+  "why": "Pressure groups try to influence decisions in their favour.",
+  "B": "This is not their role.",
+  "C": "They influence the public, but the main target is government.",
+  "D": "Bribery is illegal."
+ },
+ "gov-125": {
+  "why": "The OAU was formed on 25 May 1963.",
+  "A": "1946 is wrong.",
+  "B": "1956 is wrong.",
+  "C": "1960 is wrong."
+ },
+ "gov-126": {
+  "why": "Boutros Boutros-Ghali of Egypt was the first African UN Secretary General.",
+  "B": "Joe Garba was General Assembly president.",
+  "C": "Gambari was a UN official.",
+  "D": "Kofi Annan came after."
+ },
+ "gov-128": {
+  "why": "A state needs territory, population, sovereignty and government.",
+  "A": "Resources are not required.",
+  "B": "Police and army are not attributes.",
+  "D": "These are institutions."
+ },
+ "gov-129": {
+  "why": "Taking part in political and public affairs is political participation.",
+  "A": "Recognition is acceptance.",
+  "B": "Culture is shared attitudes.",
+  "D": "Socialisation is learning values."
+ },
+ "gov-130": {
+  "why": "Membership of a society is voluntary.",
+  "A": "It is not conventional.",
+  "B": "It is not compulsory.",
+  "D": "It is not constitutional."
+ },
+ "gov-131": {
+  "why": "In a democracy, the electorate is the political sovereign.",
+  "A": "The constitution is legally supreme.",
+  "B": "Parties seek power.",
+  "D": "The legislature holds legal power."
+ },
+ "gov-132": {
+  "why": "Monarchies pass the throne by heredity.",
+  "A": "Powers are not separated.",
+  "B": "The executive is not elected.",
+  "D": "The ruler serves for life."
+ },
+ "gov-133": {
+  "why": "With two chambers, bills are checked twice, making manipulation harder.",
+  "A": "Two chambers slow things down.",
+  "B": "They make passage harder.",
+  "C": "They make it more cumbersome."
+ },
+ "gov-134": {
+  "why": "The Supreme Court is the final interpreter of the Constitution.",
+  "B": "Magistrate courts are lower courts.",
+  "C": "High courts are below appeal.",
+  "D": "The Court of Appeal is below the Supreme Court."
+ },
+ "gov-135": {
+  "why": "A unitary system suits a small, homogenous country.",
+  "A": "Population density is not the factor.",
+  "B": "Army strength is not the factor.",
+  "C": "Economy is not the factor."
+ },
+ "gov-136": {
+  "why": "Morocco is a constitutional monarchy under a king.",
+  "A": "Uganda is a republic.",
+  "C": "Italy is a republic.",
+  "D": "Libya is not a monarchy."
+ },
+ "gov-137": {
+  "why": "Marxism (\"maxims\" is a misspelling) aims at a classless society.",
+  "A": "Conservatism keeps traditions.",
+  "B": "Feudalism is class based.",
+  "C": "Liberalism stresses freedom."
+ },
+ "gov-138": {
+  "why": "A flexible constitution is easily amended.",
+  "B": "Popularity is not the meaning.",
+  "C": "Knowledge is not the meaning.",
+  "D": "Authorship is not the meaning."
+ },
+ "gov-139": {
+  "why": "Judicial review lets courts check the other arms.",
+  "A": "Precedent is about earlier cases.",
+  "B": "Immunity protects judges.",
+  "D": "The code governs officials."
+ },
+ "gov-140": {
+  "why": "Military state governments made edicts; the federal military government made decrees.",
+  "A": "Decrees are federal.",
+  "B": "Bye-laws are local government laws.",
+  "D": "Acts are passed by parliaments."
+ },
+ "gov-141": {
+  "why": "Delegated power is exercised indirectly, through others.",
+  "B": "Devolution is a transfer of power.",
+  "C": "Direct use is not delegation.",
+  "D": "Coercion is force."
+ },
+ "gov-142": {
+  "why": "De jure sovereignty comes from law.",
+  "A": "Force gives de facto power.",
+  "C": "A grant is not the source.",
+  "D": "A treaty is not the source."
+ },
+ "gov-143": {
+  "why": "A state is people living under a common law in a definite territory.",
+  "B": "A community is smaller.",
+  "C": "A nation-state also shares one nationality.",
+  "D": "A nation is a people of common culture."
+ },
+ "gov-144": {
+  "why": "Political socialisation is the passing on of political values.",
+  "A": "This is party choice.",
+  "B": "This is a coup.",
+  "D": "This is a change of government."
+ },
+ "gov-145": {
+  "why": "For Aristotle, aristocracy is rule by the few for the good of all.",
+  "A": "Polyarchy is rule by many.",
+  "B": "Diarchy is rule by two.",
+  "D": "Autocracy is rule by one."
+ },
+ "gov-146": {
+  "why": "Gerontocracy is rule by the old.",
+  "A": "Theocracy is rule by religion.",
+  "B": "Monarchy is rule by a king.",
+  "D": "Feudalism is land based."
+ },
+ "gov-147": {
+  "why": "A commissioner, as part of the executive, implements laws.",
+  "A": "The legislature makes laws.",
+  "C": "Writing laws is drafting.",
+  "D": "Giving loans is not a duty."
+ },
+ "gov-148": {
+  "why": "Rule adjudication (settling disputes under the law) is the judiciary's function.",
+  "A": "The legislature makes rules.",
+  "C": "The executive applies rules.",
+  "D": "Government is too general."
+ },
+ "gov-149": {
+  "why": "Courts check the executive through judicial review.",
+  "A": "Motions are legislative.",
+  "B": "Delegated legislation is made by the executive.",
+  "C": "\"Judicial overview\" is not a term."
+ },
+ "gov-150": {
+  "why": "A unitary system tends to make government strong and stable.",
+  "B": "It is not free of controversy.",
+  "C": "This is a disadvantage.",
+  "D": "This is not guaranteed."
+ },
+ "gov-151": {
+  "why": "A president serves a fixed, limited term; parliamentary systems differ.",
+  "B": "Collective responsibility is parliamentary.",
+  "C": "Fusion is parliamentary.",
+  "D": "Powers are separated in a presidential system."
+ },
+ "gov-152": {
+  "why": "Socialism advocates fair sharing of wealth.",
+  "A": "Plutocracy favours the rich.",
+  "B": "Capitalism allows inequality.",
+  "C": "Aristocracy favours the best."
+ },
+ "gov-153": {
+  "why": "A constitution that is difficult to amend is rigid.",
+  "A": "Flexible is easy to amend.",
+  "C": "Written ones can be rigid or flexible.",
+  "D": "Unwritten ones are usually flexible."
+ },
+ "gov-154": {
+  "why": "Max Weber said the state is distinguished by its monopoly of the legitimate use of force (violence).",
+  "A": "Control is too general.",
+  "B": "Other groups also have power.",
+  "D": "Justice is a goal."
+ },
+ "gov-155": {
+  "why": "A state is an organised group within a definite territory.",
+  "B": "This is a society.",
+  "C": "A state is not a branch.",
+  "D": "Geography alone is not a state."
+ },
+ "gov-156": {
+  "why": "Political values are acquired through political socialisation.",
+  "A": "Re-orientation changes values.",
+  "B": "Campaigns seek votes.",
+  "D": "Indoctrination is forced teaching."
+ },
+ "gov-157": {
+  "why": "In a democracy, the electorate holds political sovereignty.",
+  "A": "The legislature holds legal sovereignty.",
+  "B": "Elites are not sovereign.",
+  "C": "The executive is not sovereign."
+ },
+ "gov-158": {
+  "why": "Granting amnesty (pardon) is a judicial power held by the executive.",
+  "B": "Implementing orders is executive.",
+  "C": "Ensuring obedience is executive.",
+  "D": "Appointing judges is administrative."
+ },
+ "gov-159": {
+  "why": "In a unitary system, supreme power rests with the central government.",
+  "A": "Federal systems share power.",
+  "B": "Confederal systems give power to members.",
+  "D": "Parliamentary describes executive relations."
+ },
+ "gov-160": {
+  "why": "In presidentialism, the president is ultimately responsible for executing laws.",
+  "A": "In parliamentarianism the cabinet shares responsibility.",
+  "C": "A dictatorship is not defined this way.",
+  "D": "Autocracy is rule by one, unchecked."
+ },
+ "gov-161": {
+  "why": "A bill is a draft law waiting for the legislature to consider and pass it.",
+  "A": "The executive may propose bills but does not pass them.",
+  "B": "A party caucus is a party meeting, not a law making body.",
+  "D": "The judiciary interprets laws after they are made."
+ },
+ "gov-162": {
+  "why": "Capitalism is based on private ownership of the means of production.",
+  "B": "Socialism favours state ownership.",
+  "C": "Communalism is shared community ownership.",
+  "D": "Communism abolishes private ownership."
+ },
+ "gov-163": {
+  "why": "Feudalism had two main classes: lords who owned land and serfs who worked it.",
+  "A": "Masses is a general term.",
+  "B": "Vassals were lesser lords under a king.",
+  "D": "Elite is a general term."
+ },
+ "gov-164": {
+  "why": "Britain's constitution is unwritten and can be changed by an ordinary Act of Parliament, so it is flexible.",
+  "A": "South Africa has a rigid written constitution.",
+  "C": "Benin Republic has a rigid written constitution.",
+  "D": "The US constitution is very rigid."
+ },
+ "gov-165": {
+  "why": "The rule of law limits power, so it is the opposite of absolute power.",
+  "A": "Equality before the law is part of the rule of law.",
+  "B": "Supremacy of the law is part of it.",
+  "C": "Limited power is what it promotes."
+ },
+ "gov-166": {
+  "why": "Separating powers among the arms of government prevents tyranny and protects rights.",
+  "A": "Fusing powers concentrates them.",
+  "B": "Incorporated is not the principle.",
+  "D": "Rotation is not the principle."
+ },
+ "gov-169": {
+  "why": "Sovereignty, supreme power, is vested in the state.",
+  "A": "The community is not the legal holder.",
+  "C": "The elite are not sovereign.",
+  "D": "The electorate holds political sovereignty, but the state holds sovereignty itself."
+ },
+ "gov-170": {
+  "why": "Popular consultation, letting people take part through elections and opinion, is a feature of democracy.",
+  "A": "Interdependence of states is international relations.",
+  "B": "This is a general duty of any government.",
+  "C": "Power lies with the majority, not minority parties."
+ },
+ "gov-171": {
+  "why": "Private ownership of production is central to capitalism.",
+  "A": "Fascism allows private firms but stresses state control.",
+  "B": "Feudalism is based on land held from lords.",
+  "D": "Communism rejects private ownership."
+ },
+ "gov-172": {
+  "why": "Feudalism is built on a hierarchy of land ownership: king, lords, vassals, serfs.",
+  "B": "Totalitarianism is total state control.",
+  "C": "Communism is collective ownership.",
+  "D": "Fascism is a nationalist dictatorship."
+ },
+ "gov-173": {
+  "why": "The executive makes rules and regulations under delegated powers, a quasi-legislative function.",
+  "A": "The judiciary interprets laws.",
+  "B": "Traditional institutions have no such constitutional role.",
+  "C": "The civil service advises and implements."
+ },
+ "gov-174": {
+  "why": "Because member states keep their sovereignty, a confederation tends to break up through secession.",
+  "A": "Authority is weak at the centre, not over-concentrated.",
+  "C": "Members have plenty of independence.",
+  "D": "A common currency is not the defining weakness."
+ },
+ "gov-175": {
+  "why": "Members of parliament report back to the constituencies that elected them.",
+  "B": "LG chairmen are not their electors.",
+  "C": "Traditional rulers are not their electors.",
+  "D": "Parties matter, but representatives answer to constituents."
+ },
+ "gov-176": {
+  "why": "Ghana is a unitary state.",
+  "A": "Nigeria is federal.",
+  "B": "India is federal.",
+  "C": "The USA is federal."
+ },
+ "gov-177": {
+  "why": "Ending a session of parliament by royal proclamation is prorogation.",
+  "A": "Expiration is the end of parliament's term.",
+  "C": "Adjournment is a short break decided by the house itself.",
+  "D": "Dissolution ends the parliament and leads to elections."
+ },
+ "gov-178": {
+  "why": "A nation-state is an independent, sovereign political unit.",
+  "A": "Liberation is freeing from control.",
+  "C": "Nationalism is a feeling or movement.",
+  "D": "Self-actualisation is personal fulfilment."
+ },
+ "gov-180": {
+  "why": "Aristocracy is rule by a few gifted or best people.",
+  "A": "Plutocracy is rule by the wealthy.",
+  "B": "Theocracy is rule by religious leaders.",
+  "C": "Gerontocracy is rule by the old."
+ },
+ "gov-181": {
+  "why": "A republic is headed by an elected citizen, not a hereditary ruler.",
+  "B": "Plutocracy is rule by the rich.",
+  "C": "An empire is ruled by an emperor.",
+  "D": "A monarchy is hereditary."
+ },
+ "gov-182": {
+  "why": "Modern democracy is representative: elected representatives rule on behalf of the people.",
+  "A": "Voting alone does not make a democracy.",
+  "B": "Direct rule by the majority is ancient direct democracy.",
+  "C": "Elite rule is oligarchy."
+ },
+ "gov-183": {
+  "why": "A vote of no confidence forces the government (executive) to resign or call an election.",
+  "B": "Distrust is the reason; resignation is the consequence.",
+  "C": "It is not a legal proceeding.",
+  "D": "There is no suspension."
+ },
+ "gov-184": {
+  "why": "The US legislature is Congress (Senate and House of Representatives).",
+  "B": "National Assembly is Nigeria's.",
+  "C": "Council is not the name.",
+  "D": "Parliament is Britain's."
+ },
+ "gov-186": {
+  "why": "In federations, the upper house gives each federating unit equal representation, like 3 senators per Nigerian state.",
+  "A": "Both houses check each other.",
+  "B": "Both houses check the executive.",
+  "C": "Age is not the reason."
+ },
+ "gov-187": {
+  "why": "In a confederation the component units are stronger than the centre.",
+  "A": "In a unitary system the centre is supreme.",
+  "B": "In a federation power is shared.",
+  "D": "Monarchy describes the head of state."
+ },
+ "gov-188": {
+  "why": "Fascism holds that the leader is above the constitution.",
+  "A": "This is the opposite.",
+  "B": "This is the opposite.",
+  "C": "This is the opposite."
+ },
+ "gov-189": {
+  "why": "In a cabinet system, executive power is exercised by the head of government (prime minister) and cabinet.",
+  "A": "A president is in presidential systems.",
+  "B": "The monarch is a ceremonial head of state.",
+  "C": "The party supports, but the head of government exercises power."
+ },
+ "gov-190": {
+  "why": "The presidential system best practises separation of powers.",
+  "A": "Monarchies concentrate power.",
+  "B": "Parliamentary systems fuse executive and legislature.",
+  "C": "Feudalism concentrates power."
+ },
+ "gov-191": {
+  "why": "The President appoints the Inspector General on the advice of the Nigeria Police Council.",
+  "B": "The Police Service Commission handles other appointments and discipline.",
+  "C": "The House does not advise.",
+  "D": "The Senate does not give this advice."
+ },
+ "gov-193": {
+  "why": "The six Africans in Lugard's Nigerian Council (1914) were nominated by the governor.",
+  "A": "The Queen did not nominate them.",
+  "B": "District officers did not nominate them.",
+  "C": "The people did not elect them."
+ },
+ "gov-194": {
+  "why": "In the Second Republic, the 1979 Constitution fixed the size of each House of Assembly (three times its seats in the House of Representatives).",
+  "A": "The electoral commission conducts elections.",
+  "B": "Parties do not set the size.",
+  "D": "Voters elect members, not the size."
+ },
+ "gov-195": {
+  "why": "Privatisation and commercialisation reduced the role of government ownership in business.",
+  "A": "They did not increase public utilities.",
+  "C": "Government revenue was meant to improve.",
+  "D": "This is a criticism, not the aim."
+ },
+ "gov-196": {
+  "why": "Fear of domination led to the Federal Character Commission to ensure fair spread of public appointments.",
+  "A": "Revenue formula is a different issue.",
+  "B": "The Civil Service Commission predates this concern.",
+  "C": "Rotation is a party arrangement."
+ },
+ "gov-197": {
+  "why": "The Okpara (eldest of a lineage) was the most senior elder in the Igbo council.",
+  "B": "Obi is a title or a family house.",
+  "C": "Eze is a title used in some areas.",
+  "D": "Ofo is the sacred staff of authority."
+ },
+ "gov-198": {
+  "why": "The immediate cause of the January 1966 coup was political instability, such as the Western Region crisis and the 1964 election crisis.",
+  "A": "Nepotism was a complaint, not the immediate cause.",
+  "C": "Military ambition is not the stated cause.",
+  "D": "Corruption was a reason given, but instability was immediate."
+ },
+ "gov-199": {
+  "why": "The Exclusive List is for the federal government only.",
+  "A": "Regions no longer exist.",
+  "B": "States share the Concurrent List.",
+  "C": "Local governments have the Fourth Schedule."
+ },
+ "gov-200": {
+  "why": "Fighting alongside Europeans in the war showed Nigerians that Europeans were not superior.",
+  "A": "This is not the lesson.",
+  "B": "This is not the lesson.",
+  "D": "This is not the lesson."
+ },
+ "gov-201": {
+  "why": "Constant government interference reduces efficiency of public corporations.",
+  "B": "Appointment at will is one form of interference.",
+  "C": "This is a lesser problem.",
+  "D": "This is not the main problem."
+ },
+ "gov-202": {
+  "why": "The National Judicial Council recommends people for appointment as federal judges.",
+  "A": "The Federal Judicial Service Commission advises the NJC.",
+  "B": "The Supreme Court does not nominate.",
+  "D": "The NBA is a lawyers' body."
+ },
+ "gov-203": {
+  "why": "Mozambique, a former Portuguese colony, joined the Commonwealth in 1995.",
+  "A": "Malaysia was British.",
+  "B": "Uganda was British.",
+  "D": "Jamaica was British."
+ },
+ "gov-204": {
+  "why": "OPEC was founded at the Baghdad Conference in 1960.",
+  "A": "Tripoli is wrong.",
+  "B": "Caracas is wrong.",
+  "C": "Riyadh is wrong."
+ },
+ "gov-205": {
+  "why": "ECOWAS's best known success has been in security, through ECOMOG peacekeeping in Liberia and Sierra Leone.",
+  "A": "Infrastructure progress is limited.",
+  "B": "Cultural integration is limited.",
+  "D": "Political unity is far off."
+ },
+ "gov-206": {
+  "why": "The UN has kept peace in Cyprus, Somalia and the former Yugoslavia.",
+  "A": "Singapore and South Africa did not host UN peacekeepers.",
+  "B": "Mexico did not.",
+  "D": "Nigeria and Botswana did not."
+ },
+ "gov-207": {
+  "why": "The Assembly of Heads of State and Government was the OAU's supreme organ.",
+  "A": "The Liberation Committee was a specialised body.",
+  "B": "The Council of Ministers was below the Assembly.",
+  "C": "The Commission handled disputes."
+ },
+ "gov-208": {
+  "why": "The civil service recruits and promotes by merit.",
+  "A": "Transparency is a value, not a defining feature.",
+  "B": "Patriotism is expected of all citizens.",
+  "D": "Quota is a political adjustment."
+ },
+ "gov-209": {
+  "why": "Aristotle saw oligarchy as a perverted form of rule, by a few for themselves rather than for all.",
+  "A": "Feudalism is a land system.",
+  "B": "Republicanism is not perverted.",
+  "C": "Monarchy is a pure form."
+ },
+ "gov-210": {
+  "why": "Britain has an unwritten constitution.",
+  "A": "Canada has a written one.",
+  "B": "India has a written one.",
+  "D": "France has a written one."
+ },
+ "gov-211": {
+  "why": "A fascist state allows only one party, the ruling party.",
+  "A": "There is a party.",
+  "B": "Rivals are not allowed.",
+  "D": "Opposition is banned."
+ },
+ "gov-212": {
+  "why": "The franchise is the right to vote and express electoral choice.",
+  "B": "Suffrage means the same, but franchise is keyed.",
+  "C": "Coat-tails is winning on another's popularity.",
+  "D": "A referendum is a vote on an issue."
+ },
+ "gov-214": {
+  "why": "Nigeria joins other developing countries to protect independence and promote development.",
+  "A": "This is not the aim.",
+  "B": "This is not the aim.",
+  "C": "This is a hope, not the basis."
+ },
+ "gov-215": {
+  "why": "Major General Joseph Garba was Nigeria's Permanent Representative at the UN.",
+  "A": "Aminu was an ambassador to the US.",
+  "C": "Akinyemi was foreign minister.",
+  "D": "Nwachukwu was foreign minister."
+ },
+ "gov-216": {
+  "why": "The Anglo-Nigerian Defence Pact made people doubt Nigeria's non-alignment.",
+  "B": "ECOWAS is regional.",
+  "C": "This did not cause criticism.",
+  "D": "This did not cause criticism."
+ },
+ "gov-217": {
+  "why": "NEPAD was adopted at the OAU summit in Lusaka in 2001.",
+  "B": "Tunis is wrong.",
+  "C": "Abuja is wrong.",
+  "D": "Cairo is wrong."
+ },
+ "gov-218": {
+  "why": "The Privy Council in London was the final court of appeal in colonial times.",
+  "A": "The appeal court was below it.",
+  "B": "The Supreme Court was below it.",
+  "C": "The High Court was below it."
+ },
+ "gov-219": {
+  "why": "The Igbo system was republican: decisions by elders and assemblies, not a king.",
+  "A": "It was not dictatorial.",
+  "B": "It had no kings in most areas.",
+  "D": "It was not authoritarian."
+ },
+ "gov-220": {
+  "why": "Military handovers are usually preceded by drafting a new constitution.",
+  "B": "Retirement is not the step.",
+  "C": "Universities are not related.",
+  "D": "Salaries are not related."
+ },
+ "gov-221": {
+  "why": "The British first used indirect rule in India.",
+  "A": "Ghana came later.",
+  "B": "Lugard used it in Nigeria later.",
+  "D": "Uganda came later."
+ },
+ "gov-222": {
+  "why": "After 1976, local governments could make and enforce bye-laws.",
+  "B": "Edicts are made by states.",
+  "C": "This is not granted.",
+  "D": "This is not granted."
+ },
+ "gov-223": {
+  "why": "The PRP's main aim was emancipation of the masses (talakawa).",
+  "A": "Welfare is general.",
+  "C": "Free education was a policy, not the main aim.",
+  "D": "Housing was not the main aim."
+ },
+ "gov-224": {
+  "why": "Acculturation, adopting French culture, was part of the French assimilation policy.",
+  "A": "Association allowed local cultures.",
+  "B": "Indirect rule kept local cultures.",
+  "D": "Direct rule is an administrative method."
+ },
+ "gov-225": {
+  "why": "The ECOWAS Court interprets ECOWAS treaties.",
+  "A": "Ratification is by states.",
+  "B": "It settles disputes, but interpretation is its function.",
+  "C": "Global treaties are not its role."
+ },
+ "gov-226": {
+  "why": "The presidency of the UN Security Council rotates monthly among members in alphabetical order.",
+  "A": "It is not by consensus.",
+  "C": "It is not elected.",
+  "D": "It is not selected."
+ },
+ "gov-228": {
+  "why": "ICJ judges serve nine year terms.",
+  "A": "Five years is wrong.",
+  "B": "Ten years is wrong.",
+  "C": "Four years is wrong."
+ },
+ "gov-229": {
+  "why": "The Conference of ministers is OPEC's highest decision making organ.",
+  "B": "The Special Fund gives aid.",
+  "C": "The Board of Governors manages.",
+  "D": "The Secretariat administers."
+ },
+ "gov-230": {
+  "why": "Missions between Commonwealth members are High Commissions.",
+  "A": "Legations are lower missions.",
+  "C": "Embassies are for non Commonwealth states.",
+  "D": "Consulates handle trade and citizens."
+ },
+ "gov-231": {
+  "why": "NEPAD was mainly promoted by Nigeria (Obasanjo), Senegal (Wade) and South Africa (Mbeki), with Algeria and Egypt.",
+  "A": "Kenya was not a main promoter.",
+  "C": "Ghana and Sierra Leone were not.",
+  "D": "Tanzania and Burkina Faso were not."
+ },
+ "gov-232": {
+  "why": "Nigeria's strong anti-apartheid stance made her a front line state.",
+  "A": "Decolonisation was linked, but apartheid was the issue.",
+  "B": "This is false.",
+  "C": "There was no such connection."
+ },
+ "gov-233": {
+  "why": "Nigeria's first UN peacekeeping mission was in the Congo in 1960.",
+  "A": "Angola came later.",
+  "B": "Lebanon came later.",
+  "C": "Chad was an OAU mission."
+ },
+ "gov-234": {
+  "why": "Cooperation among African states is a key determinant of Nigeria's foreign policy.",
+  "A": "External influence is not a determinant.",
+  "B": "World peace is an objective.",
+  "D": "Non-alignment is a principle."
+ },
+ "gov-235": {
+  "why": "Gowon was the first Nigerian chairman of the OAU (1973).",
+  "A": "Ironsi was not.",
+  "B": "Murtala was not.",
+  "D": "Balewa was not."
+ },
+ "gov-236": {
+  "why": "Under Murtala, Nigeria dropped its pro-West stance over decolonisation in Angola.",
+  "A": "Shagari came later.",
+  "B": "Shonekan came later.",
+  "D": "Ironsi was too brief."
+ },
+ "gov-237": {
+  "why": "The Authority of Heads of State and Government controls ECOWAS executive functions.",
+  "B": "The Secretary-General administers.",
+  "C": "The Council of Ministers advises.",
+  "D": "Commissions are technical."
+ },
+ "gov-238": {
+  "why": "South-South cooperation is among developing countries.",
+  "A": "It is not geographic.",
+  "B": "It is broader.",
+  "D": "It is broader."
+ },
+ "gov-240": {
+  "why": "The Bakassi dispute came from conflicting readings of the 1913 Anglo-German treaty and the 1975 Maroua Accord.",
+  "A": "The OAU did not decide it.",
+  "C": "ECOWAS did not decide it.",
+  "D": "The ICJ judgement (2002) settled the dispute; it did not cause it."
+ },
+ "gov-241": {
+  "why": "The OAU's main achievement was decolonising Africa.",
+  "A": "Poverty remains.",
+  "B": "Democracy was not achieved.",
+  "D": "Development lagged."
+ },
+ "gov-242": {
+  "why": "Creating a Ministry of Integration and Cooperation in Africa showed Africa was central to Nigeria's foreign policy.",
+  "B": "NIPSS is a policy institute.",
+  "C": "The Foreign Affairs ministry exists anyway.",
+  "D": "NIIA is a research body."
+ },
+ "gov-243": {
+  "why": "OPEC cannot punish members who exceed their quotas.",
+  "A": "This is not the weakness.",
+  "B": "This is not the weakness.",
+  "D": "This is not the weakness."
+ },
+ "gov-244": {
+  "why": "A Security Council resolution needs 9 of 15 votes, with no permanent member veto.",
+  "A": "One is not enough.",
+  "B": "Not all must vote yes, only none may veto.",
+  "D": "Three is not the rule."
+ },
+ "gov-245": {
+  "why": "Nigeria mediated the Ethiopia and Somalia dispute under the OAU.",
+  "A": "This is not it.",
+  "B": "This is not it.",
+  "C": "This is not it."
+ },
+ "gov-246": {
+  "why": "Nigeria cut diplomatic ties with France in 1961 over French atomic tests in the Sahara.",
+  "A": "The US did not test there.",
+  "C": "Germany did not test there.",
+  "D": "Canada did not test there."
+ },
+ "gov-247": {
+  "why": "Australia still has the British monarch as its head of state.",
+  "A": "Singapore is a republic.",
+  "B": "Ghana is a republic.",
+  "C": "India is a republic."
+ },
+ "gov-248": {
+  "why": "South-South cooperation aims to build economic understanding among Third World countries.",
+  "A": "Leadership in Africa is a separate aim.",
+  "B": "Non-alignment is a related policy, not the basis.",
+  "D": "This is not the main basis."
+ },
+ "gov-249": {
+  "why": "The permanent members are the US, Russia, France, Britain and China.",
+  "A": "Germany, Poland and Hungary are not permanent.",
+  "B": "Japan, Australia and Germany are not permanent.",
+  "C": "Japan is not permanent."
+ },
+ "gov-250": {
+  "why": "Joseph Garba was President of the UN General Assembly (1989 to 1990).",
+  "B": "Gambari was a UN official, not Assembly president.",
+  "C": "Mbanefo was a UN ambassador.",
+  "D": "Maitama Sule chaired a UN committee on apartheid."
+ },
+ "gov-251": {
+  "why": "Nigeria led ECOMOG operations in Liberia and Sierra Leone.",
+  "A": "Cote d'Ivoire was not an ECOMOG Nigerian mission.",
+  "C": "Guinea was not.",
+  "D": "Senegal was not."
+ },
+ "gov-253": {
+  "why": "Nigeria's ties with black communities abroad rest on shared cultural roots.",
+  "A": "This is not the basis.",
+  "B": "This is not the basis.",
+  "C": "This is not the basis."
+ },
+ "gov-254": {
+  "why": "The Treaty of Lagos (28 May 1975) created ECOWAS.",
+  "A": "This is not it.",
+  "B": "The Lagos Plan of Action was 1980.",
+  "D": "The ECA is a UN body from 1958."
+ },
+ "gov-255": {
+  "why": "Obasanjo (Nigeria), Gaddafi (Libya) and Mbeki (South Africa) led the change from OAU to AU.",
+  "A": "Kenya did not lead it.",
+  "B": "Algeria and Zambia did not lead it.",
+  "C": "Zambia did not lead it."
+ },
+ "gov-256": {
+  "why": "Ideological splits (radical vs moderate, East vs West) weakened the OAU.",
+  "A": "Language was managed.",
+  "B": "Funds were short, but ideology was the major problem.",
+  "C": "Diversity was not the major problem."
+ },
+ "gov-258": {
+  "why": "WHO is a specialised agency of the UN.",
+  "A": "The ICJ is a principal organ.",
+  "B": "The IOC is not a UN body.",
+  "C": "The General Assembly is a principal organ."
+ },
+ "gov-259": {
+  "why": "OPEC's Conference admits new members.",
+  "A": "There is no summit body for this.",
+  "B": "The Secretariat administers.",
+  "D": "The Board manages affairs."
+ },
+ "gov-260": {
+  "why": "In a parliamentary system, head of state and head of government are two different people.",
+  "A": "The inner cabinet is a group of ministers.",
+  "B": "One person holding both is presidential.",
+  "D": "The council is the cabinet."
+ },
+ "gov-261": {
+  "why": "Plutocracy is government by the wealthy.",
+  "B": "Oligarchy is rule by a few.",
+  "C": "Aristocracy is rule by the best.",
+  "D": "Democracy is rule by the people."
+ },
+ "gov-262": {
+  "why": "A collegial executive vests power in a committee, like Switzerland's Federal Council.",
+  "A": "A president is a single executive.",
+  "B": "A monarch is a single ruler.",
+  "D": "Parliament is the legislature."
+ },
+ "gov-263": {
+  "why": "Sovereignty gives the state supreme, unrestrained power over its citizens.",
+  "B": "Nationalism is a feeling.",
+  "C": "Self-determination is a people's right.",
+  "D": "Patriotism is love of country."
+ },
+ "gov-264": {
+  "why": "Impeachment removes a president in a presidential system.",
+  "B": "Judges are removed by other procedures.",
+  "C": "A prime minister is removed by a no confidence vote.",
+  "D": "Ministers are dismissed by the executive."
+ },
+ "gov-265": {
+  "why": "The legislature exercises oversight over the executive.",
+  "A": "The executive implements laws.",
+  "B": "The judiciary adjudicates.",
+  "C": "Decrees are military laws."
+ },
+ "gov-266": {
+  "why": "Politicising judicial appointments undermines judicial independence.",
+  "B": "This is a common arrangement.",
+  "C": "This is a check, not undermining.",
+  "D": "Salaries must come from government."
+ },
+ "gov-267": {
+  "why": "Every government makes public policy.",
+  "A": "Not all governments separate powers.",
+  "C": "Not all have independent courts.",
+  "D": "Some have unwritten constitutions."
+ },
+ "gov-268": {
+  "why": "A federal system suits a heterogeneous society.",
+  "A": "Quasi-federal is a weaker form.",
+  "C": "Confederal is too loose.",
+  "D": "Unitary suits homogenous societies."
+ },
+ "gov-269": {
+  "why": "Capitalism is based on individual ownership of the means of production.",
+  "A": "This describes a mixed economy.",
+  "C": "Fair distribution is socialist.",
+  "D": "This is too narrow."
+ },
+ "gov-270": {
+  "why": "Elections allow constitutional, peaceful change of government.",
+  "A": "Campaigns are part of elections.",
+  "B": "Recall is separate.",
+  "D": "This describes voting, not its significance."
+ },
+ "gov-271": {
+  "why": "Pressure groups seek to influence policy without capturing power.",
+  "A": "Communal groups are local.",
+  "B": "Trade unions are one type of pressure group.",
+  "C": "Political parties seek power."
+ },
+ "gov-272": {
+  "why": "Delegated legislation is needed when issues are technical and need experts.",
+  "A": "This is not the reason.",
+  "B": "Personal issues are not legislated.",
+  "D": "Recess is not the main reason."
+ },
+ "gov-273": {
+  "why": "A vocal minority may claim to speak for the majority.",
+  "A": "This is not a disadvantage of public opinion itself.",
+  "C": "Rumours are not the main disadvantage.",
+  "D": "Criticism is part of democracy."
+ },
+ "gov-274": {
+  "why": "A citizen has full political rights in the state.",
+  "B": "Religious rights belong to all residents.",
+  "C": "Citizens have more than social rights.",
+  "D": "Economic rights are not exclusive."
+ },
+ "gov-276": {
+  "why": "The electoral commission (INEC) delimits constituencies in Nigeria.",
+  "A": "The National Assembly approves.",
+  "B": "Parties do not.",
+  "C": "Nigeria's boundary commission deals with boundaries between states and countries."
+ },
+ "gov-277": {
+  "why": "The civil service is organised as a hierarchy.",
+  "A": "It is not lateral.",
+  "B": "Merit governs recruitment, not structure.",
+  "C": "Patronage is opposed to the civil service."
+ },
+ "gov-278": {
+  "why": "In multi-party systems, governments are often coalitions.",
+  "A": "One party rarely wins outright.",
+  "B": "Not all parties join.",
+  "D": "The top party may lack a majority."
+ },
+ "gov-279": {
+  "why": "Entry to the administrative cadre requires a first university degree.",
+  "A": "This is learned on the job.",
+  "C": "This is not required.",
+  "D": "This is not the entry route."
+ },
+ "gov-280": {
+  "why": "The highest court finally interprets a federal constitution.",
+  "A": "The head of state does not interpret.",
+  "B": "The council of state advises.",
+  "C": "The legislature makes laws."
+ },
+ "gov-281": {
+  "why": "Pressure groups and parties differ in objective: parties seek power, pressure groups seek influence.",
+  "A": "Both seek members.",
+  "C": "Voting is not the difference.",
+  "D": "Both can have ideologies."
+ },
+ "gov-282": {
+  "why": "Proportional representation gives seats according to share of total votes.",
+  "A": "Gender is not the basis.",
+  "B": "Area is the basis of single member constituencies.",
+  "C": "Economy is not the basis."
+ },
+ "gov-283": {
+  "why": "Strict separation is hard because powers overlap and are partly fused in practice.",
+  "A": "Delegation is a separate issue.",
+  "B": "Centralisation is a separate issue.",
+  "D": "Separated powers is the principle itself."
+ },
+ "gov-284": {
+  "why": "Power is coercive; influence is persuasive.",
+  "A": "This is reversed.",
+  "B": "Influence is not harmful by nature.",
+  "D": "This is not the distinction."
+ },
+ "gov-285": {
+  "why": "A standing committee is permanent, with fixed (statutory) responsibilities.",
+  "A": "This is a literal misreading.",
+  "C": "Ad hoc committees are temporary.",
+  "D": "All committees have legislators."
+ },
+ "gov-286": {
+  "why": "Courts check unconstitutional acts through judicial review.",
+  "A": "Recall is by voters.",
+  "C": "No confidence is parliamentary.",
+  "D": "Impeachment is legislative."
+ },
+ "gov-287": {
+  "why": "A confederation's central organ is made up of politicians nominated by member states.",
+  "A": "Technocrats are not the members.",
+  "B": "They are not directly elected.",
+  "D": "Pressure groups are not members."
+ },
+ "gov-288": {
+  "why": "A parliamentary system follows majority rule: the majority party forms government.",
+  "A": "Organs are fused, not separated.",
+  "B": "Bicameralism is not required.",
+  "C": "Impeachment is presidential."
+ },
+ "gov-289": {
+  "why": "Authoritarian governments are centralised.",
+  "A": "They are not consensual.",
+  "B": "They can be personal, but centralisation is the key feature.",
+  "D": "They are not decentralised."
+ },
+ "gov-290": {
+  "why": "Marx argued capitalist profit is surplus value taken from workers' labour.",
+  "B": "Marx did not say this.",
+  "C": "Marx argued the opposite.",
+  "D": "Marx argued the opposite."
+ },
+ "gov-291": {
+  "why": "A constitution needing a referendum to amend is rigid.",
+  "B": "Unwritten ones are usually flexible.",
+  "C": "Flexible ones are easy to amend.",
+  "D": "Written describes form."
+ },
+ "gov-292": {
+  "why": "A constitution is the source of authority for exercising power.",
+  "A": "This is a minor use.",
+  "B": "This is a minor use.",
+  "D": "This is a minor use."
+ },
+ "gov-293": {
+  "why": "An executive veto of a bill is an example of checks and balances.",
+  "A": "Probity is honesty.",
+  "B": "Separation of powers divides powers; the veto checks them.",
+  "C": "Collective responsibility is cabinet unity."
+ },
+ "gov-294": {
+  "why": "A bill is a proposal before the legislature.",
+  "A": "A motion is different.",
+  "B": "A rejected motion is not a bill.",
+  "D": "A passed bill becomes law."
+ },
+ "gov-295": {
+  "why": "Two chambers prevent hasty, ill-considered bills.",
+  "A": "Two chambers cost more.",
+  "B": "This is not an advantage.",
+  "C": "Two chambers take longer."
+ },
+ "gov-296": {
+  "why": "Nationality is not a feature of a state; a state needs government, sovereignty, territory and population.",
+  "A": "Government is a feature.",
+  "C": "Sovereignty is a feature.",
+  "D": "Territory is a feature."
+ },
+ "gov-297": {
+  "why": "Free and fair elections establish legitimacy.",
+  "A": "Federal character is about balance.",
+  "B": "Funding does not create legitimacy.",
+  "D": "Appointments do not create legitimacy."
+ },
+ "gov-298": {
+  "why": "The UN was founded in 1945.",
+  "A": "1919 was the League of Nations.",
+  "B": "1935 is wrong.",
+  "C": "1939 is when WWII began."
+ },
+ "gov-299": {
+  "why": "A state is an organised people in a definite territory with a sovereign government.",
+  "A": "This omits key features.",
+  "B": "This omits people and government.",
+  "C": "This omits territory."
+ },
+ "gov-300": {
+  "why": "An electoral commission must be independent of government control.",
+  "A": "Party funding would bias it.",
+  "B": "This is not required.",
+  "C": "This is not required."
+ },
+ "gov-301": {
+  "why": "Collective responsibility is essential to parliamentary systems.",
+  "A": "Diarchy is dual rule.",
+  "B": "Federal describes power sharing.",
+  "D": "Presidential ministers answer individually."
+ },
+ "gov-302": {
+  "why": "The Chick Commission on revenue allocation was in 1953.",
+  "A": "1946 was Phillipson.",
+  "B": "1951 was Hicks-Phillipson.",
+  "D": "1957 was Raisman."
+ },
+ "gov-303": {
+  "why": "The Okpara presided over the Igbo council of elders.",
+  "A": "Eze is a title in some areas.",
+  "B": "Obi is a title or house.",
+  "D": "Onowu is a title."
+ },
+ "gov-304": {
+  "why": "INEC is headed by a Chairman.",
+  "A": "There is a secretary, but not the head.",
+  "C": "Resident Electoral Commissioners are in states.",
+  "D": "Presiding officers run polling units."
+ },
+ "gov-306": {
+  "why": "ECOWAS was formed on 28 May 1975.",
+  "B": "The date is wrong.",
+  "C": "The month is wrong.",
+  "D": "The month is wrong."
+ },
+ "gov-307": {
+  "why": "Revenue allocation shares national wealth among the levels of government.",
+  "A": "This is vague.",
+  "C": "This leaves out federal and local.",
+  "D": "This leaves out states."
+ },
+ "gov-308": {
+  "why": "The first military coup in Nigeria was in January 1966.",
+  "A": "1960 was independence.",
+  "B": "1962 had the Western crisis.",
+  "C": "1963 was the republic."
+ },
+ "gov-309": {
+  "why": "To contest an election in Nigeria, a candidate must belong to a political party.",
+  "A": "Campaign groups are not required.",
+  "B": "Civil society is not required.",
+  "C": "Membership of the Assembly is not required."
+ },
+ "gov-310": {
+  "why": "Military rule rests on coercive authority (force).",
+  "A": "Charismatic rests on personality.",
+  "C": "Delegated is passed down.",
+  "D": "Legal rests on law."
+ },
+ "gov-311": {
+  "why": "Government makes, executes and interprets laws for the state.",
+  "A": "This is one task.",
+  "B": "This is the judiciary.",
+  "D": "This is the electoral body."
+ },
+ "gov-312": {
+  "why": "Political authority is the legitimate right to exercise power.",
+  "B": "This is power.",
+  "C": "This is a citizen's right.",
+  "D": "This is a citizen's right."
+ },
+ "gov-313": {
+  "why": "Rule of law means legality and impartiality.",
+  "B": "This is absolutism.",
+  "C": "Immunity is a different idea.",
+  "D": "This is administration."
+ },
+ "gov-314": {
+  "why": "Free speech can be limited when it threatens state security.",
+  "A": "Loyalty to a party is not a valid limit.",
+  "B": "Exposing wrongdoing is protected.",
+  "D": "Embarrassment is not a valid limit."
+ },
+ "gov-315": {
+  "why": "In a federation power is shared between the centre and coordinate units (states).",
+  "A": "Local authorities are not the federating units.",
+  "B": "The centre also has power.",
+  "C": "Regions are one type of unit."
+ },
+ "gov-317": {
+  "why": "In a presidential system, ministers are individually responsible to the president.",
+  "B": "The Senate confirms, but does not hold them responsible.",
+  "C": "Collective responsibility is parliamentary.",
+  "D": "They are not answerable to voters directly."
+ },
+ "gov-318": {
+  "why": "Collective responsibility means ministers publicly defend cabinet decisions whatever their private views.",
+  "A": "Views can be expressed in cabinet.",
+  "C": "This is incomplete.",
+  "D": "This is a separate idea."
+ },
+ "gov-319": {
+  "why": "Government manages the affairs of the state.",
+  "A": "It serves more than rulers.",
+  "B": "It serves citizens, not just aliens.",
+  "C": "The civil service is part of government."
+ },
+ "gov-320": {
+  "why": "The judiciary interprets the law.",
+  "A": "The executive implements.",
+  "B": "The legislature makes laws.",
+  "C": "This is not its role."
+ },
+ "gov-321": {
+  "why": "The prerogative of mercy belonged to the head of state (Governor-General, later President), not the Prime Minister. That is the false description.",
+  "A": "He was first among equals.",
+  "B": "He presided over cabinet.",
+  "C": "He was head of government."
+ },
+ "gov-322": {
+  "why": "Civil disobedience is not government.",
+  "A": "Government is an institution.",
+  "B": "Government is the process of ruling.",
+  "C": "Government exercises power."
+ },
+ "gov-323": {
+  "why": "Governing means making and implementing policies.",
+  "A": "These are outside government.",
+  "B": "This is one act.",
+  "C": "This is partial."
+ },
+ "gov-324": {
+  "why": "An unwritten constitution is not contained in a single document.",
+  "A": "Parts are written.",
+  "B": "It also includes statutes and cases.",
+  "D": "It is not a draft."
+ }
+}

@@ -1,0 +1,2660 @@
+{
+ "acc-001": {
+  "why": "Spent = imprest − closing balance = 1,250 − 235 = ₦1,015. Other expenses = 1,015 − 655 stationery = ₦360.",
+  "A": "₦305 is not 1,015 − 655.",
+  "B": "₦355 is a subtraction error.",
+  "C": "₦350 is a subtraction error."
+ },
+ "acc-002": {
+  "why": "Ordinary shareholders vote at general meetings; preference shareholders usually do not.",
+  "B": "On winding up, preference shareholders are paid before ordinary shareholders.",
+  "C": "Both receive dividends; preference dividends come first.",
+  "D": "Both are members of the company."
+ },
+ "acc-003": {
+  "why": "Buying shares in another company for cash: debit Investment account, credit Cash.",
+  "A": "No shares are issued by the purchaser; cash is paid.",
+  "B": "Shares bought as an investment are not purchases of goods.",
+  "C": "This is wrong on both sides."
+ },
+ "acc-004": {
+  "why": "A receipts and payments account records all cash received and paid in the year, whatever period it relates to. An income and expenditure account includes only income and expenses of that year (accruals basis).",
+  "A": "Both can be shown in T form.",
+  "C": "Who keeps it is not the difference.",
+  "D": "Neither is a ledger account in this sense."
+ },
+ "acc-005": {
+  "why": "Payments = opening + receipts − closing = 15,200 + 36,000 − 18,400 = ₦32,800.",
+  "B": "₦29,200 is not the correct balance.",
+  "C": "₦19,600 is not the correct balance.",
+  "D": "₦17,800 is not the correct balance."
+ },
+ "acc-006": {
+  "why": "Closing cost = opening − disposals + additions. So 3,100,000 = opening − 900,000 + 100,000, giving opening = ₦3,900,000.",
+  "A": "₦2,900,000 adds the disposal instead of subtracting.",
+  "C": "₦3,800,000 ignores the additions.",
+  "D": "₦4,000,000 ignores the additions in the other direction."
+ },
+ "acc-007": {
+  "why": "Closing provision = opening − provision on disposals + charge. 300,000 = 350,000 − 150,000 + charge, so charge = ₦100,000.",
+  "A": "₦250,000 ignores the opening balance.",
+  "C": "₦150,000 is the provision on disposals.",
+  "D": "₦450,000 adds instead of subtracting."
+ },
+ "acc-008": {
+  "why": "Selling a bill to a bank before maturity for less than face value is discounting.",
+  "B": "\"Cashed\" is not the term.",
+  "C": "Acceptance is the drawee agreeing to pay.",
+  "D": "Surrendered is not the term."
+ },
+ "acc-009": {
+  "why": "Converting single entry starts with a statement of affairs to find opening capital.",
+  "B": "A suspense account holds trial balance differences.",
+  "C": "A trial balance needs double entry records first.",
+  "D": "A realisation account is used on dissolution."
+ },
+ "acc-010": {
+  "why": "Profit from a club's trading activity is carried to the income and expenditure account as income.",
+  "A": "The receipts and payments account is a cash summary.",
+  "B": "The statement of affairs shows opening capital.",
+  "C": "The balance sheet shows assets and liabilities."
+ },
+ "acc-011": {
+  "why": "For a property developer, selling buildings is its normal trade, so it is a revenue receipt.",
+  "A": "It is not miscellaneous.",
+  "B": "Capital receipts come from selling fixed assets.",
+  "D": "Windfall receipts are unexpected gains."
+ },
+ "acc-012": {
+  "why": "Overheads are grouped as production, selling, distribution and administration.",
+  "A": "Material is a direct cost.",
+  "B": "Wages may be direct.",
+  "C": "Material is a direct cost."
+ },
+ "acc-013": {
+  "why": "Share capital = 1,000,000 × GH¢2 = GH¢2,000,000. Dividend = 10% × 2,000,000 = GH¢200,000.",
+  "A": "GH¢10,000 is wrong.",
+  "C": "GH¢100,000 uses GH¢1 per share.",
+  "D": "GH¢20,000 is wrong."
+ },
+ "acc-014": {
+  "why": "Book value at disposal = proceeds − profit = 45,000 − 7,500 = 37,500. Accumulated depreciation = 150,000 − 37,500 = ₦112,500.",
+  "B": "₦105,000 = 150,000 − 45,000, ignoring the profit.",
+  "C": "₦97,500 adds the profit wrongly.",
+  "D": "₦37,500 is the book value."
+ },
+ "acc-015": {
+  "why": "Registered, authorised and nominal capital all mean the maximum in the memorandum. Issued capital is the part actually issued.",
+  "A": "This is another name for it.",
+  "C": "This is another name for it.",
+  "D": "This is another name for it."
+ },
+ "acc-016": {
+  "why": "Shares issued below nominal value are issued at a discount.",
+  "B": "At face value means at nominal value.",
+  "C": "Cumulative describes preference dividends.",
+  "D": "Premium means above nominal value."
+ },
+ "acc-017": {
+  "why": "Goods taken by the owner for private use are drawings.",
+  "B": "It is not a loan.",
+  "C": "Stock is reduced, but the entry is drawings.",
+  "D": "No sale is made."
+ },
+ "acc-018": {
+  "why": "Discount received is income, credited to profit and loss.",
+  "B": "The trading account takes sales and purchases.",
+  "C": "The appropriation account shares profit.",
+  "D": "Expenses are debited; this is income."
+ },
+ "acc-019": {
+  "why": "A below the line item is one not provided for in the current year's budget.",
+  "A": "This is not the meaning.",
+  "C": "This is not the meaning.",
+  "D": "Budgeted items are above the line."
+ },
+ "acc-020": {
+  "why": "Prime cost is direct costs only. Depreciation of factory equipment is a factory overhead.",
+  "B": "Direct expenses are prime cost.",
+  "C": "Raw materials are prime cost.",
+  "D": "Carriage on raw materials is prime cost."
+ },
+ "acc-021": {
+  "why": "Government accounts are mainly kept on a cash basis.",
+  "A": "Accruals are used in business.",
+  "C": "Government traditionally does not depreciate assets.",
+  "D": "Government does not aim at profit."
+ },
+ "acc-022": {
+  "why": "Overdraft −190,000 + deposit 400,000 = 210,000 in credit (favourable).",
+  "A": "The account is no longer overdrawn.",
+  "B": "This adds the overdraft.",
+  "C": "This adds both."
+ },
+ "acc-023": {
+  "why": "Capital receipts come from selling fixed assets like motor vehicles.",
+  "A": "Debtor receipts are revenue.",
+  "B": "Stock sales are revenue.",
+  "C": "Trading receipts are revenue."
+ },
+ "acc-024": {
+  "why": "Royalties paid per unit produced are direct expenses, part of prime cost.",
+  "A": "Factory rent is overhead.",
+  "B": "Depreciation is overhead.",
+  "C": "Electricity is overhead."
+ },
+ "acc-025": {
+  "why": "Under the realisation concept, revenue is recognised when goods pass to the customer.",
+  "A": "Matching links expenses to revenue.",
+  "B": "Materiality is about significance.",
+  "C": "Consistency is using the same methods."
+ },
+ "acc-026": {
+  "why": "Rent is shared between departments by the floor area each occupies.",
+  "A": "Sales volume is used for selling costs.",
+  "C": "Purchases is not a basis for rent.",
+  "D": "Staff numbers are used for welfare costs."
+ },
+ "acc-027": {
+  "why": "Recording government finances is public sector accounting.",
+  "A": "Cost accounting deals with product costs.",
+  "B": "Management accounting aids business decisions.",
+  "D": "Financial accounting reports on businesses."
+ },
+ "acc-028": {
+  "why": "Prudence says do not anticipate profits; recognise losses early.",
+  "B": "Going concern assumes the business continues.",
+  "C": "Consistency means same methods each year.",
+  "D": "Dual aspect is double entry."
+ },
+ "acc-029": {
+  "why": "A wrong addition affects one side only, so the trial balance does not agree.",
+  "A": "Error of principle: both sides still equal.",
+  "B": "Error of omission: no effect on balance.",
+  "D": "Error of commission: totals still agree."
+ },
+ "acc-030": {
+  "why": "The imprest system is for meeting small items of expenditure.",
+  "A": "It does not make profit.",
+  "B": "It does not reward the holder.",
+  "D": "It does not ease final accounts directly."
+ },
+ "acc-031": {
+  "why": "Assets − liabilities = capital.",
+  "B": "Premium is an excess over nominal value.",
+  "C": "Bonus is a share issue or payment.",
+  "D": "A provision is an amount set aside."
+ },
+ "acc-032": {
+  "why": "Credit purchases are first recorded in the purchases day book.",
+  "A": "The cash book records cash.",
+  "B": "The journal proper records unusual items.",
+  "C": "The sales day book records credit sales."
+ },
+ "acc-034": {
+  "why": "A company can raise long term funds by issuing debentures.",
+  "A": "A cheque is a payment order.",
+  "B": "Accumulated fund is for non-profit bodies.",
+  "C": "Consolidated fund is government."
+ },
+ "acc-037": {
+  "why": "Paying cash to John: debit John, credit Cash.",
+  "A": "Payment was in cash, not by bank.",
+  "B": "Debtors is not credited.",
+  "D": "Capital is not affected."
+ },
+ "acc-038": {
+  "why": "Posting a commission expense (nominal) to debtors (personal) is an error of principle: wrong class of account.",
+  "A": "\"Commission\" error is wrong account of the same class.",
+  "C": "Original entry is a wrong amount.",
+  "D": "Compensation is two errors cancelling."
+ },
+ "acc-039": {
+  "why": "Share premium is a capital reserve with a credit balance. The others are expenses (debit).",
+  "B": "Rent and rates is a debit.",
+  "C": "Returns inwards is a debit.",
+  "D": "Advertising is a debit."
+ },
+ "acc-040": {
+  "why": "Money allocated to each head and sub-head is called a vote.",
+  "A": "Allocation is a general word.",
+  "B": "Imprest is a petty cash advance.",
+  "D": "Float is small cash."
+ },
+ "acc-042": {
+  "why": "A trial balance difference is put in a suspense account until found.",
+  "A": "Control accounts check ledgers.",
+  "B": "The appropriation account shares profit.",
+  "C": "Profit and loss records income and expenses."
+ },
+ "acc-043": {
+  "why": "A set off between sales and purchase ledgers is a contra entry.",
+  "A": "Brought forward is a balance.",
+  "C": "Direct transfer is not the term.",
+  "D": "Bad debt is a loss."
+ },
+ "acc-044": {
+  "why": "Rent accrued (owed) at year end is a current liability.",
+  "A": "Prepaid rent would be an asset.",
+  "B": "It is not a fixed asset.",
+  "D": "It is not capital."
+ },
+ "acc-045": {
+  "why": "Suppliers' (creditors') accounts are kept in the purchases ledger.",
+  "A": "The private ledger holds capital and drawings.",
+  "C": "The nominal ledger holds income and expenses.",
+  "D": "The general ledger holds others."
+ },
+ "acc-046": {
+  "why": "Of these, drawings is the impersonal account kept in the nominal (general) ledger.",
+  "A": "Debtors are in the sales ledger.",
+  "C": "Creditors are in the purchases ledger.",
+  "D": "Machinery is a real account."
+ },
+ "acc-047": {
+  "why": "A USB flash drive stores data and can be used to move data in and out.",
+  "A": "The CPU processes data.",
+  "B": "A keyboard is input only.",
+  "D": "A monitor is output only."
+ },
+ "acc-048": {
+  "why": "Free shares given to existing shareholders are a bonus issue.",
+  "A": "Accrued is not an issue type.",
+  "B": "Premium is a price above par.",
+  "C": "Floating is not the term."
+ },
+ "acc-049": {
+  "why": "A paying in slip is used to deposit into an account.",
+  "B": "A cheque book is for withdrawals.",
+  "C": "A pass book records savings transactions.",
+  "D": "A credit card is for spending."
+ },
+ "acc-050": {
+  "why": "Debenture holders are lenders, so they earn interest.",
+  "A": "Bonus shares go to shareholders.",
+  "C": "Net profit belongs to owners.",
+  "D": "Dividends go to shareholders."
+ },
+ "acc-051": {
+  "why": "A prospectus invites the public to subscribe for shares.",
+  "A": "Registration is with the Registrar.",
+  "B": "Liquidation is closing.",
+  "C": "Redemption is buying back."
+ },
+ "acc-052": {
+  "why": "Branch accounts help prevent fraud and waste; they do not allow it.",
+  "B": "This is a benefit.",
+  "C": "This is a benefit.",
+  "D": "This is a benefit."
+ },
+ "acc-053": {
+  "why": "A three column cash book is used when there are cash discounts.",
+  "A": "Trade discounts are not recorded in books.",
+  "B": "Cash is just one column.",
+  "C": "Bank is just one column."
+ },
+ "acc-054": {
+  "why": "A provisional general warrant authorises spending before the Appropriation Act is passed.",
+  "A": "Contingencies fund is for emergencies.",
+  "B": "Reserved expenditure needs no warrant.",
+  "C": "The annual general warrant comes after the Act."
+ },
+ "acc-055": {
+  "why": "Carriage outwards is a selling expense in profit and loss, not the trading account.",
+  "A": "Carriage inwards is in trading.",
+  "B": "Opening stock is in trading.",
+  "D": "Sales is in trading."
+ },
+ "acc-056": {
+  "why": "Sales = closing debtors + cash received + bad debts + discount allowed − opening debtors = 1,500 + 8,500 + 350 + 500 − 4,000 = ₦6,850. Discount received belongs to creditors.",
+  "B": "₦6,650 leaves out something.",
+  "C": "₦3,850 is wrong.",
+  "D": "₦1,550 is wrong."
+ },
+ "acc-057": {
+  "why": "The accounting equation: Assets = Liabilities + Equity.",
+  "A": "This is not the equation.",
+  "B": "This is wrong.",
+  "D": "This is wrong."
+ },
+ "acc-058": {
+  "why": "The part of profit paid to shareholders is dividends.",
+  "A": "A rights issue sells new shares.",
+  "B": "A bonus is free shares.",
+  "D": "A public issue offers shares."
+ },
+ "acc-059": {
+  "why": "Dissolution expenses: debit Realisation account, credit Cash.",
+  "A": "This is wrong.",
+  "B": "This is wrong.",
+  "D": "This is wrong."
+ },
+ "acc-060": {
+  "why": "Non-profit bodies do not issue ordinary shares. They get donations, subscriptions and entrance fees.",
+  "B": "Donations are a source.",
+  "C": "Subscriptions are a source.",
+  "D": "Entrance fees are a source."
+ },
+ "acc-061": {
+  "why": "The pay in slip is the source document for money paid into the bank.",
+  "A": "An invoice is for sales.",
+  "B": "A credit note is for returns.",
+  "C": "A cheque book is for payments."
+ },
+ "acc-062": {
+  "why": "Cost of sales = 2,600 + 4,000 + 500 = 7,100 (no closing stock). Gross profit = 9,000 − 7,100 = 1,900. Net profit = 1,900 − 500 = ₦1,400.",
+  "A": "₦4,000 is purchases.",
+  "B": "₦4,500 is wrong.",
+  "C": "₦5,000 is wrong."
+ },
+ "acc-063": {
+  "why": "Subscriptions received in advance are owed to members as service, so a current liability.",
+  "A": "It is not a fixed asset.",
+  "B": "It is short term.",
+  "C": "It is not an asset."
+ },
+ "acc-064": {
+  "why": "Bank balance = cash book − uncredited cheques + unpresented cheques = 5,467 − 4,410 + 19,404 = ₦20,461.",
+  "B": "₦21,091 is wrong.",
+  "C": "₦21,109 is wrong.",
+  "D": "₦19,021 is wrong."
+ },
+ "acc-065": {
+  "why": "The branch debits purchases (goods from head office) and credits head office.",
+  "A": "Sales are not debited.",
+  "B": "Requisition is not an account.",
+  "C": "Issue is not an account."
+ },
+ "acc-067": {
+  "why": "Creditors control credit side: credit purchases and cash refunds received from suppliers (that increase what we owe).",
+  "A": "Debit notes reduce creditors (debit side).",
+  "C": "Debit notes are debit side.",
+  "D": "Dishonoured cheques here relate to debtors."
+ },
+ "acc-068": {
+  "why": "A receipts and payments account records payments, does not separate capital and revenue, and is like a summarised cash book. It does not record arrears.",
+  "A": "II is also a feature.",
+  "B": "I is not a feature.",
+  "D": "I is not a feature."
+ },
+ "acc-069": {
+  "why": "The Consolidated Revenue Fund pays for government's operations.",
+  "A": "This is not the fund.",
+  "C": "This is not the fund.",
+  "D": "This is not the fund."
+ },
+ "acc-070": {
+  "why": "Paying cash into bank reduces cash and increases bank.",
+  "A": "This is reversed.",
+  "C": "Bank rises.",
+  "D": "Cash falls."
+ },
+ "acc-071": {
+  "why": "A credit note is a source document, not a subsidiary book.",
+  "A": "This is a subsidiary book.",
+  "B": "This is a subsidiary book.",
+  "D": "This is a subsidiary book."
+ },
+ "acc-072": {
+  "why": "Increase in assets is debited; increase in capital is credited.",
+  "A": "Capital increases are credited.",
+  "B": "Asset increases are debited.",
+  "D": "This is reversed."
+ },
+ "acc-073": {
+  "why": "The simplest single entry is a day book listing transactions in date order.",
+  "A": "This is close but not keyed.",
+  "B": "This is a fuller version.",
+  "C": "This is a fuller version."
+ },
+ "acc-074": {
+  "why": "In a non-profit body, surplus is added to the accumulated fund.",
+  "B": "Profit and loss is for businesses.",
+  "C": "It is not an asset.",
+  "D": "It is not a liability."
+ },
+ "acc-075": {
+  "why": "Current assets = 50 + 1,250 + 4,880 + 1,750 = 7,930. Less creditors 2,150 = ₦5,780.",
+  "B": "₦570 is wrong.",
+  "C": "₦6,580 is wrong.",
+  "D": "₦7,930 is current assets before liabilities."
+ },
+ "acc-076": {
+  "why": "Net working capital = current assets − current liabilities = 110 − 20 = ₦90.",
+  "B": "₦70 is wrong.",
+  "C": "₦100 is wrong.",
+  "D": "₦80 is wrong."
+ },
+ "acc-079": {
+  "why": "Bank signatories are set by board resolution, not in the memorandum or articles.",
+  "A": "Objects are in the memorandum.",
+  "B": "Location is in the memorandum.",
+  "D": "Directors' powers are in the articles."
+ },
+ "acc-080": {
+  "why": "Dishonoured cheques put the debt back, so they are debited in the sales ledger control.",
+  "A": "Receipts are credits.",
+  "C": "Discount allowed is a credit.",
+  "D": "Bills receivable are credits."
+ },
+ "acc-081": {
+  "why": "The deed's key term is the profit and loss sharing ratio.",
+  "A": "Loan interest is in the Partnership Act default.",
+  "B": "A deed is written.",
+  "C": "Inheritance is not the key point."
+ },
+ "acc-082": {
+  "why": "Rent paid by cheque: debit Rent, credit Bank.",
+  "B": "Samson's own account is not used.",
+  "C": "This is reversed.",
+  "D": "This is wrong."
+ },
+ "acc-083": {
+  "why": "Annual depreciation = (343 − 28) ÷ 3 = 105. After two years: 343 − 210 = ₦133m.",
+  "A": "₦63m is wrong.",
+  "C": "₦36m is wrong.",
+  "D": "₦28m is residual value."
+ },
+ "acc-084": {
+  "why": "Gross margin 20% means cost of sales is 80% of sales: 0.8 × 10,600 = ₦8,480.",
+  "A": "₦4,800 is wrong.",
+  "C": "₦2,320 is wrong.",
+  "D": "₦9,900 is wrong."
+ },
+ "acc-085": {
+  "why": "Departmental accounts show the performance of each division.",
+  "A": "They show each part, not just the whole.",
+  "B": "They do not show prices.",
+  "C": "Unit cost is costing."
+ },
+ "acc-086": {
+  "why": "In a non-profit body, a surplus (income over expenditure) is added to the accumulated fund.",
+  "A": "Non-profit bodies use an accumulated fund, not capital.",
+  "C": "They have no capital account.",
+  "D": "A deficit, not a surplus, is deducted."
+ },
+ "acc-087": {
+  "why": "Stock valuation sets the cost of closing stock at the end of the period, which decides cost of sales and profit.",
+  "A": "Stock has nothing to do with debtors and creditors.",
+  "C": "Opening stock comes from last year's closing figure.",
+  "D": "Purchases are taken from the books, not from valuation."
+ },
+ "acc-088": {
+  "why": "The folio column holds page references linking entries between books.",
+  "B": "Particulars are in their own column.",
+  "C": "Account titles head each account.",
+  "D": "Folios are used on both sides."
+ },
+ "acc-090": {
+  "why": "Gross profit found in the branch adjustment account is transferred to the branch profit and loss account.",
+  "A": "The adjustment account already works out gross profit.",
+  "B": "Receipts and payments is for clubs.",
+  "D": "Income and expenditure is for clubs."
+ },
+ "acc-091": {
+  "why": "The sales ledger control account totals all debtors' accounts.",
+  "A": "Investors are not in the sales ledger.",
+  "B": "Creditors are in the purchases ledger control.",
+  "C": "Shareholders are in the share register."
+ },
+ "acc-092": {
+  "why": "When prices rise, LIFO charges the latest (higher) costs to sales, matching current costs with current revenue.",
+  "B": "A simple average lags behind price rises.",
+  "C": "FIFO charges older, cheaper costs.",
+  "D": "A weighted average lags behind price rises."
+ },
+ "acc-093": {
+  "why": "Ordinary shareholders do not get a fixed rate of dividend; that right belongs to preference shareholders.",
+  "B": "Ordinary shareholders vote.",
+  "C": "They elect directors.",
+  "D": "They have rights to new issues."
+ },
+ "acc-094": {
+  "why": "Government funds include technical, special trust and commercial funds.",
+  "B": "Personal advances is not a fund of this kind.",
+  "C": "These are not the funds named.",
+  "D": "These are not the funds named."
+ },
+ "acc-095": {
+  "why": "Overheads = 1,600 + 650 + 695 + 726 + 1,235 + 350 = ₦5,256.",
+  "A": "₦4,485 leaves some items out.",
+  "B": "₦6,085 is a wrong total.",
+  "C": "₦6,556 is a wrong total."
+ },
+ "acc-096": {
+  "why": "A surplus is added to the accumulated fund.",
+  "A": "It is not a current asset.",
+  "B": "Profit and loss is for businesses.",
+  "D": "It is not a liability."
+ },
+ "acc-097": {
+  "why": "Carriage outwards is a selling cost, so it is shared in proportion to each department's sales (turnover).",
+  "A": "Carriage inwards goes with purchases.",
+  "C": "Discount received goes with purchases.",
+  "D": "Returns outwards go with purchases."
+ },
+ "acc-098": {
+  "why": "Credit sales = closing debtors + receipts − opening debtors = 15,000 + 255,000 − 25,000 = ₦245,000.",
+  "B": "₦215,000 is a wrong total.",
+  "C": "₦295,000 adds the opening balance.",
+  "D": "₦265,000 is a wrong total."
+ },
+ "acc-100": {
+  "why": "Department B's share of depreciation = 40% × 1,000 = ₦400. That is also 1,000 − 600.",
+  "A": "₦500 is half.",
+  "B": "₦300 is wrong.",
+  "D": "₦600 is Department A's share."
+ },
+ "acc-101": {
+  "why": "Accrual accounting records income when earned and expenses when incurred.",
+  "B": "Cash accounting records only when cash moves.",
+  "C": "Fund accounting groups resources into funds.",
+  "D": "Commitment accounting records orders placed."
+ },
+ "acc-102": {
+  "why": "Materiality allows small items like stationery to be expensed even if used for a long time.",
+  "A": "Entity separates the owner from the business.",
+  "B": "Accruals matches income and costs to periods.",
+  "C": "Realisation is about when revenue counts."
+ },
+ "acc-103": {
+  "why": "Only the bank overdraft is a credit balance: ₦2,000. Cash and furniture are debits.",
+  "A": "₦4,000 is the furniture.",
+  "B": "₦6,000 adds the debit balances.",
+  "D": "₦8,000 adds everything."
+ },
+ "acc-104": {
+  "why": "Premises and land are fixed assets.",
+  "B": "Creditors are a liability.",
+  "C": "Cash in hand is a current asset.",
+  "D": "Loans are liabilities."
+ },
+ "acc-105": {
+  "why": "Cash at bank and cash in hand are current assets.",
+  "A": "Creditors are a liability.",
+  "C": "Land is a fixed asset.",
+  "D": "Premises are fixed; creditors are a liability."
+ },
+ "acc-106": {
+  "why": "The premium is 50k on each of 750,000 shares = ₦375,000, credited to share premium (received with application and allotment).",
+  "A": "₦187,500 is half the premium.",
+  "B": "Share premium is credited, not debited.",
+  "C": "Share premium is credited, not debited."
+ },
+ "acc-107": {
+  "why": "Final call = 25k × 750,000 = ₦187,500. The call account is debited and the 12% preference share capital account is credited.",
+  "A": "These are preference shares, not ordinary shares.",
+  "C": "₦375,000 is two calls.",
+  "D": "Bank is debited when the money comes in, later."
+ },
+ "acc-108": {
+  "why": "In rising prices, LIFO charges the newest (dearest) stock to sales, so cost of goods sold is higher.",
+  "B": "Closing stock is valued at older, lower costs.",
+  "C": "A higher cost of sales means lower gross profit.",
+  "D": "Lower profit means lower tax."
+ },
+ "acc-109": {
+  "why": "Departmental accounts show how much each department contributes to profit.",
+  "A": "This is a detail, not the main aim.",
+  "B": "This has nothing to do with departmental accounts.",
+  "C": "This has nothing to do with departmental accounts."
+ },
+ "acc-110": {
+  "why": "The memorandum, the articles and the other incorporation documents are all filed with the Registrar.",
+  "B": "Other documents are also required.",
+  "C": "The articles are also required.",
+  "D": "The memorandum is also required."
+ },
+ "acc-111": {
+  "why": "Issued capital is the part of authorised capital actually issued and taken up (subscribed).",
+  "A": "Shares are not just for directors.",
+  "B": "Authorised capital is the maximum.",
+  "D": "A certificate is evidence of holding."
+ },
+ "acc-112": {
+  "why": "Admitting a new partner ends the old partnership and starts a new one.",
+  "A": "A change of office does not dissolve it.",
+  "B": "Buying assets does not dissolve it.",
+  "D": "A manager who is not a partner does not affect it."
+ },
+ "acc-113": {
+  "why": "Source documents are the original records: invoices, debit notes, receipts.",
+  "A": "Journals and ledgers are books of account.",
+  "C": "The cash book is a book of account.",
+  "D": "The cash book is a book of account."
+ },
+ "acc-114": {
+  "why": "Under the entity concept, the owner and the business are treated as separate.",
+  "B": "They are not partners.",
+  "C": "They are separate.",
+  "D": "This is vague."
+ },
+ "acc-115": {
+  "why": "Debits: 59,410 + 20,000 + 2,500 + 90 + 6,500 = 88,500. Credits: 50,000 + 38,500 = 88,500. Each column totals ₦88,500.",
+  "A": "₦38,500 is sales only.",
+  "B": "₦147,910 adds both sides.",
+  "C": "₦85,800 is a wrong total."
+ },
+ "acc-116": {
+  "why": "Cost of goods sold = opening stock + purchases + carriage in − closing stock. 740,700 = 98,800 + 706,000 + 17,500 − closing, so closing stock = ₦81,600.",
+  "A": "₦69,300 is wrong.",
+  "C": "₦81,300 is a small slip.",
+  "D": "₦106,400 is wrong."
+ },
+ "acc-117": {
+  "why": "Net profit = gross profit + discount received − expenses. So gross profit = 121,600 + 526,000 − 9,650 = ₦637,950.",
+  "B": "₦628,300 subtracts the discount twice.",
+  "C": "₦647,600 adds the discount instead of subtracting it.",
+  "D": "₦106,400 is wrong."
+ },
+ "acc-118": {
+  "why": "Leaving one account out of the list makes one column short, so the totals disagree. The others leave both sides equal.",
+  "A": "Omitting whole transactions leaves both sides equal.",
+  "B": "This is correct posting.",
+  "D": "Omitting both entries leaves the totals equal."
+ },
+ "acc-119": {
+  "why": "List price = 10 × 500 = 5,000. Less 5% trade discount = 4,750. Cash discount = 12% × 4,750 = ₦570, recorded as discount received. Trade discount is not recorded.",
+  "A": "₦250 is the trade discount, which is not recorded.",
+  "C": "₦850 adds both discounts.",
+  "D": "₦600 is 12% of the list price."
+ },
+ "acc-120": {
+  "why": "Cost of goods sold (bakery) = 800 + 2,450 + 675 wages − 940 = ₦2,985. Bakery wages are a production cost.",
+  "A": "₦3,925 is wrong.",
+  "B": "₦3,250 is wrong.",
+  "D": "₦2,575 leaves out the wages and adds stock wrongly."
+ },
+ "acc-122": {
+  "why": "Accounts payable (creditors) are liabilities.",
+  "A": "Equity is the owners' share.",
+  "B": "They are not assets.",
+  "C": "Capital is the owners' share."
+ },
+ "acc-123": {
+  "why": "Period 1: 500 − 200 − 250 = ₦50 left.",
+  "A": "₦450 is what was spent.",
+  "B": "₦300 is wrong.",
+  "D": "₦200 is the stamps."
+ },
+ "acc-124": {
+  "why": "Period 2 starts with 50 + 450 = 500. After spending 350, ₦150 is left, so the cashier must get ₦350 to restore the ₦500 imprest.",
+  "A": "₦150 is the balance left.",
+  "C": "₦250 is wrong.",
+  "D": "₦500 is the full imprest."
+ },
+ "acc-125": {
+  "why": "Accruals accounting records debtors and creditors (amounts owed); cash accounting does not.",
+  "A": "Cash is in both.",
+  "B": "Cash is in both.",
+  "C": "Cash is in both."
+ },
+ "acc-126": {
+  "why": "Subscriptions in arrears (owed by members) are a current asset.",
+  "A": "They are not a cost.",
+  "C": "They are not a liability.",
+  "D": "Subscriptions in advance are the liability."
+ },
+ "acc-127": {
+  "why": "Bookkeeping gives a permanent record of all financial transactions.",
+  "A": "It records the past.",
+  "B": "It does not accept blame.",
+  "D": "It uses double entry."
+ },
+ "acc-128": {
+  "why": "Capital = total assets − liabilities = (2,000 + 4,000) − 1,200 − 2,000 = ₦2,800.",
+  "B": "₦9,400 adds everything.",
+  "C": "₦3,400 ignores the loan.",
+  "D": "₦6,000 is total assets."
+ },
+ "acc-129": {
+  "why": "Working capital = 2,000 − 1,200 = ₦800.",
+  "A": "₦1,800 is wrong.",
+  "C": "₦2,600 is wrong.",
+  "D": "₦600 is wrong."
+ },
+ "acc-130": {
+  "why": "Interest credited by the bank appears on the statement but not yet in the cash book, so the bank balance is higher.",
+  "A": "Commission reduces the bank balance.",
+  "C": "Direct withdrawals reduce it.",
+  "D": "Direct payments reduce it."
+ },
+ "acc-131": {
+  "why": "In head office books, goods sent are debited to the branch current account.",
+  "B": "The head office account is in the branch books.",
+  "C": "Same.",
+  "D": "The branch is debited."
+ },
+ "acc-132": {
+  "why": "Transactions are posted to the ledger following the double entry principle.",
+  "A": "Concepts guide treatment.",
+  "B": "Source documents provide the data.",
+  "D": "Data collection is not a principle."
+ },
+ "acc-133": {
+  "why": "Rent paid by cheque: debit Rent, credit Bank.",
+  "A": "One side must be credit.",
+  "B": "This is reversed.",
+  "D": "Mr Roi's own account is not used."
+ },
+ "acc-134": {
+  "why": "A ledger account records all transactions of one class.",
+  "A": "Double entry is the system.",
+  "C": "The cash book is one ledger.",
+  "D": "The petty cash book is a subsidiary book."
+ },
+ "acc-135": {
+  "why": "Double entry produces a trial balance, making final accounts easier to prepare.",
+  "B": "It does not increase assets.",
+  "C": "This describes a cash book.",
+  "D": "It does not pay out cash."
+ },
+ "acc-136": {
+  "why": "Accounts are classified as personal and impersonal (real and nominal).",
+  "A": "These are kinds of transactions.",
+  "B": "This is not the classification.",
+  "C": "Private accounts are part of personal accounts."
+ },
+ "acc-137": {
+  "why": "Credit purchase: debit Purchases ₦150,000, credit Tosanwumi International ₦150,000.",
+  "A": "This is reversed.",
+  "C": "There is no \"credit account\".",
+  "D": "This is wrong."
+ },
+ "acc-138": {
+  "why": "When wages are not split into production and office, they go to profit and loss.",
+  "B": "Only \"wages\" for production go to trading.",
+  "C": "Expenses are not in the balance sheet.",
+  "D": "The wages account is closed off to P and L."
+ },
+ "acc-139": {
+  "why": "Gross profit = 233,000 − 170,000 = 63,000. 63,000 ÷ 233,000 = 27.0%.",
+  "A": "2.70% is a decimal slip.",
+  "B": "0.27% is a decimal slip.",
+  "D": "29.80% is wrong."
+ },
+ "acc-140": {
+  "why": "Expenses = 16,800 + 15,000 + 6,200 = 38,000. Net profit as % of expenses = 25,000 ÷ 38,000 = 65.8%.",
+  "A": "60% is wrong.",
+  "B": "25% is wrong.",
+  "C": "13% is wrong."
+ },
+ "acc-141": {
+  "why": "Cost of sales = 7,000 + 60,000 − 12,000 = 55,000. A margin of 1/3 means cost is 2/3 of sales, so sales = 55,000 × 3 ÷ 2 = ₦82,500.",
+  "A": "₦55,000 is cost of sales.",
+  "C": "₦27,500 is gross profit.",
+  "D": "₦50,000 is wrong."
+ },
+ "acc-142": {
+  "why": "Paid up capital = 100,000 called − 20,000 owed = ₦80,000.",
+  "A": "₦70,000 is wrong.",
+  "C": "₦220,000 is wrong.",
+  "D": "₦120,000 is wrong."
+ },
+ "acc-143": {
+  "why": "Unissued = 200,000 authorised − 100,000 issued = ₦100,000.",
+  "A": "₦310,000 is wrong.",
+  "B": "₦200,000 is authorised.",
+  "C": "₦210,000 is wrong."
+ },
+ "acc-145": {
+  "why": "Retained profits are a revenue reserve: they can be distributed.",
+  "B": "Capital reserves cannot be paid as dividend.",
+  "C": "A general reserve is one kind of revenue reserve; retained profit is the broader example asked.",
+  "D": "Loan capital is borrowed."
+ },
+ "acc-147": {
+  "why": "Interest on Ade's capital = 5% × 6,000 = ₦300.",
+  "A": "₦250 is Ojo's.",
+  "B": "₦200 is Sam's.",
+  "D": "₦400 is wrong."
+ },
+ "acc-149": {
+  "why": "Provision for bad debts is not entered in the sales ledger control account. The others are.",
+  "A": "Bad debts appear.",
+  "B": "Discounts and returns appear.",
+  "C": "Bad debts and returns appear."
+ },
+ "acc-150": {
+  "why": "Raw materials used = opening 32,160 + purchases 145,000 + carriage 7,000 − closing 29,640 = ₦154,520.",
+  "B": "₦53,000 is wrong.",
+  "C": "₦150,000 is wrong.",
+  "D": "₦152,120 leaves out part of the carriage."
+ },
+ "acc-151": {
+  "why": "Capital employed = total assets − current liabilities = 22,000 − 7,000 = ₦15,000.",
+  "A": "₦7,000 is payables.",
+  "B": "₦10,000 is fixed assets.",
+  "C": "₦22,000 is total assets."
+ },
+ "acc-152": {
+  "why": "Advertising helps sell products, so it is charged to the sales department.",
+  "B": "Production makes goods.",
+  "C": "Purchasing buys inputs.",
+  "D": "Administration runs the office."
+ },
+ "acc-153": {
+  "why": "Acid test = (current assets − stock) ÷ current liabilities = (6,000 + 8,000) ÷ (9,000 + 5,000) = 14,000 ÷ 14,000 = 1:1.",
+  "B": "2:3 is wrong.",
+  "C": "1:2 is wrong.",
+  "D": "3:2 is wrong."
+ },
+ "acc-155": {
+  "why": "The Auditor General checks that public spending follows approved guidelines.",
+  "A": "The Accountant General keeps the accounts.",
+  "B": "The Finance Minister sets policy.",
+  "D": "Permanent secretaries spend votes."
+ },
+ "acc-156": {
+  "why": "Goods available = opening stock + purchases + carriage − returns = 32,000 + 40,000 + 1,000 − 2,000 = ₦71,000.",
+  "A": "₦20,500 is wrong.",
+  "C": "₦28,000 is wrong.",
+  "D": "₦27,000 is wrong."
+ },
+ "acc-157": {
+  "why": "Cost of goods sold = 71,000 − 9,000 closing stock = ₦62,000.",
+  "A": "₦61,000 is wrong.",
+  "C": "₦58,000 is wrong.",
+  "D": "₦57,000 is wrong."
+ },
+ "acc-158": {
+  "why": "An amount called but unpaid by the due date is a call in arrears.",
+  "A": "Calls in advance are paid early.",
+  "C": "Forfeiture is taking back shares.",
+  "D": "Shares are the units."
+ },
+ "acc-159": {
+  "why": "If goodwill is not kept in the books, it is written off against partners: debit partners' capital, credit goodwill.",
+  "A": "This creates goodwill.",
+  "B": "No cash is involved.",
+  "C": "No cash is involved."
+ },
+ "acc-161": {
+  "why": "In head office books, goods sent are debited to the branch current account.",
+  "B": "The head office account is kept in the branch books.",
+  "C": "Head office does not credit its own account.",
+  "D": "The branch account is debited."
+ },
+ "acc-162": {
+  "why": "Price paid above net assets is goodwill, debited to the goodwill account.",
+  "A": "Cash is credited.",
+  "B": "This is not a purchase of goods.",
+  "D": "This is not a sale."
+ },
+ "acc-163": {
+  "why": "Branch gross profit from the adjustment account is transferred to the branch profit and loss account.",
+  "A": "This is for clubs.",
+  "C": "This is for clubs.",
+  "D": "Gross profit is already worked out."
+ },
+ "acc-164": {
+  "why": "After Ade leaves, Tony and Rose keep their ratio 2:1.",
+  "A": "1:1 ignores their ratio.",
+  "B": "3:6 is wrong.",
+  "D": "2:6 is wrong."
+ },
+ "acc-165": {
+  "why": "Calls received in advance are owed back to shareholders until called, so shown as a liability.",
+  "A": "They are not an asset.",
+  "B": "They are not an asset.",
+  "D": "This term is not used."
+ },
+ "acc-166": {
+  "why": "Adjustments find the true expenses incurred and income earned for the year.",
+  "A": "This is not the purpose.",
+  "B": "Provisions are one part.",
+  "C": "This is cash basis."
+ },
+ "acc-167": {
+  "why": "Branches are dependent, independent or foreign. \"Single branch\" is not a type.",
+  "A": "This is a type.",
+  "B": "This is a type.",
+  "C": "This is a type."
+ },
+ "acc-169": {
+  "why": "Interest on partners' loans is an expense deducted before profit. Salaries, interest on capital and drawings are appropriations.",
+  "A": "This is an appropriation.",
+  "B": "This is an appropriation.",
+  "D": "Drawings are not expenses."
+ },
+ "acc-170": {
+  "why": "Cash = 28,500 − 12,000 rent − 15,000 purchases + 8,200 sales − 500 wages = ₦9,200.",
+  "A": "₦22,800 is wrong.",
+  "C": "₦800 is wrong.",
+  "D": "₦21,200 is wrong."
+ },
+ "acc-171": {
+  "why": "Goodwill is the amount a new partner pays the old partners for the reputation and customers they have built up.",
+  "A": "A bonus is an extra payment, not the term for this.",
+  "C": "\"Premium\" is sometimes used loosely, but the accounting term is goodwill.",
+  "D": "A commission is paid to an agent for making sales."
+ },
+ "acc-173": {
+  "why": "A profit making company raises its capital by issuing shares.",
+  "A": "Subscriptions fund clubs and societies.",
+  "C": "Donations fund non profit bodies.",
+  "D": "Gifts are not a capital source for a business."
+ },
+ "acc-174": {
+  "why": "The appropriation account shares a partnership's net profit among the partners in their profit sharing ratio.",
+  "A": "The trading account works out gross profit.",
+  "C": "The balance sheet shows assets and liabilities.",
+  "D": "The profit and loss account works out net profit before it is shared."
+ },
+ "acc-175": {
+  "why": "Depreciation of office machines is an administrative expense, so it goes to the profit and loss account, not the manufacturing account.",
+  "A": "The trading account covers sales and cost of goods sold.",
+  "B": "The appropriation account shares out profit.",
+  "C": "The balance sheet shows accumulated depreciation, not the year's charge."
+ },
+ "acc-176": {
+  "why": "The credit side of the purchases ledger control account holds credit purchases, cash refunds from suppliers and our cheques that were dishonoured, because each increases what we owe.",
+  "A": "A debit note issued (returns outwards) reduces creditors, so it is a debit.",
+  "B": "The debit note is a debit entry.",
+  "C": "This leaves out cash refunds, which are also credits."
+ },
+ "acc-177": {
+  "why": "Starting from the cash book balance, you add unpresented cheques and items the bank has credited but the cash book has not (dividends, credit transfers). Uncredited cheques are subtracted, not added.",
+  "A": "Unpresented cheques are added.",
+  "B": "Dividends received by the bank are added.",
+  "D": "Credit transfers are added."
+ },
+ "acc-178": {
+  "why": "Net profit = gross profit − bad debts − discount allowed + discount received = 5,000 − 350 − 500 + 1,000 = ₦5,150.",
+  "A": "₦4,350 forgets to add discount received.",
+  "B": "₦6,000 adds discount received but leaves out the expenses.",
+  "D": "₦4,000 subtracts discount received instead of adding it."
+ },
+ "acc-179": {
+  "why": "The Contingencies Fund is set aside for urgent and unforeseen government spending.",
+  "A": "A general reserve is kept by companies from profits.",
+  "B": "The Consolidated Revenue Fund is the main government account.",
+  "D": "A special fund is set up for a particular purpose."
+ },
+ "acc-180": {
+  "why": "When prices are rising, LIFO charges the latest (higher) costs to cost of goods sold, matching current costs with current revenue.",
+  "B": "Weighted average smooths prices rather than matching current costs.",
+  "C": "FIFO charges older, cheaper costs and overstates profit when prices rise.",
+  "D": "Simple average ignores quantities."
+ },
+ "acc-181": {
+  "why": "Returns inwards are recorded in the sales returns journal (returns inwards book).",
+  "A": "The sales day book records credit sales.",
+  "C": "The purchases day book records credit purchases.",
+  "D": "The cash book records cash and bank transactions."
+ },
+ "acc-182": {
+  "why": "A contra entry appears on both sides of the cash book, such as cash paid into the bank.",
+  "A": "Original entry means recording in books of prime entry.",
+  "C": "Prime entry is the same idea.",
+  "D": "\"Contract entry\" is not a term."
+ },
+ "acc-183": {
+  "why": "A transaction file holds the period's transactions, which are used to update master files.",
+  "A": "Assets and liabilities are kept in master records.",
+  "B": "This is too narrow.",
+  "D": "Decision making uses reports, not the transaction file itself."
+ },
+ "acc-184": {
+  "why": "Information is useful only if it is relevant to the user's decision.",
+  "A": "Complexity makes data harder to use.",
+  "B": "Data can be useful whether or not it is numerical.",
+  "D": "Data can be useful whether or not it is descriptive."
+ },
+ "acc-185": {
+  "why": "A partnership changes when it is dissolved, amalgamated, or when the profit sharing ratio changes. An increase in intangible assets does not change the partnership.",
+  "A": "IV is not a change in the partnership.",
+  "B": "This leaves out amalgamation.",
+  "D": "IV is not a change, and II is missing."
+ },
+ "acc-186": {
+  "why": "A provisional general warrant authorises spending at the start of the year before the appropriation bill is approved.",
+  "B": "The annual general warrant is issued after the budget is approved.",
+  "C": "A reserved expenditure warrant covers statutory items.",
+  "D": "The contingencies fund covers emergencies."
+ },
+ "acc-187": {
+  "why": "Ordinary shares are issued by companies, not non profit organisations.",
+  "A": "Entrance fees are a club income.",
+  "B": "Subscriptions are a club income.",
+  "D": "Donations are a club income."
+ },
+ "acc-188": {
+  "why": "Cost of goods sold = 2,600 + 4,000 + 500 = 7,100 (no closing stock is given). Gross profit = 9,000 − 7,100 = 1,900. Net profit = 1,900 − 500 carriage outwards = ₦1,400.",
+  "A": "₦4,000 is just the purchases.",
+  "B": "₦4,500 ignores opening stock.",
+  "C": "₦5,000 is not supported by the figures."
+ },
+ "acc-189": {
+  "why": "Salaries owed (in arrears) are an accrued expense, shown as a current liability.",
+  "A": "Money owed by the business is not an asset.",
+  "C": "It is not a fixed asset.",
+  "D": "It is due within the year, so it is not long term."
+ },
+ "acc-190": {
+  "why": "Net assets = 190,000 + 170,000 + 60,000 − 50,000 = 370,000. Goodwill = 400,000 − 370,000 = ₦30,000.",
+  "A": "₦110,000 does not come from the figures.",
+  "B": "₦80,000 forgets to deduct the liabilities.",
+  "C": "₦90,000 does not come from the figures."
+ },
+ "acc-193": {
+  "why": "Capital = assets − liabilities = 190,500 − 14,000 − 8,000 = ₦168,500.",
+  "A": "₦184,000 subtracts the wrong amounts.",
+  "B": "₦196,500 adds instead of subtracting.",
+  "C": "₦212,000 adds the liabilities."
+ },
+ "acc-194": {
+  "why": "Cost of goods sold for K = 2,500 + 120,000 − 3,000 = 119,500. Gross profit = 180,000 − 119,500 = ₦60,500.",
+  "A": "₦60,700 has an arithmetic slip.",
+  "B": "₦23,500 does not come from K's figures.",
+  "D": "₦82,500 is not K's gross profit."
+ },
+ "acc-195": {
+  "why": "Gross profit margin (gross profit ÷ sales) shows how efficiently sales cover the cost of goods sold.",
+  "A": "ROCE compares profit with capital employed.",
+  "C": "Net profit margin uses net profit, after all expenses.",
+  "D": "Return on equity compares profit with shareholders' funds."
+ },
+ "acc-196": {
+  "why": "The bank statement and bank debit notes tell the firm directly about its transactions with the bank.",
+  "B": "The cheque book and cash book are the firm's own records.",
+  "C": "Stubs and slips are the firm's own copies.",
+  "D": "Payslips and invoices are not bank documents."
+ },
+ "acc-197": {
+  "why": "Overstating expenses in the profit and loss account makes net profit smaller than it should be (understated).",
+  "A": "Opening stock is not affected.",
+  "C": "More expenses lower profit, not raise it.",
+  "D": "Opening stock is not affected."
+ },
+ "acc-198": {
+  "why": "Credit and debit notes correct overcharges and undercharges on invoices.",
+  "A": "Goods received use a goods received note.",
+  "B": "A trial balance does not need them.",
+  "D": "Selling goods uses an invoice."
+ },
+ "acc-199": {
+  "why": "Adjusted capital = 35,000 + 10,000 − 2,500 loss − 3,500 drawings = ₦39,000.",
+  "A": "₦45,000 ignores the loss and drawings.",
+  "C": "₦35,000 is just the opening capital.",
+  "D": "₦46,000 adds the loss instead of subtracting."
+ },
+ "acc-200": {
+  "why": "Income = tickets 4,000 + donations 3,000 + subscriptions 6,500 = ₦13,500. The balance b/d is not income.",
+  "A": "₦10,500 leaves out the donations.",
+  "C": "₦13,890 wrongly includes the balance brought down.",
+  "D": "₦9,500 leaves out ticket sales."
+ },
+ "acc-201": {
+  "why": "Closing net assets = 8,800 + 600 + 1,000 + 3,000 − 1,000 = 12,400. Profit = 12,400 − 13,000 = −₦600, a loss.",
+  "A": "₦2,400 does not match.",
+  "B": "₦3,000 is the cash balance.",
+  "C": "₦9,800 does not match."
+ },
+ "acc-204": {
+  "why": "Closing capital = assets − liabilities = 1,200 + 2,500 + 10,000 + 20,500 + 4,000 − 17,000 = ₦21,200.",
+  "A": "₦17,500 leaves out some assets.",
+  "B": "₦38,200 ignores creditors.",
+  "C": "₦20,700 has an addition slip."
+ },
+ "acc-205": {
+  "why": "A club's income and expenditure account does the same job as a business's profit and loss account.",
+  "A": "Single entry is a recording method.",
+  "C": "A trading account works out gross profit.",
+  "D": "A cash book records receipts and payments."
+ },
+ "acc-206": {
+  "why": "Credit purchases = payments 53,000 + closing creditors 2,000 − opening creditors 4,000 = 51,000. Total = 51,000 + 3,000 cash = ₦54,000.",
+  "A": "₦52,000 forgets the cash purchases or misadjusts creditors.",
+  "C": "₦55,000 misadjusts creditors.",
+  "D": "₦50,000 subtracts both balances."
+ },
+ "acc-207": {
+  "why": "Revenue expenditure keeps the business running day to day and earns operating income.",
+  "B": "New capital is not revenue expenditure.",
+  "C": "Drawings reduce capital.",
+  "D": "Improving fixed assets is capital expenditure."
+ },
+ "acc-208": {
+  "why": "A memorandum entry is recorded for information only and is not part of double entry, such as discount columns in some books.",
+  "A": "A contra entry is part of double entry.",
+  "B": "Single entry is a recording system.",
+  "C": "Journal entries lead to double entry."
+ },
+ "acc-210": {
+  "why": "The average cost method smooths out price changes, so it works whether prices rise or fall.",
+  "A": "Market price changes all the time.",
+  "C": "FIFO distorts profit when prices rise.",
+  "D": "Standard price is a budgeting tool."
+ },
+ "acc-211": {
+  "why": "Acid test ratio = (debtors + bank) ÷ creditors = (18,750 + 4,000) ÷ 3,750 ≈ 6 : 1. Stock is left out.",
+  "A": "5 : 1 does not match.",
+  "C": "6 : 1 : 1 is not a ratio of two items.",
+  "D": "4 : 1 does not match."
+ },
+ "acc-213": {
+  "why": "Interest on capital: Buhari 2,000, Osinbajo 3,500. Salaries: 25,000. Remaining profit = 80,000 − 5,500 − 25,000 = 49,500. Osinbajo's 60% share = ₦29,700.",
+  "A": "₦19,800 is Buhari's 40% share.",
+  "B": "₦49,500 is the whole remaining profit.",
+  "C": "₦48,000 does not match."
+ },
+ "acc-214": {
+  "why": "A partnership has an appropriation account to share profit among partners; a sole trader does not need one.",
+  "A": "Both have drawings.",
+  "B": "Both have capital accounts.",
+  "C": "Both have creditors."
+ },
+ "acc-215": {
+  "why": "Prime cost is direct materials plus direct labour plus direct expenses.",
+  "A": "This describes cost allocation.",
+  "C": "This includes indirect costs, so it is total production cost.",
+  "D": "This is not prime cost."
+ },
+ "acc-216": {
+  "why": "Materiality lets small items like cutlery be expensed even if they last more than a year.",
+  "B": "Accrual matches income and expenses to periods.",
+  "C": "Going concern assumes the business continues.",
+  "D": "Business entity separates owner and business."
+ },
+ "acc-217": {
+  "why": "Timo brought 12,000 + 18,000 + 70,000 = 100,000. Chris brought 10,000 + 105,000 + 35,000 = 150,000. Ratio 100 : 150 = 2 : 3.",
+  "B": "This reverses the ratio.",
+  "C": "6 : 5 does not match.",
+  "D": "5 : 6 does not match."
+ },
+ "acc-218": {
+  "why": "An overcast (overstated) invoice is corrected by sending the customer a credit note.",
+  "A": "A debit note increases the amount owed.",
+  "B": "A cheque is a payment.",
+  "D": "A payment voucher authorises payment."
+ },
+ "acc-219": {
+  "why": "If cash sales go straight into the bank: debit bank, credit sales.",
+  "A": "This uses cash, not bank.",
+  "B": "This reverses the entries.",
+  "C": "This records banking cash already held, not the sale."
+ },
+ "acc-220": {
+  "why": "Credit sales increase what debtors owe, so they are debited.",
+  "A": "Discount allowed is a credit.",
+  "B": "Returns inwards are a credit.",
+  "D": "Cash from debtors is a credit."
+ },
+ "acc-221": {
+  "why": "Assets + liabilities = capital is wrong; liabilities must be subtracted.",
+  "A": "This is a correct form.",
+  "C": "This is a correct form.",
+  "D": "This is a correct form."
+ },
+ "acc-222": {
+  "why": "Valuing stock at the lower of cost and net realisable value follows the prudence convention.",
+  "A": "Matching links expenses to income.",
+  "B": "Consistency means using the same methods.",
+  "C": "Realisation is about recognising revenue."
+ },
+ "acc-223": {
+  "why": "Liquidity ratios measure the ability to meet current obligations.",
+  "A": "Efficiency ratios measure that.",
+  "C": "This is not a liquidity measure.",
+  "D": "Gearing ratios measure leverage."
+ },
+ "acc-224": {
+  "why": "Bookkeeping records financial data; accounting analyses and interprets it.",
+  "B": "This is not the distinction.",
+  "C": "This reverses them.",
+  "D": "This is not the distinction."
+ },
+ "acc-225": {
+  "why": "Realisation says revenue is recognised when the sale is made.",
+  "A": "Matching pairs expenses with revenue.",
+  "B": "Consistency is about methods.",
+  "D": "Going concern assumes continuity."
+ },
+ "acc-226": {
+  "why": "Only one side was recorded, so the trial balance would not agree; the difference was in suspense. Debit Sulieman and credit suspense.",
+  "A": "Cash was already correctly entered.",
+  "B": "Bank was already correctly entered.",
+  "D": "Purchases are not involved."
+ },
+ "acc-227": {
+  "why": "A cash purchase of vans is credited in the cash book.",
+  "A": "The sales day book records credit sales.",
+  "B": "The purchases day book records credit purchases of goods.",
+  "C": "This is not a credit entry source."
+ },
+ "acc-228": {
+  "why": "A transposition error (like 54 written as 45) in one entry makes the trial balance disagree.",
+  "A": "Omission does not affect agreement.",
+  "B": "Commission does not affect agreement.",
+  "D": "Original entry errors do not affect agreement."
+ },
+ "acc-229": {
+  "why": "The ledger is divided into sales, purchases and general ledgers.",
+  "A": "\"Private\" is not a main division here.",
+  "B": "Personal is a type of account.",
+  "C": "This mixes divisions."
+ },
+ "acc-230": {
+  "why": "Source document information goes into subsidiary books and then the ledger.",
+  "A": "Notes are source documents.",
+  "C": "These are adjustments.",
+  "D": "These are final accounts."
+ },
+ "acc-232": {
+  "why": "Discount = 12.5% of 22,800 = 2,850. Cash paid = 22,800 − 2,850 = ₦19,950.",
+  "A": "₦25,650 adds the discount.",
+  "B": "₦22,800 ignores the discount.",
+  "D": "₦18,240 takes 20% off."
+ },
+ "acc-233": {
+  "why": "The imprest system relieves the chief cashier of many small payments.",
+  "A": "It helps control, but relieving the cashier is the main advantage keyed.",
+  "B": "Training is not its purpose.",
+  "D": "Analysis columns are a feature of the book."
+ },
+ "acc-234": {
+  "why": "The petty cash book has a debit side for money received and a credit side for payments.",
+  "A": "Payments are credited.",
+  "B": "Receipts are debited.",
+  "D": "It uses normal entries."
+ },
+ "acc-236": {
+  "why": "Cash sales and cash receipts are money coming in, so they go on the debit side.",
+  "A": "Cash purchases are payments (credit).",
+  "B": "Discount allowed is in the discount column, not a cash receipt.",
+  "D": "Cash payments are credits."
+ },
+ "acc-237": {
+  "why": "A direct deposit credited by the bank but not yet in the cash book must be added.",
+  "A": "A loan is not this item.",
+  "B": "A contract payment is not this item.",
+  "C": "A standing order is a debit by the bank."
+ },
+ "acc-238": {
+  "why": "The trading account works out the gross margin (gross profit).",
+  "A": "Net profit is in the profit and loss account.",
+  "C": "Purchases are one item in it.",
+  "D": "Sales are one item in it."
+ },
+ "acc-239": {
+  "why": "Discount = 5% of 9,000 = 450. Pay 9,000 − 450 = ₦8,550.",
+  "A": "₦4,500 is half the price.",
+  "C": "₦9,000 ignores the discount.",
+  "D": "₦9,450 adds the discount."
+ },
+ "acc-240": {
+  "why": "Yearly depreciation = (600,000 − 50,000) ÷ 5 = 110,000. Two years = ₦220,000.",
+  "A": "₦700,000 is more than the cost.",
+  "B": "₦240,000 ignores the scrap value.",
+  "D": "₦202,000 is an arithmetic slip."
+ },
+ "acc-241": {
+  "why": "Current assets = prepaid 290 + stock 4,500 + cash 4,956 + debtors 905 = ₦10,651.",
+  "A": "₦10,361 leaves out the prepayment.",
+  "C": "₦17,396 wrongly adds liabilities.",
+  "D": "₦17,848 wrongly adds liabilities."
+ },
+ "acc-242": {
+  "why": "Current liabilities = creditors 7,940 + accruals 323 = ₦8,263.",
+  "A": "₦8,553 wrongly adds the prepayment.",
+  "C": "₦7,940 leaves out accruals.",
+  "D": "₦1,228 does not match."
+ },
+ "acc-243": {
+  "why": "Sales minus cost of goods sold is gross profit.",
+  "A": "Gross sales is total sales before returns.",
+  "C": "Net profit comes after expenses.",
+  "D": "Net sales is sales less returns."
+ },
+ "acc-244": {
+  "why": "Accounting provides a permanent record of all transactions.",
+  "B": "Analysing debtors is one small use.",
+  "C": "Audits are separate.",
+  "D": "Employee data is not its aim."
+ },
+ "acc-245": {
+  "why": "If debits exceed credits, the account has a debit balance.",
+  "A": "Overdrawn applies to bank accounts.",
+  "B": "This is not what it means.",
+  "D": "Credits would need to exceed debits."
+ },
+ "acc-246": {
+  "why": "Starting business with cash: debit cash, credit capital.",
+  "A": "This reverses the entries.",
+  "B": "Bank is not involved.",
+  "D": "Purchases are not involved."
+ },
+ "acc-247": {
+  "why": "Paying a creditor: debit the creditor (Agromachinex), credit cash.",
+  "B": "This records a purchase on credit.",
+  "C": "Capital is not involved.",
+  "D": "Purchases are not involved."
+ },
+ "acc-248": {
+  "why": "Total credit sales come from the sales day book.",
+  "A": "The cash book has cash sales.",
+  "C": "Petty cash records small payments.",
+  "D": "Returns inwards reduce sales."
+ },
+ "acc-249": {
+  "why": "Wages are calculated from records of hours worked (time sheets or clock cards).",
+  "A": "A nominal roll lists staff.",
+  "C": "Effort cannot be measured directly.",
+  "D": "Dependants do not set wages."
+ },
+ "acc-250": {
+  "why": "Buying office machinery is capital expenditure on a fixed asset.",
+  "A": "Maintenance is revenue expenditure.",
+  "B": "Stationery is revenue expenditure.",
+  "C": "Carriage inwards is revenue expenditure."
+ },
+ "acc-251": {
+  "why": "Money received from a person is debited in the cash book and credited to that person's ledger account.",
+  "A": "Personal accounts are not real accounts.",
+  "B": "The other side must be a credit.",
+  "D": "The other side must be a credit."
+ },
+ "acc-252": {
+  "why": "In Saka's books, discount allowed is debited and Alaka's account credited.",
+  "A": "Saka allowed the discount, not received it.",
+  "B": "This reverses the entry.",
+  "C": "Saka does not keep an account for himself."
+ },
+ "acc-253": {
+  "why": "In the imprest system the petty cashier is reimbursed what was spent, and it helps control petty cash. The imprest amount differs between organisations.",
+  "A": "i is false.",
+  "B": "i is false.",
+  "C": "i is false and ii describes a fixed allowance, not reimbursement."
+ },
+ "acc-254": {
+  "why": "Using the present scrap value: (35,000 − 15,000) ÷ 5 = ₦4,000 a year.",
+  "B": "₦7,000 ignores scrap value.",
+  "C": "₦11,000 does not match.",
+  "D": "₦24,000 does not match."
+ },
+ "acc-255": {
+  "why": "The buyer debits purchases and credits bank.",
+  "A": "Sales are not involved for the buyer.",
+  "C": "Cash and Freehold are wrong.",
+  "D": "This reverses it."
+ },
+ "acc-256": {
+  "why": "Cost of goods sold = 28,000 + 128,000 + 4,000 − 10,000 = 150,000. Gross profit = 232,000 − 150,000 = ₦82,000.",
+  "A": "₦100,000 ignores carriage inwards and some stock.",
+  "B": "₦86,000 leaves out carriage inwards.",
+  "D": "₦76,000 wrongly deducts carriage outwards."
+ },
+ "acc-257": {
+  "why": "Expenses in the profit and loss account = expenses 20,000 + carriage outwards 6,000 = ₦26,000.",
+  "A": "₦17,000 does not match.",
+  "B": "₦23,000 does not match.",
+  "D": "₦30,000 wrongly adds carriage inwards."
+ },
+ "acc-258": {
+  "why": "Closing capital = 1,500 + 500 + 800 − 250 = ₦2,550.",
+  "B": "₦2,500 has a slip.",
+  "C": "₦2,350 forgets capital introduced or has a slip.",
+  "D": "₦2,250 subtracts drawings twice."
+ },
+ "acc-259": {
+  "why": "Vegetables spoil, so the oldest stock is sold first: FIFO.",
+  "A": "LIFO would leave old stock to rot.",
+  "C": "Simple average does not reflect how perishables move.",
+  "D": "Weighted average does not reflect how perishables move."
+ },
+ "acc-260": {
+  "why": "Cash and cheques received from customers come from the cash book.",
+  "A": "The purchases day book records credit purchases.",
+  "C": "The income and expenditure account is for clubs.",
+  "D": "The sales journal records credit sales."
+ },
+ "acc-261": {
+  "why": "Opening assets = 2,500 + 8,000 + 10,000 = 20,500. Liabilities = 9,000 + 3,800 = 12,800. Capital = ₦7,700.",
+  "A": "₦5,700 has a slip.",
+  "C": "₦9,800 is closing creditors.",
+  "D": "₦14,900 does not match."
+ },
+ "acc-262": {
+  "why": "Closing assets = 3,500 + 8,000 + 10,500 = 22,000. Liabilities = 9,800 + 2,500 = 12,300. Capital = ₦9,700.",
+  "A": "₦8,700 has a slip.",
+  "B": "₦9,500 has a slip.",
+  "D": "₦10,700 has a slip."
+ },
+ "acc-263": {
+  "why": "Net profit = closing capital − opening capital + drawings = 64,000 − 50,000 + 16,000 = ₦30,000.",
+  "A": "₦2,000 subtracts drawings.",
+  "B": "₦14,000 ignores drawings.",
+  "C": "₦20,000 does not match."
+ },
+ "acc-264": {
+  "why": "Accounting developed in response to the needs of its environment (trade, laws, business).",
+  "A": "This describes technique, not history.",
+  "B": "This is too narrow.",
+  "D": "This is not what history shows."
+ },
+ "acc-265": {
+  "why": "In a trial balance, income and liabilities are both credit balances.",
+  "A": "Income is not debited.",
+  "C": "Liabilities are not debited.",
+  "D": "Neither is debited."
+ },
+ "acc-266": {
+  "why": "Double entry makes total debits equal total credits, so the trial balance agrees.",
+  "B": "Bank balances come from the bank.",
+  "C": "Entries do not always increase both.",
+  "D": "This is too narrow."
+ },
+ "acc-267": {
+  "why": "Debits: light 400 + purchases 3,000 + debtors 50 = 3,450. Credits: sales 1,200 + creditors 2,250 = 3,450.",
+  "A": "₦4,250 does not match.",
+  "B": "₦3,500 does not match.",
+  "C": "₦4,300 does not match."
+ },
+ "acc-268": {
+  "why": "The journal has five columns: date, particulars, folio, debit and credit.",
+  "A": "There is no separate \"amount\" column.",
+  "C": "It needs amount columns.",
+  "D": "It needs debit and credit columns."
+ },
+ "acc-269": {
+  "why": "Differences shown by the trial balance are held in a suspense account until corrected.",
+  "A": "Debtors' accounts are personal accounts.",
+  "B": "Creditors' accounts are personal accounts.",
+  "D": "\"Ledger account\" is too general."
+ },
+ "acc-272": {
+  "why": "Timing differences arise between the cash book and the bank statement, such as unpresented cheques.",
+  "B": "It takes both records.",
+  "C": "Other records are not involved.",
+  "D": "It takes both records."
+ },
+ "acc-273": {
+  "why": "Cheque clearing is how banks settle cheques drawn on one another.",
+  "B": "Truncation is processing cheque images.",
+  "C": "Holding is not the term.",
+  "D": "Confirmation is not the term."
+ },
+ "acc-275": {
+  "why": "Creditors and a short term bank loan are current liabilities.",
+  "B": "Furniture is a fixed asset.",
+  "C": "Cash at bank is an asset.",
+  "D": "Both are assets."
+ },
+ "acc-276": {
+  "why": "Stock and cash at bank are current assets.",
+  "A": "These are liabilities.",
+  "B": "Furniture is a fixed asset.",
+  "C": "The loan is a liability."
+ },
+ "acc-277": {
+  "why": "Repairs to buildings are an administrative expense.",
+  "B": "Interest is a finance cost.",
+  "C": "Discount allowed is a selling cost.",
+  "D": "Tax is an appropriation."
+ },
+ "acc-278": {
+  "why": "When prices fall, LIFO charges the newest, cheaper costs to sales, giving higher profit.",
+  "A": "FIFO charges older, dearer costs.",
+  "B": "Averages fall between.",
+  "D": "Averages fall between."
+ },
+ "acc-279": {
+  "why": "Sales are on the credit side of the trading account.",
+  "A": "Returns outwards reduce purchases on the debit side.",
+  "B": "Carriage on sales goes to profit and loss.",
+  "D": "Purchases are on the debit side."
+ },
+ "acc-280": {
+  "why": "Units = 100 + 200 − 160 − 80 + 200 − 180 + 200 − 120 − 100 = 60.",
+  "A": "80 does not match.",
+  "B": "100 does not match.",
+  "D": "160 does not match."
+ },
+ "acc-281": {
+  "why": "FIFO: the 160 units sold use 100 at ₦90 and 60 at ₦95. Left: 140 at ₦95 = ₦13,300.",
+  "A": "₦14,400 does not match.",
+  "C": "₦15,200 does not match.",
+  "D": "₦12,600 values them at ₦90."
+ },
+ "acc-282": {
+  "why": "A real account is for a tangible asset, like plant.",
+  "A": "Prepayment is a nominal related balance.",
+  "B": "Expenses are nominal.",
+  "D": "Income is nominal."
+ },
+ "acc-283": {
+  "why": "Yearly depreciation = (18,000 − 2,000) ÷ 8 = 2,000. After 4 years, book value = 18,000 − 8,000 = 10,000. Sold for 8,000: loss ₦2,000.",
+  "A": "₦10,000 is the book value.",
+  "C": "₦4,000 does not match.",
+  "D": "There is a loss, not a gain."
+ },
+ "acc-284": {
+  "why": "The purchases ledger control balance is what the business owes suppliers at that date.",
+  "B": "This is not what it shows.",
+  "C": "This is the year's credit purchases.",
+  "D": "Customers' debts are in the sales ledger."
+ },
+ "acc-285": {
+  "why": "Financial accounting developed first; cost and management accounting came later.",
+  "A": "Cost accounting came later.",
+  "C": "Management accounting came later.",
+  "D": "This is a specialised field."
+ },
+ "acc-286": {
+  "why": "The accruals (matching) convention matches expenses with revenues of the period.",
+  "B": "Materiality is about significance.",
+  "C": "Objectivity is about evidence.",
+  "D": "Periodicity divides time into periods."
+ },
+ "acc-287": {
+  "why": "Bookkeeping records come from source documents like invoices and receipts.",
+  "A": "Ledgers are records made from them.",
+  "C": "Minutes are not accounting sources.",
+  "D": "Guesswork is not a source."
+ },
+ "acc-289": {
+  "why": "Debits = debtors 495,000 + motor 870,000 + prepayments 500,000 + bills receivable 505,000 + furniture 150,000 = ₦2,520,000.",
+  "A": "₦4,690,000 adds the credits too.",
+  "B": "₦2,620,000 is a slip.",
+  "D": "₦1,565,000 leaves out items."
+ },
+ "acc-290": {
+  "why": "Drawings reduce both the bank balance (assets) and capital.",
+  "A": "Both decrease.",
+  "B": "Assets fall.",
+  "C": "Assets fall."
+ },
+ "acc-291": {
+  "why": "Loan from friends and creditors are the liabilities here (keyed as current).",
+  "A": "These are fixed assets.",
+  "C": "Fixtures are fixed assets.",
+  "D": "Furniture is a fixed asset."
+ },
+ "acc-292": {
+  "why": "Machines, furniture and fixtures are fixed assets.",
+  "A": "Creditors are a liability.",
+  "B": "A loan is a liability.",
+  "D": "IV and V are liabilities."
+ },
+ "acc-293": {
+  "why": "Discount allowed goes on the debit side and discount received on the credit side of the cash book.",
+  "A": "Only one type would be recorded.",
+  "B": "Only one type would be recorded.",
+  "C": "The folio shows references."
+ },
+ "acc-294": {
+  "why": "A standing order is an instruction from a customer to the bank to pay regularly.",
+  "B": "The bank does not instruct customers.",
+  "C": "This is not a standing order.",
+  "D": "This is not a standing order."
+ },
+ "acc-297": {
+  "why": "Net assets = 2,000 + 4,000 − 1,200 − 2,000 = 2,800. Capital before drawings = 2,800 + 200 = ₦3,000.",
+  "A": "₦9,400 adds everything.",
+  "B": "₦6,000 is total assets.",
+  "C": "₦3,400 adds drawings wrongly."
+ },
+ "acc-298": {
+  "why": "Working capital = 2,000 − 1,200 = ₦800.",
+  "A": "₦2,600 does not match.",
+  "B": "₦1,800 does not match.",
+  "D": "₦600 does not match."
+ },
+ "acc-299": {
+  "why": "Stock, bills receivable, cash and debtors are current assets.",
+  "B": "Bills payable is a liability.",
+  "C": "Bad debts are an expense.",
+  "D": "Bills payable is a liability."
+ },
+ "acc-300": {
+  "why": "FIFO: issue 1,500 = 1,000 at ₦10 + 500 at ₦12. Then receive 1,000 at ₦11. Issue 1,000 at ₦12. Left: 500 at ₦12 + 1,000 at ₦11 = ₦17,000.",
+  "A": "₦34,000 does not match.",
+  "B": "₦29,000 does not match.",
+  "D": "₦12,000 does not match."
+ },
+ "acc-302": {
+  "why": "In rising prices LIFO leaves older, cheaper costs in stock, giving a conservative (lower) value.",
+  "B": "FIFO leaves the newest, dearer costs.",
+  "C": "Averages are in between.",
+  "D": "Averages are in between."
+ },
+ "acc-304": {
+  "why": "The balance c/d closes the purchases ledger control account on the debit side.",
+  "A": "Balance b/d is on the credit side.",
+  "B": "Dishonoured cheques are credited.",
+  "C": "Purchases are credited."
+ },
+ "acc-306": {
+  "why": "Bookkeeping provides permanent records of all financial transactions.",
+  "B": "It records the past.",
+  "C": "This is not a feature.",
+  "D": "It uses double entry."
+ },
+ "acc-307": {
+  "why": "Conservatism (prudence) prefers understating rather than overstating results.",
+  "B": "Historical cost is about valuation basis.",
+  "C": "Monetary measurement is about money units.",
+  "D": "Cost is a basis."
+ },
+ "acc-308": {
+  "why": "A financial analyst uses accounting information to advise on managing the business.",
+  "A": "Production is not his focus.",
+  "B": "This is bookkeeping knowledge.",
+  "D": "This is bookkeeping."
+ },
+ "acc-311": {
+  "why": "Buying stationery for cash: debit stationery, credit cash.",
+  "A": "This reverses it.",
+  "B": "Stationery is not purchases of goods.",
+  "D": "Purchases are not involved."
+ },
+ "acc-312": {
+  "why": "Premises and land are fixed assets.",
+  "A": "Cash and creditors are not.",
+  "B": "Cash is current.",
+  "C": "A loan is a liability."
+ },
+ "acc-313": {
+  "why": "Cash at bank and cash in hand are current assets.",
+  "B": "Creditors are a liability.",
+  "C": "Land is fixed.",
+  "D": "These are not current assets."
+ },
+ "acc-315": {
+  "why": "A contra entry records cash moved between office and bank.",
+  "A": "Real entry is not the term.",
+  "B": "Special entry is not the term.",
+  "C": "Direct entry is not the term."
+ },
+ "acc-316": {
+  "why": "Discount = 5% of 10,000 = ₦500, debited to discount allowed.",
+  "A": "₦10,000 is the value of goods.",
+  "B": "It is debited, and only ₦500.",
+  "D": "It is debited."
+ },
+ "acc-317": {
+  "why": "Commission on turnover is charged on current accounts only.",
+  "B": "Savings accounts earn interest without COT.",
+  "C": "Fixed deposits earn interest without COT.",
+  "D": "It is not charged on all accounts."
+ },
+ "acc-318": {
+  "why": "The magnetic strip on a card lets the ATM read account details.",
+  "A": "A smart card uses a chip; the keyed answer is the strip.",
+  "B": "The network carries data.",
+  "D": "This is not the medium."
+ },
+ "acc-319": {
+  "why": "Drawings = 75% of 12,700 = ₦9,525.",
+  "B": "₦9,000 does not match.",
+  "C": "₦7,100 is purchases.",
+  "D": "₦6,400 does not match."
+ },
+ "acc-320": {
+  "why": "Depreciation depends on cost, salvage (residual) value and useful life.",
+  "A": "Market value is not used.",
+  "B": "Market value is not used.",
+  "C": "Cash value is not used."
+ },
+ "acc-322": {
+  "why": "FIFO: issue 16 from the ₦60 batch, leaving 4 at ₦60 and 20 at ₦68. Add 40 at ₦80. Issue 48: 4 at ₦60, 20 at ₦68, 24 at ₦80. Left: 16 at ₦80 = ₦1,280.",
+  "B": "₦1,184 does not match.",
+  "C": "₦1,024 values at ₦64.",
+  "D": "₦960 values at ₦60."
+ },
+ "acc-323": {
+  "why": "In inflation LIFO leaves older, cheaper costs in stock, so closing stock is lower.",
+  "A": "FIFO gives a higher value.",
+  "C": "Averages are in between.",
+  "D": "Averages are in between."
+ },
+ "acc-324": {
+  "why": "Control accounts help detect errors and fraud in the ledgers.",
+  "B": "They do not assist buying.",
+  "C": "They do not assist selling.",
+  "D": "This is not their purpose."
+ },
+ "acc-325": {
+  "why": "Credit purchases are credited in the creditors ledger control account.",
+  "A": "Returns are debited.",
+  "B": "Bills payable are debited.",
+  "D": "Cash receipts are not in this account."
+ },
+ "acc-326": {
+  "why": "Space ratio X : Y : Z = 4 : 2 : 1. Y's share = 2/7 × 70,000 = ₦20,000.",
+  "A": "₦30,000 does not match.",
+  "B": "₦40,000 is X's share.",
+  "D": "₦10,000 is Z's share."
+ },
+ "acc-328": {
+  "why": "Prime cost = raw materials used (57,000 + 81,000) + direct labour 38,000 = ₦176,000 (no closing raw materials given).",
+  "B": "₦170,000 does not match.",
+  "C": "₦167,000 does not match.",
+  "D": "₦156,000 does not match."
+ },
+ "acc-329": {
+  "why": "Without an agreement, profits are shared equally, no interest on capital, no salaries and no interest on drawings. So only II and III apply.",
+  "A": "Profits are shared equally, not unequally.",
+  "B": "I is wrong.",
+  "C": "I and IV are wrong."
+ },
+ "acc-330": {
+  "why": "Opening stock 2,000 is 1/4 of goods sent, so goods sent = ₦8,000.",
+  "A": "₦4,000 does not match.",
+  "B": "₦6,000 does not match.",
+  "D": "₦2,000 is the opening stock."
+ },
+ "acc-331": {
+  "why": "Closing stock = 2,000 + 8,000 − 4,500 = ₦5,500.",
+  "B": "₦6,500 does not match.",
+  "C": "₦2,500 does not match.",
+  "D": "₦4,500 is sales."
+ },
+ "acc-332": {
+  "why": "Expenses of converting a partnership to a company are debited to the realisation account.",
+  "A": "They go to realisation, not capital.",
+  "C": "Cash is credited.",
+  "D": "They are debited, not credited."
+ },
+ "acc-333": {
+  "why": "In a manufacturer's trading account, purchases of finished goods are shown separately.",
+  "A": "This is false.",
+  "C": "This is false.",
+  "D": "This is false."
+ },
+ "acc-335": {
+  "why": "The acid test ratio uses only quick assets (current assets less stock).",
+  "A": "This uses fixed assets.",
+  "B": "Gearing uses capital structure.",
+  "C": "The current ratio includes stock."
+ },
+ "acc-336": {
+  "why": "800,000 shares issued. Second call per share = 1.10 − 0.70 − 0.25 − 0.10 = 5k. Total = 800,000 × 0.05 = ₦40,000.",
+  "A": "₦240,000 does not match.",
+  "B": "₦280,000 does not match.",
+  "D": "₦56,000 does not match."
+ },
+ "acc-337": {
+  "why": "Application money = 800,000 × 70k = ₦560,000.",
+  "B": "₦220,000 does not match.",
+  "C": "₦800,000 is the number of shares.",
+  "D": "₦1,000,000 is authorised capital."
+ },
+ "acc-338": {
+  "why": "Current assets = 3,600,000 + 800,000 + 2,400,000 + 580,000 = 7,380,000. Current liabilities = 920,000 + 200,000 + 600,000 + 180,000 = 1,900,000. Working capital = ₦5,480,000.",
+  "A": "This is current assets only.",
+  "B": "This does not match.",
+  "D": "This is off by a million."
+ },
+ "acc-339": {
+  "why": "A receipts and payments account summarises cash in and out, like a cash account.",
+  "B": "The balance sheet shows assets and liabilities.",
+  "C": "An income account is like income and expenditure.",
+  "D": "This is not a matching statement."
+ },
+ "acc-340": {
+  "why": "Goodwill paid by a new partner is credited to the old partners' capital accounts.",
+  "A": "It is not credited to Takwa.",
+  "B": "No goodwill account is opened when cash is paid privately into the firm for it.",
+  "C": "It goes to the old partners only."
+ },
+ "acc-341": {
+  "why": "Lighting is shared in proportion to units produced. Zema's share = 2,925 × 1,260 ÷ 4,500 = N819.",
+  "A": "N891 does not come from the production ratio.",
+  "C": "N927 does not come from the production ratio.",
+  "D": "N975 is a third of the lighting cost, an equal split."
+ },
+ "acc-342": {
+  "why": "Zera's units = 4,500 − 1,260 − 2,060 = 1,180. Salary share = 4,050 × 1,180 ÷ 4,500 = N1,062.",
+  "A": "N1,854 is Zeta's salary share (4,050 × 2,060 ÷ 4,500).",
+  "B": "N1,845 is a digit swap of Zeta's share.",
+  "D": "N1,134 is Zema's salary share (4,050 × 1,260 ÷ 4,500)."
+ },
+ "acc-343": {
+  "why": "The branch stock adjustment account records the margin on goods sent to the branch; the gross profit it shows is the branch's gross profit.",
+  "A": "Head office profit is shown in head office accounts.",
+  "B": "Unrealised profit is the margin on unsold closing stock, a separate figure.",
+  "C": "It is an actual figure, not an estimate."
+ },
+ "acc-344": {
+  "why": "When capital accounts are fixed, each partner's share of profit is credited to the partner's current account.",
+  "B": "Fixed capital accounts are not used for profit shares.",
+  "C": "Profit is moved out of the profit and loss account.",
+  "D": "The appropriation account shares profit out; it is debited, not credited, with the shares."
+ },
+ "acc-345": {
+  "why": "Goods taken for personal use: debit drawings account and credit stock (purchases) account.",
+  "A": "Profit and loss is not credited for drawings.",
+  "C": "This is reversed and uses the wrong account.",
+  "D": "This is the reverse of the correct entry."
+ },
+ "acc-346": {
+  "why": "Straight line depreciation = (cost − residual value) ÷ years = (56,000 − 1,000) ÷ 5 = N11,000.",
+  "B": "N11,200 ignores the residual value (56,000 ÷ 5).",
+  "C": "N11,400 has no basis.",
+  "D": "N11,300 has no basis."
+ },
+ "acc-347": {
+  "why": "Over 5 years, the straight line rate is 100% ÷ 5 = 20% a year.",
+  "A": "50% would mean a 2 year life.",
+  "B": "40% would mean a 2.5 year life.",
+  "C": "30% would mean about a 3.3 year life."
+ },
+ "acc-349": {
+  "why": "The trading account compares sales with the cost of goods sold to find gross profit.",
+  "A": "Cost of goods sold is worked out inside the trading account, but the aim is gross profit.",
+  "C": "Manufacturing profit is not shown in the trading account.",
+  "D": "Net profit is found in the profit and loss account."
+ },
+ "acc-350": {
+  "why": "Fruit and vegetables spoil, so the oldest stock must be sold first. FIFO (first in, first out) matches this.",
+  "A": "Weighted average does not follow the physical flow of perishables.",
+  "B": "Simple average does not follow the physical flow.",
+  "D": "LIFO assumes newest goods go first, the opposite of how perishables are sold."
+ },
+ "acc-351": {
+  "why": "Current assets = 3 × current liabilities = 3 × 2,000 = 6,000. Total assets = 6,000 + 11,000 = 17,000. Capital = 17,000 − 2,000 − 3,500 = N11,500.",
+  "A": "N9,500 also subtracts the current liabilities twice.",
+  "B": "N12,500 adds instead of subtracting one item.",
+  "D": "N10,000 does not balance the sheet."
+ },
+ "acc-352": {
+  "why": "A current ratio of 3:1 means current assets = 3 × 2,000 = N6,000.",
+  "A": "N7,000 gives a ratio of 3.5:1.",
+  "C": "N8,000 gives a ratio of 4:1.",
+  "D": "N9,000 gives a ratio of 4.5:1."
+ },
+ "acc-355": {
+  "why": "The Auditor-General must submit the report to the National Assembly within 90 days of receiving the accounts (1999 Constitution).",
+  "A": "60 days is not the limit.",
+  "B": "30 days is not the limit.",
+  "C": "120 days is not the limit."
+ },
+ "acc-356": {
+  "why": "Earnings 950,000 − expenses 350,000 = 600,000. Less debenture interest (10% of 400,000) 40,000 = 560,000. Less 30% tax 168,000 = 392,000. Return on equity = 392,000 ÷ 1,300,000 ≈ 30%.",
+  "A": "33% does not follow from the after tax profit.",
+  "B": "35% does not follow from the after tax profit.",
+  "C": "20% does not follow from the after tax profit."
+ },
+ "acc-358": {
+  "why": "Accrual accounting records income and expenses when earned or incurred, so it recognises debtors and creditors.",
+  "A": "Cash accounting also records cash.",
+  "C": "Cash is recorded in both systems.",
+  "D": "Cash is recorded in both systems."
+ },
+ "acc-360": {
+  "why": "A private company cannot invite the public to buy its shares.",
+  "A": "A private company does restrict share transfers.",
+  "C": "It needs at least two members.",
+  "D": "This describes a public company."
+ },
+ "acc-361": {
+  "why": "A three column cash book adds a discount column to the cash and bank columns, so its use depends on cash discounts.",
+  "B": "Trade discount is never recorded in the books.",
+  "C": "A two column book handles cash.",
+  "D": "A two column book handles the bank."
+ },
+ "acc-362": {
+  "why": "Accounting developed as trade and commerce grew and merchants needed records.",
+  "A": "The Industrial Revolution came after double entry was developed.",
+  "C": "Arithmetic is a tool, not the driving force.",
+  "D": "Writing is a basic tool."
+ },
+ "acc-363": {
+  "why": "Sales invoices record credit sales to customers, the source for the debtors' ledger.",
+  "A": "Debit notes relate to returns to suppliers.",
+  "B": "The journal is a book of entry, not a source document.",
+  "C": "Purchase invoices are for the creditors' ledger."
+ },
+ "acc-364": {
+  "why": "Items too small to matter are expensed rather than capitalised: the materiality concept.",
+  "A": "Entity separates owner and business.",
+  "C": "Realisation is about when revenue is recognised.",
+  "D": "Accrual matches income and expenses to periods."
+ },
+ "acc-365": {
+  "why": "Luca Pacioli described double entry bookkeeping in 1494.",
+  "A": "Frank Wood wrote modern textbooks.",
+  "C": "Akintola Williams founded Nigeria's first indigenous accounting firm.",
+  "D": "William Pickles wrote textbooks."
+ },
+ "acc-366": {
+  "why": "Conservatism (prudence) strongly affects asset values and income: do not overstate assets or profit.",
+  "A": "Entity separates owner and business.",
+  "B": "Realisation affects revenue timing.",
+  "D": "Matching affects expense timing."
+ },
+ "acc-368": {
+  "why": "Capital = assets − liabilities = (20,300 + 64,500) − 23,700 = N61,100.",
+  "A": "N40,800 has no basis.",
+  "C": "N88,200 adds liabilities to fixed assets.",
+  "D": "N108,500 adds everything together."
+ },
+ "acc-369": {
+  "why": "Debits: rent 10,000 + rates 5,000 + salaries 14,000 + cash 26,000 = 55,000. Credits: capital 50,000 + creditors 5,000 = 55,000. Total = N55,000.",
+  "A": "N110,000 adds both sides together.",
+  "B": "N65,000 has no basis.",
+  "D": "N45,000 has no basis."
+ },
+ "acc-370": {
+  "why": "The order is: source documents, then ledgers, then the trial balance.",
+  "B": "Source documents come first.",
+  "C": "Source documents come before ledgers.",
+  "D": "The cash account is one ledger; source documents come first."
+ },
+ "acc-371": {
+  "why": "Recording an asset (motor vehicle) as purchases is an error of principle: the wrong class of account.",
+  "A": "Omission means not recording at all.",
+  "C": "Commission is the right class but wrong person's account.",
+  "D": "Original entry is a wrong amount."
+ },
+ "acc-372": {
+  "why": "In the bank's records a credit balance is money in the account. Paying in 1,700,000 adds to it: 1,500,000 + 1,700,000 = N3,200,000 credit.",
+  "A": "N200,000 subtracts instead of adding.",
+  "B": "N200,000 subtracts instead of adding.",
+  "D": "The balance stays a credit."
+ },
+ "acc-373": {
+  "why": "Period 1 leaves 500 − 450 = 50. Topping up 450 gives 500. Period 2 spends 350, leaving 150. To restore the imprest he receives N350.",
+  "A": "N150 is the cash left, not the top up.",
+  "B": "N250 has no basis.",
+  "D": "N500 is the full imprest."
+ },
+ "acc-374": {
+  "why": "500 − (200 + 250) = N50 left at the end of period 1.",
+  "B": "N200 is the stamps spending.",
+  "C": "N300 has no basis.",
+  "D": "N450 is total spending."
+ },
+ "acc-375": {
+  "why": "Discount allowed is given to customers who pay; it is entered on the debit (receipts) side.",
+  "B": "Discount received goes on the credit side.",
+  "C": "The folio column is for references.",
+  "D": "There is no memorandum column."
+ },
+ "acc-376": {
+  "why": "Rent received is other income, added to gross profit in the profit and loss account.",
+  "B": "There is no total profit stage.",
+  "C": "It is added before net profit.",
+  "D": "Total revenue is not the stage used."
+ },
+ "acc-377": {
+  "why": "Discount allowed is entered on the debit side of the three column cash book.",
+  "B": "Discount received goes on the credit side.",
+  "C": "The folio column is for references.",
+  "D": "There is no memorandum column."
+ },
+ "acc-379": {
+  "why": "Goods withdrawn for private use are debited to drawings and credited to purchases.",
+  "A": "Drawings is debited.",
+  "C": "Sales are not affected.",
+  "D": "Capital is not credited."
+ },
+ "acc-380": {
+  "why": "Annual depreciation = 20% × 120,000 = 24,000. From 1/1/1996 to 30/6/1999 is 3.5 years: 3.5 × 24,000 = N84,000.",
+  "A": "N12,000 is half a year only.",
+  "B": "N60,000 is 2.5 years.",
+  "C": "N72,000 is 3 years."
+ },
+ "acc-381": {
+  "why": "Net book value = 120,000 − 84,000 = N36,000.",
+  "A": "N96,000 is after one year.",
+  "B": "N48,000 is after three years.",
+  "D": "N24,000 is after four years."
+ },
+ "acc-382": {
+  "why": "The bought (purchases) ledger control contains purchases, discount received and returns outwards.",
+  "A": "These belong to the sales ledger.",
+  "B": "These belong to the sales ledger.",
+  "C": "Sales belong to the sales ledger."
+ },
+ "acc-383": {
+  "why": "Credit side: opening 4,000 + purchases 50,000 + refunds 290 = 54,290. Debit side: cheques 42,300 + returns 2,000 + discount 400 = 44,700. Balance = N9,590.",
+  "A": "N10,390 leaves out the discount received twice over.",
+  "B": "N9,990 leaves out the discount received.",
+  "D": "N9,010 treats the refund as a payment."
+ },
+ "acc-384": {
+  "why": "Bills receivable reduce debtors, so they go on the credit side of the sales ledger control.",
+  "A": "Discount received is in the purchases ledger.",
+  "B": "Dishonoured cheques go on the debit side.",
+  "C": "Credit sales go on the debit side."
+ },
+ "acc-385": {
+  "why": "Capital = 17,200 − 5,120 = N12,080.",
+  "A": "N22,320 adds them.",
+  "B": "N17,200 is the assets.",
+  "D": "N5,120 is the liabilities."
+ },
+ "acc-386": {
+  "why": "Objectivity requires evidence based records, preventing arbitrary judgements.",
+  "A": "Consistency means same methods each year.",
+  "B": "Materiality is about significance.",
+  "D": "Realisation is about revenue timing."
+ },
+ "acc-387": {
+  "why": "Losing equipment reduces assets and, as a loss, reduces capital.",
+  "A": "Equipment is a fixed asset.",
+  "B": "Liabilities do not rise.",
+  "D": "Liabilities do not rise."
+ },
+ "acc-388": {
+  "why": "A source document such as an invoice proves the actual cost of an asset.",
+  "A": "This is partly shown, but cost verification is the keyed use.",
+  "C": "Selling price is not the main point.",
+  "D": "This is partly shown."
+ },
+ "acc-389": {
+  "why": "Accounts payable are amounts owed: liabilities.",
+  "B": "Equity is the owner's stake.",
+  "C": "Assets are owned resources.",
+  "D": "Capital is the owner's investment."
+ },
+ "acc-390": {
+  "why": "A debit balance on suspense is shown as a current asset.",
+  "B": "A credit balance is a current liability.",
+  "C": "It is not capital.",
+  "D": "It is not drawings."
+ },
+ "acc-391": {
+  "why": "The person named to receive payment on a cheque is the payee.",
+  "A": "\"Payer\" is not the cheque term.",
+  "B": "The drawer writes the cheque.",
+  "C": "The drawee is the bank."
+ },
+ "acc-392": {
+  "why": "The imprest (petty cash) book is subsidiary to the main cash book.",
+  "A": "This is too general.",
+  "B": "It is not tied to the bank account.",
+  "D": "It is cash, not bank."
+ },
+ "acc-393": {
+  "why": "Opening capital = 54,000 + 7,600 = 61,600. Add profit 22,100 = 83,700. Drawings = 83,700 − 73,800 = N9,900.",
+  "A": "N2,300 has no basis.",
+  "C": "N17,100 has no basis.",
+  "D": "N19,500 has no basis."
+ },
+ "acc-394": {
+  "why": "Accumulated depreciation is deducted from fixed assets on the balance sheet.",
+  "A": "It reduces, not increases, assets.",
+  "C": "The yearly charge goes to profit and loss, not the balance.",
+  "D": "It is not a liability."
+ },
+ "acc-395": {
+  "why": "2,250 ÷ 125 = 18 months paid. With 12 months used, 6 months are prepaid: 6 × 125 = N750.",
+  "A": "N345 is the electricity prepaid.",
+  "C": "N1,380 has no basis.",
+  "D": "N1,500 is 12 months of rates."
+ },
+ "acc-396": {
+  "why": "Lower closing stock raises cost of goods sold, so gross profit falls.",
+  "A": "It decreases gross profit.",
+  "C": "Purchases are not affected.",
+  "D": "Purchases are not affected."
+ },
+ "acc-398": {
+  "why": "A contra (set off) reduces what a customer owes, so it is on the credit side of the debtors' control.",
+  "A": "It is on the credit side.",
+  "B": "The creditors' control has it on the debit side.",
+  "D": "It is a debit in creditors' control."
+ },
+ "acc-399": {
+  "why": "Credit sales = closing receivables + collections − opening receivables = 30,000 + 70,000 − 20,000 = N80,000.",
+  "A": "N20,000 is opening receivables.",
+  "B": "N60,000 subtracts wrongly.",
+  "D": "N120,000 adds everything."
+ },
+ "acc-400": {
+  "why": "Paid 671 + 70 = 741. Less accrued b/f 65, add accrued c/f 115: 741 − 65 + 115 = N791.",
+  "A": "N606 has no basis.",
+  "B": "N786 has no basis.",
+  "D": "N856 adds the b/f accrual."
+ },
+ "acc-401": {
+  "why": "Items the bank knows but the cash book does not (interest, direct credits) update the cash book.",
+  "A": "Unpresented cheques adjust the bank statement.",
+  "B": "A debit note is not the item.",
+  "C": "Unpresented cheques adjust the statement."
+ },
+ "acc-402": {
+  "why": "ICAN and ANAN are the two accounting bodies recognised by law in Nigeria.",
+  "A": "ICMA is not one of them.",
+  "B": "These are not the bodies.",
+  "D": "These are not the bodies."
+ },
+ "acc-403": {
+  "why": "Records can be verified only when backed by source documents.",
+  "A": "Minutes are not the basis.",
+  "B": "Vouchers are one type.",
+  "D": "Audit certificates come later."
+ },
+ "acc-404": {
+  "why": "Drawings = 50% × 2,000 = 1,000. Debits: 1,200 + 2,500 + 1,300 + 3,700 + 1,000 = 9,700. Credits: 2,000 + 6,700 + 1,000 = 9,700. Total = N9,700.",
+  "B": "N8,700 leaves out drawings.",
+  "C": "N7,900 has no basis.",
+  "D": "N7,800 has no basis."
+ },
+ "acc-405": {
+  "why": "Drawings = 50% of capital = 50% × 2,000 = N1,000.",
+  "A": "N2,000 is all of capital.",
+  "B": "N1,500 is 75%.",
+  "C": "N1,200 is the bank balance."
+ },
+ "acc-406": {
+  "why": "Cash sales 19,000 are 95%, so total sales = 20,000 and credit sales = 5% = N1,000.",
+  "A": "N5,000 has no basis.",
+  "B": "N1,900 is 10% of cash sales.",
+  "D": "N950 is 5% of cash sales."
+ },
+ "acc-407": {
+  "why": "Banking cash: debit bank, credit cash.",
+  "A": "This reverses it.",
+  "C": "This is the same account.",
+  "D": "This is the same account."
+ },
+ "acc-408": {
+  "why": "Substance over form: record the economic reality, not just the legal form.",
+  "A": "Realisation is revenue timing.",
+  "C": "Conservatism is caution.",
+  "D": "Measurement is valuing items."
+ },
+ "acc-409": {
+  "why": "Moving money between cash and bank is a contra; both sides are in the cash book.",
+  "A": "Personal accounts are separate.",
+  "B": "The general ledger is separate.",
+  "C": "These are separate accounts."
+ },
+ "acc-410": {
+  "why": "Capital + liabilities = assets: 1,000 + 500 = 1,500.",
+  "A": "This adds both sides.",
+  "B": "This does not balance properly.",
+  "D": "This does not balance."
+ },
+ "acc-411": {
+  "why": "The recording phase of accounting is bookkeeping.",
+  "B": "Trial balance is a check.",
+  "C": "Ledger work is part of bookkeeping.",
+  "D": "Final accounts come after."
+ },
+ "acc-412": {
+  "why": "The addition of 400,000 (bought 31 December 2001) is depreciated at 15% reducing balance for 2002 and 2003: 400,000 × 0.85 × 0.85 = N289,000.",
+  "A": "N280,000 has no basis.",
+  "C": "N250,000 has no basis.",
+  "D": "N340,000 is after one year only."
+ },
+ "acc-415": {
+  "why": "Creating a provision for discount allowed: debit profit and loss, credit provision.",
+  "B": "This reverses it.",
+  "C": "Discount allowed is not credited.",
+  "D": "Customers are not credited."
+ },
+ "acc-416": {
+  "why": "Bad debts are an expense, closed to the profit and loss account.",
+  "A": "Only the provision appears on the balance sheet.",
+  "B": "The provision is separate.",
+  "D": "Bad debts are not a trading item."
+ },
+ "acc-417": {
+  "why": "Cost of goods sold = opening stock 800 + purchases 2,450 + bakery wages 675 − closing stock 940 = N2,985.",
+  "A": "N2,575 has no basis.",
+  "C": "N3,250 leaves out closing stock.",
+  "D": "N3,925 adds the closing stock."
+ },
+ "acc-418": {
+  "why": "Spending = 350 + 335 + 265 = 950. Under imprest, the cashier is refunded what was spent: N950.",
+  "B": "N970 has no basis.",
+  "C": "N430 is the balance left.",
+  "D": "N380 has no basis."
+ },
+ "acc-419": {
+  "why": "A memorandum entry is a note in a subsidiary book, outside double entry.",
+  "A": "Contra entries are double entry.",
+  "B": "Journal entries lead to double entry.",
+  "C": "Single entry is a system."
+ },
+ "acc-420": {
+  "why": "Reconciling with the bank statement confirms the cash book is correct.",
+  "A": "It does not prove all takings were banked.",
+  "C": "It does not prevent overdrafts.",
+  "D": "It does not reveal hidden loans."
+ },
+ "acc-421": {
+  "why": "Nominal accounts record expenses, income, gains and losses. Wages and rent are expenses, so they are nominal.",
+  "B": "Fixtures and machinery are real (asset) accounts.",
+  "C": "Fixtures is a real account.",
+  "D": "Machinery is a real account."
+ },
+ "acc-422": {
+  "why": "Current assets = prepaid 580 + stock 8,100 + cash 9,911 + debtors 1,809 = N20,400.",
+  "B": "N20,465 wrongly adds the accrued expenses difference.",
+  "C": "N35,695 has no basis.",
+  "D": "N19,820 leaves out the prepaid expenses."
+ },
+ "acc-423": {
+  "why": "Assets = 46,000 + 20,000 + 120,000 + 70,000 + 25,000 = 281,000. Liabilities = 50,000 + 100,000 + 30,000 = 180,000. Capital = N101,000.",
+  "A": "N110,000 does not balance.",
+  "B": "N105,000 does not balance.",
+  "D": "N100,000 is the loan."
+ },
+ "acc-424": {
+  "why": "Liabilities = creditors 50,000 + loan 100,000 + accrued wages 30,000 = N180,000.",
+  "B": "N181,000 has no basis.",
+  "C": "N177,000 has no basis.",
+  "D": "N110,000 has no basis."
+ },
+ "acc-425": {
+  "why": "When a customer's cheque is dishonoured, credit the cash book (bank) and debit the drawer's (customer's) account again.",
+  "A": "This reverses the bank entry and uses suspense.",
+  "B": "This reverses the bank entry.",
+  "C": "Suspense is not used."
+ },
+ "acc-426": {
+  "why": "Net working capital = current assets − current liabilities = 110 − 20 = N90m.",
+  "B": "N70m has no basis.",
+  "C": "N100m has no basis.",
+  "D": "N80m has no basis."
+ },
+ "acc-427": {
+  "why": "Total of shareholders' interest and liabilities = 240 + 20 = 260. Known assets = 110 + 140 = 250. The trade investment fills the gap: N10m.",
+  "A": "N8m does not balance.",
+  "C": "N15m does not balance.",
+  "D": "N20m is the current liabilities."
+ },
+ "acc-428": {
+  "why": "The short explanation under each journal entry is the narration.",
+  "B": "Summary is not the term.",
+  "C": "Information is not the term.",
+  "D": "Commentary is not the term."
+ },
+ "acc-429": {
+  "why": "Carriage outwards is a selling cost, so it is shared by turnover (sales).",
+  "B": "Carriage inwards relates to purchases.",
+  "C": "Discounts received relate to purchases.",
+  "D": "Returns outwards relate to purchases."
+ },
+ "acc-430": {
+  "why": "Prime cost = raw materials used 5,500 + direct wages 2,500 + direct expenses 1,000 = N9,000.",
+  "A": "N7,500 leaves out direct expenses.",
+  "B": "N6,500 leaves out direct wages.",
+  "D": "N8,000 leaves out direct expenses and adds wrongly."
+ },
+ "acc-431": {
+  "why": "Cost of goods manufactured = prime cost 9,000 + factory overheads 2,000 = N11,000.",
+  "B": "N12,000 adds an extra 1,000.",
+  "C": "N14,000 adds opening raw materials again.",
+  "D": "N9,000 is the prime cost only."
+ },
+ "acc-433": {
+  "why": "Credit lets businesses buy now and pay later, which has helped trading volume grow.",
+  "A": "This repeats the question.",
+  "B": "Government intervention is not the driver.",
+  "D": "Cash only payment limits trade."
+ },
+ "acc-434": {
+  "why": "Cost accounting gives management information for decision making.",
+  "A": "Investment information is financial accounting.",
+  "C": "Shareholders receive financial accounts.",
+  "D": "Stockholders receive financial accounts."
+ },
+ "acc-435": {
+  "why": "Accounting reports show an entity's economic resources and how they are used.",
+  "A": "Shareholding is a small part.",
+  "B": "Management is not the subject.",
+  "C": "Efficacy of assets is too narrow."
+ },
+ "acc-436": {
+  "why": "Assets = liabilities + equity = 12,045 + 26,896 = 38,941. Cash = 38,941 − 36,800 = N2,141.",
+  "A": "N2,241 is a slip.",
+  "B": "N2,214 is a digit swap.",
+  "D": "N2,114 is a digit swap."
+ },
+ "acc-437": {
+  "why": "Credits: sales 197,000 + capital 120,000 + creditors 16,050 = 333,050. Debits without cash: 85,600 + 34,300 + 37,000 + 127,700 + 10,500 + 25,000 = 320,100. Cash = N12,950.",
+  "A": "N12,095 is a digit mix up.",
+  "B": "N12,590 is a digit mix up.",
+  "C": "N12,905 is a digit mix up."
+ },
+ "acc-438": {
+  "why": "The credit side totals 197,000 + 120,000 + 16,050 = N333,050, and the debit side matches once cash is included.",
+  "A": "N335,050 is 2,000 too high.",
+  "C": "N323,050 is 10,000 too low.",
+  "D": "N230,550 has no basis."
+ },
+ "acc-439": {
+  "why": "A journal is checked by making sure debit totals equal credit totals.",
+  "B": "Posting is the next step, not a check.",
+  "C": "One column alone proves nothing.",
+  "D": "This is not the usual check."
+ },
+ "acc-440": {
+  "why": "Trade discount is not recorded. Net price = 5,000 × 95% = 4,750. Cash discount = 12% × 4,750 = N570, recorded as discount received.",
+  "A": "N250 is the trade discount.",
+  "C": "N600 is 12% of the gross price.",
+  "D": "N850 adds both discounts on the gross price."
+ },
+ "acc-441": {
+  "why": "Payments = opening 15,200 + receipts 36,000 − closing 18,400 = N32,800.",
+  "A": "N17,800 has no basis.",
+  "B": "N19,600 has no basis.",
+  "C": "N29,200 has no basis."
+ },
+ "acc-442": {
+  "why": "Selling a bill to a bank before it matures, for less than face value, is discounting.",
+  "A": "Surrender is not the term.",
+  "B": "Cashing is paying at maturity.",
+  "D": "Acceptance is agreeing to pay."
+ },
+ "acc-443": {
+  "why": "Adjusted cash book 4,315 = bank 4,791 − unpresented 1,688 + uncredited. Uncredited = 4,315 − 3,103 = N1,212.",
+  "A": "N1,223 is a slip.",
+  "C": "N1,202 is a slip.",
+  "D": "N1,115 is a slip."
+ },
+ "acc-444": {
+  "why": "Buildings are a property developer's stock in trade, so selling one is a revenue receipt.",
+  "A": "Capital receipts come from selling fixed assets.",
+  "C": "It is normal business, not a windfall.",
+  "D": "It is the main income, not miscellaneous."
+ },
+ "acc-445": {
+  "why": "Opening cost + additions − disposals = closing: opening = 3,100,000 + 900,000 − 100,000 = N3,900,000.",
+  "A": "N2,900,000 subtracts the disposals.",
+  "B": "N3,800,000 ignores the additions properly.",
+  "D": "N4,000,000 ignores the additions."
+ },
+ "acc-446": {
+  "why": "Closing provision 300,000 = opening 350,000 − disposal 150,000 + charge. Charge = N100,000.",
+  "A": "N450,000 has no basis.",
+  "B": "N250,000 has no basis.",
+  "C": "N150,000 is the disposal."
+ },
+ "acc-447": {
+  "why": "A cut in list (catalogue) price from wholesaler to retailer is a trade discount.",
+  "A": "A bad debt is an unpaid debt.",
+  "C": "A premium is an insurance payment.",
+  "D": "Cash discount is for early payment."
+ },
+ "acc-448": {
+  "why": "Sales ledger = opening 6,000 + credit sales 10,000 − discounts allowed 1,000 − returns inwards 2,000 = N13,000.",
+  "A": "N3,000 has no basis.",
+  "B": "N6,000 is the opening balance.",
+  "C": "N10,000 is credit sales."
+ },
+ "acc-449": {
+  "why": "Purchases ledger = opening 4,000 + credit purchases 25,000 − returns outwards 6,000 = N23,000.",
+  "A": "N4,000 is the opening balance.",
+  "C": "N24,000 has no basis.",
+  "D": "N29,000 ignores returns."
+ },
+ "acc-450": {
+  "why": "13,600 + 69,000 − 51,600 + returned cheque 3,000 − discount 1,500 = N32,500.",
+  "B": "N32,000 has no basis.",
+  "C": "N31,000 ignores the discount wrongly.",
+  "D": "N29,500 ignores the returned cheque."
+ },
+ "acc-451": {
+  "why": "To write off a bad debt: debit bad debts, credit the debtor.",
+  "A": "This is reversed.",
+  "C": "This is reversed.",
+  "D": "This uses the provision directly."
+ },
+ "acc-453": {
+  "why": "Prepaid 500 belongs to next year, so expense = 2,500 − 500 = 2,000. Net profit = 20,000 − 10,000 − 2,000 = N8,000.",
+  "A": "N12,500 has no basis.",
+  "B": "N10,000 is gross profit.",
+  "D": "N7,500 charges the full 2,500."
+ },
+ "acc-454": {
+  "why": "Gross profit = 20,000 − 10,000 = 10,000. Margin = 10,000 ÷ 20,000 = 50%.",
+  "A": "100% is the mark up on cost.",
+  "C": "40% has no basis.",
+  "D": "30% has no basis."
+ },
+ "acc-455": {
+  "why": "Bookkeeping records transactions systematically so the financial position can be known.",
+  "A": "Decisions use the records, but this is not the main objective.",
+  "B": "Events and checks are not the aim.",
+  "C": "Strategic decisions are a management function."
+ },
+ "acc-456": {
+  "why": "Goodwill has no physical form, so it is intangible.",
+  "A": "Debtors are current assets.",
+  "C": "Creditors are liabilities.",
+  "D": "Vehicles are tangible."
+ },
+ "acc-457": {
+  "why": "The cheque stub (counterfoil) records the amount paid from the current account.",
+  "A": "A teller records payments in.",
+  "C": "The cheque itself goes to the payee.",
+  "D": "The teller stub records payments in."
+ },
+ "acc-458": {
+  "why": "Premises: 90,000 − (9,000 + 10% × 90,000) = 72,000. Debtors: 35,000 − 5% = 33,250. Total = N105,250.",
+  "A": "N125,000 ignores provisions.",
+  "B": "N114,500 has no basis.",
+  "C": "N105,500 uses the old bad debt provision."
+ },
+ "acc-459": {
+  "why": "With no bank, a single column (cash only) cash book is enough.",
+  "A": "Four columns is unnecessary.",
+  "B": "Three columns adds discount and bank.",
+  "D": "Two columns includes a bank column."
+ },
+ "acc-460": {
+  "why": "A general journal has date, narration, debit and credit columns (plus folio).",
+  "A": "Purchases is not a column.",
+  "B": "Purchase is not a column.",
+  "C": "Sales is not a column."
+ },
+ "acc-461": {
+  "why": "An expense is closed by debiting profit and loss and crediting the expense account.",
+  "A": "Assets are not used.",
+  "B": "This is reversed.",
+  "D": "This is reversed."
+ },
+ "acc-462": {
+  "why": "The entity concept treats owner and business as separate, so drawings reduce capital.",
+  "A": "Cost is about valuation.",
+  "B": "Prudence is caution.",
+  "C": "Consistency is using the same methods."
+ },
+ "acc-463": {
+  "why": "Consumed = opening + purchases + carriage − returns − closing. 300,600 = opening + 350,000 + 6,700 − 10,800 − 100,250, so opening = N54,950.",
+  "A": "N418,350 adds the closing stock.",
+  "B": "N404,950 has no basis.",
+  "D": "N398,250 has no basis."
+ },
+ "acc-464": {
+  "why": "Overheads: 30,000 × ⅓ = 10,000; 75,000 × ⅖ = 30,000; 36,000 × ⅙ = 6,000; 56,000 × 1/7 = 8,000; total 54,000. Prime cost = 300,600 + 27,000 = 327,600. Production cost = N381,600.",
+  "A": "N524,600 uses full overhead totals.",
+  "B": "N408,600 adds wages twice.",
+  "D": "N327,600 is the prime cost."
+ },
+ "acc-465": {
+  "why": "Cash purchases are not in the control account. Credit side: 61,000 + 60,000 = 121,000. Debit side: 32,000 + 13,000 + 29,000 + 6,000 = 80,000. Closing credit balance = N41,000.",
+  "B": "N65,000 has no basis.",
+  "C": "N71,000 includes cash purchases.",
+  "D": "N77,000 has no basis."
+ },
+ "acc-466": {
+  "why": "Factory overheads: 1,600 + 650 + 695 + 726 + 1,235 + 350 = N5,256. Carriage inwards, bank charges and carriage outwards are not factory overheads.",
+  "A": "N4,485 leaves out an item.",
+  "C": "N6,085 adds carriage inwards.",
+  "D": "N6,556 has no basis."
+ },
+ "acc-467": {
+  "why": "1999 income = 1999 dues received 48,000 + advance received in 1998 for 1999, 12,000 = N60,000.",
+  "A": "N48,000 leaves out the advance.",
+  "B": "N59,000 uses the 2000 advance.",
+  "D": "N69,000 includes arrears."
+ },
+ "acc-468": {
+  "why": "An opening statement of affairs lists assets and liabilities, like fixtures and fittings.",
+  "A": "Sales are income, not opening items.",
+  "B": "Receipts happen during the year.",
+  "D": "Rent paid is an expense."
+ },
+ "acc-470": {
+  "why": "Accounting's basic role is to measure performance and position.",
+  "A": "Fraud detection is auditing.",
+  "B": "Attestation is auditing.",
+  "D": "Protection is a result, not the role."
+ },
+ "acc-472": {
+  "why": "A bookkeeping error is an unintended mistake or oversight.",
+  "A": "Deliberate manipulation is fraud.",
+  "B": "A correct posting is not an error.",
+  "C": "Intentional failure is fraud."
+ },
+ "acc-473": {
+  "why": "Cash drawings: debit drawings, credit cash.",
+  "A": "This is reversed.",
+  "B": "The bank is not involved.",
+  "C": "The bank is not involved."
+ },
+ "acc-474": {
+  "why": "Assets = liabilities + equity. If creditors are zero, assets equal owners' equity.",
+  "B": "A creditor balance is not needed.",
+  "C": "This is not the concept.",
+  "D": "Assets always equal the total."
+ },
+ "acc-475": {
+  "why": "The sales day book is written from sales invoices.",
+  "A": "A requisition is an internal request.",
+  "C": "A customer advice is not the source.",
+  "D": "A credit advice is for credits."
+ },
+ "acc-476": {
+  "why": "Payments = 7,600 + 18,000 − 9,200 = N16,400.",
+  "A": "N8,900 has no basis.",
+  "B": "N9,800 has no basis.",
+  "C": "N14,600 has no basis."
+ },
+ "acc-477": {
+  "why": "Discount columns are memorandum totals; they are not balanced in the cash book but posted to separate ledger accounts.",
+  "A": "They are not balanced.",
+  "B": "They are not balanced.",
+  "D": "They do appear in the trial balance."
+ },
+ "acc-478": {
+  "why": "Bank service charges adjust the cash book balance, not the bank statement.",
+  "A": "Outstanding cheques adjust the statement.",
+  "C": "Deposits in transit adjust the statement.",
+  "D": "Bank errors adjust the statement."
+ },
+ "acc-479": {
+  "why": "The fixed sum given to a petty cashier is the imprest.",
+  "B": "Petty cash is the system.",
+  "C": "A float is used for change.",
+  "D": "An advance is a loan."
+ },
+ "acc-480": {
+  "why": "The increase in provision 4,220 − 3,800 = 420 equals ½% of sales. Sales = 420 ÷ 0.005 = N84,000.",
+  "A": "N2,100,000 has no basis.",
+  "C": "N840,000 misplaces a zero.",
+  "D": "N500,000 has no basis."
+ },
+ "acc-481": {
+  "why": "20,000 × 0.95 × 0.95 × 0.95 = N17,147.50.",
+  "A": "N19,000 is after one year.",
+  "B": "N18,050.50 is near the two year value (18,050).",
+  "D": "N16,290.13 is after four years."
+ },
+ "acc-482": {
+  "why": "Closing stock = 98,800 + 706,000 + 17,500 − 740,700 = N81,600.",
+  "A": "N69,300 has no basis.",
+  "B": "N81,300 is a slip.",
+  "D": "N106,400 has no basis."
+ },
+ "acc-483": {
+  "why": "Net profit 121,600 = gross profit + discount 9,650 − expenses 526,000. Gross profit = N637,950.",
+  "A": "N535,650 has no basis.",
+  "B": "N628,300 ignores the discount wrongly.",
+  "D": "N647,600 adds the discount wrongly."
+ },
+ "acc-484": {
+  "why": "360 less 5% = 342; less 1% = N338.58.",
+  "B": "N342.00 is before cash discount.",
+  "C": "N345.42 adds the 1%.",
+  "D": "N360.00 is the list price."
+ },
+ "acc-485": {
+  "why": "Depreciation rising with use suggests the units of output method.",
+  "A": "An addition is possible but not the logical method change.",
+  "B": "A lower salvage value raises it only a little.",
+  "D": "A longer life would lower depreciation."
+ },
+ "acc-486": {
+  "why": "Single entry has incomplete classification and recording.",
+  "A": "Some books are kept.",
+  "B": "This is not the feature.",
+  "D": "This is too narrow."
+ },
+ "acc-487": {
+  "why": "A sales ledger control account is an internal check and gives quick totals for interim accounts.",
+  "B": "It is internal, not external.",
+  "C": "Statements come from individual accounts.",
+  "D": "It does not control salesmen."
+ },
+ "acc-488": {
+  "why": "In incomplete records, fixed assets appear in the closing balance sheet as carried forward figures.",
+  "A": "They are not in profit and loss.",
+  "C": "They are carried, not brought, forward.",
+  "D": "They are not in profit and loss."
+ },
+ "acc-490": {
+  "why": "Management cost reports should give cost and comparative data useful for decisions.",
+  "A": "Too much detail is unhelpful.",
+  "B": "Summaries alone may be too little.",
+  "C": "Uncontrollable costs are less useful."
+ },
+ "acc-491": {
+  "why": "Responsibility accounting focuses on costs a manager can control.",
+  "A": "It is not historical accounting.",
+  "C": "Storekeeping is separate.",
+  "D": "Stock valuation is separate."
+ },
+ "acc-492": {
+  "why": "The voucher system makes sure every payment is checked and approved first.",
+  "A": "It does not reduce cheques.",
+  "B": "It is not flexible.",
+  "C": "This is a ledger's role."
+ },
+ "acc-493": {
+  "why": "Only business transactions are recorded. The owner taking 5,000 is drawings, so it is recorded.",
+  "A": "The owner's private investment is not a business transaction.",
+  "B": "Retaining profit is not a new transaction.",
+  "C": "Applying for an overdraft is not yet a transaction."
+ },
+ "acc-496": {
+  "why": "Generators bought for use in the business are fixed assets.",
+  "B": "They are not expenses.",
+  "C": "They are not for resale.",
+  "D": "They are not capital."
+ },
+ "acc-497": {
+  "why": "Understated closing stock lowers this year's profit. It becomes next year's opening stock, raising next year's profit.",
+  "A": "This is reversed.",
+  "C": "Next year is affected.",
+  "D": "The two years offset."
+ },
+ "acc-498": {
+  "why": "The discount received total is credited to the discounts received account.",
+  "B": "Discount allowed is separate.",
+  "C": "Discount allowed is separate.",
+  "D": "It is credited, not debited."
+ },
+ "acc-499": {
+  "why": "Cash = 500 − vouchers 394 − IOU 65 − shortage 5 = N36.",
+  "A": "N106 ignores the IOU and shortage.",
+  "B": "N101 ignores the IOU.",
+  "C": "N70 has no basis."
+ },
+ "acc-500": {
+  "why": "The IOU was repaid, so replenishment = vouchers 394 + shortage 5 = N399.",
+  "B": "N394 ignores the shortage.",
+  "C": "N358 has no basis.",
+  "D": "N101 has no basis."
+ }
+}

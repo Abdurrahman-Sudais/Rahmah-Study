@@ -8,6 +8,7 @@ import { savePhone, writeReminder } from '@/lib/push'
 import { cleanName } from '@/lib/names'
 import { isReminderTime, parsePushSub } from '@/lib/reminders'
 import { pickedSubjects } from '@/lib/types'
+import { forgetPlayers } from '@/lib/compete-data'
 
 const THEME_COOKIE = { name: 'rpr-theme', maxAge: 60 * 60 * 24 * 400, path: '/', sameSite: 'lax' as const }
 
@@ -41,7 +42,8 @@ export async function saveSubjects(_: unknown, form: FormData): Promise<{ ok: bo
   const { error } = await createAdminClient().from('profile').update({ subjects, updated_at: new Date().toISOString() }).eq('user_id', uid)
   if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
   revalidatePath('/', 'layout')
-  return { ok: true, message: 'Saved. Home now shows your subjects.' }
+  forgetPlayers() // challenge pickers and profiles show the new subjects straight away
+  redirect('/')
 }
 
 export async function setDarkMode(on: boolean) {

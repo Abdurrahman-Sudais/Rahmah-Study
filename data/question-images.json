@@ -184,6 +184,546 @@
   "w": 900,
   "h": 657
  },
+ "geo-701": {
+  "src": "/qimg/geo-701.png",
+  "w": 171,
+  "h": 159
+ },
+ "geo-702": {
+  "src": "/qimg/geo-702.png",
+  "w": 900,
+  "h": 900
+ },
+ "geo-703": {
+  "src": "/qimg/geo-703.png",
+  "w": 171,
+  "h": 159
+ },
+ "geo-704": {
+  "src": "/qimg/geo-704.png",
+  "w": 900,
+  "h": 900
+ },
+ "geo-709": {
+  "src": "/qimg/geo-709.png",
+  "w": 277,
+  "h": 277
+ },
+ "geo-711": {
+  "src": "/qimg/geo-711.png",
+  "w": 348,
+  "h": 240
+ },
+ "geo-712": {
+  "src": "/qimg/geo-712.png",
+  "w": 296,
+  "h": 264
+ },
+ "geo-714": {
+  "src": "/qimg/geo-714.png",
+  "w": 277,
+  "h": 277
+ },
+ "geo-716": {
+  "src": "/qimg/geo-716.png",
+  "w": 296,
+  "h": 264
+ },
+ "geo-722": {
+  "src": "/qimg/geo-722.png",
+  "w": 392,
+  "h": 83
+ },
+ "geo-723": {
+  "src": "/qimg/geo-723.png",
+  "w": 409,
+  "h": 73
+ },
+ "geo-726": {
+  "src": "/qimg/geo-726.png",
+  "w": 392,
+  "h": 83
+ },
+ "geo-727": {
+  "src": "/qimg/geo-727.png",
+  "w": 409,
+  "h": 73
+ },
+ "geo-728": {
+  "src": "/qimg/geo-728.png",
+  "w": 311,
+  "h": 82
+ },
+ "geo-730": {
+  "src": "/qimg/geo-730.png",
+  "w": 359,
+  "h": 168
+ },
+ "geo-732": {
+  "src": "/qimg/geo-732.png",
+  "w": 361,
+  "h": 225
+ },
+ "geo-733": {
+  "src": "/qimg/geo-733.png",
+  "w": 274,
+  "h": 210
+ },
+ "geo-734": {
+  "src": "/qimg/geo-734.png",
+  "w": 171,
+  "h": 109
+ },
+ "geo-735": {
+  "src": "/qimg/geo-735.png",
+  "w": 361,
+  "h": 225
+ },
+ "math-701": {
+  "src": "/qimg/math-701.png",
+  "w": 395,
+  "h": 283
+ },
+ "math-702": {
+  "src": "/qimg/math-702.png",
+  "w": 380,
+  "h": 318
+ },
+ "math-703": {
+  "src": "/qimg/math-703.png",
+  "w": 384,
+  "h": 323
+ },
+ "math-706": {
+  "src": "/qimg/math-706.png",
+  "w": 254,
+  "h": 172
+ },
+ "math-707": {
+  "src": "/qimg/math-707.png",
+  "w": 356,
+  "h": 309
+ },
+ "math-708": {
+  "src": "/qimg/math-708.png",
+  "w": 475,
+  "h": 72
+ },
+ "math-709": {
+  "src": "/qimg/math-709.png",
+  "w": 380,
+  "h": 347
+ },
+ "math-711": {
+  "src": "/qimg/math-711.png",
+  "w": 300,
+  "h": 200
+ },
+ "math-712": {
+  "src": "/qimg/math-712.png",
+  "w": 300,
+  "h": 123
+ },
+ "math-713": {
+  "src": "/qimg/math-713.png",
+  "w": 380,
+  "h": 288
+ },
+ "math-714": {
+  "src": "/qimg/math-714.png",
+  "w": 277,
+  "h": 232
+ },
+ "math-717": {
+  "src": "/qimg/math-717.png",
+  "w": 167,
+  "h": 123
+ },
+ "math-719": {
+  "src": "/qimg/math-719.png",
+  "w": 900,
+  "h": 916
+ },
+ "math-720": {
+  "src": "/qimg/math-720.png",
+  "w": 341,
+  "h": 187
+ },
+ "math-721": {
+  "src": "/qimg/math-721.png",
+  "w": 174,
+  "h": 236
+ },
+ "math-722": {
+  "src": "/qimg/math-722.png",
+  "w": 409,
+  "h": 137
+ },
+ "math-723": {
+  "src": "/qimg/math-723.png",
+  "w": 300,
+  "h": 208
+ },
+ "math-724": {
+  "src": "/qimg/math-724.png",
+  "w": 259,
+  "h": 194
+ },
+ "math-725": {
+  "src": "/qimg/math-725.png",
+  "w": 271,
+  "h": 123
+ },
+ "math-726": {
+  "src": "/qimg/math-726.png",
+  "w": 69,
+  "h": 70
+ },
+ "math-727": {
+  "src": "/qimg/math-727.png",
+  "w": 272,
+  "h": 232
+ },
+ "math-728": {
+  "src": "/qimg/math-728.png",
+  "w": 900,
+  "h": 72
+ },
+ "math-730": {
+  "src": "/qimg/math-730.png",
+  "w": 375,
+  "h": 271
+ },
+ "math-731": {
+  "src": "/qimg/math-731.png",
+  "w": 300,
+  "h": 189
+ },
+ "math-732": {
+  "src": "/qimg/math-732.png",
+  "w": 99,
+  "h": 100
+ },
+ "math-734": {
+  "src": "/qimg/math-734.png",
+  "w": 382,
+  "h": 311
+ },
+ "math-735": {
+  "src": "/qimg/math-735.png",
+  "w": 379,
+  "h": 175
+ },
+ "math-736": {
+  "src": "/qimg/math-736.png",
+  "w": 390,
+  "h": 321
+ },
+ "math-737": {
+  "src": "/qimg/math-737.png",
+  "w": 431,
+  "h": 346
+ },
+ "math-738": {
+  "src": "/qimg/math-738.png",
+  "w": 240,
+  "h": 201
+ },
+ "math-739": {
+  "src": "/qimg/math-739.png",
+  "w": 457,
+  "h": 188
+ },
+ "math-741": {
+  "src": "/qimg/math-741.png",
+  "w": 395,
+  "h": 325
+ },
+ "math-742": {
+  "src": "/qimg/math-742.png",
+  "w": 282,
+  "h": 273
+ },
+ "math-743": {
+  "src": "/qimg/math-743.png",
+  "w": 495,
+  "h": 67
+ },
+ "math-744": {
+  "src": "/qimg/math-744.png",
+  "w": 300,
+  "h": 123
+ },
+ "math-745": {
+  "src": "/qimg/math-745.png",
+  "w": 395,
+  "h": 355
+ },
+ "math-746": {
+  "src": "/qimg/math-746.png",
+  "w": 375,
+  "h": 328
+ },
+ "math-747": {
+  "src": "/qimg/math-747.png",
+  "w": 495,
+  "h": 67
+ },
+ "math-750": {
+  "src": "/qimg/math-750.png",
+  "w": 300,
+  "h": 78
+ },
+ "math-751": {
+  "src": "/qimg/math-751.png",
+  "w": 118,
+  "h": 73
+ },
+ "math-752": {
+  "src": "/qimg/math-752.png",
+  "w": 269,
+  "h": 72
+ },
+ "math-753": {
+  "src": "/qimg/math-753.png",
+  "w": 240,
+  "h": 167
+ },
+ "math-754": {
+  "src": "/qimg/math-754.png",
+  "w": 900,
+  "h": 654
+ },
+ "math-755": {
+  "src": "/qimg/math-755.png",
+  "w": 184,
+  "h": 123
+ },
+ "math-756": {
+  "src": "/qimg/math-756.png",
+  "w": 399,
+  "h": 322
+ },
+ "math-757": {
+  "src": "/qimg/math-757.png",
+  "w": 445,
+  "h": 148
+ },
+ "math-758": {
+  "src": "/qimg/math-758.png",
+  "w": 218,
+  "h": 123
+ },
+ "math-759": {
+  "src": "/qimg/math-759.png",
+  "w": 336,
+  "h": 124
+ },
+ "math-760": {
+  "src": "/qimg/math-760.png",
+  "w": 243,
+  "h": 76
+ },
+ "math-761": {
+  "src": "/qimg/math-761.png",
+  "w": 172,
+  "h": 63
+ },
+ "math-762": {
+  "src": "/qimg/math-762.png",
+  "w": 900,
+  "h": 406
+ },
+ "math-763": {
+  "src": "/qimg/math-763.png",
+  "w": 98,
+  "h": 67
+ },
+ "math-764": {
+  "src": "/qimg/math-764.png",
+  "w": 307,
+  "h": 201
+ },
+ "math-765": {
+  "src": "/qimg/math-765.png",
+  "w": 300,
+  "h": 123
+ },
+ "math-766": {
+  "src": "/qimg/math-766.png",
+  "w": 107,
+  "h": 57
+ },
+ "math-767": {
+  "src": "/qimg/math-767.png",
+  "w": 335,
+  "h": 119
+ },
+ "math-768": {
+  "src": "/qimg/math-768.png",
+  "w": 172,
+  "h": 63
+ },
+ "math-769": {
+  "src": "/qimg/math-769.png",
+  "w": 485,
+  "h": 64
+ },
+ "math-770": {
+  "src": "/qimg/math-770.png",
+  "w": 416,
+  "h": 242
+ },
+ "math-771": {
+  "src": "/qimg/math-771.png",
+  "w": 153,
+  "h": 52
+ },
+ "math-772": {
+  "src": "/qimg/math-772.png",
+  "w": 285,
+  "h": 60
+ },
+ "math-774": {
+  "src": "/qimg/math-774.png",
+  "w": 251,
+  "h": 246
+ },
+ "math-775": {
+  "src": "/qimg/math-775.png",
+  "w": 270,
+  "h": 266
+ },
+ "math-776": {
+  "src": "/qimg/math-776.png",
+  "w": 168,
+  "h": 54
+ },
+ "math-777": {
+  "src": "/qimg/math-777.png",
+  "w": 148,
+  "h": 59
+ },
+ "math-778": {
+  "src": "/qimg/math-778.png",
+  "w": 140,
+  "h": 145
+ },
+ "math-779": {
+  "src": "/qimg/math-779.png",
+  "w": 85,
+  "h": 61
+ },
+ "math-780": {
+  "src": "/qimg/math-780.png",
+  "w": 485,
+  "h": 342
+ },
+ "math-782": {
+  "src": "/qimg/math-782.png",
+  "w": 134,
+  "h": 91
+ },
+ "math-783": {
+  "src": "/qimg/math-783.png",
+  "w": 368,
+  "h": 368
+ },
+ "math-784": {
+  "src": "/qimg/math-784.png",
+  "w": 72,
+  "h": 62
+ },
+ "math-785": {
+  "src": "/qimg/math-785.png",
+  "w": 95,
+  "h": 98
+ },
+ "math-786": {
+  "src": "/qimg/math-786.png",
+  "w": 601,
+  "h": 131
+ },
+ "math-787": {
+  "src": "/qimg/math-787.png",
+  "w": 327,
+  "h": 314
+ },
+ "math-788": {
+  "src": "/qimg/math-788.png",
+  "w": 227,
+  "h": 145
+ },
+ "math-790": {
+  "src": "/qimg/math-790.png",
+  "w": 153,
+  "h": 112
+ },
+ "math-791": {
+  "src": "/qimg/math-791.png",
+  "w": 364,
+  "h": 360
+ },
+ "math-792": {
+  "src": "/qimg/math-792.png",
+  "w": 276,
+  "h": 247
+ },
+ "math-793": {
+  "src": "/qimg/math-793.png",
+  "w": 420,
+  "h": 72
+ },
+ "math-794": {
+  "src": "/qimg/math-794.png",
+  "w": 291,
+  "h": 77
+ },
+ "math-795": {
+  "src": "/qimg/math-795.png",
+  "w": 328,
+  "h": 366
+ },
+ "math-797": {
+  "src": "/qimg/math-797.png",
+  "w": 405,
+  "h": 70
+ },
+ "math-798": {
+  "src": "/qimg/math-798.png",
+  "w": 300,
+  "h": 200
+ },
+ "math-799": {
+  "src": "/qimg/math-799.png",
+  "w": 384,
+  "h": 306
+ },
+ "math-802": {
+  "src": "/qimg/math-802.png",
+  "w": 300,
+  "h": 123
+ },
+ "math-803": {
+  "src": "/qimg/math-803.png",
+  "w": 344,
+  "h": 304
+ },
+ "math-804": {
+  "src": "/qimg/math-804.png",
+  "w": 285,
+  "h": 246
+ },
+ "math-805": {
+  "src": "/qimg/math-805.png",
+  "w": 227,
+  "h": 168
+ },
+ "math-806": {
+  "src": "/qimg/math-806.png",
+  "w": 300,
+  "h": 204
+ },
  "phy-701": {
   "src": "/qimg/phy-701.png",
   "w": 285,

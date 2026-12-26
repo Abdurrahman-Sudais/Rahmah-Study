@@ -3052,5 +3052,581 @@
   "A": "1/81 uses base 3 instead of 4.",
   "C": "64 forgets the negative sign.",
   "D": "81 uses base 3 and forgets the negative sign."
+ },
+ "math-701": {
+  "why": "The mode is the score with the highest frequency: 4 (frequency 12), so m = 4. Students scoring 4 or more: 12 + 10 + 6 + 4 + 1 = 33, so n = 33. (n, m) = (33, 4).",
+  "B": "22 leaves out some of the scores from 4 upwards. Add the frequencies for 4, 5, 6, 7 and 8.",
+  "C": "12 is the highest frequency, not the mode. The mode is the score that has that frequency, which is 4.",
+  "D": "12 is only the number who scored exactly 4. n counts everyone who scored 4 or more."
+ },
+ "math-702": {
+  "why": "The mode is 6 (it occurs 4 times). In order the 10 numbers are 2, 5, 5, 5, 6, 6, 6, 6, 8, 8, so the median is the average of the 5th and 6th: (6 + 6) ÷ 2 = 6. Product = 6 × 6 = 36.",
+  "B": "48 is 6 × 8, using 8 as the median. The middle values are both 6.",
+  "C": "30 is 5 × 6, using 5 as the mode. 6 occurs more often than 5.",
+  "D": "40 does not come from multiplying the mode (6) by the median (6)."
+ },
+ "math-703": {
+  "why": "Each bar's height is the number of students in that weight class. Add them: 2 + 3 + 5 + 6 + 8 + 4 + 1 = 29.",
+  "A": "78 is too large. Read the heights of the bars, not the weight labels.",
+  "B": "38 does not match the bar heights, which add up to 29.",
+  "D": "69 is too large. The bars add up to 29 students."
+ },
+ "math-706": {
+  "why": "The parallelogram PQTU has base PQ = 4 cm and area 32 cm², so its height is 32 ÷ 4 = 8 cm. UT = PQ = 4 cm and SR = PQ = 4 cm, so UR = 4 + 6 + 4 = 14 cm. Trapezium area = ½ × (4 + 14) × 8 = 72 cm².",
+  "A": "60 cm² uses the wrong length for UR or the wrong height.",
+  "C": "48 cm² uses UR = 8 cm. UR is UT + TS + SR = 14 cm.",
+  "D": "24 cm² is far smaller than the parallelogram inside it, which is already 32 cm²."
+ },
+ "math-707": {
+  "why": "Readers of either paper: 40 + 30 − both = 50, so both = 70 − 50 = 20.",
+  "A": "10 is 40 − 30, which is not how overlaps are found.",
+  "B": "5 has no basis in the numbers.",
+  "C": "15 does not satisfy 40 + 30 − both = 50."
+ },
+ "math-708": {
+  "why": "Total pupils: 4 + 13 + 30 + 44 + 9 = 100. The 8-year-olds get 13 ÷ 100 × 360° = 46.8°.",
+  "A": "48.6° swaps the digits of the correct answer.",
+  "B": "56.3° does not come from 13 ÷ 100 × 360°.",
+  "D": "13° is the number of pupils, not the angle. Multiply the fraction by 360°."
+ },
+ "math-709": {
+  "why": "The angles add up to 360°: 105 + 75 + 2k + 3k + k = 360, so 6k = 180 and k = 30°.",
+  "A": "90° would make the angles add up to far more than 360°.",
+  "B": "60° would give 180 + 360 = 540°, more than a full turn.",
+  "D": "40° gives 180 + 240 = 420°, which is more than 360°."
+ },
+ "math-710": {
+  "why": "Area = ½ × (sum of parallel sides) × height, so 91 = ½ × (5 + 9) × h = 7h, giving h = 13 cm.",
+  "B": "A height of 4 cm gives an area of only 28 cm².",
+  "C": "A height of 6 cm gives an area of 42 cm².",
+  "D": "7 is half the sum of the parallel sides, not the height."
+ },
+ "math-711": {
+  "why": "By the sine rule, x ÷ sin 45° = 15 ÷ sin 60°. So x = 15 × (1/√2) ÷ (√3/2) = 30 ÷ √6 = 5√6.",
+  "A": "15√6 forgets to divide by sin 60°.",
+  "B": "20√6 is too large. Work through x = 15 sin 45° ÷ sin 60° carefully.",
+  "C": "3√6 comes from dividing too much. The answer simplifies to 30 ÷ √6 = 5√6."
+ },
+ "math-712": {
+  "why": "Total cards: 5 + 6 + 3 + 6 = 20. GTN or Qtel: 5 + 3 = 8. Probability = 8 ÷ 20 = 2/5.",
+  "A": "3/20 is the probability of Qtel alone.",
+  "B": "1/4 is the probability of GTN alone. Add Qtel too.",
+  "D": "3/4 is far too large. Only 8 of the 20 cards are GTN or Qtel."
+ },
+ "math-713": {
+  "why": "Total pupils: 6 + 27 + 7 = 40. At least 11 years means 11 or 12: 27 + 7 = 34. Probability = 34 ÷ 40 = 17/20.",
+  "A": "27/40 counts only the 11-year-olds. At least 11 also includes the 12-year-olds.",
+  "C": "3/30 has no basis in the table.",
+  "D": "33/40 does not match the count of 34 pupils aged 11 or more."
+ },
+ "math-714": {
+  "why": "The angle at the centre P is 130°. The angle at the circumference standing on the same arc OQ is half of it: ∠OTQ = 130° ÷ 2 = 65°.",
+  "A": "230° is the reflex angle at the centre, which is not ∠OTQ.",
+  "B": "55° does not come from halving 130°.",
+  "C": "115° is the angle at R, on the other side of OQ, which is half of the reflex angle 230°."
+ },
+ "math-715": {
+  "why": "sin 45° = √2/2 and sin 30° = 1/2. Their sum is √2/2 + 1/2 = (1 + √2)/2.",
+  "A": "This uses sin 60° = √3/2, not sin 45°.",
+  "B": "This subtracts and uses √3, which is not part of either value.",
+  "C": "½√2 is sin 45° alone. You still need to add sin 30° = ½."
+ },
+ "math-717": {
+  "why": "School fees is a right angle, 90°, so transport is 45°. That leaves 360 − 135 = 225° for food and housing. Food is twice housing, so housing is 75° and food is 150°. Food = 150 ÷ 360 × 30 000 = N12 500.",
+  "A": "N28 000 is almost the whole income.",
+  "B": "N25 500 is far more than food's share of 150° out of 360°.",
+  "C": "N15 000 is half the income, which would need food to be 180°."
+ },
+ "math-718": {
+  "why": "The mean is 60 ÷ 6 = 10. The distances from 10 are 7, 5, 2, 1, 2 and 11, which add up to 28. Mean deviation = 28 ÷ 6 ≈ 4.7.",
+  "B": "60 is the total of the numbers, not the mean deviation.",
+  "C": "3.7 does not come from 28 ÷ 6.",
+  "D": "10 is the mean, not the mean deviation."
+ },
+ "math-719": {
+  "why": "Drop a perpendicular from the centre to AB: it halves the chord and the 68° angle. Half the chord = 3 sin 34° ≈ 3 × 0.559 = 1.68 cm, so AB ≈ 3.4 cm.",
+  "A": "4.2 cm is too long for an angle of 68° in a circle of radius 3 cm.",
+  "B": "4.3 cm is too long. Use AB = 2 × 3 × sin 34°.",
+  "C": "3.2 cm is slightly too short. 2 × 3 × sin 34° ≈ 3.36 cm, which rounds to 3.4 cm."
+ },
+ "math-720": {
+  "why": "Trapezium area: 14 = ½ × (4 + 3) × h, so h = 4 cm. Triangle SQR has base SR = 3 cm and the same height: ½ × 3 × 4 = 6 cm².",
+  "A": "9 cm² uses the wrong base or height.",
+  "B": "8 cm² is the area of triangle PQS, which uses base PQ = 4 cm.",
+  "D": "4 cm² is the height, not the area."
+ },
+ "math-721": {
+  "why": "In triangle PQR, the exterior angle at R is ∠PRS = 35° + 20° = 55°. The angle at the centre is twice this: ∠POS = 110°. Triangle POS is isosceles (OP = OS), so ∠PSO = (180 − 110) ÷ 2 = 35°.",
+  "A": "45° does not follow from the angle at the centre of 110°.",
+  "B": "55° is ∠PRS, the angle at the circumference, not ∠PSO.",
+  "D": "40° does not follow from the isosceles triangle POS."
+ },
+ "math-722": {
+  "why": "Total marks: 3 × 5 + 4(y − 1) + 5y + 6 × 9 + 7 × 4 + 8 × 1 = 200. That is 9y + 101 = 200, so 9y = 99 and y = 11.",
+  "A": "y = 15 gives a total of 236, not 200.",
+  "B": "y = 13 gives a total of 218, not 200.",
+  "D": "y = 8 gives a total of 173, not 200."
+ },
+ "math-723": {
+  "why": "On the straight line l₂ at M: 62° + (2y + 10)° + y° = 180°, so 3y = 108 and y = 36. Then ∠PMT = 2y + 10 = 82°.",
+  "B": "36° is y, not ∠PMT.",
+  "C": "72° is 2y without the extra 10°.",
+  "D": "118° is the angle on the other side of the line at l₁, not ∠PMT."
+ },
+ "math-724": {
+  "why": "Square: 3.5 × 3.5 = 12.25 cm². Quadrant: ¼ × 22/7 × 3.5² = 9.625 cm². Total ≈ 21.9 cm², which is 22 cm² to the nearest whole number.",
+  "A": "33 cm² uses a full semicircle or a wrong radius.",
+  "B": "28 cm² is too large. The quadrant is only a quarter of a circle.",
+  "D": "21 cm² rounds down. 21.875 rounds to 22."
+ },
+ "math-725": {
+  "why": "Students in exactly two circles: Football and Tennis only 5, Football and Athletics only 7, Tennis and Athletics only 3. Total 5 + 7 + 3 = 15.",
+  "A": "19 also adds in the 4 who play all three games.",
+  "B": "16 does not match the regions for exactly two games.",
+  "D": "4 is the number who play all three games."
+ },
+ "math-726": {
+  "why": "The determinant of the matrix with rows (x, 3) and (2, 7) is 7x − 3 × 2 = 7x − 6. So 7x − 6 = 15, giving 7x = 21 and x = 3.",
+  "B": "x = 4 gives 28 − 6 = 22, not 15.",
+  "C": "x = 5 gives 35 − 6 = 29, not 15.",
+  "D": "x = 2 gives 14 − 6 = 8, not 15."
+ },
+ "math-727": {
+  "why": "The exterior angle of a cyclic quadrilateral equals the interior angle opposite it. The exterior angle at Q is 95°, so ∠ROP = 95°.",
+  "A": "110° does not come from the 95° exterior angle.",
+  "B": "70° has no basis in the diagram.",
+  "D": "85° is the interior angle at Q (180 − 95), not the angle opposite it."
+ },
+ "math-728": {
+  "why": "Food is 28% of the salary. Angle = 28 ÷ 100 × 360° = 100.8°.",
+  "A": "108.5° does not come from 28% of 360°.",
+  "C": "98.8° does not come from 28% of 360°.",
+  "D": "120.5° would be about 33%, more than the 28% spent on food."
+ },
+ "math-730": {
+  "why": "RS is a diameter, so ∠RTS = 90° and ∠TSR = 180 − 90 − 25 = 65°. The angle between the tangent and chord TR equals the angle in the alternate segment, ∠TSR, so x = 65°.",
+  "B": "50° is twice 25°, which is not the alternate segment angle.",
+  "C": "75° does not follow from triangle RTS.",
+  "D": "55° does not follow from triangle RTS, where the angles are 25°, 90° and 65°."
+ },
+ "math-731": {
+  "why": "Students in exactly two circles: Volleyball and Hockey only 8, Volleyball and Swimming only 4, Hockey and Swimming only 3. Total 8 + 4 + 3 = 15.",
+  "B": "16 does not match the regions for exactly two games.",
+  "C": "20 also adds the 2 who play all three, and more.",
+  "D": "18 does not match the regions. Only 8, 4 and 3 are in exactly two circles."
+ },
+ "math-732": {
+  "why": "Tangents from S are equal, so triangle SPR is isosceles: ∠SPR = ∠SRP = (180 − 36) ÷ 2 = 72°. By the alternate segment theorem, ∠PQR = ∠SPR = 72°.",
+  "B": "36° is ∠PSR itself, not the angle in the alternate segment.",
+  "C": "144° is the angle at the centre (180 − 36), not the angle at the circumference.",
+  "D": "54° does not follow from the isosceles triangle SPR."
+ },
+ "math-733": {
+  "why": "Customers buying either book: 30 + 20 − 10 = 40, because the 10 who buy both are counted twice otherwise.",
+  "A": "30 is only the Mathematics buyers.",
+  "C": "50 counts the 10 who buy both books twice.",
+  "D": "60 adds all three numbers, which counts the overlap three times."
+ },
+ "math-734": {
+  "why": "Opposite angles of a cyclic quadrilateral add up to 180°. So (3x + 20) + 88 = 180, 3x = 72 and x = 24°.",
+  "A": "x = 26 gives 98 + 88 = 186°, more than 180°.",
+  "C": "x = 20 gives 80 + 88 = 168°, less than 180°.",
+  "D": "x = 23 gives 89 + 88 = 177°, not 180°."
+ },
+ "math-735": {
+  "why": "The reflex angle at P is 306°, so ∠APC = 360 − 306 = 54°. With AB parallel to CD, ∠APC = x + 25, so x = 54 − 25 = 29°.",
+  "A": "54° is the whole angle at P, not x.",
+  "B": "25° is the angle at C, not x.",
+  "D": "45° does not satisfy x + 25 = 54."
+ },
+ "math-736": {
+  "why": "The curve opens downward, so the x² term is negative. It cuts the y-axis at 2 and the x-axis at −2 and ¼. y = 2 − 7x − 4x² = −(4x − 1)(x + 2), which is zero at x = ¼ and x = −2.",
+  "A": "A positive x² term gives a curve that opens upward.",
+  "B": "A positive x² term gives a curve that opens upward.",
+  "C": "2 + 7x − 4x² has roots at 2 and −¼, the wrong way round."
+ },
+ "math-737": {
+  "why": "The two shorter sides of a right-angled triangle are its base and height. Area = ½ × 4 × 5 = 10 cm².",
+  "B": "6 cm² does not come from ½ × 4 × 5.",
+  "C": "24 cm² is not linked to these sides. Even 4 × 5 is only 20.",
+  "D": "8 cm² is ½ × 4 × 4, using the base twice instead of the base and the height."
+ },
+ "math-738": {
+  "why": "L, N and Z lie on one straight line, so the angles LNM, MNY and YNZ add up to 180°. So ∠MNY = 180° − g° − h°.",
+  "B": "Angles at a point add to 360°, but these three angles only fill one side of the straight line LZ, which is 180°.",
+  "C": "The two angles must both be subtracted. Subtracting (g − h) adds h back on.",
+  "D": "360° is the full turn round N. The angles LNM, MNY and YNZ only make the straight angle of 180°."
+ },
+ "math-739": {
+  "why": "PQ is parallel to RS, so ∠QPO + ∠POS = 180° (co-interior angles), giving ∠POS = 180° − 85° = 95°. ∠ROT is vertically opposite ∠POS, so it is also 95°. In triangle ROT, ∠RTP = 180° − 30° − 95° = 55°.",
+  "A": "65° would need ∠ROT = 85°. The 85° at P is co-interior with ∠POS, so ∠POS is 95°, not 85°.",
+  "C": "45° does not satisfy the angle sum in triangle ROT with angles 30° and 95°.",
+  "D": "35° does not satisfy the angle sum in triangle ROT with angles 30° and 95°."
+ },
+ "math-741": {
+  "why": "Points equidistant from P and Q lie on the perpendicular bisector of PQ. The midpoint is (2, 4) and PQ has gradient (5 − 3) ÷ (3 − 1) = 1, so the bisector has gradient −1: y − 4 = −(x − 2), which gives y = −x + 6.",
+  "B": "This has the right gradient but does not pass through the midpoint (2, 4).",
+  "C": "Gradient 1 is parallel to PQ, not perpendicular to it.",
+  "D": "Gradient 1 is parallel to PQ, and the line misses the midpoint (2, 4)."
+ },
+ "math-742": {
+  "why": "The angles round the centre add up to 360°. x = 360° − (120° + 90° + 28° + 36° + 54°) = 360° − 328° = 32°, and x is the economics sector.",
+  "A": "24° does not make the angles add up to 360°.",
+  "B": "39° does not make the angles add up to 360°.",
+  "D": "36° is the physics sector, not economics."
+ },
+ "math-743": {
+  "why": "Mean = Σfx ÷ Σf. Σf = 5 + 7 + 3 + 7 + 11 + 6 + 7 = 46 and Σfx = 0 + 7 + 6 + 21 + 44 + 30 + 42 = 150, so the mean is 150 ÷ 46 ≈ 3.26.",
+  "B": "4.91 is too high. Check the multiplication of each score by its frequency.",
+  "C": "6.57 is close to 46 ÷ 7, the average frequency, not the average score.",
+  "D": "3.0 is the middle score, not the mean worked out from the frequencies."
+ },
+ "math-744": {
+  "why": "f(x) ≤ 0 where the curve is on or below the x-axis. It is below the axis to the left of −2 and between 0 and 2, so x ≤ −2 or 0 ≤ x ≤ 2.",
+  "A": "Between −2 and 0 the curve is above the axis, so not every x ≤ 2 works.",
+  "B": "This misses the part of the curve below the axis to the left of −2.",
+  "C": "These are the parts where the curve is above the axis, so f(x) ≥ 0 there."
+ },
+ "math-745": {
+  "why": "The curve cuts the x-axis at −2, −1 and 1, so y = (x + 2)(x + 1)(x − 1) = (x + 2)(x² − 1) = x³ + 2x² − x − 2. It also cuts the y-axis at −2, which matches.",
+  "A": "x³ − 3x − 2 = (x + 1)²(x − 2), which touches the axis at −1 and cuts it at 2.",
+  "C": "x³ − 4x² + 5x − 2 = (x − 1)²(x − 2), with roots at 1 and 2 only.",
+  "D": "This curve cuts the y-axis at +2, but the graph cuts it at −2."
+ },
+ "math-746": {
+  "why": "Area = ½ × PQ × PR × sin P = ½ × 8 × q × sin 60° = 2√3 q. Setting 2√3 q = 12√3 gives q = 6 cm.",
+  "B": "q = 7 gives an area of 14√3 cm².",
+  "C": "q = 8 gives an area of 16√3 cm².",
+  "D": "q = 5 gives an area of 10√3 cm²."
+ },
+ "math-747": {
+  "why": "Variance = Σfx² ÷ Σf − (mean)². Σfx² = 0 + 7 + 12 + 63 + 176 + 150 + 252 = 660 and Σf = 46, so 660 ÷ 46 ≈ 14.35. The mean is 150 ÷ 46 ≈ 3.26, and 3.26² ≈ 10.63. Variance ≈ 14.35 − 10.63 ≈ 3.72.",
+  "A": "3.42 comes from rounding the mean too early or a slip in Σfx².",
+  "B": "4.69 is too large. Check that you subtract the square of the mean.",
+  "C": "4.85 is too large. Check Σfx² and that you subtract the square of the mean."
+ },
+ "math-750": {
+  "why": "Probability from an experiment = frequency ÷ total trials. A 5 came up 20 times out of 100, so the probability is 20 ÷ 100 = 1/5.",
+  "B": "1/2 would mean a 5 came up 50 times.",
+  "C": "1/6 is the theoretical chance for a fair die. The question asks for what the table shows.",
+  "D": "1/4 would mean a 5 came up 25 times."
+ },
+ "math-751": {
+  "why": "For a 2 × 2 matrix, the determinant is ad − bc. Here 2 × 3 − 3 × 1 = 6 − 3 = 3.",
+  "A": "4 does not come from 2 × 3 − 3 × 1.",
+  "B": "2 does not come from 2 × 3 − 3 × 1.",
+  "C": "5 does not come from 2 × 3 − 3 × 1."
+ },
+ "math-752": {
+  "why": "Use the class midpoints 5.5, 7.5 and 9.5. Σfx = 29 × 5.5 + 40 × 7.5 + 38 × 9.5 = 159.5 + 300 + 361 = 820.5, and Σf = 107. Mean ≈ 820.5 ÷ 107 ≈ 7.7.",
+  "B": "7.5 is just the middle class midpoint. The 9 to 10 class has many students, which pulls the mean up.",
+  "C": "7.8 is slightly too high; 820.5 ÷ 107 is about 7.67.",
+  "D": "7.6 is slightly too low; 820.5 ÷ 107 is about 7.67, which rounds to 7.7."
+ },
+ "math-753": {
+  "why": "The line cuts the y-axis at 3 (the point marked on the y-axis is (0, 3)) and the x-axis at 2. Using x/2 + y/3 = 1 and multiplying by 6: 3x + 2y − 6 = 0.",
+  "A": "2x + 3y − 6 = 0 cuts the x-axis at 3 and the y-axis at 2, the other way round.",
+  "C": "3x − 2y − 6 = 0 slopes upward, but the line in the diagram slopes downward.",
+  "D": "2x − 3y + 6 = 0 slopes upward and cuts the x-axis at −3."
+ },
+ "math-754": {
+  "why": "The triangle is to the right of x = −1, so x + 1 ≥ 0. It is below the line y = −x, so y + x ≤ 0, and above the line y = x, so y − x ≥ 0.",
+  "B": "The boundary line is x + 1 = 0, not x − 1 = 0, and the triangle is to its right.",
+  "C": "The boundary is x = −1, not x = 1, and the triangle lies below y = −x, so y + x ≤ 0.",
+  "D": "The triangle lies above y = x, so y − x ≥ 0, not ≤ 0."
+ },
+ "math-755": {
+  "why": "Maize is the right angle, 90°, so beans = 360° − 150° − 60° − 90° = 60°. Millet's 150° stands for 3000 tonnes, so 60° stands for 3000 × 60 ÷ 150 = 1200 tonnes.",
+  "A": "6000 tonnes would need beans to be twice the millet sector.",
+  "B": "1500 tonnes would need a 75° sector for beans.",
+  "D": "9000 tonnes is more than the millet harvest, but the beans sector is smaller than the millet sector."
+ },
+ "math-756": {
+  "why": "x² − 5x + 6 = (x − 2)(x − 3). The graph is on or above the x-axis outside its roots, so x ≤ 2 or x ≥ 3.",
+  "B": "Between 2 and 3 the curve dips below the axis, so the expression is negative there.",
+  "C": "The roots are 2 and 3, not −2 and −3.",
+  "D": "The roots are 2 and 3. −3 is not a root."
+ },
+ "math-757": {
+  "why": "Students who scored below 5 failed: those with 2, 3 and 4 marks. That is 3 + 1 + 5 = 9 students.",
+  "A": "6 leaves some of the failing students out.",
+  "B": "2 is the number who scored exactly 5, and they passed.",
+  "C": "7 leaves out some of the students who scored below 5."
+ },
+ "math-758": {
+  "why": "Inside the triangle the left base angle is 180° − 100° = 80°, so the right base angle is 180° − 40° − 80° = 60°. That 60° is vertically opposite the angle between the slanted line and the upper parallel line on the right. Co-interior angles between the parallel lines add to 180°, so x = 180° − 60° = 120°.",
+  "A": "60° is the angle at the upper line, not x. Co-interior angles add up to 180°.",
+  "B": "100° is the angle given at the left, which is not x.",
+  "D": "140° is 180° − 40°, which uses the apex angle instead of the angle at the upper line."
+ },
+ "math-759": {
+  "why": "Add the frequencies: 2 + 2 + 8 + 4 + 4 = 20 students.",
+  "A": "16 leaves out one of the frequencies.",
+  "B": "13 does not match the sum of the frequencies.",
+  "D": "15 is the sum of the marks 1 to 5, not the number of students."
+ },
+ "math-760": {
+  "why": "Total mark = Σfx = 2 × 4 + 3 × 4 + 4 × y = 20 + 4y. Setting 20 + 4y = 48 gives 4y = 28, so y = 7.",
+  "A": "y = 6 gives a total of 44.",
+  "B": "y = 8 gives a total of 52.",
+  "D": "y = 5 gives a total of 40."
+ },
+ "math-761": {
+  "why": "There are 1 + 2 + 7 + 5 + 4 + 3 = 22 students, so the median is the average of the 11th and 12th marks. The running totals are 1, 3, 10, 15, so the 11th and 12th students both scored 3.",
+  "A": "Only 3 students scored 1 or less, far fewer than half.",
+  "B": "Mark 2 has the most students, so it is the mode, but it only reaches the 10th student.",
+  "D": "By mark 3 we already pass the middle (15 students), so the median cannot be 4."
+ },
+ "math-762": {
+  "why": "The figure is a rectangle plus a triangle. Rectangle = 7 × 4 = 28 cm². Triangle CDE has base CD = 4 cm and height 3 cm, so its area is ½ × 4 × 3 = 6 cm². Total = 34 cm².",
+  "A": "56 cm² is double the rectangle and leaves out the triangle.",
+  "B": "24 cm² is less than the rectangle alone.",
+  "C": "42 cm² adds 7 × 4 + 7 × 2, which does not match the triangle."
+ },
+ "math-763": {
+  "why": "Expand along the top row: 2(1 × 1 − 2 × (−3)) − (−1)(4 × 1 − 2 × 1) + 3(4 × (−3) − 1 × 1) = 2(7) + 1(2) + 3(−13) = 14 + 2 − 39 = −23.",
+  "A": "16 comes from a sign slip. The middle term carries a minus sign, and −(−1) becomes +1.",
+  "B": "14 is only the first term of the expansion.",
+  "D": "−37 comes from a sign slip in one of the minors."
+ },
+ "math-764": {
+  "why": "The line meets the axes at (0, 4) and (3, 0), so its equation is x/3 + y/4 = 1, or 4x + 3y = 12. The shaded side is away from the origin, and at the origin 4x + 3y = 0, which is less than 12. So the shaded region is 4x + 3y ≥ 12.",
+  "A": "4x − 3y = 12 slopes upward, but the line in the diagram slopes downward.",
+  "C": "4x − 3y = 12 slopes upward, but the line in the diagram slopes downward.",
+  "D": "4x + 3y ≤ 12 is the side containing the origin, not the shaded side."
+ },
+ "math-765": {
+  "why": "∠GOK = ∠LOH = 85° (vertically opposite). E, O and F lie on a straight line, so ∠EOG + 85° + 52° = 180°, giving ∠EOG = 43°.",
+  "A": "26° is half of 52°, which has no basis here.",
+  "C": "52° is ∠KOF, which is not vertically opposite ∠EOG.",
+  "D": "85° is ∠GOK, not ∠EOG."
+ },
+ "math-766": {
+  "why": "|Q| = ad − bc = 9 × 4 − (−2)(−7) = 36 − 14 = 22.",
+  "A": "−50 comes from adding instead of subtracting and getting the sign wrong.",
+  "B": "−22 has the wrong sign. 36 − 14 is positive.",
+  "D": "50 is 36 + 14. The determinant subtracts bc."
+ },
+ "math-767": {
+  "why": "Σfx = 1 × 2 + 2 × 2 + 3 × 8 + 4 × 4 + 5 × 4 = 2 + 4 + 24 + 16 + 20 = 66, and Σf = 20. Mean = 66 ÷ 20 = 3.3.",
+  "A": "3.1 would need Σfx = 62.",
+  "B": "3.0 is the most common mark, not the mean.",
+  "C": "3.2 would need Σfx = 64."
+ },
+ "math-768": {
+  "why": "There are 22 students, and 7 + 5 = 12 scored 2 or 3. Probability = 12/22 = 6/11.",
+  "A": "1/11 is 2/22, far fewer than the 12 students who scored 2 or 3.",
+  "B": "5/22 counts only those who scored 3.",
+  "C": "7/22 counts only those who scored 2."
+ },
+ "math-769": {
+  "why": "Total marks = Σfx = 0 × 4 + 1 × 3 + 2 × 7 + 3 × 8 + 4 × 6 + 5 × 2 = 0 + 3 + 14 + 24 + 24 + 10 = 75.",
+  "A": "82 is too high. Check each mark times its number of students.",
+  "B": "15 is the sum of the marks 0 to 5, ignoring how many students got each.",
+  "C": "63 leaves out some of the products."
+ },
+ "math-770": {
+  "why": "Beans is 25% and costs ₦12000, so 1% is ₦480. Yam is 20%, so ₦480 × 20 = ₦9600.",
+  "A": "₦8400 would be 17.5%, but yam is 20%.",
+  "C": "₦6800 does not match 20% when 25% is ₦12000.",
+  "D": "₦7200 would be 15%, the plantain and rice share, not yam."
+ },
+ "math-771": {
+  "why": "|P| = (x + 3)(x − 1) − (x + 2)(x + 1) = (x² + 2x − 3) − (x² + 3x + 2) = −x − 5. Setting −x − 5 = −10 gives x = 5.",
+  "A": "x = −5 gives |P| = 0.",
+  "B": "x = −2 gives |P| = −3.",
+  "C": "x = 2 gives |P| = −7."
+ },
+ "math-772": {
+  "why": "The equation means 5x − 6y = 7 and 2x − 7y = −11. Multiply the first by 2 and the second by 5: 10x − 12y = 14 and 10x − 35y = −55. Subtracting gives 23y = 69, so y = 3 (and x = 5).",
+  "A": "y = 8 does not satisfy either equation with a matching x.",
+  "B": "5 is the value of x, not y.",
+  "D": "y = 2 gives x = 3.8 from the first equation, which fails the second."
+ },
+ "math-774": {
+  "why": "RSTU is a cyclic quadrilateral, so ∠RUT = 180° − 100° = 80°. OU = OT (radii), so triangle OUT is isosceles: ∠OUT = (180° − 70°) ÷ 2 = 55°. So ∠RUO = 80° − 55° = 25°.",
+  "A": "20° does not come from 80° − 55°. Check the base angles of triangle OUT.",
+  "C": "50° is not ∠RUO. The base angles of triangle OUT are 55° each, and 80° − 55° = 25°.",
+  "D": "80° is the whole of ∠RUT. You still need to take away ∠OUT = 55°."
+ },
+ "math-775": {
+  "why": "In the triangle made by the left parallel line and the two slanting lines, the angle at the top is 50° (vertically opposite the marked 50°) and the angle at the vertex is 30°. So the third angle is 100°, and x lies on a straight line with it: x = 180° − 100° = 80°.",
+  "A": "100° is the angle inside the triangle. x is on the other side of the line, so it is 180° − 100°.",
+  "C": "50° is only one of the given angles. x depends on both the 50° and the 30°.",
+  "D": "30° is the angle at the vertex, not x."
+ },
+ "math-776": {
+  "why": "Left: 2 × 3x − 3 × 5 = 6x − 15. Right: 4 × 2x − 1 × 3 = 8x − 3. So 6x − 15 = 8x − 3, giving −2x = 12 and x = −6.",
+  "B": "6 has the wrong sign. 6x − 15 = 8x − 3 gives −2x = 12, so x is negative.",
+  "C": "−12 forgets to divide by 2 at the end.",
+  "D": "12 has the wrong sign and forgets to divide by 2."
+ },
+ "math-777": {
+  "why": "Left: 5 × 2 − 3 × x = 10 − 3x. Right: 3 × 5 − 5 × 4 = 15 − 20 = −5. So 10 − 3x = −5, 3x = 15 and x = 5.",
+  "A": "x = 3 gives 10 − 9 = 1, not −5.",
+  "B": "x = 4 gives 10 − 12 = −2, not −5.",
+  "D": "x = 7 gives 10 − 21 = −11, not −5."
+ },
+ "math-778": {
+  "why": "The three angles meet at a point, so they add up to 360°: 2x + 3x + 4x = 9x = 360°, giving x = 40°.",
+  "B": "x = 55° makes the angles add up to 495°, more than 360°.",
+  "C": "x = 50° makes the angles add up to 450°. Angles at a point add up to 360°.",
+  "D": "x = 60° makes the angles add up to 540°. That is too much."
+ },
+ "math-779": {
+  "why": "The determinant is (−x)(4) − (12)(−1) = −4x + 12. Setting −4x + 12 = −12 gives −4x = −24, so x = 6.",
+  "A": "x = −6 gives 24 + 12 = 36, not −12.",
+  "B": "x = −2 gives 8 + 12 = 20, not −12.",
+  "C": "x = 3 gives −12 + 12 = 0, not −12."
+ },
+ "math-780": {
+  "why": "Read the bars: 10 students scored 35 and 5 students scored 45. So 10 + 5 = 15 students scored 35 or 45.",
+  "B": "23 is the number who scored 40 or more (15 + 5 + 3), not 35 or 45.",
+  "C": "27 does not match the bars for 35 and 45.",
+  "D": "34 is far more than the two bars together, which come to 15."
+ },
+ "math-781": {
+  "why": "Double every entry of P: 2P = (10 6; 4 2). Add Q entry by entry: (10 + 4, 6 + 2; 4 + 3, 2 + 5) = (14 8; 7 7).",
+  "B": "These are the right numbers but the rows are swapped.",
+  "C": "The first row is in the wrong order. The top left entry is 10 + 4 = 14.",
+  "D": "This swaps the rows and the order inside them. Add matching positions only."
+ },
+ "math-782": {
+  "why": "Expand along the first row: 4(3 × 3 − (−1)(1)) − 2(2 × 3 − (−1)(−1)) + (−1)(2 × 1 − 3 × (−1)) = 4(10) − 2(5) − 1(5) = 40 − 10 − 5 = 25.",
+  "B": "45 comes from adding the middle term instead of subtracting it. The signs go +, −, +.",
+  "C": "15 subtracts too much. Check that the first minor is 9 + 1 = 10.",
+  "D": "55 adds every term. The second term must be subtracted and the third is negative."
+ },
+ "math-783": {
+  "why": "By the alternate segment theorem, ∠FEH = ∠FHI = 54°. Since EF is parallel to GI, ∠EFH = ∠FHI = 54° (alternate angles). So ∠EHF = 180° − 54° − 54° = 72°.",
+  "A": "126° is 180° − 54°, using only one of the two 54° angles in the triangle.",
+  "C": "54° is ∠FHI itself. ∠EHF is the third angle of triangle EHF.",
+  "D": "28° does not come from the angles in triangle EHF, which must add up to 180°."
+ },
+ "math-784": {
+  "why": "The determinant is 2 × 9 − (−4)(x) = 18 + 4x. So 18 + 4x = 58, 4x = 40 and x = 10.",
+  "B": "x = 30 gives 18 + 120 = 138, not 58.",
+  "C": "x = 14 gives 18 + 56 = 74, not 58.",
+  "D": "x = 28 gives 18 + 112 = 130, not 58."
+ },
+ "math-785": {
+  "why": "Expand down the first column, where only the 1 in row 2 is not zero. Its sign is minus, so the value is −1 × (3 × 4 − 2 × 5) = −(12 − 10) = −2.",
+  "A": "12 is only 3 × 4, one part of the 2 by 2 minor.",
+  "B": "10 is only 2 × 5, the other part of the minor.",
+  "C": "−1 is just the sign and the entry. You still multiply by the minor, 12 − 10 = 2."
+ },
+ "math-786": {
+  "why": "There are 6 + 27 + 7 = 40 pupils. At least 11 years old means 11 or 12: 27 + 7 = 34. So the probability is 34/40 = 17/20.",
+  "A": "27/40 counts only the 11 year olds. At least 11 includes the 12 year olds too.",
+  "C": "23/30 does not use the total of 40 pupils.",
+  "D": "33/40 is one pupil short. 27 + 7 = 34."
+ },
+ "math-787": {
+  "why": "OP = OQ (both radii), so triangle OPQ is isosceles. The base angles are equal: ∠OPQ = (180° − 74°) ÷ 2 = 53°.",
+  "A": "90° would only be right if PQ were a tangent. Here PQ is a chord.",
+  "C": "36° does not come from (180° − 74°) ÷ 2.",
+  "D": "26° is (180° − 74°) ÷ 4, half of the right answer."
+ },
+ "math-788": {
+  "why": "XY = TY, so ∠XTY = ∠TXY = 47° and ∠TYX = 180° − 94° = 86°, which makes ∠TYZ = 94°. TS is parallel to XZ, so ∠TZY = ∠STZ = 34°. In triangle TYZ, n = 180° − 94° − 34° = 52°.",
+  "A": "47° is ∠XTY, not the angle n.",
+  "C": "56° does not fit triangle TYZ, whose other angles are 94° and 34°.",
+  "D": "99° is too big. The angles in triangle TYZ must add up to 180°."
+ },
+ "math-790": {
+  "why": "The rectangle is 10 × 7 = 70 cm². The semicircle has diameter 7 cm, so radius 3.5 cm: ½ × 22/7 × 3.5² = 19.25 cm². Total 89.25 cm², which is 89 cm² to the nearest whole number.",
+  "B": "70 cm² is only the rectangle. Add the semicircle.",
+  "C": "90 cm² rounds 89.25 the wrong way. To the nearest whole number it is 89.",
+  "D": "80 cm² is too small. The semicircle adds about 19 cm² to the 70 cm² rectangle."
+ },
+ "math-791": {
+  "why": "The rectangle is 5 × 15 = 75 cm². The semicircle on top has diameter 5 cm, so radius 2.5 cm: ½ × 22/7 × 2.5² ≈ 9.8 cm². Total ≈ 84.8 cm².",
+  "A": "12.5 cm² is not the rectangle or the semicircle.",
+  "B": "75.0 cm² is only the rectangle. Add the semicircle.",
+  "C": "78.5 cm² is a full circle of radius 5 cm, not this shape."
+ },
+ "math-792": {
+  "why": "Call each equal side x. By Pythagoras x² + x² = 2², so x² = 2. The area is ½ × x × x = ½ × 2 = 1 cm².",
+  "A": "1/√2 does not come from ½x² with x² = 2.",
+  "C": "√2 is the length of each equal side, not the area.",
+  "D": "2√2 does not come from ½x² with x² = 2."
+ },
+ "math-793": {
+  "why": "There are 3 + 5 + 1 + 1 + 2 + 3 = 15 people, so the median is the 8th. The first 3 are aged 20 and the next 5 (4th to 8th) are aged 25. So the median age is 25.",
+  "B": "30 is the middle of the age column, not the middle person. Count through the frequencies.",
+  "C": "35 is too high. The 8th person is still in the 25 group.",
+  "D": "20 covers only the first 3 people. The 8th person is aged 25."
+ },
+ "math-794": {
+  "why": "There are 2 + 3 + 4 + 6 = 15 scores, so the median is the 8th. In order: six 2s (1st to 6th), then two 3s (7th and 8th). So the median is 3.",
+  "B": "5 comes from not putting the scores in order first. The table lists them as 3, 6, 5, 2.",
+  "C": "4 is not even one of the scores.",
+  "D": "6 is the largest score, not the middle one."
+ },
+ "math-795": {
+  "why": "The line from the centre to the chord meets it at right angles and bisects it. Half the chord is √(13² − 5²) = √144 = 12 cm, so the chord is 24 cm.",
+  "A": "7 cm does not come from Pythagoras with 13 and 5.",
+  "B": "9 cm does not come from Pythagoras with 13 and 5.",
+  "C": "12 cm is only half the chord. Double it."
+ },
+ "math-797": {
+  "why": "The range is the highest score minus the lowest score: 10 − 3 = 7.",
+  "B": "6 uses 9 as the highest score, but one student scored 10.",
+  "C": "3 is the lowest score, not the range.",
+  "D": "10 is the highest score, not the range."
+ },
+ "math-798": {
+  "why": "Add the heights of the bars: 3 + 4 + 5 + 6 + 2 = 20 people.",
+  "A": "15 leaves out some of the bars.",
+  "B": "18 leaves out the last bar of 2.",
+  "D": "21 is one more than the bars add up to."
+ },
+ "math-799": {
+  "why": "The perpendicular bisector passes through the midpoint of PR: ((6 + 4) ÷ 2, (2 + 2) ÷ 2) = (5, 2).",
+  "A": "(2, 5) swaps the coordinates of the midpoint.",
+  "C": "(1, 0) is not halfway between P and R.",
+  "D": "(0, 1) is not halfway between P and R."
+ },
+ "math-800": {
+  "why": "The distance to x = 0 is x, and the distance to y = 0 is y. Equal distances mean x = y, which is x − y = 0.",
+  "A": "x + y = 0 is the line y = −x, which does not pass through the first quadrant.",
+  "C": "x + y + k = 0 has the wrong slope and an unexplained constant.",
+  "D": "x − y − k = 0 is parallel to the locus but does not pass through the origin, which is equidistant from both axes."
+ },
+ "math-802": {
+  "why": "The reflex angle is 260°, so the angle between the two slanting lines is 360° − 260° = 100°. For a zigzag between parallel lines, that angle equals the sum of the other two: 55° + x = 100°, so x = 45°.",
+  "A": "55° is the top angle. x is the bottom one, and 55° + x = 100°.",
+  "B": "50° is half of 100°. The two parts are 55° and x, not equal halves.",
+  "D": "40° would make 55° + 40° = 95°, not 100°."
+ },
+ "math-803": {
+  "why": "The line from O to the midpoint of a chord is perpendicular to it. With half-chord 3 cm and radius 5 cm, that distance is √(5² − 3²) = 4 cm for every such chord. So the midpoints all lie on a circle of radius 4 cm, centre O.",
+  "B": "Each chord has its own perpendicular bisector. The midpoints together form a circle.",
+  "C": "The midpoints are all 4 cm from O, so they make a circle, not a straight line.",
+  "D": "6 cm is the length of the chord, not the distance from O to its midpoint."
+ },
+ "math-804": {
+  "why": "The given angles add up to 40° + 50° + 80° + 70° + 30° = 270°, so fertiliser has 360° − 270° = 90°. Its share is 90/360 × ₦80,000 = ₦20,000.",
+  "A": "₦35,000 does not match a 90° sector of ₦80,000.",
+  "B": "₦40,000 would need a 180° sector, half the chart.",
+  "C": "₦25,000 does not match a 90° sector of ₦80,000."
+ },
+ "math-805": {
+  "why": "By the alternate segment theorem, ∠TXR = ∠RTQ = 40°. So ∠YXR = 32° + 40° = 72°. XYTR is cyclic, so opposite angles add up to 180°: ∠YTR = 180° − 72° = 108°.",
+  "B": "121° does not come from 180° − 72°.",
+  "C": "140° is 180° − 40°, which leaves out the 32°.",
+  "D": "148° is 180° − 32°, which leaves out the 40°."
+ },
+ "math-806": {
+  "why": "PS = SR, so triangle PSR is isosceles and ∠SRP = ∠SPR = 40°. By the alternate segment theorem, the angle between the tangent PS and the chord SQ equals the angle in the alternate segment: ∠PSQ = ∠QRS = 40°.",
+  "A": "20° is half of 40°. The alternate segment theorem gives the angles as equal.",
+  "C": "10° does not come from any angle in the diagram.",
+  "D": "30° does not come from the isosceles triangle or the alternate segment theorem."
+ },
+ "math-808": {
+  "why": "sin θ = opposite ÷ hypotenuse = 3/5, so the adjacent side is √(5² − 3²) = 4. tan θ = opposite ÷ adjacent = 3/4.",
+  "B": "3/5 is sin θ, not tan θ.",
+  "C": "2/5 does not come from the sides 3, 4 and 5.",
+  "D": "1/4 does not come from the sides 3, 4 and 5."
  }
 }

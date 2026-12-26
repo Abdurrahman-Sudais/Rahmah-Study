@@ -47319,6 +47319,1446 @@
         "D": "81"
       },
       "answer": "B"
+    },
+    {
+      "id": "math-701",
+      "subject": "mathematics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "The table above shows the scores of a group of students in a physics test. If the mode is m and the number of students who scored 4 or more is n, what is (n, m)?",
+      "options": {
+        "A": "(33, 4)",
+        "B": "(22, 4)",
+        "C": "(33, 12)",
+        "D": "(12, 4)"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-702",
+      "subject": "mathematics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "If 5, 8, 6 and 2 occur with frequencies 3, 2, 4 and 1 respectively. Find the product of the modal and the median number",
+      "options": {
+        "A": "36",
+        "B": "48",
+        "C": "30",
+        "D": "40"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-703",
+      "subject": "mathematics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The histogram above represents the weights of students who travelled out to their school for an examination. How many people made the trip?",
+      "options": {
+        "A": "78",
+        "B": "38",
+        "C": "29",
+        "D": "69"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-706",
+      "subject": "mathematics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "In the diagram above, PQ = 4 cm and TS = 6 cm. If the area of parallelogram PQTU is 32 cm 2, find the area of the trapezium PQRU",
+      "options": {
+        "A": "60 cm2",
+        "B": "72 cm2",
+        "C": "48 cm2",
+        "D": "24 cm2"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-707",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "In a survey of 50 newspaper readers, 40 read Champion and 30 read Guardian, how many read both papers?",
+      "options": {
+        "A": "10",
+        "B": "5",
+        "C": "15",
+        "D": "20"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-708",
+      "subject": "mathematics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "The table above shows the number of pupils in a class with respect to their ages. If a pie chart is constructed to represent the age, the angle corresponding to 8 years old is",
+      "options": {
+        "A": "48.6°",
+        "B": "56.3°",
+        "C": "46.8°",
+        "D": "13°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-709",
+      "subject": "mathematics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The pie chart above illustrate the amount of private time a student spends in a week studying various subjects. Find the value of k",
+      "options": {
+        "A": "90°",
+        "B": "60°",
+        "C": "30°",
+        "D": "40°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-710",
+      "subject": "mathematics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "A trapezium has two parallel sides of lengths 5 cm and 9 cm. If the area is 91 cm², find the distance between the parallel sides.",
+      "options": {
+        "A": "13 cm",
+        "B": "4 cm",
+        "C": "6 cm",
+        "D": "7 cm"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-711",
+      "subject": "mathematics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "Find the value of x in the figure above.",
+      "options": {
+        "A": "15√6",
+        "B": "20√6",
+        "C": "3√6",
+        "D": "5√6"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-712",
+      "subject": "mathematics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "The table above shows the distribution of recharge cards of four major GSM operators. What is the probability that a recharge card selected at random will be GTN or Qtel?",
+      "options": {
+        "A": "3/20",
+        "B": "1/4",
+        "C": "2/5",
+        "D": "3/4"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-713",
+      "subject": "mathematics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The table above shows the number of pupils in each age group in a class. What is the probability that a pupil chosen at random is at least 11 years old?",
+      "options": {
+        "A": "27/40",
+        "B": "17/20",
+        "C": "3/30",
+        "D": "33/40"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-714",
+      "subject": "mathematics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "From the diagram above, find the value of < OTQ",
+      "options": {
+        "A": "230°",
+        "B": "55°",
+        "C": "115°",
+        "D": "65°"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-715",
+      "subject": "mathematics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "Evaluate (sin45° + sin30° ) in surd form",
+      "options": {
+        "A": "√3/2√2",
+        "B": "√3 − 1/2",
+        "C": "1/2 √2",
+        "D": "1+√2/2"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-717",
+      "subject": "mathematics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "The pie chart above shows the expenditure of a family whose income is N30,000. If the expenditure on food is twice that on housing and that on school fees is twice that on transport, how much does the family spend on food?",
+      "options": {
+        "A": "N 28 000",
+        "B": "N 25 500",
+        "C": "N15 000s",
+        "D": "N 12 500s"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-718",
+      "subject": "mathematics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "What is the mean deviation of 3, 5, 8, 11, 12 and 21?",
+      "options": {
+        "A": "4.7",
+        "B": "60",
+        "C": "3.7",
+        "D": "10"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-719",
+      "subject": "mathematics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Find the length of the chord |AB| in the diagram shown above.",
+      "options": {
+        "A": "4.2 cm",
+        "B": "4.3 cm",
+        "C": "3.2 cm",
+        "D": "3.4 cm"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-720",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "In the figure below, PQRS is a trapezium of area 14cm² in which PQ//RS. If PQ = 4cm and SR = 3cm, find the area of triangle SQR in cm².",
+      "options": {
+        "A": "9cm²",
+        "B": "8cm²",
+        "C": "6cm²",
+        "D": "4cm²"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-721",
+      "subject": "mathematics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "P, R and S lie on a circle center as shown above while Q lies outside the circle. Find ∠PSO",
+      "options": {
+        "A": "45°",
+        "B": "55°",
+        "C": "35°",
+        "D": "40°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-722",
+      "subject": "mathematics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The table above gives the frequency distribution of marks obtained by a group of students in a test. If the total mark scored is 200, calculate the value of y",
+      "options": {
+        "A": "15",
+        "B": "13",
+        "C": "11",
+        "D": "8"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-723",
+      "subject": "mathematics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "In the diagram above, l<sub>1</sub> is parallel to l<sub>2</sub>, Find the value of < PMT",
+      "options": {
+        "A": "82°",
+        "B": "36°",
+        "C": "72°",
+        "D": "118°"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-724",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "In the diagram, ABCD is a square of side 3½cm and ADE is a quadrant of a circle. Find the area of the figure to the nearest whole number.",
+      "options": {
+        "A": "33cm²",
+        "B": "28cm²",
+        "C": "22cm²",
+        "D": "21cm²"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-725",
+      "subject": "mathematics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "The venn diagram above shows a class of 40 students with the games they play. How many of the students play two games only?",
+      "options": {
+        "A": "19",
+        "B": "16",
+        "C": "15",
+        "D": "4"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-726",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "If the determinant shown above equals 15, find the value of x.",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "2"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-727",
+      "subject": "mathematics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "From the diagram above, Find the value of < ROP",
+      "options": {
+        "A": "110°",
+        "B": "70°",
+        "C": "95°",
+        "D": "85°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-728",
+      "subject": "mathematics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "Mr Adu spends his annual salary on food (F), rent (R), car maintenance (C), gifts (G), savings (S) and miscellaneous (M) as shown in the table above. If this is shown on a pie chart, what angle represents his spending on food?",
+      "options": {
+        "A": "108.5",
+        "B": "100.8",
+        "C": "98.8",
+        "D": "120.5"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-730",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "From the diagram above, find x",
+      "options": {
+        "A": "65°",
+        "B": "50°",
+        "C": "75°",
+        "D": "55°"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-731",
+      "subject": "mathematics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "The venn diagram shows a class of 50 students with the games they play. How many students play only two games?",
+      "options": {
+        "A": "15",
+        "B": "16",
+        "C": "20",
+        "D": "18"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-732",
+      "subject": "mathematics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "The diagram above is a circle with centre C. P, Q and S are points on the circumference. PS and SR are tangents to the circle. ∠PSR = 36<sup>o</sup>\n. Find ∠PQR",
+      "options": {
+        "A": "72<sup>o</sup>",
+        "B": "36<sup>o</sup>",
+        "C": "144<sup>o</sup>",
+        "D": "54<sup>o</sup>"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-733",
+      "subject": "mathematics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "A book seller sells Mathematics and English books. If 30 customers buy Mathematics books, 20 customers buy English books and 10 customers buy the two books. How many customers has he altogether?",
+      "options": {
+        "A": "30",
+        "B": "40",
+        "C": "50",
+        "D": "60"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-734",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "From the cyclic quadrilateral TUVW above, find the value of x",
+      "options": {
+        "A": "26°",
+        "B": "24°",
+        "C": "20°",
+        "D": "23°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-735",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "In the figure below, find the value of x.",
+      "options": {
+        "A": "54°",
+        "B": "25°",
+        "C": "29°",
+        "D": "45°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-736",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "Which of the following equations represent the graph above?",
+      "options": {
+        "A": "y = 2+7x+4x<sup>2</sup>",
+        "B": "y = 2-7x+4x<sup>2</sup>",
+        "C": "y = 2+7x-4x<sup>2</sup>",
+        "D": "y = 2-7x-4x<sup>2</sup>"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-737",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "If two smaller sides of a right angled triangle are 4cm and 5cm, find its area",
+      "options": {
+        "A": "10 cm²",
+        "B": "6 cm²",
+        "C": "24 cm²",
+        "D": "8 cm²"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-738",
+      "subject": "mathematics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "In the diagram above angle LNM and angle YNZ are represented by g and h respectively. Find ∠MNY",
+      "options": {
+        "A": "180° - g° - h°",
+        "B": "360° - (g-h)°",
+        "C": "180° - (g-h)°",
+        "D": "360° - g° - h°"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-739",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "In the figure below, find the <RTP.",
+      "options": {
+        "A": "65°",
+        "B": "55°",
+        "C": "45°",
+        "D": "35°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-741",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "What is the locus of point that is equidistant from points P(1,3) and Q(3,5)?",
+      "options": {
+        "A": "y = −x + 6",
+        "B": "y = −x − 6",
+        "C": "y = x + 6",
+        "D": "y = x − 6"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-742",
+      "subject": "mathematics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "The pie chart above shows the distribution of subjects offered by students in SSS III level. If 80 students enrolled in the class. What is the size of the angle of the sector in economics?",
+      "options": {
+        "A": "24°",
+        "B": "39°",
+        "C": "32°",
+        "D": "36°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-743",
+      "subject": "mathematics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Find the mean of the data.",
+      "options": {
+        "A": "3.26",
+        "B": "4.91",
+        "C": "6.57",
+        "D": "3.0"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-744",
+      "subject": "mathematics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "The diagram above is the graph of the function f(x). Determined the range of values of x for which f(x) ≤ 0",
+      "options": {
+        "A": "x ≤ 2",
+        "B": "0 ≤ x ≤ 2",
+        "C": "−2 ≤ x ≤ 0, x ≥ 2",
+        "D": "x ≤ −2, 0 ≤ x ≤ 2"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-745",
+      "subject": "mathematics",
+      "source": "JAMB 2007",
+      "exam": "JAMB",
+      "year": 2007,
+      "question": "The graph above is represented by",
+      "options": {
+        "A": "y = x³ − 3x − 2",
+        "B": "y = x³ + 2x² − x − 2",
+        "C": "y = x³ − 4x² + 5x − 2",
+        "D": "y = x³ − 4x + 2"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-746",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "If the area of ΔPQR above is 12√3 cm2, find the value of q?",
+      "options": {
+        "A": "6 cm",
+        "B": "7 cm",
+        "C": "8 cm",
+        "D": "5 cm"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-747",
+      "subject": "mathematics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Find the variance",
+      "options": {
+        "A": "3.42",
+        "B": "4.69",
+        "C": "4.85",
+        "D": "3.72"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-750",
+      "subject": "mathematics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "An unbiased die is rolled 100 times and the outcome is tabulated above.\nWhat is the probability of obtaining a 5?",
+      "options": {
+        "A": "1/5",
+        "B": "1/2",
+        "C": "1/6",
+        "D": "1/4"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-751",
+      "subject": "mathematics",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "Find the determinant of the matrix A shown.",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "5",
+        "D": "3"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-752",
+      "subject": "mathematics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "The ages of students in a small primary school were recorded in the table below. Estimate the mean",
+      "options": {
+        "A": "7.7",
+        "B": "7.5",
+        "C": "7.8",
+        "D": "7.6"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-753",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "The equation of the line in diagram below is",
+      "options": {
+        "A": "2x + 3y - 6 = 0",
+        "B": "3x + 2y - 6 = 0",
+        "C": "3x - 2y - 6 = 0",
+        "D": "2x - 3y + 6 = 0"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-754",
+      "subject": "mathematics",
+      "source": "JAMB 2003",
+      "exam": "JAMB",
+      "year": 2003,
+      "question": "Triangle OPQ above is the solution of the inequalities",
+      "options": {
+        "A": "x + 1 ≥ 0, y + x ≤ 0, y − x ≥ 0",
+        "B": "y + x ≤ 0, y − x ≥ 0, x − 1 ≥ 0",
+        "C": "x − 1 ≤ 0, y − x ≥ 0, y + x ≥ 0",
+        "D": "x − 1 ≤ 0, y + x ≤ 0, y − x ≤ 0"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-755",
+      "subject": "mathematics",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "The pie chart above shows the distribution of the crops harvested from a farmland in a year. If 3000 tonnes of millet is harvested, what amount of beans is harvested",
+      "options": {
+        "A": "6000 tonnes",
+        "B": "1500 tonnes",
+        "C": "1200 tonnes",
+        "D": "9000 tonnes"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-756",
+      "subject": "mathematics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "Solve the quadratic inequalities x<sup>2</sup> - 5x + 6 ≥ 0",
+      "options": {
+        "A": "x ≤ 2, x ≥ 3",
+        "B": "2 ≤ x ≤ 3",
+        "C": "x ≤ −3, x ≥ −2",
+        "D": "x ≤ −3, x ≥ 2"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-757",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "From the table above, if the pass mark is 5, how many students failed the test?",
+      "options": {
+        "A": "6",
+        "B": "2",
+        "C": "7",
+        "D": "9"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-758",
+      "subject": "mathematics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "In the diagram above calculate the value of x",
+      "options": {
+        "A": "60°",
+        "B": "100°",
+        "C": "120°",
+        "D": "140°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-759",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "The table above shows the marks obtained in a test. How many students took the test?",
+      "options": {
+        "A": "16",
+        "B": "13",
+        "C": "20",
+        "D": "15"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-760",
+      "subject": "mathematics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "The table above shows the frequency distribution of marks obtained by a group of students. If the total mark is 48, find the value of y.",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "7",
+        "D": "5"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-761",
+      "subject": "mathematics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The table above gives the marks scored by a group of students in a test. What is the median mark?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-762",
+      "subject": "mathematics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "In the figure above, |CD| is the base of the triangle CDE. Find the area of the figure to the nearest whole number.",
+      "options": {
+        "A": "56 cm<sup>2</sup>",
+        "B": "24 cm<sup>2</sup>",
+        "C": "42 cm<sup>2</sup>",
+        "D": "34 cm<sup>2</sup>"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-763",
+      "subject": "mathematics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "If D is the matrix shown, with rows (2, −1, 3), (4, 1, 2) and (1, −3, 1), find |D|.",
+      "options": {
+        "A": "16",
+        "B": "14",
+        "C": "-23",
+        "D": "-37"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-764",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "The shaded area below represents",
+      "options": {
+        "A": "4x - 3y ≤ 12",
+        "B": "4x + 3y ≥ 12",
+        "C": "4x - 3y ≥ 12",
+        "D": "4x + 3y ≤ 12"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-765",
+      "subject": "mathematics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "Three straight lines EF, GH and LK intersect at O as shown above. If ∠KOF = 52° and ∠LOH = 85°, calculate the size of ∠EOG.",
+      "options": {
+        "A": "26°",
+        "B": "43°",
+        "C": "52°",
+        "D": "85°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-766",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "If Q is the matrix shown, then |Q| is",
+      "options": {
+        "A": "-50",
+        "B": "-22",
+        "C": "22",
+        "D": "50"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-767",
+      "subject": "mathematics",
+      "source": "JAMB 2010",
+      "exam": "JAMB",
+      "year": 2010,
+      "question": "The table above shows the marks obtained in a test. Find the mean mark.",
+      "options": {
+        "A": "3.1",
+        "B": "3.0",
+        "C": "3.2",
+        "D": "3.3"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-768",
+      "subject": "mathematics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The table above gives the marks scored by a group of students in a test. What is the probability of selecting a student who scored 2 or 3?",
+      "options": {
+        "A": "1/11",
+        "B": "5/22",
+        "C": "7/22",
+        "D": "6/11"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-769",
+      "subject": "mathematics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "The marks scored by 30 students in a Mathematics test are recorded in the table above. What is the total number of marks scored by the students?",
+      "options": {
+        "A": "82",
+        "B": "15",
+        "C": "63",
+        "D": "75"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-770",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "The pie chart above shows a housewife's expenditure in a month on some selected food items. If ₦12000 was spent on beans, how much was spent on yam?",
+      "options": {
+        "A": "₦8400",
+        "B": "₦9600",
+        "C": "₦6800",
+        "D": "₦7200"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-771",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "If P is the matrix shown, evaluate x if |P| = −10.",
+      "options": {
+        "A": "-5",
+        "B": "-2",
+        "C": "2",
+        "D": "5"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-772",
+      "subject": "mathematics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "Find y if the matrix equation shown holds.",
+      "options": {
+        "A": "8",
+        "B": "5",
+        "C": "3",
+        "D": "2"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-774",
+      "subject": "mathematics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "In the diagram above, O is the center of the circle,\n\n∠UOT = 70° and ∠RST = 100°. Calculate ∠RUO.",
+      "options": {
+        "A": "20°",
+        "B": "25°",
+        "C": "50°",
+        "D": "80°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-775",
+      "subject": "mathematics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "In the diagram above, PQ//RS. The size of the angle marked x is?",
+      "options": {
+        "A": "100°",
+        "B": "80°",
+        "C": "50°",
+        "D": "30°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-776",
+      "subject": "mathematics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "If the determinant |2 3; 5 3x| equals the determinant |4 1; 3 2x| (rows separated by semicolons), find the value of x.",
+      "options": {
+        "A": "-6",
+        "B": "6",
+        "C": "-12",
+        "D": "12"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-777",
+      "subject": "mathematics",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "If the determinant |5 3; x 2| equals the determinant |3 5; 4 5| (rows separated by semicolons), find the value of x.",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "7"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-778",
+      "subject": "mathematics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "In the figure, find x",
+      "options": {
+        "A": "40°",
+        "B": "55°",
+        "C": "50°",
+        "D": "60°"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-779",
+      "subject": "mathematics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "If the determinant |−x 12; −1 4| = −12 (rows separated by semicolons), find x.",
+      "options": {
+        "A": "-6",
+        "B": "-2",
+        "C": "3",
+        "D": "6"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-780",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "How many students scored 35 or 45 marks?",
+      "options": {
+        "A": "15",
+        "B": "23",
+        "C": "27",
+        "D": "34"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-781",
+      "subject": "mathematics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "If P = (5 3; 2 1) and Q = (4 2; 3 5), with rows separated by semicolons, find 2P + Q.",
+      "options": {
+        "A": "(14 8; 7 7)",
+        "B": "(7 7; 14 8)",
+        "C": "(8 14; 7 7)",
+        "D": "(7 7; 8 14)"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-782",
+      "subject": "mathematics",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "Evaluate the determinant |4 2 −1; 2 3 −1; −1 1 3| (rows separated by semicolons).",
+      "options": {
+        "A": "25",
+        "B": "45",
+        "C": "15",
+        "D": "55"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-783",
+      "subject": "mathematics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "In the diagram, GI is a tangent to the circle at H. If EF||GI, calculate the size of ∠EHF",
+      "options": {
+        "A": "126°",
+        "B": "72°",
+        "C": "54°",
+        "D": "28°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-784",
+      "subject": "mathematics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "If the determinant |2 −4; x 9| = 58 (rows separated by semicolons), find the value of x.",
+      "options": {
+        "A": "10",
+        "B": "30",
+        "C": "14",
+        "D": "28"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-785",
+      "subject": "mathematics",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "Find the value of the determinant |0 3 2; 1 7 8; 0 5 4| (rows separated by semicolons).",
+      "options": {
+        "A": "12",
+        "B": "10",
+        "C": "-1",
+        "D": "-2"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-786",
+      "subject": "mathematics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "The table below shows the number of pupils in each age group in a class. What is the probability that a pupil chosen at random is at least 11 years old?",
+      "options": {
+        "A": "27/40",
+        "B": "17/20",
+        "C": "23/30",
+        "D": "33/40"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-787",
+      "subject": "mathematics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "In the diagram above ∠ OPQ is",
+      "options": {
+        "A": "90°",
+        "B": "53°",
+        "C": "36°",
+        "D": "26°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-788",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "In the figure above , TS//XY and XY = TY, ∠STZ = 34°, ∠TXY = 47°, find the angle marked n?",
+      "options": {
+        "A": "47°",
+        "B": "52°",
+        "C": "56°",
+        "D": "99°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-790",
+      "subject": "mathematics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "In the diagram above, QR is in the diameter of the semicircle QR. Find the areas of the figure to the nearest whole number.",
+      "options": {
+        "A": "89 cm²",
+        "B": "70 cm²",
+        "C": "90 cm²",
+        "D": "80 cm²"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-791",
+      "subject": "mathematics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "Find the area of the figure above\n[π = 22/7]",
+      "options": {
+        "A": "12.5 cm²",
+        "B": "75.0 cm²",
+        "C": "78.5 cm²",
+        "D": "84.8 cm²"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-792",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "If the hypotenuse of a right-angled isosceles triangle is 2cm. What is the area of the triangle?",
+      "options": {
+        "A": "1/√2 cm²",
+        "B": "1 cm²",
+        "C": "√2 cm²",
+        "D": "2√2 cm²"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-793",
+      "subject": "mathematics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "Calculate the median age of the frequency distribution in the table above",
+      "options": {
+        "A": "25",
+        "B": "30",
+        "C": "35",
+        "D": "20"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-794",
+      "subject": "mathematics",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "From the table above, find the median",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "4",
+        "D": "6"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-795",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "A chord drawn 5 cm away from the center of a circle of radius 13 cm. Calculate the length of the chord?",
+      "options": {
+        "A": "7cm",
+        "B": "9cm",
+        "C": "12cm",
+        "D": "24cm"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-797",
+      "subject": "mathematics",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "The table above shows the scores of 20 students in further mathematics test. What is the range of the distribution?",
+      "options": {
+        "A": "7",
+        "B": "6",
+        "C": "3",
+        "D": "10"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-798",
+      "subject": "mathematics",
+      "source": "JAMB 2003",
+      "exam": "JAMB",
+      "year": 2003,
+      "question": "The histogram above shows the ages of the victims of a pollution. How many people were involved in the pollution?",
+      "options": {
+        "A": "15",
+        "B": "18",
+        "C": "20",
+        "D": "21"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-799",
+      "subject": "mathematics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "The locus of a point equidistant from two points P(6, 2) and R(4, 2) is the perpendicular bisector of PR, passing through",
+      "options": {
+        "A": "(2,5)",
+        "B": "(5,2)",
+        "C": "(1,0)",
+        "D": "(0,1)"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-800",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "Find the locus of a particle which moves in the first quadrant so that it is equidistant from the lines x = 0 and y = 0.",
+      "options": {
+        "A": "x + y = 0",
+        "B": "x - y = 0",
+        "C": "x + y + k = 0",
+        "D": "x - y - k = 0"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-802",
+      "subject": "mathematics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "In the diagram above, find the value of x",
+      "options": {
+        "A": "55°",
+        "B": "50°",
+        "C": "45°",
+        "D": "40°"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "math-803",
+      "subject": "mathematics",
+      "source": "JAMB 2009",
+      "exam": "JAMB",
+      "year": 2009,
+      "question": "What is the locus of the mid-point of all the chords of length 6cm with circle of radius 5cm and with center O?",
+      "options": {
+        "A": "A circle of radius 4 cm and the center 0",
+        "B": "The perpendicular bisector of the chords",
+        "C": "A straight line passing through 0",
+        "D": "A circle of radius 6 cm and with center 0"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-804",
+      "subject": "mathematics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The pie chart shows the allocation of money to each sector in a farm. The total amount allocated to the farm is ₦ 80 000. Find the amount allocated to fertilizer",
+      "options": {
+        "A": "₦ 35, 000",
+        "B": "₦ 40,000",
+        "C": "₦ 25,000",
+        "D": "₦ 20,000"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "math-805",
+      "subject": "mathematics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "TQ is a tangent to circle XYTR, ∠YXT = 32° and ∠RTQ = 40°. Find ∠YTR.",
+      "options": {
+        "A": "108°",
+        "B": "121°",
+        "C": "140°",
+        "D": "148°"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "math-806",
+      "subject": "mathematics",
+      "source": "JAMB 2003",
+      "exam": "JAMB",
+      "year": 2003,
+      "question": "In the diagram, PQR is a straight line and PS is a tangent to the circle QRS, with |PS| = |SR| and ∠SPR = 40°. Find ∠PSQ.",
+      "options": {
+        "A": "20°",
+        "B": "40°",
+        "C": "10°",
+        "D": "30°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "math-808",
+      "subject": "mathematics",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "If sin θ = 3/5, find tan θ.",
+      "options": {
+        "A": "3/4",
+        "B": "3/5",
+        "C": "2/5",
+        "D": "1/4"
+      },
+      "answer": "A"
     }
   ],
   "accounting": [
@@ -76313,6 +77753,306 @@
         "D": "874 Local Government Areas"
       },
       "answer": "C"
+    },
+    {
+      "id": "geo-701",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The pie chart shows the population of a city by ward. If the total population of the city is 500,000, what is the population of ward 4?",
+      "options": {
+        "A": "75,000",
+        "B": "150,000",
+        "C": "125,000",
+        "D": "100,000"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "geo-702",
+      "subject": "geography",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "The total groundnut export from 2000 to 2003 is?",
+      "options": {
+        "A": "1700 metric tonnes",
+        "B": "1400 metric tonnes",
+        "C": "1800 metric tonnes",
+        "D": "1500 metric tonnes"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "geo-703",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The pie chart shows the population of a city by ward. An alternative graphic method that can be used to show the same information is the",
+      "options": {
+        "A": "divided rectangle",
+        "B": "choropleth map",
+        "C": "dot map",
+        "D": "proportional circle"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "geo-704",
+      "subject": "geography",
+      "source": "JAMB 2014",
+      "exam": "JAMB",
+      "year": 2014,
+      "question": "The total export in 2002 is?",
+      "options": {
+        "A": "800 metric tonnes",
+        "B": "1200 metric tonnes",
+        "C": "1000 metric tonnes",
+        "D": "11000 metric tonnes"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "geo-709",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The landform feature at the center of the map can best be described as",
+      "options": {
+        "A": "a flood plain",
+        "B": "an erosional plain",
+        "C": "an outwash plain",
+        "D": "a deltaic plain"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "geo-711",
+      "subject": "geography",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "The above diagram on which the contours are in meters shows",
+      "options": {
+        "A": "Mesa",
+        "B": "Knoll",
+        "C": "Drumlin",
+        "D": "Volcanic cone"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "geo-712",
+      "subject": "geography",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "The feature marked Y on the map is",
+      "options": {
+        "A": "Obon hill",
+        "B": "Obudu plateau",
+        "C": "Alantika mountain",
+        "D": "Mandara mountain"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "geo-714",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "Given that the area show on the map is in Northern Nigeria, which of the following crop combinations would best be cultivated in the area that is liable to flooding?",
+      "options": {
+        "A": "banana, rice and cassava",
+        "B": "cassava, rice and yam",
+        "C": "sugarcane, rice and cassava",
+        "D": "sugarcane, rice and banana"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "geo-716",
+      "subject": "geography",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "What is the feature labelled K on the map?",
+      "options": {
+        "A": "River Sokoto",
+        "B": "Lake Chad",
+        "C": "Lake Kainji",
+        "D": "River Zamfara"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "geo-720",
+      "subject": "geography",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "\"Adiabatic cooling\" is the cooling of rising air as a result of",
+      "options": {
+        "A": "Movement on the windward side of mountains",
+        "B": "Increasing altitude",
+        "C": "Instability",
+        "D": "Advection"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "geo-722",
+      "subject": "geography",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The annual range of temperature for the station is",
+      "options": {
+        "A": "27°C",
+        "B": "17°C",
+        "C": "minus 27°C",
+        "D": "minus 22°C"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "geo-723",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The annual temperature range at the station is",
+      "options": {
+        "A": "20°C",
+        "B": "30°C",
+        "C": "40°C",
+        "D": "10°C"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "geo-726",
+      "subject": "geography",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The climate region represented above is",
+      "options": {
+        "A": "Siberian",
+        "B": "Arctic (tundra)",
+        "C": "Steppe",
+        "D": "Laurentian"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "geo-727",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "What type of climate has the station?",
+      "options": {
+        "A": "Cool temperate continental",
+        "B": "Warm temperate",
+        "C": "Mediterranean",
+        "D": "Cold (polar)"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "geo-728",
+      "subject": "geography",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Study the table below, which shows the mean climatic conditions at Station Y , and answer question 12 to 14\n\nThe mean temperature of Station Y is",
+      "options": {
+        "A": "27.3°C",
+        "B": "31.5°C",
+        "C": "30.0°C",
+        "D": "26.8°C"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "geo-730",
+      "subject": "geography",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "Which of the following observation can be inferred from the table above, which shows the hydro-electric power (HEP) development in some selected countries?",
+      "options": {
+        "A": "Power from hydro-electricity is cheaper than power from other sources",
+        "B": "More factories use HEP in Brazil than in Switzerland",
+        "C": "Per capita HEP consumption is higher in Switzerland than in Italy",
+        "D": "More HEP stations are built in Canada than in Japan"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "geo-732",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The most important minerals found in the area marked X are",
+      "options": {
+        "A": "Lead and Zinc",
+        "B": "Tin and Columbite",
+        "C": "Galena and Tantalite",
+        "D": "Iron ore and thorium"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "geo-733",
+      "subject": "geography",
+      "source": "JAMB 2016",
+      "exam": "JAMB",
+      "year": 2016,
+      "question": "The above diagram shows the position of the Earth in relation to the sun on June 21st. The earth's axis is inclined to the plane of its orbit at an angle of",
+      "options": {
+        "A": "86½°",
+        "B": "66½°",
+        "C": "72½°",
+        "D": "45½°"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "geo-734",
+      "subject": "geography",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "Name the feature shown below",
+      "options": {
+        "A": "Crescent dune (barchan)",
+        "B": "Nunatak",
+        "C": "Crag and tail",
+        "D": "Inselberg"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "geo-735",
+      "subject": "geography",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The major environmental problems associated with the area marked Y is",
+      "options": {
+        "A": "Insect pest",
+        "B": "Gully erosion",
+        "C": "Oil pollution",
+        "D": "Drought"
+      },
+      "answer": "B"
     }
   ],
   "civic_education": [

@@ -1786,5 +1786,125 @@
   "A": "574 is wrong.",
   "B": "674 is wrong.",
   "D": "874 is wrong."
+ },
+ "geo-701": {
+  "why": "Ward 4 takes 54° of the 360° circle. 54 ÷ 360 × 500,000 = 0.15 × 500,000 = 75,000.",
+  "B": "150,000 is 108° worth, the share of ward 1.",
+  "C": "125,000 would need an angle of 90°, which no ward has.",
+  "D": "100,000 would need an angle of 72°, which is ward 3."
+ },
+ "geo-702": {
+  "why": "Add the four bars: 100 + 300 + 800 + 200 = 1400 metric tonnes.",
+  "A": "1700 is 300 too many. Check each bar against the scale.",
+  "C": "1800 is too high. The bars add up to 1400.",
+  "D": "1500 adds 100 too many, probably by reading 2003 as 300."
+ },
+ "geo-703": {
+  "why": "A pie chart shows how one total is shared into parts. A divided rectangle does the same job: one bar split into sections in proportion to each part.",
+  "B": "A choropleth map shades areas by density on a map. It does not show shares of one total.",
+  "C": "A dot map shows how things are spread over an area, not shares of a total.",
+  "D": "Proportional circles compare totals at different places, each circle sized by its total."
+ },
+ "geo-704": {
+  "why": "Read the 2002 bar against the scale: it reaches 800 metric tonnes.",
+  "B": "1200 is above the top of the scale, which stops at 1000.",
+  "C": "1000 is the top of the scale. The 2002 bar stops at 800.",
+  "D": "11000 is far beyond anything on the chart."
+ },
+ "geo-709": {
+  "why": "The centre of the map is a wide, flat, marshy belt along a meandering river. Low flat land beside a river that is flooded and covered with river deposits is a flood plain.",
+  "B": "An erosional plain is worn down by erosion and is not a marshy strip beside a river.",
+  "C": "An outwash plain is built by meltwater from glaciers, which does not happen in Nigeria.",
+  "D": "A deltaic plain forms where a river splits into many channels at its mouth, by the sea or a lake."
+ },
+ "geo-711": {
+  "why": "The closed contours form a small, rounded rise only about 60 m above the land around it and well under half a kilometre across. A small, low, isolated hill like this is a knoll.",
+  "A": "A mesa is a flat-topped hill with steep sides, shown by contours crowded at the edges and a wide gap on top.",
+  "C": "A drumlin is an egg-shaped glacial hill, longer in one direction, which does not form in Nigeria.",
+  "D": "A volcanic cone would rise much higher and often show a crater with a dip in the middle."
+ },
+ "geo-712": {
+  "why": "Y sits on Nigeria's eastern border north of the River Benue. The highland there, on the border with Cameroon in Borno and Adamawa, is the Mandara Mountains.",
+  "A": "Obon hills are in the south-east, near Cross River, not north of the Benue.",
+  "B": "The Obudu Plateau is in Cross River State, in the south-east.",
+  "C": "The Alantika Mountains lie south of the Benue, further down the border."
+ },
+ "geo-714": {
+  "why": "Land liable to flooding stays wet, so it suits crops that like plenty of water: rice, sugarcane and banana. Cassava and yam rot in waterlogged soil.",
+  "A": "Cassava rots in waterlogged ground, so it does not suit flood land.",
+  "B": "Cassava and yam both need well-drained soil and fail on flood land.",
+  "C": "Cassava does not grow well in ground that floods."
+ },
+ "geo-716": {
+  "why": "K is on the River Niger in the north-west, near the border with Benin. The large man-made lake there is Lake Kainji.",
+  "A": "The River Sokoto joins the Niger further north, in the far north-west.",
+  "B": "Lake Chad is in the far north-east corner of Nigeria.",
+  "D": "The River Zamfara is a tributary in the north-west, not a lake on the Niger."
+ },
+ "geo-720": {
+  "why": "Air that rises meets lower pressure, so it expands and cools without losing heat to its surroundings. This cooling happens because of increasing altitude.",
+  "A": "Moving up a windward slope is one way air is made to rise, but the cooling itself comes from the gain in height.",
+  "C": "Instability helps air keep rising, but it is not the cause of the cooling.",
+  "D": "Advection is the sideways movement of air, not the rising that causes adiabatic cooling."
+ },
+ "geo-722": {
+  "why": "Annual range is the warmest month minus the coldest month. The warmest months are June and July at 5°C and the coldest are January and February at −22°C, so the range is 5 − (−22) = 27°C.",
+  "B": "17°C comes from subtracting 5 from 22 instead of adding them. Going from −22 up to 5 is 27 degrees.",
+  "C": "A range is a difference between two temperatures, so it is never negative.",
+  "D": "−22°C is the coldest monthly temperature, not the range."
+ },
+ "geo-723": {
+  "why": "Annual range is the warmest month minus the coldest month. July is warmest at 19°C and January is coldest at −11°C, so the range is 19 − (−11) = 30°C.",
+  "A": "20°C does not match the table. From −11 up to 19 is 30 degrees.",
+  "C": "40°C is too large. The figures in the table span only 30 degrees.",
+  "D": "10°C would need a much smaller gap between summer and winter."
+ },
+ "geo-726": {
+  "why": "Every month is very cold: winters fall to −22°C and even the warmest month reaches only 5°C, with little precipitation. A warmest month below 10°C is the mark of the Arctic or tundra climate.",
+  "A": "The Siberian (cold continental) climate has short but warm summers, often above 15°C. Here the warmest month is only 5°C.",
+  "C": "The steppe climate has hot summers well above 20°C. This station never gets above 5°C.",
+  "D": "The Laurentian climate has warm summers and more rain. This station is far too cold and dry."
+ },
+ "geo-727": {
+  "why": "Winters fall below freezing (−11°C) while summers reach about 19°C, a large range of 30°C, and most rain falls in summer. That is a cool temperate continental climate.",
+  "B": "Warm temperate climates have mild winters above freezing. This station has winters of −11°C.",
+  "C": "A Mediterranean climate has wet winters and dry summers. Here the summer is the wettest season.",
+  "D": "A polar climate has summers below 10°C. Here July reaches 19°C."
+ },
+ "geo-728": {
+  "why": "Add the twelve monthly temperatures and divide by 12. They add up to 321.5°C, and 321.5 ÷ 12 ≈ 26.8°C.",
+  "A": "27.3°C is too high. The twelve values total 321.5, which gives 26.8.",
+  "B": "31.5°C is the hottest month (May), not the mean of all twelve.",
+  "C": "30.0°C is June's temperature, not the yearly mean."
+ },
+ "geo-730": {
+  "why": "Per capita use is HEP divided by population. Switzerland has 28 145 ÷ 6 ≈ 4 690 million kWh per million people, while Italy has 42 001 ÷ 57 ≈ 737. So per capita HEP is far higher in Switzerland.",
+  "A": "The table gives no prices, so it cannot show that HEP is cheaper than other power.",
+  "B": "The table gives no figures for factories, so this cannot be inferred.",
+  "D": "The table shows the power produced, not the number of stations built."
+ },
+ "geo-732": {
+  "why": "X marks the Jos Plateau in central Nigeria, the country's main tin mining area. Columbite is mined there alongside the tin.",
+  "A": "Lead and zinc are mined mainly around Abakaliki in the south east, not on the Jos Plateau.",
+  "C": "Galena is a lead ore found around Abakaliki, not the Jos Plateau.",
+  "D": "Iron ore is found mainly around Itakpe and Lokoja, not on the Jos Plateau."
+ },
+ "geo-733": {
+  "why": "The axis is tilted 23½° from the vertical, as the diagram shows, so it makes 90° − 23½° = 66½° with the plane of the earth's orbit.",
+  "A": "86½° is not 90° − 23½°. The tilt is 23½°, which leaves 66½°.",
+  "C": "72½° does not come from the 23½° tilt.",
+  "D": "45½° does not come from the 23½° tilt."
+ },
+ "geo-734": {
+  "why": "The shape is a crescent with two horns pointing downwind, a gentle windward slope and a steep slip face. That is a barchan, or crescent dune, found in deserts.",
+  "B": "A nunatak is a rocky peak sticking up through an ice sheet, not a curved pile of sand.",
+  "C": "A crag and tail is a hard rock mass with a tapering tail of debris, shaped by ice.",
+  "D": "An inselberg is an isolated steep rocky hill rising from a plain."
+ },
+ "geo-735": {
+  "why": "Y lies in south eastern Nigeria, around Anambra and Imo states. Heavy rainfall on loose sandy soils there causes severe gully erosion, the area's biggest environmental problem.",
+  "A": "Insect pests are not the main environmental problem of this area.",
+  "C": "Oil pollution is the major problem of the Niger Delta on the coast, not this inland area.",
+  "D": "Drought affects the far north of Nigeria, not the wet south east."
  }
 }

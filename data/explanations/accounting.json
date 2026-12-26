@@ -2656,5 +2656,149 @@
   "B": "N394 ignores the shortage.",
   "C": "N358 has no basis.",
   "D": "N101 has no basis."
+ },
+ "acc-701": {
+  "why": "Closing stock of raw material = opening stock + purchases − materials issued to production: ₦2,000 + ₦38,000 − ₦37,000 = ₦3,000. Wages are a production cost, not part of the raw material account.",
+  "B": "₦4,000 would need ₦1,000 more purchases or ₦1,000 less issued.",
+  "C": "₦1,000 comes from ₦38,000 − ₦37,000 and forgets the opening stock of ₦2,000.",
+  "D": "₦2,000 is the opening stock, not the closing stock."
+ },
+ "acc-702": {
+  "why": "Miscellaneous expenses are 10% of ₦820,000 = ₦82,000. Total expenses = ₦20,000 + ₦15,000 + ₦120,000 + ₦82,000 = ₦237,000, so net income = ₦820,000 − ₦237,000 = ₦583,000.",
+  "B": "₦563,000 takes off ₦20,000 too much.",
+  "C": "₦483,000 takes off ₦100,000 too much.",
+  "D": "₦683,000 leaves out ₦100,000 of the expenses."
+ },
+ "acc-703": {
+  "why": "Capital in the cash book is ₦6,600, so drawings = 1/3 × ₦6,600 = ₦2,200.",
+  "A": "₦2,100 is not one third of ₦6,600.",
+  "C": "₦4,400 is two thirds of the capital, not one third.",
+  "D": "₦6,400 has no link to one third of ₦6,600."
+ },
+ "acc-704": {
+  "why": "Receipts are ₦6,600 + ₦3,000 + ₦2,500 = ₦12,100. Payments are ₦3,500 + ₦1,300 + ₦2,700 = ₦7,500, plus drawings of 1/3 × ₦6,600 = ₦2,200. Closing balance = ₦12,100 − ₦9,700 = ₦2,400.",
+  "A": "₦900 does not follow from the receipts and payments shown.",
+  "C": "₦4,200 is not the result of the cash book figures; check the drawings of ₦2,200.",
+  "D": "₦4,600 is the balance before the ₦2,200 drawings are taken out."
+ },
+ "acc-705": {
+  "why": "Periodic weighted average uses all purchases in the period: total cost = 400 × ₦1 + 200 × ₦2 + 200 × ₦3 + 200 × ₦4 = ₦2,200 for 1,000 units, so ₦2,200 ÷ 1,000 = ₦2.20 per unit.",
+  "A": "₦3.00 is just the Feb 10 price, not an average.",
+  "B": "₦2.41 does not come from total cost ÷ total units.",
+  "D": "₦3.20 is not the weighted average of these purchases."
+ },
+ "acc-706": {
+  "why": "Debits total ₦50,000 + ₦38,500 = ₦88,500 and credits total ₦20,000 + ₦2,590 + ₦6,500 = ₦29,090. The debit side is bigger by ₦59,410, so the account has a debit balance (money in the bank). The balance c/d is written on the credit side, but the balance b/d is a debit.",
+  "A": "₦88,500 is the total of the debit side, not the balance.",
+  "B": "₦88,500 is the debit total, and a bank account with more money in than out is not in credit.",
+  "C": "₦59,410 is the right amount, but it is a debit balance; only the balancing figure c/d sits on the credit side."
+ },
+ "acc-707": {
+  "why": "The simple average ignores quantities and averages the purchase prices: (₦1 + ₦2 + ₦3 + ₦4) ÷ 4 = ₦2.50 per unit.",
+  "A": "₦1.25 divides the total of the prices by 8 instead of 4.",
+  "B": "₦3.25 is not the average of ₦1, ₦2, ₦3 and ₦4.",
+  "C": "₦4.25 is higher than the dearest price, so it cannot be an average."
+ },
+ "acc-708": {
+  "why": "Income received is the receipts for the year, leaving out the opening cash at bank: ₦520 + ₦500 + ₦490 + ₦670 = ₦2,180.",
+  "A": "₦1,980 leaves out ₦200 of the receipts.",
+  "B": "₦1,690 leaves out the ₦490 from sales of tickets.",
+  "C": "₦2,640 wrongly adds the opening cash at bank of ₦460, which is not income for the year."
+ },
+ "acc-709": {
+  "why": "Total receipts including the opening ₦460 = ₦2,640. Payments = ₦200 + ₦540 + ₦140 + ₦110 = ₦990. Closing balance = ₦2,640 − ₦990 = ₦1,650.",
+  "A": "₦1,970 does not match receipts less payments.",
+  "C": "₦1,330 takes off ₦320 too much.",
+  "D": "₦1,890 leaves out some of the payments."
+ },
+ "acc-710": {
+  "why": "Debit balances (fixed assets, stock, salaries, purchases, motor expenses, debtors) total ₦320,100. Credit balances (sales, share capital, creditors) total ₦333,050. Cash is the missing debit: ₦333,050 − ₦320,100 = ₦12,950.",
+  "A": "₦12,590 swaps two digits of the correct ₦12,950.",
+  "B": "₦12,095 is a misreading of the difference of ₦12,950.",
+  "C": "₦12,905 swaps the last two digits of ₦12,950."
+ },
+ "acc-711": {
+  "why": "The credit side is sales ₦197,000 + share capital ₦120,000 + creditors ₦16,050 = ₦333,050. Cash (₦12,950) fills the gap on the debit side, so both sides total ₦333,050.",
+  "B": "₦230,550 does not match either side of the trial balance.",
+  "C": "₦335,050 is ₦2,000 too high.",
+  "D": "₦323,050 is ₦10,000 too low."
+ },
+ "acc-712": {
+  "why": "Under LIFO the latest stock goes out first. The latest receipt before May 17 is 50 units at ₦3.20 on May 10, so the 20 units issued cost 20 × ₦3.20 = ₦64.",
+  "A": "₦60 prices the 20 units at ₦3.00, which is FIFO.",
+  "B": "₦61 mixes the two prices; LIFO takes all 20 from the May 10 batch.",
+  "C": "₦62 is not 20 units at either price."
+ },
+ "acc-714": {
+  "why": "Under FIFO the oldest stock goes first. The 20 units on May 17 and 60 units on May 25 (80 in all) all come from the May 2 batch of 80 at ₦3.00: 80 × ₦3.00 = ₦240.",
+  "A": "₦150 is far too low for 80 units issued.",
+  "B": "₦160 prices the 80 units at ₦2.00, which is not a price in the table.",
+  "D": "₦250 uses some of the dearer ₦3.20 units, but FIFO uses up the ₦3.00 batch first."
+ },
+ "acc-715": {
+  "why": "Capital employed = total assets less current liabilities. Assets: land ₦8,470 + furniture ₦5,120 + motor vehicles ₦3,462 + closing stock ₦3,000 + debtors ₦11,474 + cash ₦1,518 = ₦33,044. Less creditors ₦7,354 = ₦25,690.",
+  "B": "₦43,052 adds in the mortgage, which is a liability, not an asset.",
+  "C": "₦43,044 also counts the mortgage as an asset and does not take off creditors.",
+  "D": "₦38,600 does not come from assets less current liabilities."
+ },
+ "acc-716": {
+  "why": "Net sales are ₦157,000, so gross profit = 25% × ₦157,000 = ₦39,250. Net profit = ₦39,250 − ₦20,845 = ₦18,405.",
+  "A": "₦19,149 does not come from ₦39,250 less ₦20,845.",
+  "B": "₦16,168 takes off too much from the gross profit.",
+  "C": "₦21,655 is too high; it does not match 25% of ₦157,000 less expenses."
+ },
+ "acc-717": {
+  "why": "Net assets = total assets ₦210,000 − liabilities ₦10,000 = ₦200,000. Adding goodwill of ₦20,000 gives a purchase price of ₦220,000.",
+  "A": "₦190,000 takes the goodwill away instead of adding it.",
+  "C": "₦230,000 adds goodwill to total assets without first taking off the ₦10,000 liabilities.",
+  "D": "₦210,000 is total assets, ignoring both liabilities and goodwill."
+ },
+ "acc-718": {
+  "why": "Fixed assets are land and building ₦8,470 + furniture and fittings ₦5,120 + motor vehicles ₦3,462 = ₦17,052. Stock, debtors and cash are current assets.",
+  "B": "₦18,469 does not add up the three fixed assets correctly.",
+  "C": "₦27,001 wrongly brings in current assets such as debtors or stock.",
+  "D": "₦27,051 also includes items that are not fixed assets."
+ },
+ "acc-719": {
+  "why": "Gross profit = 25% × ₦157,000 = ₦39,250, so cost of sales = ₦157,000 − ₦39,250 = ₦117,750. Closing stock = goods available ₦149,000 − ₦117,750 = ₦31,250.",
+  "A": "₦72,000 does not match goods available less cost of sales.",
+  "B": "₦45,000 is the opening stock, not the closing stock.",
+  "C": "₦42,500 does not come from ₦149,000 − ₦117,750."
+ },
+ "acc-720": {
+  "why": "Capital = assets − liabilities. Assets: ₦70,000 + ₦58,000 + ₦100,000 = ₦228,000. Liabilities: ₦85,000 + ₦60,000 = ₦145,000. Capital = ₦83,000.",
+  "A": "₦53,000 takes off ₦30,000 too much.",
+  "C": "₦73,000 is ₦10,000 short of assets less liabilities.",
+  "D": "₦63,000 takes off ₦20,000 too much."
+ },
+ "acc-721": {
+  "why": "On Jan. 7 the 40 units issued are priced at ₦6.00, the latest receipt, and on Jan. 15 the 50 units go out at ₦4.00, again the latest receipt. Issuing the newest stock first is Last In First Out.",
+  "B": "FIFO would issue the oldest ₦5.00 units first, not the ₦6.00 and ₦4.00 ones.",
+  "C": "An average cost would give one blended price, not the exact latest prices.",
+  "D": "A weighted average would also give a blended price between ₦4 and ₦6."
+ },
+ "acc-725": {
+  "why": "The account uses LIFO. After Jan. 15 the ₦560 left is 100 units at ₦5.00 (₦500) plus 10 units at ₦6.00 (₦60). The latest of these, the ₦6.00 units, go out first, so X = ₦6.00.",
+  "A": "₦560.00 is the stock balance after Jan. 15, not a unit price.",
+  "B": "₦5.00 is the price of the oldest units, which LIFO issues last.",
+  "C": "₦5.50 is an average, but this account issues at the latest price."
+ },
+ "acc-726": {
+  "why": "Cash starts at ₦28,500. Add sales ₦8,200 and take off rent ₦12,000, purchases ₦15,000 and wages ₦500: ₦28,500 + ₦8,200 − ₦27,500 = ₦9,200.",
+  "A": "₦22,800 leaves out the purchases.",
+  "B": "₦21,200 leaves out the rent paid.",
+  "D": "₦800 takes off far more than was paid out."
+ },
+ "acc-728": {
+  "why": "Credit purchases = 150% × ₦8,000 = ₦12,000. Credit side: ₦2,900 + ₦12,000 + ₦1,600 + ₦2,000 = ₦18,500. Debit side: ₦1,000 + ₦1,500 + ₦8,000 + ₦3,000 = ₦13,500. Balance c/d = ₦5,000.",
+  "A": "₦6,900 does not balance the two sides.",
+  "B": "₦6,400 leaves out part of the debit entries.",
+  "D": "₦4,000 takes off ₦1,000 too much."
+ },
+ "acc-729": {
+  "why": "Cash paid to suppliers is ₦8,000, so credit purchases = 150% × ₦8,000 = ₦12,000.",
+  "A": "₦13,500 is the total of the debit side, not the credit purchases.",
+  "B": "₦15,500 has no link to 150% of ₦8,000.",
+  "C": "₦13,400 is not 150% of ₦8,000."
  }
 }

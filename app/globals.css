@@ -17,8 +17,16 @@
  * space/1..12 = Tailwind's default 4px spacing scale (p-1 = 4px … p-12 = 48px)
  * radius/sm|md|lg = 8|12|16 → rounded-sm / rounded-md (cards) / rounded-lg
  */
+/* Plus Jakarta Sans draws '-' nearly as long as a dash, which made options like '2,3-dichloro' look odd.
+ * This face covers only the hyphen and takes it from the phone's own font; everything else stays Jakarta. */
+@font-face {
+  font-family: 'Plain Hyphen';
+  src: local('Roboto'), local('Helvetica Neue'), local('Helvetica'), local('Arial'), local('Segoe UI');
+  unicode-range: U+002D;
+}
+
 @theme {
-  --font-sans: var(--font-body), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Plain Hyphen', var(--font-body), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
   --color-primary: #0f7a4a;
   --color-primary-hover: #0b6139;

@@ -2800,5 +2800,119 @@
   "A": "₦13,500 is the total of the debit side, not the credit purchases.",
   "B": "₦15,500 has no link to 150% of ₦8,000.",
   "C": "₦13,400 is not 150% of ₦8,000."
+ },
+ "acc-722": {
+  "why": "Donations and refreshment sales together are ₦6,000 + ₦10,000 = ₦16,000. Subscriptions are 125% of that: 1.25 × ₦16,000 = ₦20,000.",
+  "A": "₦30,000 is not 125% of ₦16,000. It is far too high.",
+  "B": "₦28,000 would be 175% of ₦16,000.",
+  "C": "₦24,000 is 150% of ₦16,000, not 125%."
+ },
+ "acc-723": {
+  "why": "Gross profit is (₦10,600 − ₦5,247) + (₦15,175 − ₦6,704) = ₦5,353 + ₦8,471 = ₦13,824. Take away total expenses of ₦4,500 + ₦1,200 + ₦900 = ₦6,600 to get a net profit of ₦7,224.",
+  "A": "₦6,600 is the total of the expenses, not the profit.",
+  "B": "₦6,271 does not come from the figures given.",
+  "C": "₦5,353 is only the gross profit of the stationery department."
+ },
+ "acc-724": {
+  "why": "Subscriptions for 2018 are ₦9,660,000 − ₦180,000 (for 2017) − ₦150,000 (for 2019) = ₦9,330,000. Income is ₦9,330,000 + ₦1,500,000 + ₦800,000 = ₦11,630,000. Expenditure is ₦2,400,000 + ₦600,000 + ₦955,000 + ₦140,000 = ₦4,095,000 (kitchen equipment is capital). Surplus = ₦7,535,000.",
+  "A": "₦5,235,000 wrongly charges the kitchen equipment as an expense and still leaves out some income.",
+  "B": "₦7,865,000 forgets to remove the ₦330,000 of subscriptions for 2017 and 2019.",
+  "C": "₦5,845,000 does not match the correct income less expenditure."
+ },
+ "acc-730": {
+  "why": "Subscriptions received are ₦20,000. 25% of ₦20,000 is ₦5,000.",
+  "A": "₦4,500 is 22.5% of ₦20,000, not 25%.",
+  "B": "₦6,000 is 30% of ₦20,000.",
+  "C": "₦4,000 is 20% of ₦20,000."
+ },
+ "acc-732": {
+  "why": "Income is ₦35,000. Expenses are wages ₦12,000, electricity ₦5,000, depreciation ₦1,000 and other expenses 25% × ₦20,000 = ₦5,000, a total of ₦23,000. Excess = ₦35,000 − ₦23,000 = ₦12,000.",
+  "B": "₦15,000 leaves out the electricity bill or part of the other expenses.",
+  "C": "₦10,000 takes away ₦2,000 too much.",
+  "D": "₦14,500 does not match income less all the expenses."
+ },
+ "acc-731": {
+  "why": "The receipts during the month are commission received ₦180,000 and receipts from Ojah ₦98,000: ₦180,000 + ₦98,000 = ₦278,000. The balance b/f is not a receipt of the month.",
+  "A": "₦478,300 is not a total of the receipts. Even with the opening balance included the total is ₦478,000.",
+  "C": "₦154,800 is the total of the payments.",
+  "D": "₦180,000 is the commission alone and leaves out the ₦98,000 from Ojah."
+ },
+ "acc-733": {
+  "why": "Debits: ₦200,000 + ₦180,000 + ₦98,000 = ₦478,000. Credits: ₦40,000 + ₦73,400 + ₦28,600 + ₦12,800 = ₦154,800. Balance = ₦478,000 − ₦154,800 = ₦323,200.",
+  "B": "₦278,000 is the receipts of the month only.",
+  "C": "₦154,800 is the total of the payments.",
+  "D": "₦478,300 is roughly the debit total, before the payments are taken off."
+ },
+ "acc-734": {
+  "why": "Current assets are stock ₦3,500 + debtors for subscriptions ₦1,000 + bank ₦1,500 = ₦6,000. Current liabilities are creditors ₦1,000 + subscriptions in advance ₦2,000 = ₦3,000. Working capital = ₦6,000 − ₦3,000 = ₦3,000.",
+  "A": "₦5,000 forgets the subscriptions paid in advance, which are a liability.",
+  "B": "₦4,000 leaves out the creditors or part of the current assets.",
+  "D": "₦7,000 is the accumulated fund plus surplus, not working capital."
+ },
+ "acc-735": {
+  "why": "Opening capital = ₦28,320 − ₦5,620 = ₦22,700. Closing capital = ₦25,320 − ₦10,320 = ₦15,000. Drawings = 12 × ₦755 = ₦9,060. Profit = closing capital − opening capital + drawings = ₦15,000 − ₦22,700 + ₦9,060 = ₦1,360.",
+  "A": "₦3,000 is just the fall in assets. It ignores creditors and drawings.",
+  "C": "₦9,060 is the total drawings, not the profit.",
+  "D": "₦7,700 is the fall in capital, ₦22,700 − ₦15,000, with drawings left out."
+ },
+ "acc-736": {
+  "why": "Department T: ₦4,000 − ₦1,200 − electricity − depreciation = ₦1,600, so its electricity and depreciation total ₦1,200. T's depreciation is ₦1,000 − ₦60 = ₦940, so its electricity is ₦260 and S's electricity is ₦2,000 − ₦260 = ₦1,740. S: ₦6,000 − ₦1,800 − ₦1,740 − ₦60 = ₦2,400.",
+  "A": "₦3,600 takes only the salaries off S's gross profit, plus a little more.",
+  "B": "₦3,000 splits the electricity equally instead of working it out.",
+  "D": "₦2,000 takes too much electricity from department S."
+ },
+ "acc-737": {
+  "why": "Total depreciation is ₦1,000 and department S is charged ₦60, so department T is charged ₦1,000 − ₦60 = ₦940.",
+  "A": "₦300 does not come from the table.",
+  "B": "₦400 does not come from the table.",
+  "C": "₦500 is half the total, but S is charged only ₦60."
+ },
+ "acc-738": {
+  "why": "Start with ₦14,300 received. Take off arrears from 1992 (₦300), add arrears at the end (₦450), add the advance received last year (₦500) and take off the advance for 1994 (₦400): ₦14,300 − ₦300 + ₦450 + ₦500 − ₦400 = ₦14,550.",
+  "A": "₦15,050 adds the advance for 1994 instead of taking it off.",
+  "C": "₦14,300 is the cash received, before the adjustments.",
+  "D": "₦13,400 makes the adjustments with the wrong signs."
+ },
+ "acc-739": {
+  "why": "Assets on 1 January: cash ₦720 + subscriptions in arrears ₦300 + furniture ₦7,000 = ₦8,020. Liabilities: subscriptions in advance ₦500 + rate owing ₦50 = ₦550. Accumulated fund = ₦8,020 − ₦550 = ₦7,470.",
+  "B": "₦8,470 forgets to take off the liabilities and adds too much.",
+  "C": "₦7,850 uses the wrong liabilities.",
+  "D": "₦7,520 takes off only the advance, not the rate owing."
+ },
+ "acc-744": {
+  "why": "Current assets are debtors ₦13,000 + cash ₦5,000 = ₦18,000. Current liabilities are creditors ₦15,000. Net current assets = ₦18,000 − ₦15,000 = ₦3,000.",
+  "A": "₦43,000 adds the reserves and other items that are not current assets.",
+  "B": "₦13,000 is the debtors alone.",
+  "D": "₦28,000 adds the creditors instead of taking them off."
+ },
+ "acc-747": {
+  "why": "Shareholders' fund is issued share capital plus reserves: ordinary shares ₦50,000 + preference shares ₦10,000 + reserves ₦25,000 = ₦85,000.",
+  "A": "₦185,000 uses the authorised capital of ₦100,000, which is not all issued.",
+  "C": "₦75,000 leaves out the preference shares.",
+  "D": "₦60,000 leaves out the reserves."
+ },
+ "acc-748": {
+  "why": "Owners' equity is paid-up capital ₦200,000 + share premium ₦15,000 + profit and loss balance ₦60,000 = ₦275,000.",
+  "A": "₦200,000 is the paid-up capital alone.",
+  "B": "₦215,000 leaves out the profit and loss balance.",
+  "D": "₦755,000 is the balance sheet total, not equity."
+ },
+ "acc-749": {
+  "why": "The loan is 30% of the creditors: 0.3 × ₦7,000 = ₦2,100.",
+  "A": "₦1,000 is not 30% of ₦7,000.",
+  "C": "₦900 is far less than 30% of ₦7,000.",
+  "D": "₦1,200 does not come from 30% of ₦7,000."
+ },
+ "acc-750": {
+  "why": "Total sales are ₦120,000 and T made ₦40,000 of them, a third. T's share is ⅓ × ₦12,000 = ₦4,000.",
+  "A": "₦8,000 is two thirds of the commission. That would be U's share if U made two thirds of sales, but U made half.",
+  "B": "₦2,000 is S's share.",
+  "D": "₦6,000 is U's share, since U made half of the sales."
+ },
+ "acc-751": {
+  "why": "The cash book is a book of original entry (like a journal), and it also holds the cash and bank accounts themselves, so it is part of the ledger too.",
+  "A": "The nominal ledger holds income and expense accounts. It is not a book of original entry.",
+  "B": "The sales day book is a book of original entry only, not a ledger.",
+  "C": "The general ledger is a ledger only."
  }
 }

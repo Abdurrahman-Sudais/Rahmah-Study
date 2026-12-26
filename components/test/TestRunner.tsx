@@ -141,6 +141,9 @@ export function TestRunner({ name }: { name: string }) {
     const onPop = () => {
       if (leavingRef.current || submittingRef.current) return
       window.history.pushState({ testGuard: true }, '')
+      // Back while a diagram is open full screen just closes the diagram.
+      const zoom = document.querySelector<HTMLDialogElement>('dialog[data-zoom][open]')
+      if (zoom) return zoom.close()
       dialogRef.current?.close()
       if (!leaveRef.current?.open) leaveRef.current?.showModal()
     }

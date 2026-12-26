@@ -11903,7 +11903,7 @@
       "source": "JAMB 2006",
       "exam": "JAMB",
       "year": 2006,
-      "question": "The electrolyte in the nickel–iron (NiFe) accumulator is",
+      "question": "The electrolyte in the nickel-iron (NiFe) accumulator is",
       "options": {
         "A": "potassium hydroxide solution",
         "B": "dilute tetraoxosulphate(VI) acid",
@@ -13073,7 +13073,7 @@
       "source": "WAEC 2011",
       "exam": "WAEC",
       "year": 2011,
-      "question": "The area under a velocity–time graph represents the",
+      "question": "The area under a velocity-time graph represents the",
       "options": {
         "A": "final velocity attained",
         "B": "distance covered",
@@ -13163,7 +13163,7 @@
       "source": "WAEC 2013",
       "exam": "WAEC",
       "year": 2013,
-      "question": "The slope of a linear distance–time graph represents",
+      "question": "The slope of a linear distance-time graph represents",
       "options": {
         "A": "acceleration",
         "B": "displacement",
@@ -14753,7 +14753,7 @@
       "source": "WAEC 2013",
       "exam": "WAEC",
       "year": 2013,
-      "question": "The refractive index of a glass is 1.5. Calculate the critical angle at the glass–air interface.",
+      "question": "The refractive index of a glass is 1.5. Calculate the critical angle at the glass-air interface.",
       "options": {
         "A": "19°",
         "B": "21°",
@@ -23547,10 +23547,10 @@
       "year": 2007,
       "question": "Which of the following compounds is a tertiary alkanol? (The structure of option B is shown.)",
       "options": {
-        "A": "CH₃–C(H)(OH)–CH₃",
-        "B": "CH₃–C(CH₃)(OH)–CH₂–CH₃",
-        "C": "CH₃–CH₂–CH(CH₃)–CH₂–OH",
-        "D": "CH₃–CH(CH₃)–CH–CH₂–OH"
+        "A": "CH₃-C(H)(OH)-CH₃",
+        "B": "CH₃-C(CH₃)(OH)-CH₂-CH₃",
+        "C": "CH₃-CH₂-CH(CH₃)-CH₂-OH",
+        "D": "CH₃-CH(CH₃)-CH-CH₂-OH"
       },
       "answer": "B"
     }
@@ -49908,7 +49908,7 @@
       "source": "JAMB 2022",
       "exam": "JAMB",
       "year": 2022,
-      "question": "Given the following excerpt from incomplete records—Sales ₦10,600; Rent ₦200; Depreciation on a vehicle (cost ₦5,000) at 10%; and a uniform gross profit margin of 20%—what is the Cost of Goods Sold for the period?",
+      "question": "Given the following excerpt from incomplete records-Sales ₦10,600; Rent ₦200; Depreciation on a vehicle (cost ₦5,000) at 10%; and a uniform gross profit margin of 20%-what is the Cost of Goods Sold for the period?",
       "options": {
         "A": "₦4,800",
         "B": "₦8,480",
@@ -51727,8 +51727,8 @@
       "options": {
         "A": "fixed assets + current assets - liabilities = capital",
         "B": "fixed assests + current assests + liabilities = capital",
-        "C": "ixed assets – liabilities + current assets = capital",
-        "D": "fixed asset + current asset – capital = liabilities"
+        "C": "ixed assets - liabilities + current assets = capital",
+        "D": "fixed asset + current asset - capital = liabilities"
       },
       "answer": "B"
     },
@@ -55764,6 +55764,291 @@
         "B": "₦15,500",
         "C": "₦13,400",
         "D": "₦12,000"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "acc-722",
+      "subject": "accounting",
+      "source": "JAMB 2002",
+      "exam": "JAMB",
+      "year": 2002,
+      "question": "Subscriptions received are always put at 125% of the total of donations received and refreshment sales. Using the receipts and payments account shown, compute the subscriptions received.",
+      "options": {
+        "A": "₦30000",
+        "B": "₦28000",
+        "C": "₦24000",
+        "D": "₦20000"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "acc-723",
+      "subject": "accounting",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "The stationery and video departments of a business have the sales and cost of goods sold shown. The expenses incurred were rent ₦4,500, motor repairs ₦1,200 and telephone ₦900. Determine the net profit of the business.",
+      "options": {
+        "A": "₦6,600",
+        "B": "₦6,271",
+        "C": "₦5,353",
+        "D": "₦7,224"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "acc-724",
+      "subject": "accounting",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "Receipts and Payments Account of Abalure Youth Club for the year ended 31st December 2018\n\nReceipts: Balance b/f ₦650,000; Subscriptions ₦9,660,000; Annual dance tickets ₦1,500,000; Donations ₦800,000\nPayments: Wages and salaries ₦2,400,000; Rent and rates ₦600,000; Anniversary dance expenses ₦955,000; Travelling expenses ₦140,000; Kitchen equipment ₦4,000,000; Balance c/d ₦4,515,000\n\nSubscriptions for 2017 and 2019 received during the year were ₦180,000 and ₦150,000, respectively.\nThe surplus for the year 2018 was",
+      "options": {
+        "A": "₦5,235,000",
+        "B": "₦7,865,000",
+        "C": "₦5,845,000",
+        "D": "₦7,535,000"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "acc-730",
+      "subject": "accounting",
+      "source": "JAMB 2002",
+      "exam": "JAMB",
+      "year": 2002,
+      "question": "It is the tradition of the club to write off an amount equal to 25% of the subscriptions received as other expenses. Using the income and expenditure account shown, what is the amount to be written off as other expenses?",
+      "options": {
+        "A": "₦4,500",
+        "B": "₦6,000",
+        "C": "₦4,000",
+        "D": "₦5,000"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "acc-731",
+      "subject": "accounting",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "The following transactions were recorded in the cash book of Ibusah for February 2019, as shown. The total receipts for the month, excluding the opening balance, are",
+      "options": {
+        "A": "₦478,300",
+        "B": "₦278,000",
+        "C": "₦154,800",
+        "D": "₦180,000"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "acc-732",
+      "subject": "accounting",
+      "source": "JAMB 2002",
+      "exam": "JAMB",
+      "year": 2002,
+      "question": "It is the tradition of the club to write off an amount equal to 25% of the subscriptions received as other expenses. Using the income and expenditure account shown, determine the club's excess of income over expenditure.",
+      "options": {
+        "A": "₦12,000",
+        "B": "₦15,000",
+        "C": "₦10,000",
+        "D": "₦14,500"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "acc-733",
+      "subject": "accounting",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "The following transactions were recorded in the cash book of Ibusah for February 2019, as shown. The balance brought down at the end of the month is",
+      "options": {
+        "A": "₦323,200",
+        "B": "₦278,000",
+        "C": "₦154,800",
+        "D": "₦478,300"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "acc-734",
+      "subject": "accounting",
+      "source": "JAMB 2002",
+      "exam": "JAMB",
+      "year": 2002,
+      "question": "From the club balance sheet extract shown, the working capital of the club is",
+      "options": {
+        "A": "₦5,000",
+        "B": "₦4,000",
+        "C": "₦3,000",
+        "D": "₦7,000"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "acc-735",
+      "subject": "accounting",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "A trader's assets and creditors at the start (January) and end (December) of the year are shown. The proprietor made drawings of ₦755 per month for personal use. The profit for the period is",
+      "options": {
+        "A": "₦3,000",
+        "B": "₦1,360",
+        "C": "₦9,060",
+        "D": "₦7,700"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "acc-736",
+      "subject": "accounting",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "From the departmental profit and loss account shown, what is the net profit made by department S?",
+      "options": {
+        "A": "₦3,600",
+        "B": "₦3,000",
+        "C": "₦2,400",
+        "D": "₦2,000"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "acc-737",
+      "subject": "accounting",
+      "source": "JAMB 2004",
+      "exam": "JAMB",
+      "year": 2004,
+      "question": "From the departmental profit and loss account shown, the depreciation to be charged to department T is",
+      "options": {
+        "A": "₦300",
+        "B": "₦400",
+        "C": "₦500",
+        "D": "₦940"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "acc-738",
+      "subject": "accounting",
+      "source": "JAMB 1997",
+      "exam": "JAMB",
+      "year": 1997,
+      "question": "From the receipts and payments account and additional information of Ghagada Social Club shown, the subscription relating to the accounting year 1993 in the income and expenditure account is",
+      "options": {
+        "A": "₦15,050",
+        "B": "₦14,550",
+        "C": "₦14,300",
+        "D": "₦13,400"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "acc-739",
+      "subject": "accounting",
+      "source": "JAMB 1997",
+      "exam": "JAMB",
+      "year": 1997,
+      "question": "From the receipts and payments account and additional information of Ghagada Social Club shown, the accumulated fund on 1st January 1993 is",
+      "options": {
+        "A": "₦7,470",
+        "B": "₦8,470",
+        "C": "₦7,850",
+        "D": "₦7,520"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "acc-744",
+      "subject": "accounting",
+      "source": "JAMB 2026",
+      "exam": "JAMB",
+      "year": 2026,
+      "question": "From the company information shown, determine the net current assets.",
+      "options": {
+        "A": "₦43,000",
+        "B": "₦13,000",
+        "C": "₦3,000",
+        "D": "₦28,000"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "acc-747",
+      "subject": "accounting",
+      "source": "JAMB 2026",
+      "exam": "JAMB",
+      "year": 2026,
+      "question": "From the company information shown, calculate the shareholders' fund.",
+      "options": {
+        "A": "₦185,000",
+        "B": "₦85,000",
+        "C": "₦75,000",
+        "D": "₦60,000"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "acc-748",
+      "subject": "accounting",
+      "source": "JAMB 1999",
+      "exam": "JAMB",
+      "year": 1999,
+      "question": "From the Zoom Plc balance sheet extract shown, determine the owners' equity.",
+      "options": {
+        "A": "₦200,000",
+        "B": "₦215,000",
+        "C": "₦275,000",
+        "D": "₦755,000"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "acc-749",
+      "subject": "accounting",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "A business has motor ₦10,000, fixtures ₦5,000, cash ₦2,500 and creditors ₦7,000, as shown. If the loan is 30% of the creditors, what is the value of the loan?",
+      "options": {
+        "A": "₦1,000",
+        "B": "₦2,100",
+        "C": "₦900",
+        "D": "₦1,200"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "acc-750",
+      "subject": "accounting",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "A company has departments S, T and U. Their sales are ₦20,000, ₦40,000 and ₦60,000 respectively. If the sales commission paid is ₦12,000 and it is shared in proportion to sales, how much is T's share?",
+      "options": {
+        "A": "₦8,000",
+        "B": "₦2,000",
+        "C": "₦4,000",
+        "D": "₦6,000"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "acc-751",
+      "subject": "accounting",
+      "source": "JAMB 2012",
+      "exam": "JAMB",
+      "year": 2012,
+      "question": "Which of the following is a journal as well as a ledger?",
+      "options": {
+        "A": "Nominal ledger",
+        "B": "Sales day book",
+        "C": "General ledger",
+        "D": "cash book"
       },
       "answer": "D"
     }
@@ -62970,6 +63255,111 @@
         "D": "72 degrees"
       },
       "answer": "B"
+    },
+    {
+      "id": "eco-701",
+      "subject": "economics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "In the diagram, the marginal rate of substitution of X for Y for a movement from S to T is",
+      "options": {
+        "A": "5:1",
+        "B": "1:5",
+        "C": "18:4",
+        "D": "13:3"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-710",
+      "subject": "economics",
+      "source": "JAMB 2017",
+      "exam": "JAMB",
+      "year": 2017,
+      "question": "The income of an individual increases from ₦150 to ₦250 and his consumption rate increases from ₦100 to ₦150. Calculate the Marginal Propensity to Consume.",
+      "options": {
+        "A": "2",
+        "B": "0.4",
+        "C": "1",
+        "D": "0.5"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-722",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "In the diagram, ST is the budget line and I, II and III are indifference curves. At point P, the marginal rate of substitution is",
+      "options": {
+        "A": "equal to zero",
+        "B": "equal to one",
+        "C": "equal to the slope of the budget line",
+        "D": "undefined"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-745",
+      "subject": "economics",
+      "source": "JAMB 2021",
+      "exam": "JAMB",
+      "year": 2021,
+      "question": "The diagram shows a demand curve. Total expenditure on the commodity is shown by the area TUVW. Consumer's surplus is represented by",
+      "options": {
+        "A": "XW/XT",
+        "B": "TU/UV",
+        "C": "the area VWX",
+        "D": "the area XTUW"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "eco-749",
+      "subject": "economics",
+      "source": "JAMB 2026",
+      "exam": "JAMB",
+      "year": 2026,
+      "question": "Government's involvement in agricultural business in Nigeria is most manifested in the",
+      "options": {
+        "A": "procurement and distribution of fertilizers",
+        "B": "establishment of credit guarantee schemes for small-scale farmers",
+        "C": "formation of farmers' cooperative societies",
+        "D": "establishment of farm settlements in each state of the federation"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "eco-752",
+      "subject": "economics",
+      "source": "JAMB 2005",
+      "exam": "JAMB",
+      "year": 2005,
+      "question": "From the table shown, what is the median quantity?",
+      "options": {
+        "A": "5 kg",
+        "B": "6 kg",
+        "C": "3 kg",
+        "D": "4 kg"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "eco-768",
+      "subject": "economics",
+      "source": "JAMB 2006",
+      "exam": "JAMB",
+      "year": 2006,
+      "question": "In the diagram, ST is the budget line and I, II and III are indifference curves. A movement from point K to point M would",
+      "options": {
+        "A": "increase the consumer's utility",
+        "B": "leave the consumer's utility unchanged",
+        "C": "move the consumer to a higher indifference curve",
+        "D": "decrease the consumer's utility"
+      },
+      "answer": "D"
     }
   ],
   "government": [
@@ -64374,7 +64764,7 @@
       "source": "JAMB 2017",
       "exam": "JAMB",
       "year": 2017,
-      "question": "A type of constitution that is difficult to amend is described as –",
+      "question": "A type of constitution that is difficult to amend is described as -",
       "options": {
         "A": "written and flexible",
         "B": "rigid and written",

@@ -78,3 +78,32 @@ export const attemptsFixture: AttemptRow[] = [
 export const PREVIEW_COUNTS = Object.fromEntries(SUBJECTS.map((s) => [s, bank[s]?.length ?? 0])) as Record<Subject, number>
 
 export const bestFixture: Record<Subject, number | null> = { biology: 78, physics: 62, chemistry: 55, english: 81, computer_studies: null, mathematics: null, economics: 64, government: null, literature: null, commerce: null, accounting: null, geography: null, crs: null, civic_education: null }
+
+/** Questions that come with a diagram, one or two per subject: for checking how pictures look on a phone. */
+const DIAGRAMS = ['phy-702', 'chem-714', 'math-739', 'geo-722', 'eco-707', 'acc-706', 'math-790', 'chem-738']
+export function diagramQuestions(): (Raw & { subject: Subject })[] {
+  return DIAGRAMS.map((id) => {
+    const subject = (Object.keys(bank) as Subject[]).find((s) => bank[s].some((q) => q.id === id))!
+    return { ...bank[subject].find((q) => q.id === id)!, subject }
+  })
+}
+export function diagramTestFixture(current: number) {
+  const qs = diagramQuestions()
+  return {
+    token: 'preview',
+    subject: 'mix' as const,
+    questions: qs.map(({ answer: _a, ...q }) => q as PublicQuestion),
+    limitS: 1800,
+    clientStartedAt: Date.now() - 300 * 1000,
+    answers: {} as Record<string, Choice>,
+    current,
+  }
+}
+export async function diagramReviewFixture(): Promise<ReviewItem[]> {
+  const qs = diagramQuestions()
+  const explained = await explanationsFor(qs.map((q) => q.id))
+  return qs.map((q, i) => {
+    const other = (['A', 'B', 'C', 'D'] as Choice[]).find((c) => c !== q.answer)!
+    return { id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen: i % 2 ? other : q.answer, explanation: explained[q.id] }
+  })
+}

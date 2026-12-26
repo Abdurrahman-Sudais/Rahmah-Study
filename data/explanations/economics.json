@@ -1612,5 +1612,47 @@
   "A": "288° is 80%, double the children's share.",
   "C": "90° is 25%, which is the share for men.",
   "D": "72° is only 20%."
+ },
+ "eco-701": {
+  "why": "At S the consumer has 3 of X and 18 of Y; at T, 4 of X and 13 of Y. One more unit of X is gained for 5 units of Y given up, so the MRS of X for Y is 5:1.",
+  "B": "1:5 turns the ratio upside down. Five units of Y are given up for one of X.",
+  "C": "18:4 mixes the amount of Y at S with the amount of X at T.",
+  "D": "13:3 mixes the amount of Y at T with the amount of X at S."
+ },
+ "eco-710": {
+  "why": "MPC = change in consumption ÷ change in income = (₦150 − ₦100) ÷ (₦250 − ₦150) = ₦50 ÷ ₦100 = 0.5.",
+  "A": "2 is the change in income divided by the change in consumption, upside down.",
+  "B": "0.4 does not come from these figures.",
+  "C": "An MPC of 1 would mean all the extra income was spent, but only half was."
+ },
+ "eco-722": {
+  "why": "P is where the budget line just touches an indifference curve, which is the consumer's equilibrium. There the slope of the indifference curve (the MRS) equals the slope of the budget line.",
+  "A": "The MRS is zero only where an indifference curve is flat. At P it is sloping down.",
+  "B": "The MRS equals one only if the two goods have the same price, which the diagram does not show.",
+  "D": "The MRS is defined at every point on a smooth indifference curve."
+ },
+ "eco-745": {
+  "why": "Consumer's surplus is the area under the demand curve and above the price paid. Here that is the triangle VWX, between price line WV and the demand curve up to X.",
+  "A": "XW/XT is a ratio of lengths, not an area.",
+  "B": "TU/UV is a ratio of lengths, not an area.",
+  "D": "XTUW is not a closed area on this diagram, and it would include the expenditure TUVW."
+ },
+ "eco-749": {
+  "why": "In Nigeria the government is most directly involved in farming through buying and distributing fertiliser to farmers, often at subsidised prices.",
+  "B": "Credit guarantee schemes exist, but they support bank lending rather than being the main form of direct involvement.",
+  "C": "Farmers' cooperatives are formed by the farmers themselves.",
+  "D": "Farm settlements were set up in some regions, not in every state of the federation."
+ },
+ "eco-752": {
+  "why": "The quantities are 6, 5, 4, 3 and 2 kg. In order the middle (third) value is 4 kg, so the median is 4 kg.",
+  "A": "5 kg is the second value, not the middle one.",
+  "B": "6 kg is the largest quantity.",
+  "C": "3 kg is the fourth value, not the middle one."
+ },
+ "eco-768": {
+  "why": "K lies on the highest indifference curve, III, and M lies on the lowest, I. Moving to a lower indifference curve means less satisfaction, so utility falls.",
+  "A": "Utility rises only on a move to a higher indifference curve. M is on a lower one.",
+  "B": "Utility stays the same only along one indifference curve, but K and M are on different curves.",
+  "C": "M is on curve I, which is lower than curve III, where K lies."
  }
 }

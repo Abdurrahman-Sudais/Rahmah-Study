@@ -12,7 +12,7 @@ import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
 import { NOVEL, StudyHome, SubjectNotes, TopicNotes, subjectShelf } from '@/components/study/StudyViews'
 import { getNotes, getNovelNotes } from '@/lib/notes'
-import { PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
+import { diagramReviewFixture, diagramTestFixture, PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
 import { lastSevenDays } from '@/lib/streak'
 import { AdminShell } from '@/components/admin/AdminShell'
 import { AdminOverview, AttemptDetail, StudentDetail } from '@/components/admin/AdminViews'
@@ -51,6 +51,9 @@ function Shell({ children }: { children: React.ReactNode }) {
 export default async function Preview({ params }: { params: Promise<{ screen: string }> }) {
   if (process.env.NODE_ENV === 'production' && process.env.ENABLE_PREVIEW !== '1') notFound()
   const { screen } = await params
+  // /dev/test-diagram-0 … -7: the test screen on a question with a picture. /dev/review-diagram: answers shown.
+  if (screen.startsWith('test-diagram-')) return <PreviewTest fixture={diagramTestFixture(Number(screen.slice(13)) || 0)} />
+  if (screen === 'review-diagram') return <ReviewRunner attemptId="r1" label="Diagram questions" items={await diagramReviewFixture()} correct={4} when="8 Dec" />
 
   switch (screen) {
     case 'home':

@@ -1134,10 +1134,10 @@
   "C": "A recessionary gap is the same as deflationary."
  },
  "eco-195": {
-  "why": "A private limited company has from 2 to 50 shareholders (under the older company law).",
-  "A": "20 is the partnership maximum.",
-  "C": "7 is the public company minimum.",
-  "D": "There is no 2 to 3 rule."
+  "why": "Under the older Nigerian company law that JAMB set this on, a private limited company had from 2 to 50 shareholders.",
+  "A": "20 is the usual maximum for a partnership, not a private company.",
+  "C": "7 was the minimum for a public company, not the range for a private one.",
+  "D": "There is no rule limiting a company to 2 or 3 shareholders."
  },
  "eco-196": {
   "why": "The EU was formed for economic integration and free trade among its member nations.",
@@ -1246,5 +1246,371 @@
   "B": "Insatiable wants matter only because resources are limited.",
   "C": "Money is not a real resource; the scarcity is of real resources.",
   "D": "Too many activities is not the cause."
+ },
+ "eco-702": {
+  "why": "Labour flows from households to firms, and goods and services flow from firms to households. K is the money flow running the opposite way to goods and services: households paying firms for what they buy.",
+  "A": "Capital goods are not shown; the real flow at the bottom is goods and services.",
+  "B": "Payments to factors (wages) are the money flow at the top, opposite to labour inputs.",
+  "D": "Economic rent is not a separate flow in this simple circular flow diagram."
+ },
+ "eco-703": {
+  "why": "P2 is below the equilibrium price P1. At P2 buyers want q2 but sellers supply only q3, so there is a shortage. A legal price ceiling set below equilibrium is maximum price legislation.",
+  "A": "A subsidy would shift the supply curve to the right; here neither curve moves.",
+  "B": "An increase in demand would shift the demand curve; it stays where it is.",
+  "D": "P1 is the equilibrium price, where quantity demanded equals quantity supplied, so there is no excess supply there."
+ },
+ "eco-704": {
+  "why": "A firm maximises profit where marginal revenue equals marginal cost. MR = MC = ₦48 at an output of 450 kg.",
+  "B": "At 630 kg MR is negative (−22), so producing that much lowers profit.",
+  "C": "At 240 kg MR (75) is still above MC (41), so producing more would add to profit.",
+  "D": "At 580 kg MR is −40 while MC is 77, so the firm has gone well past the best output."
+ },
+ "eco-705": {
+  "why": "Agriculture has 90° of the 360° circle: 90 ÷ 360 × 100 = 25%.",
+  "A": "67.5 does not come from the agriculture angle of 90°.",
+  "B": "40% would need an angle of 144°.",
+  "C": "32.4 is not 90 ÷ 360 as a percentage."
+ },
+ "eco-706": {
+  "why": "The labelled sectors take 126° + 72° + 108° = 306°, so services take 360 − 306 = 54°. That is 54 ÷ 360 × 100 = 15%.",
+  "A": "10% would need an angle of 36°.",
+  "B": "54 is the angle in degrees, not the percentage.",
+  "C": "24% would need an angle of about 86°."
+ },
+ "eco-707": {
+  "why": "The price line at ₦10 is the firm's marginal revenue. Profit is greatest where marginal cost (the steeply rising curve) cuts this line, which is at an output of 800.",
+  "A": "At 600, MC (about ₦6) is still below MR (₦10), so producing more adds to profit.",
+  "C": "At 900, MC is above ₦10, so the last units cost more than they bring in.",
+  "D": "1000 is just where the price line is drawn to; MC is far above ₦10 there."
+ },
+ "eco-708": {
+  "why": "Manufacturing takes 360 − 160 − 90 − 30 = 80°. Oil (160°) minus manufacturing (80°) is 80°, and 80 ÷ 360 × ₦60 billion = ₦13.3 billion.",
+  "A": "₦11.7 billion does not match the 80° gap between the two sectors.",
+  "C": "₦21.7 billion is too large; it would need a gap of 130°.",
+  "D": "₦26.6 billion is the oil sector's share alone, not the difference."
+ },
+ "eco-709": {
+  "why": "Manufacturing has 108° of the circle: 108 ÷ 360 × ₦60m = ₦18m.",
+  "A": "₦9m would need an angle of 54°, which is the unlabelled sector.",
+  "C": "₦17m does not come from 108 ÷ 360 × 60.",
+  "D": "₦12m is the share for agriculture (72°), not manufacturing."
+ },
+ "eco-711": {
+  "why": "Average product = total output ÷ units of capital. With 4 units of capital, output is 212 kg, so AP = 212 ÷ 4 = 53.",
+  "A": "213 is not in the table; the total output at 4 units is 212.",
+  "B": "212 is the total product, not the average.",
+  "D": "86 is the marginal product of the 4th unit (212 − 126), not the average."
+ },
+ "eco-712": {
+  "why": "The supply curve PS is a horizontal line at price OP. Any quantity will be supplied at that price, so supply is perfectly (infinitely) elastic.",
+  "B": "The curve shows supply only at price OP; nothing is supplied at a price of zero.",
+  "C": "The diagram says nothing about an infinite price; it shows one fixed price.",
+  "D": "Indefinite is not a type of elasticity; the correct term is perfectly elastic."
+ },
+ "eco-713": {
+  "why": "The whole demand curve shifts right from D0D0 to D1D1, so more is bought at every price. Shifts are caused by factors other than the commodity's own price, such as a rise in consumers' income or a larger population.",
+  "A": "A change in the commodity's own price causes a movement along the curve, not a shift.",
+  "C": "Taste shifts demand, but a change in price only moves along the curve.",
+  "D": "Technology affects supply, not demand."
+ },
+ "eco-714": {
+  "why": "The market demand curve meets the quantity axis where price is zero. At ₦0 the three consumers demand 24 + 15 + 40 = 79 units.",
+  "B": "35 units is too small; it leaves out most of the demand. At a price of zero the three consumers together want 79.",
+  "C": "7 units is the market demand at ₦10 (0 + 2 + 5), where the curve is highest above the axis.",
+  "D": "Adding the three schedules at price zero gives the answer without drawing a graph."
+ },
+ "eco-715": {
+  "why": "Average product = total product ÷ number of men. With 5 men, TP is 640, so AP = 640 ÷ 5 = 128 units.",
+  "A": "120 units does not come from 640 ÷ 5.",
+  "C": "640 is the total product, not the average.",
+  "D": "140 units is not 640 ÷ 5."
+ },
+ "eco-716": {
+  "why": "As the price rises from ₦1 to ₦5, the quantity demanded rises from 100 kg to 200 kg. Demand that rises with price slopes upward, which is an abnormal (exceptional) demand curve.",
+  "A": "A marginal utility curve plots utility, not price against quantity demanded.",
+  "B": "A kinked demand curve belongs to oligopoly and still slopes downward.",
+  "C": "A normal demand curve slopes downward: less is bought at higher prices."
+ },
+ "eco-717": {
+  "why": "TP = AP × units of labour, so K = 9 × 3 = 27. MP is the change in TP, so F = 40 − 27 = 13.",
+  "A": "This swaps the two values: K is the total product (27) and F the marginal product (13).",
+  "C": "K is 27, but F is 40 − 27 = 13, not 10 (10 is the AP of the 4th unit).",
+  "D": "F is 13, the change in TP from 27 to 40; 10 is the average product."
+ },
+ "eco-718": {
+  "why": "Market demand is the sum of each consumer's demand at the same price. At ₦5: X wants 10, Y wants 5 and Z wants 15, so 10 + 5 + 15 = 30 units.",
+  "A": "65 units is far more than is bought at ₦5; the market only reaches that sort of total at a much lower price.",
+  "B": "40 units is Z's demand at a price of zero.",
+  "D": "20 units leaves out one of the consumers."
+ },
+ "eco-719": {
+  "why": "Marginal product is 200, 240, 100, 60, 40, 20, 0, −20. It rises up to the 2nd man and starts to fall when the 3rd man is employed, so diminishing returns set in at 3 men.",
+  "A": "MP is still rising when the 2nd man is added (from 200 to 240).",
+  "B": "By the 4th man MP has already been falling since the 3rd.",
+  "D": "At 8 men MP is negative, long after diminishing returns began."
+ },
+ "eco-720": {
+  "why": "PED = % change in quantity ÷ % change in price. Quantity falls by 100 out of 500 (20%), and price rises by 20 out of 50 (40%), so PED = 20 ÷ 40 = 0.5.",
+  "A": "5.0 comes from dividing the wrong way round or using the raw changes.",
+  "B": "2.0 is the inverse: price change over quantity change.",
+  "C": "1.0 would need equal percentage changes in price and quantity."
+ },
+ "eco-721": {
+  "why": "The demand curve is a vertical line at quantity Q: the same amount is bought whatever the price. That is perfectly inelastic demand.",
+  "B": "Fairly inelastic demand slopes steeply but is not vertical.",
+  "C": "Unitary elastic demand is a curve (rectangular hyperbola), not a straight vertical line.",
+  "D": "Perfectly elastic demand is a horizontal line."
+ },
+ "eco-723": {
+  "why": "PES = % change in quantity supplied ÷ % change in price. Quantity doubles from 60 to 120 (100%), and price doubles from ₦1 to ₦2 (100%), so PES = 100 ÷ 100 = 1.",
+  "A": "2 would mean quantity rose twice as fast as price in percentage terms.",
+  "B": "4 does not come from these figures.",
+  "C": "25 is not a ratio of the two percentage changes."
+ },
+ "eco-724": {
+  "why": "F and G lie on a price above the equilibrium P0. At that price, quantity supplied (at G) is greater than quantity demanded (at F), so FG is excess supply.",
+  "A": "Equilibrium quantity is Q0, where the curves cross, not the gap FG.",
+  "C": "Equilibrium quantity supplied is also Q0 at price P0.",
+  "D": "Excess demand happens below the equilibrium price, where demand is greater than supply."
+ },
+ "eco-725": {
+  "why": "The entrepreneur's sector is 120° of the circle: 120 ÷ 360 × 100 = 33.33%.",
+  "A": "2.77% would need an angle of about 10°.",
+  "C": "27.70% would need an angle of about 100°.",
+  "D": "3.33% is ten times too small; 120° is a third of the circle."
+ },
+ "eco-726": {
+  "why": "The consumer is in equilibrium where the budget line just touches the highest indifference curve it can reach. That tangency is at K.",
+  "A": "N lies on the budget line but on a lower indifference curve, which crosses it rather than touching it.",
+  "B": "P is inside the budget line, so the consumer is not spending all their income.",
+  "C": "M lies on the budget line but on a lower indifference curve, like N."
+ },
+ "eco-727": {
+  "why": "Indifference curves further from the origin give more satisfaction. S lies on I3, the highest curve, so it is preferred.",
+  "A": "M lies on I2, which is lower than I3.",
+  "B": "K lies on I1, the lowest curve shown.",
+  "C": "F lies below I1, so it gives the least satisfaction of all."
+ },
+ "eco-728": {
+  "why": "P1 is the equilibrium price and P2 is set above it. A legal price fixed above equilibrium, below which the price may not fall, is a minimum price.",
+  "B": "A mark-up price is cost plus a profit margin, not a government price control.",
+  "C": "A maximum price is set below equilibrium, not above it.",
+  "D": "Mark-down price is a shop discount, not a price control."
+ },
+ "eco-729": {
+  "why": "In the South labour is expensive, so the isocost line is steep: only a little labour can be bought. It touches the isoquant at X, a point using much capital and little labour.",
+  "A": "P is where an isocost line meets the capital axis, not a cost-minimising mix of both inputs.",
+  "B": "Q is where an isocost line meets the labour axis, not a cost-minimising mix of both inputs.",
+  "D": "Y is the labour-heavy mix that suits the North, where labour is cheap."
+ },
+ "eco-730": {
+  "why": "When demand is fairly elastic, a cut in price raises quantity demanded by a bigger percentage, so total revenue rises. The seller should reduce the price.",
+  "A": "Keeping the price the same does nothing to raise revenue.",
+  "B": "Reducing output would push the price up, and with elastic demand that lowers revenue.",
+  "C": "Raising the price of an elastic good makes sales fall by a larger percentage, so revenue falls."
+ },
+ "eco-731": {
+  "why": "There are 2 + 3 + 1 + 3 + 1 = 10 workers, so the median is the average of the 5th and 6th wages. Counting up, the 5th wage is ₦5 and the 6th is ₦8, so the median is (5 + 8) ÷ 2 = ₦6.50.",
+  "B": "₦5 is only the 5th value; with 10 workers the median is halfway between the 5th and 6th.",
+  "C": "₦11 is too high; only the top four workers earn that much or more.",
+  "D": "₦8 is the 6th value alone, not the middle of the 5th and 6th."
+ },
+ "eco-732": {
+  "why": "K is higher up the budget line than M, nearer the Y axis. Moving from M to K means buying more of good Y and less of good X.",
+  "A": "This is the move from K to M, the other way along the budget line.",
+  "B": "Total spending stays the same along a budget line, so it is not just spending on Y that rises; X must fall too.",
+  "C": "Moving towards K means buying less of X, not spending more on it."
+ },
+ "eco-733": {
+  "why": "PES = % change in quantity ÷ % change in price. Quantity rises from 20 to 24 (20%), and price rises from ₦8 to ₦10 (25%), so PES = 20 ÷ 25 = 0.80.",
+  "B": "2.00 is the change in price (₦2), not the elasticity.",
+  "C": "1.25 is the inverse: price change over quantity change.",
+  "D": "0.50 does not come from these percentage changes."
+ },
+ "eco-734": {
+  "why": "The shaded triangle lies under the demand curve and above the market price P₁, up to the quantity bought Q₁. It measures what consumers were willing to pay above what they actually paid, which is consumer surplus.",
+  "A": "Excess supply is a gap between quantity supplied and quantity demanded at one price, not an area under the demand curve.",
+  "C": "Excess consumption is not a standard term for this area.",
+  "D": "Producer surplus lies above the supply curve and below the price. There is no supply curve in this diagram."
+ },
+ "eco-735": {
+  "why": "Marginal utility is the slope of the total utility curve. At M total utility is at its highest point, where the curve is flat, so marginal utility is zero.",
+  "A": "Marginal utility is diminishing on the way up to M, but exactly at the peak it has fallen to zero.",
+  "C": "Unity (1) would mean total utility still rising. At the peak it stops rising.",
+  "D": "Marginal utility falls as consumption rises. It is not increasing at M."
+ },
+ "eco-736": {
+  "why": "The consumer is in equilibrium where the budget line just touches the highest indifference curve it can reach. ST is tangent to curve II at L, so L is the best affordable combination.",
+  "A": "M is on curve III, which lies beyond the budget line, so the consumer cannot afford it.",
+  "C": "J is on the budget line but on the lower curve I, so the consumer can do better at L.",
+  "D": "K is on the budget line but on the lower curve I, giving less satisfaction than L."
+ },
+ "eco-737": {
+  "why": "Mean = Σfx ÷ Σf. Σfx = (2×2) + (5×3) + (8×1) + (11×3) + (14×1) = 4 + 15 + 8 + 33 + 14 = 74, and Σf = 10. So the mean wage is 74 ÷ 10 = ₦7.40.",
+  "A": "₦4.00 is the frequency-weighted value of the first class only (2 × 2), not the mean.",
+  "C": "₦10.00 is the total frequency, not the mean wage.",
+  "D": "₦14.80 is double the correct mean. Divide 74 by the total frequency of 10."
+ },
+ "eco-738": {
+  "why": "Curve III slopes downward: the tax rate falls as income rises. A tax that takes a smaller percentage from higher incomes is regressive.",
+  "B": "A progressive tax rate rises with income, like curve I.",
+  "C": "Value added tax is a type of tax on goods, not a shape of tax rate against income.",
+  "D": "A proportional tax keeps the same rate at every income, like the flat line II."
+ },
+ "eco-739": {
+  "why": "The new equilibrium is where the new demand curve D1D1 crosses the new supply curve S1S1. Reading down from that crossing gives quantity Q3.",
+  "A": "Q1 is where the old demand curve D0D0 meets the new supply S1S1.",
+  "B": "Q2 is the original equilibrium quantity, where D0D0 meets S0S0.",
+  "D": "Q4 is where the new demand D1D1 meets the old supply S0S0."
+ },
+ "eco-740": {
+  "why": "Moving from B to A, the budget line shifts inwards parallel to itself, so the consumer reaches only a lower indifference curve. With income unchanged, that happens when the prices of both goods rise.",
+  "A": "A fall in the prices of both goods would shift the budget line outwards, to a higher curve.",
+  "B": "Spending more income on both goods would move the consumer out to a higher curve, not down to A.",
+  "C": "A change in taste changes the shape of the indifference curves, not the position of the budget line."
+ },
+ "eco-741": {
+  "why": "Total product = average product × units of labour, so E = 9 × 3 = 27. Marginal product is the change in total product: F = 28 − 27 = 1.",
+  "A": "68 and 12 do not fit the table. E must equal 3 × 9.",
+  "B": "28 is the total product for 4 workers, not 3.",
+  "C": "12 and 19 ignore the rule that total product = average product × labour."
+ },
+ "eco-742": {
+  "why": "A minimum wage only has an effect when it is set above the equilibrium wage, which is W2 where the curves cross. W1 is the wage above equilibrium, so it is the minimum wage.",
+  "A": "W2 is the equilibrium wage. A minimum wage set there changes nothing.",
+  "C": "W4 is below equilibrium, so employers already pay more than that. It would not bind.",
+  "D": "W3 is below equilibrium, so it would have no effect as a minimum wage."
+ },
+ "eco-743": {
+  "why": "Utility is maximised when MUy ÷ Py = MUx ÷ Px and all income is spent. At 3y and 6x, MUy ÷ 2 = 12 ÷ 2 = 6 and MUx ÷ 1 = 6, and spending is (3 × ₦2) + (6 × ₦1) = ₦12.",
+  "A": "5y and 5x costs ₦15, more than the ₦12 income.",
+  "B": "6y and 4x costs ₦16, more than the income.",
+  "C": "3y and 3x costs only ₦9, and MUy ÷ Py = 6 is not equal to MUx ÷ Px = 9."
+ },
+ "eco-744": {
+  "why": "At the price shown by the horizontal line, demand reaches only 20 units while supply reaches 40 units. Supply exceeds demand by 40 − 20 = 20 units.",
+  "A": "30 units is the equilibrium quantity, not the gap at this price.",
+  "B": "40 units is the total quantity supplied, not the excess.",
+  "C": "The price is above equilibrium, so the surplus is on the supply side, not demand."
+ },
+ "eco-746": {
+  "why": "Moving from K to L the consumer gains 20 − 15 = 5 beans but rice falls from 19 to 17. The rice given up, 2 units, is the opportunity cost.",
+  "A": "17 units is the amount of rice still held at L, not the amount given up.",
+  "C": "20 units of beans is the total held at L, and beans are being gained, not given up.",
+  "D": "5 units of beans is what is gained. Opportunity cost is what is sacrificed."
+ },
+ "eco-747": {
+  "why": "The best point is where the straight budget line just touches the highest curve it can reach. That is S, on curve II.",
+  "B": "R is on curve III, which lies beyond the budget line, so it cannot be reached.",
+  "C": "T is on the budget line but on the lower curve I.",
+  "D": "U is on the budget line but on the lower curve I."
+ },
+ "eco-748": {
+  "why": "Capital takes 60° of the 360° circle. Its share is 60 ÷ 360 × ₦15 million = ₦2.50 million.",
+  "A": "₦12.50 million would be 300°, far more than capital's 60°.",
+  "C": "₦5.50 million does not match any sector's angle.",
+  "D": "₦7.50 million is half the total, which would need 180°."
+ },
+ "eco-750": {
+  "why": "Line Y is flat: the cost stays the same however much is produced. A cost that does not change with output is fixed cost.",
+  "A": "Total cost rises with output, like line X.",
+  "B": "Variable cost starts at zero and rises with output.",
+  "D": "Marginal cost changes with output and is usually U-shaped."
+ },
+ "eco-751": {
+  "why": "At M the marginal cost curve crosses the average cost curve. MC always cuts AC at the lowest point of AC.",
+  "B": "At M, AC is at its minimum and is neither rising nor falling, so they are not rising together there.",
+  "C": "AC is U-shaped, so M is its minimum, not its maximum.",
+  "D": "MC is already rising when it passes through M."
+ },
+ "eco-753": {
+  "why": "R starts above zero at the fixed cost level and rises with output, so it is total cost (fixed cost plus variable cost).",
+  "A": "Variable cost starts at zero output with zero cost, like curve M.",
+  "B": "Fixed cost is the flat line T.",
+  "C": "Marginal cost is usually U-shaped and does not start at the fixed cost level."
+ },
+ "eco-754": {
+  "why": "Read up from 20 units to the ATC curve: it meets ATC where MC crosses it, at ₦15. So the average total cost at 20 units is ₦15.00.",
+  "A": "₦23.00 is not a value marked on the diagram.",
+  "C": "₦20.00 confuses the output (20 units) with the cost.",
+  "D": "₦13.00 is not read off the ATC curve at 20 units."
+ },
+ "eco-755": {
+  "why": "Households supply factors of production to firms (the inner top flow). In return firms pay them wages, rent, interest and profit, which is the inner bottom flow Y: factor payments.",
+  "A": "Real income is goods and services, which are shown on the outer top flow.",
+  "C": "Factor inputs are already labelled on the inner top flow. Y is the money paid for them.",
+  "D": "National income is the total of all flows in the economy, not one labelled flow."
+ },
+ "eco-756": {
+  "why": "M and T are on the same supply curve S1, with T higher up. A movement up along a supply curve is caused by a rise in price.",
+  "A": "A decrease in supply would shift the whole curve to the left, not move along it.",
+  "C": "A fall in price would move down the curve, away from T.",
+  "D": "Demand is not shown. The movement is along a supply curve."
+ },
+ "eco-757": {
+  "why": "At 20 units the average total cost is ₦15. Total cost = ATC × output = ₦15 × 20 = ₦300.",
+  "A": "₦400 would need an ATC of ₦20 at 20 units.",
+  "B": "₦360 uses ₦18 × 20, but ₦18 is not the ATC at 20 units.",
+  "D": "₦460 does not come from any value on the diagram."
+ },
+ "eco-758": {
+  "why": "A firm maximises profit where marginal cost equals marginal revenue. MC crosses MR above output B, so the profit-maximising output is OB.",
+  "A": "OS is where average cost is lowest, not where MC = MR.",
+  "B": "BS is a distance between two outputs, not a level of output.",
+  "C": "BC is not marked as an output on the horizontal axis."
+ },
+ "eco-759": {
+  "why": "The supply curve shifts to the right from S0S0 to S1S1. Along the same demand curve, the equilibrium price falls and quantity rises from Q0 to Q1.",
+  "A": "Quantity rises from Q0 to Q1, so it does not fall.",
+  "B": "The equilibrium point moves, so price and quantity both change.",
+  "C": "An increase in supply lowers the price. It does not raise it."
+ },
+ "eco-760": {
+  "why": "The lower half carries the money flows: factor payments to households (Y) and payment for goods and services to firms. Together these are the flow of income.",
+  "A": "Goods and services are on the upper half of the diagram.",
+  "B": "Payment for goods and services is only one of the two money flows in the lower half.",
+  "D": "Government is combined with firms in the diagram. The lower half is not only government."
+ },
+ "eco-761": {
+  "why": "T is on S1 and N is on S2, further to the right. Moving to a new supply curve to the right means supply has increased.",
+  "A": "A rise in quantity supplied is a movement along one curve. Here the whole curve shifts.",
+  "B": "Demand is not shown in the diagram.",
+  "C": "A fall in price causes a movement along a curve, not a shift to a new curve."
+ },
+ "eco-762": {
+  "why": "Total revenue = price × quantity. At output OB the price read from the demand curve is OH (point G), so total revenue is the rectangle OHGB, written GHOB.",
+  "A": "EFJC is a small area between cost lines, not price times output.",
+  "C": "GHEF is the gap between price and cost, which is profit per unit times output, not total revenue.",
+  "D": "GHJC does not start from the origin, so it is not price × quantity."
+ },
+ "eco-763": {
+  "why": "Demand shifts from D1 to D2 and supply shifts from S1 to S2. The new equilibrium is where D2 crosses S2, which is E2.",
+  "B": "E4 is where D1 meets S1, the original equilibrium.",
+  "C": "E1 is where the old demand D1 meets the new supply S2.",
+  "D": "E3 is where the new demand D2 meets the old supply S1."
+ },
+ "eco-764": {
+  "why": "A competitive firm's supply curve is the part of its marginal cost curve above the lowest point of average cost. MC cuts AC at its minimum at T, so the supply curve is TY.",
+  "A": "TX is part of the average cost curve, not marginal cost.",
+  "B": "RT is the part of MC below minimum average cost, where the firm would not supply.",
+  "C": "ST is the falling part of the average cost curve."
+ },
+ "eco-765": {
+  "why": "There is one supply curve. When price rises from P2 to P1, the quantity rises from Q1 to Q2 along that same curve. That is an increase in quantity supplied.",
+  "A": "Quantity goes up from Q1 to Q2, not down.",
+  "B": "An increase in supply would shift the whole curve to the right.",
+  "D": "A decrease in supply would shift the curve to the left."
+ },
+ "eco-766": {
+  "why": "Goods and services flow from firms to households, and arrow M flows the other way, from households to firms. It is the money households pay for those goods and services.",
+  "B": "Payments to factors (wages) are shown on the top flow, from firms to households.",
+  "C": "Capital goods are not shown as a separate flow in this diagram.",
+  "D": "Economic rent is a reward to factors, which flows from firms to households, not along M."
+ },
+ "eco-767": {
+  "why": "A pie chart has 360°. Children are 40%, so 40 ÷ 100 × 360 = 144°.",
+  "A": "288° is 80%, double the children's share.",
+  "C": "90° is 25%, which is the share for men.",
+  "D": "72° is only 20%."
  }
 }

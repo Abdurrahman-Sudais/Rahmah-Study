@@ -1,4 +1,5 @@
 import { cx } from '@/lib/cx'
+import { initialOf } from '@/lib/names'
 
 /** Only pictures from our own Supabase storage are shown, whatever is saved in the profile. */
 export function safeAvatar(url: string | null | undefined): string | null {
@@ -19,7 +20,7 @@ export function Avatar({ name, url, size, className }: { name: string; url?: str
         // eslint-disable-next-line @next/next/no-img-element
         <img src={src} alt="" width={size} height={size} className="size-full object-cover" />
       ) : (
-        name.slice(0, 1).toUpperCase()
+        initialOf(name)
       )}
     </span>
   )

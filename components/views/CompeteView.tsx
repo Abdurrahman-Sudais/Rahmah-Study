@@ -45,7 +45,7 @@ export function CompeteView({
       <div className="flex flex-col gap-1">
         <h1 className="text-h1">Compete</h1>
         <p className="text-body text-muted">
-          1 XP for every right answer in practice. Win a challenge for {XP.win} XP, or draw for {XP.draw}.
+          1 XP for every right answer in practice, and {XP.win} XP for winning a challenge. A draw earns nothing.
         </p>
       </div>
 

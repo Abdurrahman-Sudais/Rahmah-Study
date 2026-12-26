@@ -17,8 +17,8 @@ export const CHALLENGE_SECONDS: Record<string, number> = {
 export function challengeSeconds(subject: string): number {
   return CHALLENGE_SECONDS[subject] ?? CHALLENGE.seconds
 }
-/** XP: one per correct answer in practice, plus a bonus for each challenge result. */
-export const XP = { win: 15, draw: 5 } as const
+/** XP: one per correct answer in practice, plus a bonus for winning a challenge. A draw earns nothing. */
+export const XP = { win: 15, draw: 0 } as const
 
 export type Period = 'week' | 'all'
 export type Side = 'challenger' | 'opponent'
@@ -37,10 +37,9 @@ export interface PlayerResult {
   timeS: number
 }
 
-/** Who won: more right answers wins; a tie goes to the faster player; the same score and time is a draw. */
+/** Who won: more right answers wins. The same score is a draw, however long each player took. */
 export function outcome(c: PlayerResult, o: PlayerResult): Side | 'draw' {
   if (c.score !== o.score) return c.score > o.score ? 'challenger' : 'opponent'
-  if (c.timeS !== o.timeS) return c.timeS < o.timeS ? 'challenger' : 'opponent'
   return 'draw'
 }
 

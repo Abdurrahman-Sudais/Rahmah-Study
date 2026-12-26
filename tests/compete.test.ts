@@ -2,9 +2,9 @@ import { describe, expect, it } from 'vitest'
 import { challengeSeconds, grade, outcome, rankRows, timing, weekStartIso, CHALLENGE } from '@/lib/compete'
 
 describe('compete', () => {
-  it('more right answers wins, then the faster time, else a draw', () => {
+  it('more right answers wins; the same score is a draw whatever the time', () => {
     expect(outcome({ score: 4, timeS: 80 }, { score: 3, timeS: 10 })).toBe('challenger')
-    expect(outcome({ score: 3, timeS: 50 }, { score: 3, timeS: 40 })).toBe('opponent')
+    expect(outcome({ score: 3, timeS: 50 }, { score: 3, timeS: 40 })).toBe('draw')
     expect(outcome({ score: 3, timeS: 40 }, { score: 3, timeS: 40 })).toBe('draw')
   })
 

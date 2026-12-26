@@ -49,7 +49,7 @@ export function ChallengeButton({
             Challenge {opponentName}
           </h2>
           <p className="text-body text-muted break-words [overflow-wrap:anywhere]">
-            You go first: {CHALLENGE.questions} questions in {challengeSeconds(subject)} seconds{subject === 'mathematics' || subject === 'physics' || subject === 'chemistry' ? ', with extra time for working' : ''}. Then {opponentName} gets the same questions. Most right answers wins, and if it’s level, the faster one wins.
+            You go first: {CHALLENGE.questions} questions in {challengeSeconds(subject)} seconds{subject === 'mathematics' || subject === 'physics' || subject === 'chemistry' ? ', with extra time for working' : ''}. Then {opponentName} gets the same questions. Most right answers wins. The same score is a draw, and nobody gets XP for it.
           </p>
           <div role="radiogroup" aria-label="Subject" className="flex flex-wrap gap-2">
             {CHOICES.map((s) => (

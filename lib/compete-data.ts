@@ -114,10 +114,7 @@ export async function loadBoard(period: Period, now = new Date()): Promise<(Boar
   for (const a of (attempts.data ?? []) as { user_id: string; correct: number }[]) add(a.user_id, a.correct)
   for (const c of (challenges.data ?? []) as ChallengeRow[]) {
     const w = winnerOf(c)
-    if (w === 'draw') {
-      add(c.challenger, XP.draw)
-      add(c.opponent, XP.draw)
-    } else if (w) add(w === 'challenger' ? c.challenger : c.opponent, XP.win, 1)
+    if (w && w !== 'draw') add(w === 'challenger' ? c.challenger : c.opponent, XP.win, 1)
   }
   const rows: BoardRow[] = []
   for (const p of players.values()) {

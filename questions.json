@@ -78927,21 +78927,6 @@
       "answer": "D"
     },
     {
-      "id": "civ-008",
-      "subject": "civic_education",
-      "source": "WAEC 2016",
-      "exam": "WAEC",
-      "year": 2016,
-      "question": "The administrative class in the public service is to",
-      "options": {
-        "A": "implement policies",
-        "B": "formulate policies",
-        "C": "veto policies",
-        "D": "oversee policies"
-      },
-      "answer": "A"
-    },
-    {
       "id": "civ-009",
       "subject": "civic_education",
       "source": "WAEC 2016",
@@ -78970,21 +78955,6 @@
         "D": "develop his potentialities to the fullest"
       },
       "answer": "C"
-    },
-    {
-      "id": "civ-011",
-      "subject": "civic_education",
-      "source": "WAEC 2016",
-      "exam": "WAEC",
-      "year": 2016,
-      "question": "Naturalized citizens cannot be denied their legal status as members of a country unless if they",
-      "options": {
-        "A": "are jailed for one year within seven years of acquiring citizenship",
-        "B": "are found guilty to be spies or secret agents for another country",
-        "C": "refuse to represent the country in an international sporting event",
-        "D": "give adequate information to the host country"
-      },
-      "answer": "A"
     },
     {
       "id": "civ-012",
@@ -79029,7 +78999,7 @@
         "C": "Headlights should be used during unfavourable weather",
         "D": "Drivers must not engage in distractive activities while driving"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "civ-015",
@@ -79134,7 +79104,7 @@
         "C": "1947",
         "D": "1948"
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "civ-022",
@@ -79148,21 +79118,6 @@
         "B": "informative",
         "C": "persuasive",
         "D": "inhibitive"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "civ-023",
-      "subject": "civic_education",
-      "source": "WAEC 2015",
-      "exam": "WAEC",
-      "year": 2015,
-      "question": "Which of the following factors does not affect interpersonal relationship?",
-      "options": {
-        "A": "Communication",
-        "B": "Withdrawal",
-        "C": "Compatibility",
-        "D": "Forgiveness"
       },
       "answer": "B"
     },
@@ -79299,7 +79254,7 @@
         "C": "not to be unnecessarily taken away",
         "D": "legal declaration instruments"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "civ-033",
@@ -79359,7 +79314,7 @@
         "C": "Termination",
         "D": "Continuation"
       },
-      "answer": "C"
+      "answer": "A"
     },
     {
       "id": "civ-037",
@@ -79420,21 +79375,6 @@
         "D": "obedience to any authority"
       },
       "answer": "A"
-    },
-    {
-      "id": "civ-041",
-      "subject": "civic_education",
-      "source": "WAEC 2014",
-      "exam": "WAEC",
-      "year": 2014,
-      "question": "A major characteristic of civil society is",
-      "options": {
-        "A": "the desire to win election",
-        "B": "corporate responsibility",
-        "C": "social responsibility",
-        "D": "political gerrymandering."
-      },
-      "answer": "B"
     },
     {
       "id": "civ-042",
@@ -79554,7 +79494,7 @@
         "C": "there is interaction between persons in a social setting.",
         "D": "groups share social interest and communal aspiration"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "civ-050",
@@ -80142,21 +80082,6 @@
       "answer": "B"
     },
     {
-      "id": "civ-089",
-      "subject": "civic_education",
-      "source": "WAEC 2012",
-      "exam": "WAEC",
-      "year": 2012,
-      "question": "What arm of the criminal justice system is prison?",
-      "options": {
-        "A": "first",
-        "B": "second",
-        "C": "third",
-        "D": "none"
-      },
-      "answer": "C"
-    },
-    {
       "id": "civ-090",
       "subject": "civic_education",
       "source": "WAEC 2012",
@@ -80214,7 +80139,7 @@
         "C": "political right",
         "D": "social right"
       },
-      "answer": "B"
+      "answer": "C"
     },
     {
       "id": "civ-094",
@@ -80245,21 +80170,6 @@
         "D": "green white blue - voting"
       },
       "answer": "C"
-    },
-    {
-      "id": "civ-096",
-      "subject": "civic_education",
-      "source": "WAEC 2012",
-      "exam": "WAEC",
-      "year": 2012,
-      "question": "The responsibility of protecting past and present high ranking government officials falls on ...............",
-      "options": {
-        "A": "police",
-        "B": "army",
-        "C": "civil defense corps",
-        "D": "SSS"
-      },
-      "answer": "A"
     },
     {
       "id": "civ-097",
@@ -80442,21 +80352,6 @@
       "answer": "D"
     },
     {
-      "id": "civ-109",
-      "subject": "civic_education",
-      "source": "WAEC 2012",
-      "exam": "WAEC",
-      "year": 2012,
-      "question": "The following are types of drugs except",
-      "options": {
-        "A": "cannabis",
-        "B": "depressants",
-        "C": "benzodiazepine pines",
-        "D": "steroids"
-      },
-      "answer": "C"
-    },
-    {
       "id": "civ-110",
       "subject": "civic_education",
       "source": "WAEC 2012",
@@ -80485,21 +80380,6 @@
         "D": "gasoline"
       },
       "answer": "C"
-    },
-    {
-      "id": "civ-112",
-      "subject": "civic_education",
-      "source": "WAEC 2012",
-      "exam": "WAEC",
-      "year": 2012,
-      "question": "Cannabis is also called .........",
-      "options": {
-        "A": "barbiturates",
-        "B": "cassava",
-        "C": "marijuana",
-        "D": "caffeine"
-      },
-      "answer": "B"
     },
     {
       "id": "civ-113",
@@ -80577,21 +80457,6 @@
       "answer": "D"
     },
     {
-      "id": "civ-118",
-      "subject": "civic_education",
-      "source": "WAEC 2011",
-      "exam": "WAEC",
-      "year": 2011,
-      "question": "Which of the following are Ebola Emergency lines",
-      "options": {
-        "A": "08023169484 or 08033086660",
-        "B": "08023361936 or 08034623521",
-        "C": "08023164216 or 08033065936",
-        "D": "08055281400 or 08023361936"
-      },
-      "answer": "A"
-    },
-    {
       "id": "civ-119",
       "subject": "civic_education",
       "source": "WAEC 2011",
@@ -80620,21 +80485,6 @@
         "D": "vandalism"
       },
       "answer": "C"
-    },
-    {
-      "id": "civ-121",
-      "subject": "civic_education",
-      "source": "WAEC 2011",
-      "exam": "WAEC",
-      "year": 2011,
-      "question": "As at 2014 Nigeria has .......... states",
-      "options": {
-        "A": "47",
-        "B": "37",
-        "C": "60",
-        "D": "57"
-      },
-      "answer": "B"
     },
     {
       "id": "civ-122",
@@ -80697,21 +80547,6 @@
       "answer": "B"
     },
     {
-      "id": "civ-126",
-      "subject": "civic_education",
-      "source": "WAEC 2011",
-      "exam": "WAEC",
-      "year": 2011,
-      "question": "The number of Girls abducted by members of Boko Haram at Chibok in 2014 is roughly",
-      "options": {
-        "A": "200",
-        "B": "219",
-        "C": "419",
-        "D": "180"
-      },
-      "answer": "B"
-    },
-    {
       "id": "civ-127",
       "subject": "civic_education",
       "source": "WAEC 2011",
@@ -80725,21 +80560,6 @@
         "D": "eating balanced diet"
       },
       "answer": "A"
-    },
-    {
-      "id": "civ-128",
-      "subject": "civic_education",
-      "source": "WAEC 2011",
-      "exam": "WAEC",
-      "year": 2011,
-      "question": "If six political parties contest for an election (A, B, C, D, E, F), what is the probability that party C will wine the election",
-      "options": {
-        "A": "1/3",
-        "B": "1/4",
-        "C": "1/6",
-        "D": "1/2"
-      },
-      "answer": "C"
     },
     {
       "id": "civ-129",
@@ -80785,21 +80605,6 @@
         "D": "BRT buses"
       },
       "answer": "D"
-    },
-    {
-      "id": "civ-132",
-      "subject": "civic_education",
-      "source": "WAEC 2011",
-      "exam": "WAEC",
-      "year": 2011,
-      "question": "Mondays and Thursday are days meant for in between environmental sanitation exercise in ........... and .......... states respectively",
-      "options": {
-        "A": "Lagos and Edo",
-        "B": "Edo and Lagos",
-        "C": "Abuja and Lagos",
-        "D": "Delta and Lagos"
-      },
-      "answer": "B"
     }
   ]
 }

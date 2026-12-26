@@ -1,0 +1,716 @@
+{
+ "civ-001": {
+  "why": "Orderliness means doing things in the right and proper way, following rules and arrangement.",
+  "A": "Punctuality is one example of orderliness, not its definition.",
+  "B": "Diligent study is one example, not the definition.",
+  "D": "Orderliness has nothing to do with copying Western ways."
+ },
+ "civ-002": {
+  "why": "Nigeria passed the Trafficking in Persons (Prohibition) Law Enforcement and Administration Act in 2003, which also created NAPTIP.",
+  "A": "2001 is too early.",
+  "B": "October 2002 is too early.",
+  "D": "April 2004 is too late."
+ },
+ "civ-003": {
+  "why": "Empowerment is giving people the skills, resources or power to improve their lives.",
+  "A": "Employment is having a job.",
+  "B": "Recruitment is hiring people.",
+  "C": "Socialisation is learning society's values."
+ },
+ "civ-004": {
+  "why": "Rates (such as tenement rates) are collected by Local Government Councils.",
+  "A": "FIRS collects federal taxes.",
+  "B": "The State Ministry of Finance handles state revenue.",
+  "D": "Traditional rulers do not collect rates."
+ },
+ "civ-005": {
+  "why": "The Fourth Schedule of the 1999 Constitution lists the functions of local government councils.",
+  "A": "Federal powers are in the Second Schedule (Exclusive List).",
+  "C": "National government means federal government.",
+  "D": "State powers are in the Concurrent List."
+ },
+ "civ-006": {
+  "why": "Political apathy is a lack of interest in political activities such as voting.",
+  "A": "Ignorance is lack of knowledge.",
+  "C": "Participation is the opposite of apathy.",
+  "D": "Socialisation is learning political values."
+ },
+ "civ-007": {
+  "why": "Civil society groups use lawful means like propaganda, boycotts and protests. Violence is not a legitimate tool.",
+  "A": "Propaganda (publicity) is used.",
+  "B": "Boycotts are used.",
+  "C": "Peaceful protests are used."
+ },
+ "civ-009": {
+  "why": "\"We the people of the Federal Republic of Nigeria\" opens the preamble to the Constitution.",
+  "A": "Coup speeches do not open this way.",
+  "B": "Gazettes are official notices.",
+  "D": "\"Mansard\" is a type of roof."
+ },
+ "civ-010": {
+  "why": "A good citizen serves the country when called upon, for example in national service or emergencies.",
+  "A": "Having a passport is not a civic duty.",
+  "B": "Enjoying amenities is a benefit, not a duty.",
+  "D": "Self development is good, but service to the nation is the civic duty asked."
+ },
+ "civ-012": {
+  "why": "Citizenship education teaches love for one's country, making people patriotic.",
+  "B": "It is a type of education, but patriotism is its aim.",
+  "C": "Complacency is the opposite of its aim.",
+  "D": "Competence comes from training."
+ },
+ "civ-013": {
+  "why": "Deviance is breaking social norms, the opposite of orderliness.",
+  "A": "Good listening is orderly behaviour.",
+  "B": "Careful driving is orderly.",
+  "C": "Decorum is proper behaviour."
+ },
+ "civ-014": {
+  "why": "Flowing clothes can catch in the wheels of a motorcycle or bicycle, so they should not be worn. That statement is the incorrect one.",
+  "A": "This is correct.",
+  "C": "This is correct.",
+  "D": "This is correct."
+ },
+ "civ-015": {
+  "why": "Cultism is best discouraged by educating people about its dangers.",
+  "A": "Mentoring by the rich is not a recognised remedy.",
+  "B": "Jobs may help, but awareness is the main remedy.",
+  "D": "Support groups for cultists would encourage it."
+ },
+ "civ-016": {
+  "why": "Drug abuse can lead to depression and other mental health problems.",
+  "B": "Victimisation is not a direct effect.",
+  "C": "Inefficiency is a vague effect.",
+  "D": "Cowardice is not an effect."
+ },
+ "civ-017": {
+  "why": "Trafficked people are exploited for labour, sex or other gain.",
+  "A": "Illiteracy is a cause, not an effect.",
+  "B": "Victims rarely become affluent.",
+  "C": "Exposure is not the main effect."
+ },
+ "civ-018": {
+  "why": "Government and society detest (abhor) cultism.",
+  "A": "There is no affection for it.",
+  "B": "There is no sympathy for it.",
+  "D": "It is not supported."
+ },
+ "civ-019": {
+  "why": "Poverty drives many into drug use and dealing, so reducing poverty helps prevent drug abuse.",
+  "A": "Fighting addicts is wrong; they need help.",
+  "C": "Supply control helps but is not the keyed answer.",
+  "D": "Sanctions punish rather than prevent."
+ },
+ "civ-020": {
+  "why": "Greed for quick money is a major reason traffickers operate.",
+  "A": "Hunger can push victims, but greed drives traffickers.",
+  "B": "Illiteracy makes victims vulnerable.",
+  "D": "Joblessness makes victims vulnerable."
+ },
+ "civ-021": {
+  "why": "The UN General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948.",
+  "A": "1945 is when the UN was founded.",
+  "B": "1946 is too early.",
+  "C": "1947 is too early."
+ },
+ "civ-022": {
+  "why": "Road signs are mainly regulatory (orders) and informative (information), plus warning signs.",
+  "A": "Punitive means punishing.",
+  "C": "Persuasive is not a sign type.",
+  "D": "Inhibitive is not a sign type."
+ },
+ "civ-024": {
+  "why": "Cults target wealthy, connected or wayward students, not bold and morally sound ones.",
+  "A": "Rich students are targeted for money.",
+  "B": "Children of influential parents are targeted for protection.",
+  "D": "Wayward students are easily lured."
+ },
+ "civ-025": {
+  "why": "NAFDAC was established by Decree 15 of 1993.",
+  "B": "1996 is too late.",
+  "C": "1999 is too late.",
+  "D": "2001 is too late."
+ },
+ "civ-026": {
+  "why": "NAPTIP was set up by the Federal Government of Nigeria in 2003.",
+  "B": "USAID is an American agency.",
+  "C": "This is not the founding body.",
+  "D": "UNODC is a UN office."
+ },
+ "civ-027": {
+  "why": "World AIDS Day is 1 December each year.",
+  "A": "20 May is not World AIDS Day.",
+  "B": "30 July is World Day against Trafficking.",
+  "C": "27 August is not World AIDS Day."
+ },
+ "civ-028": {
+  "why": "Empowerment creates conditions for a person to take control of his or her life.",
+  "A": "Reinforcement strengthens behaviour.",
+  "C": "Endowment is a natural gift.",
+  "D": "Enhancement is improvement in general."
+ },
+ "civ-029": {
+  "why": "Clear separation of powers stops one arm of government from interfering with others.",
+  "B": "Fusion of powers increases interference.",
+  "C": "More roles for traditional rulers is not the answer.",
+  "D": "More local government duties is not the answer."
+ },
+ "civ-030": {
+  "why": "Red tape (slow, rigid procedures) is a known weakness of the public service.",
+  "A": "Private firms are usually faster.",
+  "C": "NGOs are smaller and flexible.",
+  "D": "Pressure groups do not run administration."
+ },
+ "civ-031": {
+  "why": "Nationalism promotes national consciousness, unity and identity.",
+  "B": "Socialisation is learning values.",
+  "C": "Civic culture is citizens' political attitudes.",
+  "D": "Progressivism is reform politics."
+ },
+ "civ-032": {
+  "why": "Human rights are inviolable because they cannot be taken away arbitrarily.",
+  "A": "Being authoritative does not make them inviolable.",
+  "B": "They are not enforced everywhere.",
+  "D": "Being written in law does not explain inviolability."
+ },
+ "civ-033": {
+  "why": "Enforcing rules and regulations fairly maintains law and order.",
+  "A": "Banning protests violates rights.",
+  "C": "Divide and rule creates conflict.",
+  "D": "Indigenisation is an economic policy."
+ },
+ "civ-034": {
+  "why": "A responsible parent cares for and provides for the children.",
+  "B": "Over indulgence is irresponsible.",
+  "C": "Working for salary is not the definition.",
+  "D": "Leaving children to house helps is not responsible parenting."
+ },
+ "civ-035": {
+  "why": "Sex education teaches people to plan families and care for children responsibly.",
+  "B": "Sound education helps generally.",
+  "C": "Population control is a different policy.",
+  "D": "Tax reduction is economic."
+ },
+ "civ-036": {
+  "why": "The stages are acquaintance, build up, continuation, deterioration and termination. Rejuvenation is not one.",
+  "B": "Deterioration is a stage.",
+  "C": "Termination is a stage.",
+  "D": "Continuation is a stage."
+ },
+ "civ-037": {
+  "why": "The first campus confraternity (the Pyrates, 1952) was formed to fight colonialism and oppression.",
+  "A": "This is not the founding aim.",
+  "B": "This is not the founding aim.",
+  "D": "This is not the founding aim."
+ },
+ "civ-038": {
+  "why": "Registering drug companies is NAFDAC's job, not the NDLEA's.",
+  "A": "NDLEA enforces drug laws.",
+  "B": "NDLEA arrests and prosecutes traffickers.",
+  "D": "NDLEA runs public awareness campaigns."
+ },
+ "civ-039": {
+  "why": "Herbert Macaulay is called the father of Nigerian nationalism.",
+  "A": "Azikiwe was a later nationalist leader.",
+  "C": "Ahmadu Bello led the North later.",
+  "D": "Awolowo led the West later."
+ },
+ "civ-040": {
+  "why": "Rule of law means the supremacy of the law over everyone.",
+  "B": "Some officials have immunity.",
+  "C": "Peace is a result.",
+  "D": "Obeying any authority is not rule of law."
+ },
+ "civ-042": {
+  "why": "INEC does not administer oaths of office; the Chief Justice or judges do.",
+  "B": "INEC conducts elections.",
+  "C": "INEC recruits electoral officers.",
+  "D": "INEC registers political parties."
+ },
+ "civ-043": {
+  "why": "The Senate is the upper chamber of the National Assembly.",
+  "A": "\"Honourables\" is how House of Representatives members are addressed.",
+  "B": "The House of Commons is in Britain.",
+  "C": "The House of Lords is in Britain."
+ },
+ "civ-044": {
+  "why": "Cooperation between two countries is bilateral.",
+  "B": "International covers many countries.",
+  "C": "Multilateral is among many countries.",
+  "D": "Multinational describes companies."
+ },
+ "civ-045": {
+  "why": "In Nigeria the voting age is 18.",
+  "A": "13 is too young.",
+  "B": "15 is too young.",
+  "C": "16 is too young."
+ },
+ "civ-046": {
+  "why": "A Commonwealth country's representative in another member state is a High Commissioner.",
+  "A": "Ambassadors are sent to non Commonwealth countries.",
+  "B": "An attaché is a junior specialist officer.",
+  "C": "A consul-general handles trade and citizens' affairs."
+ },
+ "civ-047": {
+  "why": "Citizenship can be acquired by birth, naturalisation, registration and honorary award.",
+  "A": "Colonisation is not a way.",
+  "B": "These are not ways.",
+  "D": "These are not ways."
+ },
+ "civ-048": {
+  "why": "Human rights belong to people because they are human beings.",
+  "A": "Party membership is irrelevant.",
+  "B": "They are not tied to international citizenship.",
+  "C": "They are not limited to communities."
+ },
+ "civ-049": {
+  "why": "An interpersonal relationship exists when people interact with each other in a social setting.",
+  "A": "Paying taxes is a civic duty.",
+  "B": "Voting is political participation.",
+  "D": "This describes a group or community."
+ },
+ "civ-050": {
+  "why": "Cultism is dangerous: it leads to violence and death.",
+  "A": "It is not amiable.",
+  "B": "It may seem attractive but is harmful.",
+  "D": "It is not harmless."
+ },
+ "civ-051": {
+  "why": "The student's fear shows that cultism spreads fear and terror.",
+  "B": "Cults do not train armed forces.",
+  "C": "Cults do not breed courage.",
+  "D": "The point is fear, not self defence."
+ },
+ "civ-052": {
+  "why": "Cult clashes can cause untimely deaths, as in the news report.",
+  "A": "Cults do not bring prosperity.",
+  "B": "Clashes disrupt academic calendars.",
+  "C": "Popularity is not the outcome."
+ },
+ "civ-053": {
+  "why": "Trafficked people are forced into labour or prostitution.",
+  "A": "They are exploited, not well paid.",
+  "B": "They do not go sightseeing.",
+  "C": "They are not sent to study."
+ },
+ "civ-054": {
+  "why": "Self pity and self medication harm the health of people living with HIV.",
+  "A": "Contact with others is safe and helpful.",
+  "C": "Work keeps them productive.",
+  "D": "Study keeps them productive."
+ },
+ "civ-055": {
+  "why": "Youth empowerment is training young people in skills for a livelihood.",
+  "B": "This is vague.",
+  "C": "Subsidised meals are welfare.",
+  "D": "Political rallies are not empowerment."
+ },
+ "civ-056": {
+  "why": "The legislature, executive and judiciary are the arms of government.",
+  "A": "Tiers are federal, state and local.",
+  "B": "Democracy types are direct and indirect.",
+  "C": "Forms are federal, unitary and so on."
+ },
+ "civ-057": {
+  "why": "A democracy tolerates opposition and listens to public opinion.",
+  "A": "Dictatorships suppress opposition.",
+  "B": "Capitalism is an economic system.",
+  "D": "Socialism is an economic system."
+ },
+ "civ-058": {
+  "why": "Failing to vote shows political apathy.",
+  "A": "Socialisation is learning values.",
+  "B": "Culture is shared attitudes.",
+  "D": "Legitimacy is acceptance of authority."
+ },
+ "civ-059": {
+  "why": "Electing representatives from constituencies is popular participation in government.",
+  "A": "Checks and balances are between arms of government.",
+  "C": "This is not rivalry.",
+  "D": "This is not secession."
+ },
+ "civ-060": {
+  "why": "Public servants must be non partisan: they serve any government without favouring a party.",
+  "B": "They must not be political.",
+  "C": "Ambition is not the expectation.",
+  "D": "Apolitical is close, but non partisan is the accepted term."
+ },
+ "civ-061": {
+  "why": "Anonymity means civil servants are not named or blamed publicly for official actions; ministers take responsibility.",
+  "A": "Impartiality is fairness.",
+  "B": "Accountability is answering for actions.",
+  "D": "Neutrality is non partisanship."
+ },
+ "civ-062": {
+  "why": "The UDHR was adopted by the United Nations General Assembly.",
+  "A": "Human Rights Watch is an NGO.",
+  "C": "Amnesty International is an NGO.",
+  "D": "The League of Nations had ended."
+ },
+ "civ-063": {
+  "why": "Imoh's parents taught her virtues, so they were honest and responsible.",
+  "A": "Wealth is not mentioned.",
+  "B": "Politics is not mentioned.",
+  "D": "Fanaticism is not mentioned."
+ },
+ "civ-064": {
+  "why": "In Nigeria traffic drives on the right, so pedestrians look left, then right, then left again before crossing.",
+  "A": "You must check again before crossing.",
+  "C": "This is not the rule.",
+  "D": "This is not the rule."
+ },
+ "civ-065": {
+  "why": "Lagos was Nigeria's capital before Abuja (Abuja became capital in 1991).",
+  "A": "This reverses the order.",
+  "C": "Ikeja is Lagos State's capital.",
+  "D": "Benin was never Nigeria's capital."
+ },
+ "civ-066": {
+  "why": "The police's primary duty is to maintain law and order, which is none of the options listed.",
+  "A": "The legislature makes laws.",
+  "B": "The courts interpret laws.",
+  "C": "Traffic is only one part of their work."
+ },
+ "civ-067": {
+  "why": "Eating fish and vegetables does not cause any of these diseases.",
+  "A": "HIV spreads through blood and body fluids.",
+  "B": "Ebola spreads through contact with infected fluids.",
+  "C": "Typhoid spreads through dirty food and water; yellow fever through mosquitoes."
+ },
+ "civ-068": {
+  "why": "The legislature's main function is making laws.",
+  "A": "Oversight is a secondary function.",
+  "C": "Voting on bills is part of law making.",
+  "D": "Ministers are appointed by the executive."
+ },
+ "civ-069": {
+  "why": "Not taking drugs as prescribed is drug abuse (misuse).",
+  "A": "\"Bad drug administration\" is not the term.",
+  "C": "Trafficking is selling drugs.",
+  "D": "This has nothing to do with people trafficking."
+ },
+ "civ-070": {
+  "why": "A rigid constitution is difficult to amend.",
+  "B": "A flexible one is easy to amend.",
+  "C": "Written describes form.",
+  "D": "Federal describes structure."
+ },
+ "civ-071": {
+  "why": "The police enforce the law in Nigeria.",
+  "A": "The military defends the country from external attack.",
+  "B": "Legislators make laws.",
+  "D": "Area boys are street touts, not law enforcers."
+ },
+ "civ-072": {
+  "why": "Tax avoidance is legally reducing tax by using allowances, so it is not an offence. Tax evasion is illegal.",
+  "B": "Tax evasion (misspelt here) is a crime.",
+  "C": "Stealing by trick is a crime.",
+  "D": "Money laundering is a crime."
+ },
+ "civ-073": {
+  "why": "The UDHR includes the right to life and freedom of opinion and expression.",
+  "B": "Fighting and smoking in public are not rights.",
+  "C": "Attacking people and slander are not rights.",
+  "D": "Option A is correct."
+ },
+ "civ-074": {
+  "why": "Cultism leads to immoral acts, violence and indiscipline.",
+  "B": "It disrupts law and order.",
+  "C": "It promotes corruption.",
+  "D": "It does not develop culture."
+ },
+ "civ-075": {
+  "why": "Popular participation raises political awareness and education.",
+  "B": "It reduces apathy.",
+  "C": "Informed voting tends to produce better leaders.",
+  "D": "It promotes stability."
+ },
+ "civ-076": {
+  "why": "HIV spreads through blood, so avoid objects contaminated with blood, like used needles and razors.",
+  "A": "Food does not spread HIV.",
+  "B": "Handshakes do not spread HIV.",
+  "D": "Mosquitoes do not spread HIV."
+ },
+ "civ-077": {
+  "why": "Nigeria became independent on 1 October 1960 and a republic in 1963.",
+  "A": "This reverses the dates.",
+  "C": "1954 was the Lyttelton Constitution.",
+  "D": "Option B is correct."
+ },
+ "civ-078": {
+  "why": "Citizenship education teaches citizens their rights and responsibilities.",
+  "A": "A workshop is a format, not the process.",
+  "C": "Political education is narrower.",
+  "D": "Rights are what is taught, not the process."
+ },
+ "civ-079": {
+  "why": "Values are the ideas and principles a community cherishes.",
+  "A": "Rights are entitlements.",
+  "B": "Culture is the whole way of life.",
+  "D": "Due process is a legal procedure."
+ },
+ "civ-080": {
+  "why": "Human trafficking is the illegal trade in people for exploitation.",
+  "A": "Human capital development is education and training.",
+  "B": "This is not a term.",
+  "D": "This is a general phrase."
+ },
+ "civ-081": {
+  "why": "Indifference to politics is political apathy.",
+  "B": "Unrest means disturbance.",
+  "C": "Ideology is a set of beliefs.",
+  "D": "Disunity is division."
+ },
+ "civ-082": {
+  "why": "Eating or making phone calls while driving distracts the driver and is an offence.",
+  "A": "Laughing is not an offence.",
+  "B": "Singing is not an offence.",
+  "D": "Crying is not an offence."
+ },
+ "civ-083": {
+  "why": "Universal adult suffrage gives every qualified adult the right to vote.",
+  "B": "Democratic is not the type of suffrage.",
+  "C": "Taxpayer suffrage was a restricted older form.",
+  "D": "Communal is not a type."
+ },
+ "civ-084": {
+  "why": "The armed forces and police are under the executive arm.",
+  "B": "The judiciary interprets laws.",
+  "C": "The legislature makes laws.",
+  "D": "There is no informative organ."
+ },
+ "civ-085": {
+  "why": "Arbitrary rule by whims goes against the rule of law.",
+  "B": "It also violates rights, but the concept negated is rule of law.",
+  "C": "Checks and balances are between arms.",
+  "D": "Indirect rule was a colonial system."
+ },
+ "civ-086": {
+  "why": "Legitimacy is the acceptance and recognition of a government by the people.",
+  "A": "\"Democratic powers\" is not the term.",
+  "C": "Sovereignty is supreme power.",
+  "D": "Popular democracy is a system."
+ },
+ "civ-087": {
+  "why": "Poverty, youth unemployment and greed drive human trafficking.",
+  "B": "Education and counselling prevent it.",
+  "C": "Contentment prevents it.",
+  "D": "B and C prevent it."
+ },
+ "civ-088": {
+  "why": "Parties campaign to make their programmes known to voters.",
+  "A": "Canvassing is one campaign activity.",
+  "C": "Convincing is the aim.",
+  "D": "Coronation is crowning a king."
+ },
+ "civ-090": {
+  "why": "The EFCC fights economic and financial crimes, including corruption.",
+  "A": "IRS collects taxes.",
+  "B": "ICPC also fights corruption, but EFCC is keyed here.",
+  "D": "The police fight general crime."
+ },
+ "civ-091": {
+  "why": "People learn political values through political socialisation (family, school, media).",
+  "A": "Re-orientation changes existing values.",
+  "B": "Campaigns seek votes.",
+  "D": "Indoctrination is forced teaching."
+ },
+ "civ-092": {
+  "why": "Separating powers among the arms protects citizens' rights.",
+  "A": "Fusion concentrates power.",
+  "B": "Incorporated is not the term.",
+  "D": "Rotation is not the principle."
+ },
+ "civ-093": {
+  "why": "The right to vote and take part in government is a political right.",
+  "A": "Economic rights concern work and property.",
+  "B": "Civil rights concern personal freedoms.",
+  "D": "Social rights concern welfare and education."
+ },
+ "civ-094": {
+  "why": "The Independent National Electoral Commission (INEC) conducts federal elections.",
+  "A": "NEC was used in 1993.",
+  "B": "FEDECO was used in 1979 and 1983.",
+  "D": "NECON was used in the 1990s."
+ },
+ "civ-095": {
+  "why": "Nigeria's flag is green white green; flying it at half mast means the nation is mourning.",
+  "A": "Half mast is not for rejoicing.",
+  "B": "The colours are wrong.",
+  "D": "The colours are wrong."
+ },
+ "civ-097": {
+  "why": "A passport from the Nigeria Immigration Service is required to travel abroad.",
+  "A": "A ticket is from an airline.",
+  "B": "The yellow card is a vaccination record.",
+  "D": "The national ID is for use at home."
+ },
+ "civ-098": {
+  "why": "Nigeria has 774 local government areas.",
+  "A": "700 is wrong.",
+  "B": "714 is wrong.",
+  "C": "744 is wrong."
+ },
+ "civ-099": {
+  "why": "Local government is the third tier, after federal and state.",
+  "A": "Federal is first.",
+  "B": "State is second.",
+  "D": "There is no fourth tier."
+ },
+ "civ-100": {
+  "why": "TV and radio are electronic media.",
+  "A": "Print media are papers.",
+  "C": "Advertising uses media.",
+  "D": "Mass media includes both; electronic is specific."
+ },
+ "civ-101": {
+  "why": "Newspapers and magazines are print media.",
+  "B": "Electronic media are TV and radio.",
+  "C": "Advertising uses media.",
+  "D": "Mass media includes both."
+ },
+ "civ-102": {
+  "why": "Citizenship is a basic requirement for election.",
+  "A": "A certificate is also required, but citizenship comes first.",
+  "B": "Beauty is irrelevant.",
+  "C": "Height is irrelevant."
+ },
+ "civ-103": {
+  "why": "Destroying government property is a crime, not a duty.",
+  "B": "Obeying the law is a duty.",
+  "C": "Paying tax is a duty.",
+  "D": "Loyalty is a duty."
+ },
+ "civ-104": {
+  "why": "In a democracy, people govern through elected representatives.",
+  "A": "Supremacy is not a form of government.",
+  "C": "Autocracy is rule by one person.",
+  "D": "Charismatic describes leadership."
+ },
+ "civ-105": {
+  "why": "Political instability is not a punishment.",
+  "A": "Loss of freedom of movement is a punishment.",
+  "B": "Detention is a punishment.",
+  "C": "Sanctions are punishments."
+ },
+ "civ-106": {
+  "why": "A national population census counts the people living in a country.",
+  "A": "An election chooses leaders.",
+  "C": "Voting is part of an election.",
+  "D": "Rights are entitlements."
+ },
+ "civ-107": {
+  "why": "Nigeria's last population census was in 2006.",
+  "A": "2003 is wrong.",
+  "C": "2007 was an election year.",
+  "D": "2005 is wrong."
+ },
+ "civ-108": {
+  "why": "The Chibok girls were kidnapped from their school in April 2014 while preparing to write their WAEC exams.",
+  "A": "They were in school.",
+  "B": "They were in school.",
+  "C": "They were in school."
+ },
+ "civ-110": {
+  "why": "Cocaine, morphine and heroin are narcotics.",
+  "A": "Tobacco contains nicotine.",
+  "B": "Steroids are hormones.",
+  "D": "Inhalants are gases and solvents."
+ },
+ "civ-111": {
+  "why": "Inhalants are drugs breathed in as gas or vapour, like glue or petrol fumes.",
+  "A": "Hallucinogens alter perception.",
+  "B": "Stimulants speed up the body.",
+  "D": "Gasoline is one example."
+ },
+ "civ-113": {
+  "why": "Traffickers force victims into labour or prostitution.",
+  "A": "It is not rewarding.",
+  "B": "It is not religious.",
+  "D": "It is not useful trade."
+ },
+ "civ-114": {
+  "why": "Public servants must be non partisan.",
+  "A": "They must not be involved in party politics.",
+  "C": "Political ambition is not expected.",
+  "D": "They must be impartial."
+ },
+ "civ-115": {
+  "why": "HIV and Ebola can spread through contaminated needles and syringes.",
+  "A": "Non infected people cannot spread them.",
+  "C": "Being sick does not mean infected with these.",
+  "D": "Healthy reptiles do not spread them."
+ },
+ "civ-116": {
+  "why": "Not bathing with medicated soap is not a recognised Ebola prevention measure.",
+  "A": "Avoiding fluids prevents Ebola.",
+  "B": "Hand washing prevents Ebola.",
+  "C": "Avoiding contact prevents Ebola."
+ },
+ "civ-117": {
+  "why": "Nigeria marked 100 years since the 1914 amalgamation in 2014.",
+  "A": "1954 is wrong.",
+  "B": "1960 is independence.",
+  "C": "1963 is the republic."
+ },
+ "civ-119": {
+  "why": "If fever persists after three days of Panadol, see a doctor.",
+  "A": "A father is not a medical professional.",
+  "B": "A pastor is not a doctor.",
+  "D": "Ten days is too long."
+ },
+ "civ-120": {
+  "why": "Patriotism (love for one's country) is desirable.",
+  "A": "Cultism is undesirable.",
+  "B": "Terrorism is undesirable.",
+  "D": "Vandalism is undesirable."
+ },
+ "civ-122": {
+  "why": "Boko Haram's insurgency began around 2009.",
+  "B": "2014 is when Chibok happened.",
+  "C": "1960 is independence.",
+  "D": "1963 is the republic."
+ },
+ "civ-123": {
+  "why": "Conscience is the inner sense of right and wrong.",
+  "A": "Attitude is a way of thinking.",
+  "C": "Action is doing.",
+  "D": "Manner is behaviour."
+ },
+ "civ-124": {
+  "why": "Self medication can cause serious health problems.",
+  "A": "Self actualisation is fulfilment.",
+  "B": "Meditation is relaxing.",
+  "D": "Self appraisal is self assessment."
+ },
+ "civ-125": {
+  "why": "Civic Education is also called Citizenship Education.",
+  "A": "This is not related.",
+  "C": "This is not related.",
+  "D": "This is not related."
+ },
+ "civ-127": {
+  "why": "Regular hand washing and sanitiser help prevent Ebola.",
+  "B": "Washing the head does not prevent it.",
+  "C": "Taking drugs does not prevent it.",
+  "D": "A good diet does not prevent it."
+ },
+ "civ-129": {
+  "why": "Abduction means kidnapping.",
+  "A": "Stealing is taking property.",
+  "B": "Adoption is legally taking a child.",
+  "D": "Killing is murder."
+ },
+ "civ-130": {
+  "why": "Okada riders must wear crash helmets.",
+  "A": "Boots are not required.",
+  "B": "Gloves are not required.",
+  "D": "Shirt colour is not required."
+ },
+ "civ-131": {
+  "why": "In Lagos the BRT lane is for BRT buses only.",
+  "A": "It is not for the governor.",
+  "B": "It is not for soldiers.",
+  "C": "Other commercial buses are not allowed."
+ }
+}

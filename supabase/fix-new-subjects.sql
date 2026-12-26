@@ -1,4 +1,4 @@
 -- Removes past questions that turned out to be broken (missing table or diagram, or no correct option).
 -- Answer key corrections are applied by re-running seed-more-subjects.sql, which updates existing rows.
-delete from public.attempt_answers where question_id in ('eco-001', 'eco-063', 'eco-108', 'eco-140', 'eco-160');
-delete from public.questions where id in ('eco-001', 'eco-063', 'eco-108', 'eco-140', 'eco-160');
+delete from public.attempt_answers where question_id in ('com-030', 'com-043', 'com-046', 'com-054', 'com-088', 'com-091', 'com-110', 'com-111', 'com-128', 'com-141', 'com-142', 'com-143', 'com-151', 'com-152', 'com-159', 'com-164', 'com-175', 'com-217', 'com-222', 'eco-001', 'eco-063', 'eco-108', 'eco-140', 'eco-160');
+delete from public.questions where id in ('com-030', 'com-043', 'com-046', 'com-054', 'com-088', 'com-091', 'com-110', 'com-111', 'com-128', 'com-141', 'com-142', 'com-143', 'com-151', 'com-152', 'com-159', 'com-164', 'com-175', 'com-217', 'com-222', 'eco-001', 'eco-063', 'eco-108', 'eco-140', 'eco-160');

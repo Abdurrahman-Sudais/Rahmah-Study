@@ -1,0 +1,1508 @@
+{
+ "com-001": {
+  "why": "Demurrage is the charge paid to a shipowner when a ship is kept at port beyond the agreed time for loading or unloading.",
+  "B": "A premium is the price paid for an insurance policy.",
+  "C": "Trade charges is not the term for this delay cost.",
+  "D": "Excess charges is not a recognised shipping term."
+ },
+ "com-002": {
+  "why": "Concentrated (concentration) segmentation means a firm focuses all its marketing on one segment with one marketing mix.",
+  "B": "The marketing concept is the general idea of satisfying customer needs profitably.",
+  "C": "Consumer orientation is an attitude of putting customers first.",
+  "D": "Market penetration is increasing sales of existing products in existing markets."
+ },
+ "com-003": {
+  "why": "Inflation makes money lose value over time, so money is a poor store of value when prices keep rising.",
+  "B": "Money still works for buying and selling during inflation.",
+  "C": "It still measures value, though the measure changes.",
+  "D": "It still serves as a unit for pricing."
+ },
+ "com-004": {
+  "why": "Ordinary (private) warehouses are usually owned by wholesalers to store goods bought in bulk.",
+  "A": "Government owns public or bonded warehouses.",
+  "B": "Agents usually do not hold stock.",
+  "C": "Retailers keep small stockrooms rather than warehouses."
+ },
+ "com-005": {
+  "why": "When shareholders pass a resolution to close the company, it is voluntary liquidation.",
+  "B": "Bankruptcy applies to individuals and sole traders who cannot pay debts.",
+  "C": "A recession is a general economic downturn.",
+  "D": "Involuntary (compulsory) liquidation is ordered by a court."
+ },
+ "com-006": {
+  "why": "RAM (random access memory) holds data temporarily while the computer is on; it is lost when power goes off.",
+  "B": "ROM is permanent memory that keeps start up instructions.",
+  "C": "A floppy disk is long term storage.",
+  "D": "A flash disk is portable long term storage."
+ },
+ "com-007": {
+  "why": "The Second Tier Securities Market lets smaller companies raise capital, creating more avenues for people to invest.",
+  "B": "Regulating competition is not its role.",
+  "C": "It does not give loans to consumers.",
+  "D": "It helps raise capital; it does not set profit margins."
+ },
+ "com-008": {
+  "why": "Cutting down trees (lumbering) takes resources directly from nature, so it is primary production.",
+  "B": "Secondary production would be making the furniture from the wood.",
+  "C": "Tertiary production covers services such as trade and transport.",
+  "D": "Indirect production is producing for others in exchange for money, not a stage."
+ },
+ "com-009": {
+  "why": "Aids to trade (banking, insurance, transport, warehousing, advertising) belong to commercial occupations.",
+  "A": "Constructive occupations build roads and houses.",
+  "B": "Manufacturing turns raw materials into goods.",
+  "C": "Industrial occupations cover extraction, manufacturing and construction."
+ },
+ "com-010": {
+  "why": "Turning raw cotton into clothes is changing raw materials into finished goods: secondary production.",
+  "B": "Tertiary production is services.",
+  "C": "Primary production would be growing the cotton.",
+  "D": "Direct production is producing for one's own use."
+ },
+ "com-011": {
+  "why": "The theme is the central idea or message an advertisement is built around.",
+  "A": "The medium is the channel used, such as radio or newspapers.",
+  "C": "The target is the audience the advert is aimed at.",
+  "D": "Reach is how many people the advert gets to."
+ },
+ "com-012": {
+  "why": "A truck (wagon) wholesaler sells, delivers and collects payment in one trip, straight from the truck.",
+  "A": "A specialist wholesaler deals in one line of goods.",
+  "B": "A rack jobber stocks and arranges shelves in retail shops.",
+  "C": "In drop shipment goods go straight from producer to buyer; the wholesaler never handles them."
+ },
+ "com-013": {
+  "why": "Terms of trade = export price index ÷ import price index × 100.",
+  "A": "Terms of payment are the agreed conditions for paying a debt.",
+  "B": "The balance of payments records all transactions with other countries.",
+  "D": "Import tariffs are taxes on imports."
+ },
+ "com-014": {
+  "why": "Commission on turnover is a charge the bank makes on current account transactions. The bank is the drawee on a cheque, so it benefits.",
+  "A": "The drawer writes the cheque and pays the charge.",
+  "C": "The payer is the customer, who pays it.",
+  "D": "The payee receives the cheque money, not the bank charge."
+ },
+ "com-015": {
+  "why": "Avast is antivirus software that protects a computer from viruses and malware.",
+  "A": "A web browser is for viewing websites, like Chrome.",
+  "B": "A search engine finds information online, like Google.",
+  "D": "A spreadsheet is for calculations, like Excel."
+ },
+ "com-016": {
+  "why": "The monetary movement account shows how the overall surplus or deficit of current and capital accounts is settled, using reserves or borrowing.",
+  "A": "The current account records trade in goods, services and transfers.",
+  "C": "The capital account records investment and loans.",
+  "D": "There is no social welfare account in the balance of payments."
+ },
+ "com-017": {
+  "why": "Unskilled labour relies mainly on physical effort and needs little training.",
+  "B": "Skilled labour uses specialised training.",
+  "C": "Blue collar is a type of job, not the labour category tested here.",
+  "D": "White collar jobs are office based mental work."
+ },
+ "com-018": {
+  "why": "Construction involves putting parts together to make structures usable, such as buildings, roads and bridges.",
+  "A": "Creation is not the technical term.",
+  "B": "Manufacturing turns raw materials into new products.",
+  "D": "Formation is not a term for this."
+ },
+ "com-019": {
+  "why": "The chain of distribution ends with the consumer, who buys for final use.",
+  "A": "Middlemen are in the middle, not the end.",
+  "B": "Wholesaling comes before retailing.",
+  "D": "Retailing is the last stage before the consumer."
+ },
+ "com-020": {
+  "why": "An unfavourable balance of trade means visible imports are greater than visible exports.",
+  "A": "Exports above imports is favourable.",
+  "B": "This is a favourable balance.",
+  "C": "Equal imports and exports is a balanced position."
+ },
+ "com-021": {
+  "why": "A country's trading position is shown by its balance of trade: whether visible exports exceed visible imports.",
+  "A": "Desire to trade does not measure position.",
+  "B": "Granting credit is a trade policy.",
+  "D": "Terms of trade show price ratios, not the overall trading position."
+ },
+ "com-022": {
+  "why": "Customs and Excise controls goods coming into and leaving the country and collects duties.",
+  "A": "Transport is not their role.",
+  "B": "Port security is handled by other agencies.",
+  "D": "Dockyards are run by port authorities."
+ },
+ "com-023": {
+  "why": "The ship's manifest lists all cargo on board and must be lodged with customs before the ship is cleared to leave.",
+  "A": "A shipping note goes with goods to the dock.",
+  "B": "The ship's report is lodged when a ship arrives.",
+  "D": "A dock warrant is a receipt for goods stored at the dock."
+ },
+ "com-024": {
+  "why": "A consular invoice is signed by the consul or embassy of the importing country to confirm the goods' value and origin.",
+  "B": "A certificate of origin states where goods were made and is issued by a chamber of commerce.",
+  "C": "A bill of lading is the shipping contract and document of title.",
+  "D": "A closed indent is an order naming a specific supplier."
+ },
+ "com-025": {
+  "why": "Terms of trade improve when the ratio of export prices to import prices rises.",
+  "A": "A decrease means worse terms of trade.",
+  "B": "Constant ratio means no change.",
+  "D": "Equal to imports gives a ratio of 100, no improvement."
+ },
+ "com-026": {
+  "why": "Newspapers, magazines and posters need the reader to be able to read, so print media reaches only the literate.",
+  "A": "Radio reaches people who cannot read.",
+  "C": "TV uses pictures and sound.",
+  "D": "Cinema uses pictures and sound."
+ },
+ "com-027": {
+  "why": "Communication is either verbal (using words, spoken or written) or non verbal (gestures, signs, body language).",
+  "A": "Oral and written are both forms of verbal communication.",
+  "C": "E-mail and fax are channels.",
+  "D": "Traditional and modern media are channels."
+ },
+ "com-028": {
+  "why": "Courier services deliver documents quickly and directly, with tracking, making them best for urgent items.",
+  "A": "A postal order is for sending money.",
+  "B": "Ordinary letters are slower.",
+  "C": "Registered letters are secure but not fast."
+ },
+ "com-029": {
+  "why": "Fidelity guarantee insurance covers an employer against loss from dishonest employees; it is an assurance of integrity.",
+  "A": "The proximate clause relates to the main cause of loss.",
+  "C": "Subrogation is the insurer taking over the insured's rights after paying a claim.",
+  "D": "Insurable interest is the financial stake in the item insured."
+ },
+ "com-031": {
+  "why": "Non indemnity insurance (like life assurance) cannot restore a loss, so it pays an agreed consolation sum.",
+  "A": "Exporter cover can be indemnity.",
+  "B": "Importer cover can be indemnity.",
+  "C": "Indemnity restores the insured fully, not non indemnity."
+ },
+ "com-032": {
+  "why": "Warehousing lets producers store raw materials and finished goods, so production can continue all year.",
+  "B": "Warehouses store goods; they do not transport them.",
+  "C": "Importation is a trading activity.",
+  "D": "Repackaging is a minor service."
+ },
+ "com-033": {
+  "why": "Commercial activities are taxed, giving government revenue for growth and development.",
+  "A": "Commerce improves living standards for the public.",
+  "C": "This is not a key benefit to government.",
+  "D": "Socio-cultural values are not mainly influenced by commerce."
+ },
+ "com-034": {
+  "why": "Bricklaying builds structures, so it is a construction activity.",
+  "A": "Blacksmithing is manufacturing (crafts).",
+  "C": "Car assembling is manufacturing.",
+  "D": "Shoemaking is manufacturing."
+ },
+ "com-035": {
+  "why": "Labour is human effort, and workers can be motivated by better pay (wages and salaries).",
+  "A": "Capital is man made goods; it has no motivation.",
+  "B": "The entrepreneur is rewarded by profit, not remuneration.",
+  "D": "Land is a natural resource."
+ },
+ "com-036": {
+  "why": "Division of labour breaks production into tasks done by people with different skills.",
+  "A": "A technique is a method of production.",
+  "B": "A production function links inputs to output.",
+  "D": "Delegation passes authority to subordinates."
+ },
+ "com-037": {
+  "why": "A vending machine accepts money and gives out the item automatically.",
+  "A": "An ATM dispenses cash, not goods.",
+  "C": "A counting machine counts notes.",
+  "D": "Branding machines do not sell goods."
+ },
+ "com-038": {
+  "why": "Branding gives a product an identity that sets it apart from competitors.",
+  "B": "Attractiveness comes from packaging.",
+  "C": "Awareness comes from advertising.",
+  "D": "Higher sales may follow, but the main aim is identity."
+ },
+ "com-039": {
+  "why": "International trade is based on comparative advantage: each country produces what it makes at a lower opportunity cost.",
+  "A": "Absolute advantage is a narrower idea.",
+  "B": "Globalisation is a trend, not the principle.",
+  "C": "Deregulation is a policy."
+ },
+ "com-040": {
+  "why": "Each country has its own currency, so exchange between currencies is a major problem in international trade.",
+  "A": "Distance is overcome by transport.",
+  "B": "Culture differences are real but not the major problem.",
+  "C": "Politics is not the main problem."
+ },
+ "com-041": {
+  "why": "A delivery note goes with the goods to the customer and is signed on receipt.",
+  "A": "A bill of lading is for sea transport and is a document of title.",
+  "B": "An invoice states the amount owed.",
+  "C": "An advice note tells the buyer goods have been sent."
+ },
+ "com-042": {
+  "why": "An indent is an order from an importer to an agent with details of goods required.",
+  "A": "A freight note shows freight charges.",
+  "C": "A bill of lading is a shipping contract.",
+  "D": "A waybill goes with goods by road or rail."
+ },
+ "com-044": {
+  "why": "A bearer cheque is payable to whoever presents it at the bank.",
+  "A": "Crossed cheques have two parallel lines.",
+  "C": "Lacking lines makes it an open cheque, not specifically bearer.",
+  "D": "Payable only into the payee's account describes a crossed \"account payee\" cheque."
+ },
+ "com-045": {
+  "why": "Discounting a bill means selling it before maturity for less than its face value.",
+  "A": "Accepting a bill means agreeing to pay it.",
+  "B": "Rejecting it is not a standard term.",
+  "D": "Dishonouring means failing to pay."
+ },
+ "com-047": {
+  "why": "Banks charge current account holders for their services in the form of bank charges.",
+  "B": "Interest rates are earned or paid on balances and loans.",
+  "C": "Commission on turnover is one specific type of bank charge.",
+  "D": "Minimum lending rate is the central bank's rate."
+ },
+ "com-048": {
+  "why": "A telegram is a printed message sent by cable.",
+  "B": "SMS is a mobile phone text message.",
+  "C": "Telex is a two way typed messaging system.",
+  "D": "MMS is a picture message."
+ },
+ "com-049": {
+  "why": "Commerce's chief function is to facilitate exchange of goods and services between people and firms.",
+  "A": "Business relationships are a by product.",
+  "B": "Profit helps traders but is not the main function.",
+  "D": "Aids to trade are part of commerce, not its main purpose."
+ },
+ "com-050": {
+  "why": "Occupations are grouped into industry, commerce and services.",
+  "A": "Construction and trade are sub groups.",
+  "B": "Manufacturing is part of industry.",
+  "C": "These are examples of occupations."
+ },
+ "com-051": {
+  "why": "Oil exploration takes resources from the earth, so it is an extractive occupation.",
+  "A": "Tertiary production is services.",
+  "B": "Constructive occupation is building.",
+  "D": "Secondary production is manufacturing."
+ },
+ "com-052": {
+  "why": "Civil servants provide public services in government departments.",
+  "A": "Government is the organisation; civil servants do the work.",
+  "C": "Professionals serve private clients mostly.",
+  "D": "Domestic servants serve households."
+ },
+ "com-053": {
+  "why": "Production is the creation of goods and services to satisfy wants.",
+  "A": "Manufacturing is only one type of production.",
+  "B": "Commercialisation is making something profitable.",
+  "D": "Entrepreneurship is organising production and taking risks."
+ },
+ "com-055": {
+  "why": "Turning raw materials from the extractive sector into finished goods is secondary production.",
+  "A": "Primary production is the extraction itself.",
+  "B": "Tertiary production is services.",
+  "C": "Direct production is producing for oneself."
+ },
+ "com-056": {
+  "why": "A wholesaler buys in bulk from producers and sells to retailers.",
+  "A": "An agent acts on behalf of a principal.",
+  "C": "An entrepreneur organises production.",
+  "D": "A principal is the person an agent acts for."
+ },
+ "com-057": {
+  "why": "A retailer buys in bulk and sells in small quantities to consumers: breaking bulk.",
+  "A": "Financing production is a wholesaler function.",
+  "B": "Credit to relations is not a function.",
+  "C": "Retailers do not provide jobs for customers."
+ },
+ "com-058": {
+  "why": "Manufacturers who sell directly to consumers do so mainly to cut out the middlemen.",
+  "A": "Transport costs may not fall.",
+  "B": "Contact matters, but removing middlemen is the main aim.",
+  "D": "Higher margins result from cutting out middlemen."
+ },
+ "com-059": {
+  "why": "A balance of payments problem (deficit) arises when imports exceed exports.",
+  "A": "More exports than imports is a surplus.",
+  "C": "Devaluation is a remedy, not the cause.",
+  "D": "Invisible exports exceeding visible ones is not a problem."
+ },
+ "com-060": {
+  "why": "The balance of payments has three parts: current account, capital account and monetary movements account.",
+  "B": "Trade account and business record are not parts.",
+  "C": "These are company final accounts.",
+  "D": "Sales ledger is a company record."
+ },
+ "com-061": {
+  "why": "A negotiable instrument (cheque, bill of exchange, promissory note) is transferable by delivery or endorsement.",
+  "A": "A bill of lading is a document of title, but the obligation to pay is in a negotiable instrument.",
+  "B": "A bill of exchange is one example, not the general category.",
+  "C": "Documentary evidence is a general term."
+ },
+ "com-062": {
+  "why": "The mate's receipt, given when goods are loaded, is exchanged for the bill of lading.",
+  "A": "A freight note shows freight charges.",
+  "C": "An export invoice states the price.",
+  "D": "A ship's report is for arrival."
+ },
+ "com-063": {
+  "why": "A Franco (free delivery) price includes all costs up to the importer's warehouse.",
+  "A": "FAS covers costs up to the ship's side.",
+  "C": "FOB covers costs until goods are on board.",
+  "D": "FOR covers costs until goods are on the train."
+ },
+ "com-064": {
+  "why": "CWO (cash with order) means payment is sent with the order.",
+  "B": "Payment on delivery is COD.",
+  "C": "Payment on the spot is spot cash.",
+  "D": "Same as C."
+ },
+ "com-065": {
+  "why": "A nation's wealth depends on its commercial activities: trade and aids to trade.",
+  "A": "Bilateral trade is only one part.",
+  "C": "Multilateral trade is only one part.",
+  "D": "The stock market is only one part."
+ },
+ "com-066": {
+  "why": "Skilled labour has had education and training; unskilled has not.",
+  "B": "Resources do not distinguish labour types.",
+  "C": "Commitment varies within both groups.",
+  "D": "Pay is a result, not the defining factor."
+ },
+ "com-067": {
+  "why": "A doctor treating patients personally gives a direct service.",
+  "A": "Community development workers are a different group.",
+  "C": "Indirect services, like the police, are given to society as a whole.",
+  "D": "The service is direct."
+ },
+ "com-068": {
+  "why": "Manufacturing and construction are secondary production.",
+  "A": "Primary is extraction.",
+  "B": "Tertiary is services.",
+  "D": "Direct production is for oneself."
+ },
+ "com-069": {
+  "why": "Land earns rent, labour earns wages, capital earns interest, and the entrepreneur earns profit.",
+  "A": "The order of factors is wrong.",
+  "B": "The order of factors is wrong.",
+  "D": "The order of factors is wrong."
+ },
+ "com-070": {
+  "why": "Capital (machines, buildings) wears out and loses value: it depreciates.",
+  "B": "Land does not depreciate.",
+  "C": "Labour does not depreciate in this sense.",
+  "D": "The entrepreneur does not depreciate."
+ },
+ "com-071": {
+  "why": "Dividing work into separate tasks means each worker concentrates on one task: specialisation.",
+  "A": "Conservation is saving resources.",
+  "B": "Integration is the merging of firms.",
+  "D": "Repetition is a feature of the work, not the end result."
+ },
+ "com-072": {
+  "why": "Processing rice changes the raw grain into a finished food product, which is manufacturing.",
+  "A": "Constructive activity is building.",
+  "B": "Commercial activity is trade and aids to trade.",
+  "C": "Extractive activity would be growing or harvesting the rice."
+ },
+ "com-073": {
+  "why": "Retailers deal directly with consumers, so they give after sales services like delivery, installation and repairs.",
+  "B": "Wholesalers deal with retailers, not final users.",
+  "C": "Agents act for principals.",
+  "D": "An entrepreneur organises production."
+ },
+ "com-074": {
+  "why": "Self service lets customers pick goods from open shelves and pay at a checkout.",
+  "A": "After sales service comes after buying.",
+  "B": "Branding identifies a product.",
+  "D": "A vending machine sells automatically, without access to shelves."
+ },
+ "com-075": {
+  "why": "Wholesaling is buying in bulk from producers and selling in smaller lots to retailers.",
+  "A": "Assembling is putting parts together.",
+  "C": "Retailing sells to final consumers.",
+  "D": "Merchandising is display and promotion in shops."
+ },
+ "com-076": {
+  "why": "The balance of payments compares all visible and invisible exports and imports, in money terms.",
+  "B": "Terms of trade compare export prices with import prices.",
+  "C": "The balance of trade covers only visible goods.",
+  "D": "Terms of payment are conditions for settling a debt."
+ },
+ "com-077": {
+  "why": "An open indent lets the agent buy the goods from any manufacturer.",
+  "A": "A consular invoice is certified by the importing country's consul.",
+  "B": "A closed indent names one particular supplier.",
+  "D": "A freight note shows freight charges."
+ },
+ "com-078": {
+  "why": "Entrepot trade is importing goods to export them again (re-export), often after repackaging.",
+  "A": "Trade within a nation is home trade.",
+  "B": "This is international trade in general.",
+  "C": "Importing alone is not entrepot trade."
+ },
+ "com-079": {
+  "why": "A dock warrant is issued by the port authority as a receipt for goods deposited in its warehouse.",
+  "A": "A dock landing account records goods landed.",
+  "B": "A bill of sight is used when an importer cannot fully describe goods.",
+  "C": "A bill of lading is a shipping contract."
+ },
+ "com-080": {
+  "why": "An indent gives full details of goods an importer wants to buy.",
+  "A": "A consular invoice confirms value and origin.",
+  "C": "An invoice is the seller's bill.",
+  "D": "A certificate of origin states where goods were made."
+ },
+ "com-081": {
+  "why": "Commerce centres on trading: buying and selling goods and services.",
+  "A": "Pricing is part of trading.",
+  "B": "Advertising is an aid to trade.",
+  "D": "Marketing is broader, but trade is the core."
+ },
+ "com-082": {
+  "why": "Transport is the aid to trade that links places by carrying goods and people, part of the communication network.",
+  "A": "Banking provides finance.",
+  "C": "Warehousing stores goods.",
+  "D": "Insurance covers risks."
+ },
+ "com-083": {
+  "why": "A textile worker turns fibre into cloth, which is manufacturing.",
+  "A": "Extractive activity takes resources from nature.",
+  "B": "Commercial activity is trade.",
+  "D": "Construction builds structures."
+ },
+ "com-084": {
+  "why": "Land, labour, capital and entrepreneur combined in proportions are the factors of production.",
+  "B": "These are two of them only.",
+  "C": "These are two of them only.",
+  "D": "Raw materials come from the factors."
+ },
+ "com-085": {
+  "why": "Primary production takes from nature, and agriculture is a main example.",
+  "A": "Banking is tertiary.",
+  "B": "Manufacturing is secondary.",
+  "D": "Construction is secondary."
+ },
+ "com-086": {
+  "why": "Modern retailing features branding, supermarkets and after sales services.",
+  "A": "Doorstep selling is old style retailing.",
+  "B": "Mail order is a type, not the major combination.",
+  "C": "Doorstep selling is traditional."
+ },
+ "com-087": {
+  "why": "A chain store combines features of multiple shops (many branches) and departmental stores (many departments).",
+  "B": "Stalls are small markets.",
+  "C": "Hypermarkets are huge single stores.",
+  "D": "Mail order sells by post."
+ },
+ "com-089": {
+  "why": "Customs duties are deliberate, man made barriers to trade. The others are natural barriers.",
+  "A": "Political unrest is not a deliberate trade policy.",
+  "B": "Culture is a natural barrier.",
+  "C": "Units of measurement differ naturally."
+ },
+ "com-090": {
+  "why": "Letters of enquiry, consignment notes, receipts and invoices are the everyday documents of trade.",
+  "A": "Debit notes are less common.",
+  "C": "Dispatch orders are less common.",
+  "D": "Balance sheets are final accounts."
+ },
+ "com-092": {
+  "why": "Discount = 12.5% of 50,000 = 6,250. He pays 50,000 − 6,250 = N43,750.",
+  "A": "N56,250 adds the discount.",
+  "C": "N43,250 is a subtraction error.",
+  "D": "N6,250 is the discount itself."
+ },
+ "com-093": {
+  "why": "A bank draft is a cheque drawn by a bank on its own funds, so it is very safe.",
+  "B": "A cashier's cheque is a similar idea, but the standard answer is bank draft.",
+  "C": "\"Bank cheque\" is not the term.",
+  "D": "A crossed cheque has two parallel lines."
+ },
+ "com-094": {
+  "why": "Billboards and posters are placed outside for passers by: outdoor media.",
+  "A": "Electronic media are radio, TV and internet.",
+  "B": "Print media are newspapers and magazines.",
+  "D": "Window displays are in shop windows."
+ },
+ "com-095": {
+  "why": "Promotion is the collective term for advertising, personal selling, publicity and sales promotion.",
+  "A": "An exhibition is one promotion activity.",
+  "C": "A trade fair is one promotion activity.",
+  "D": "Mechanising is using machines."
+ },
+ "com-096": {
+  "why": "Only the central bank issues the national currency.",
+  "A": "Commercial banks serve customers too.",
+  "B": "Commercial banks handle foreign exchange too.",
+  "D": "Commercial banks discount bills too."
+ },
+ "com-097": {
+  "why": "Transport moves goods from producers to consumers, so it facilitates distribution.",
+  "B": "Advertising informs and persuades.",
+  "C": "Branding identifies products.",
+  "D": "Trading is buying and selling."
+ },
+ "com-098": {
+  "why": "Extraction takes raw materials from land and sea, like mining and fishing.",
+  "A": "Construction builds structures.",
+  "B": "Farming is one part.",
+  "C": "Agriculture is one part."
+ },
+ "com-099": {
+  "why": "Soap making turns raw materials into finished goods: secondary occupation.",
+  "A": "Primary occupation takes from nature.",
+  "C": "Tertiary occupation is services.",
+  "D": "Construction is building."
+ },
+ "com-100": {
+  "why": "The fisherman and gardener work directly with natural resources: primary occupations.",
+  "A": "A shoemaker is secondary.",
+  "C": "A broker is tertiary.",
+  "D": "A policeman and broker are tertiary."
+ },
+ "com-101": {
+  "why": "Changing the form of raw materials into useful goods is production.",
+  "A": "Fabrication is a narrower technical term.",
+  "B": "Extraction takes raw materials out.",
+  "C": "Conversion is not the standard term."
+ },
+ "com-102": {
+  "why": "In the long run firms can change all their inputs, so all factors are variable.",
+  "A": "Fixed factors exist only in the short run.",
+  "C": "Marginal describes the last unit.",
+  "D": "Constant is like fixed."
+ },
+ "com-103": {
+  "why": "The quality and amount of output depend on how effectively the factors of production are used.",
+  "B": "Availability matters, but effectiveness decides output.",
+  "C": "Education is part of effectiveness.",
+  "D": "Cooperation is one aspect."
+ },
+ "com-104": {
+  "why": "A thrift (savings) cooperative society encourages members to save regularly.",
+  "A": "Trade associations protect trade interests.",
+  "B": "Consumer cooperatives buy and sell goods.",
+  "D": "Business associations promote business interests."
+ },
+ "com-105": {
+  "why": "The certificate of incorporation gives a company its legal existence.",
+  "B": "There is no certificate of trading.",
+  "C": "The certificate of commencement allows a public company to start business.",
+  "D": "Business name registration is for firms, not companies."
+ },
+ "com-106": {
+  "why": "A company cannot be registered if its name is the same as or too similar to an existing company.",
+  "B": "Adding \"Limited\" is required but can be fixed.",
+  "C": "No paid up capital is needed for registration.",
+  "D": "A new company need not have assets."
+ },
+ "com-107": {
+  "why": "OPEC is a cartel of oil exporting countries that controls output to influence prices.",
+  "B": "ECOWAS is a regional economic community.",
+  "C": "The AU is a political union of African states.",
+  "D": "The EU is a political and economic union."
+ },
+ "com-108": {
+  "why": "Retained profits are the company's own money, so there is no interest or dividend cost.",
+  "A": "Selling shares involves issue costs and dividends.",
+  "C": "Bonds require interest.",
+  "D": "Leasing requires payments."
+ },
+ "com-109": {
+  "why": "Capital employed = owners' equity plus long term debts (or total assets minus current liabilities).",
+  "B": "It is total assets minus, not plus, current liabilities.",
+  "C": "This misses reserves.",
+  "D": "Current liabilities are not part."
+ },
+ "com-112": {
+  "why": "The central bank sets a reserve ratio that banks must hold, keeping them liquid.",
+  "A": "Moral suasion is persuasion.",
+  "B": "Fiscal policy is government spending and taxation.",
+  "D": "Taxation is fiscal."
+ },
+ "com-113": {
+  "why": "Consumer protection ensures that only quality, safe products are sold.",
+  "A": "Awareness helps consumers protect themselves.",
+  "B": "Variety is not the aim.",
+  "D": "Demand is not the goal."
+ },
+ "com-114": {
+  "why": "The demographic environment covers population features: age, ethnicity, education.",
+  "B": "Economic environment is income and prices.",
+  "C": "Cultural environment is beliefs and values.",
+  "D": "Natural environment is resources and climate."
+ },
+ "com-115": {
+  "why": "A factor takes possession of goods and can buy and sell in its own name for a principal.",
+  "A": "A jobber deals on the stock exchange.",
+  "B": "A broker brings buyers and sellers together without possession.",
+  "D": "An auctioneer sells to the highest bidder."
+ },
+ "com-116": {
+  "why": "Privatised firms aim for profit, so prices of goods and services often rise.",
+  "A": "Rationalisation (job cuts) is a concern but less common.",
+  "C": "Monopoly fears are less common.",
+  "D": "Privatisation often improves management."
+ },
+ "com-117": {
+  "why": "ECOWAS has expanded trade among West African states.",
+  "B": "No full monetary union yet.",
+  "C": "Infrastructure development is limited.",
+  "D": "Labour mobility is partial."
+ },
+ "com-118": {
+  "why": "An offer is a definite statement of willingness to enter a contract on stated terms.",
+  "A": "A proxy is a person who votes for another.",
+  "C": "Consideration is the price for the promise.",
+  "D": "Acceptance is agreeing to the offer."
+ },
+ "com-119": {
+  "why": "Forces outside the firm that limit its operations are external factors.",
+  "A": "Technology is one external factor.",
+  "B": "Economic factors are one external factor.",
+  "D": "Internal factors are within the firm."
+ },
+ "com-120": {
+  "why": "All production starts with natural resources (land, raw materials).",
+  "B": "Business resources is too general.",
+  "C": "Human resources are one input.",
+  "D": "Material resources are one input."
+ },
+ "com-121": {
+  "why": "Industrial goods are complex and costly, so face to face selling allows explanation, interaction and gathering of customer information.",
+  "A": "Attachment is not the key advantage.",
+  "C": "Demonstration is part, but interaction is the key.",
+  "D": "After sales service comes later."
+ },
+ "com-122": {
+  "why": "The marketing mix (the 4 Ps: product, price, place, promotion) are the variables a firm controls.",
+  "A": "Marketing principles are general rules.",
+  "C": "The marketing concept is a philosophy.",
+  "D": "Marketing functions are activities."
+ },
+ "com-123": {
+  "why": "Both public relations and advertising communicate information about the firm and its products.",
+  "B": "Education is mainly advertising.",
+  "C": "They operate differently.",
+  "D": "PR builds goodwill; ads sell products."
+ },
+ "com-124": {
+  "why": "The entrepreneur makes key decisions and bears risk.",
+  "B": "Competition is a market force.",
+  "C": "Training is a personnel function.",
+  "D": "Motivating staff is a management task."
+ },
+ "com-125": {
+  "why": "A Memorandum of Association is required to form a joint stock company.",
+  "A": "A sole trader needs no such document.",
+  "C": "A partnership uses a deed.",
+  "D": "A public corporation is set up by statute."
+ },
+ "com-126": {
+  "why": "Commerce grows because people keep exchanging goods and services.",
+  "A": "Marketing supports exchange.",
+  "B": "Advertising supports exchange.",
+  "D": "Branding supports exchange."
+ },
+ "com-127": {
+  "why": "Cooperatives encourage members to save regularly (thrift).",
+  "A": "Unity is a feature, not the main advantage.",
+  "B": "Closeness to government is not a goal.",
+  "C": "Awareness is a minor benefit."
+ },
+ "com-129": {
+  "why": "Tourism earns foreign exchange from visitors; it is a service, so it is an invisible export.",
+  "A": "Services cannot be tangible imports.",
+  "B": "Tourists coming in means an export.",
+  "C": "Visible exports are goods."
+ },
+ "com-130": {
+  "why": "Input, output and CPU units are the physical parts of a computer: hardware.",
+  "A": "Memory is one part.",
+  "B": "A printer is an output device.",
+  "D": "Software is programs."
+ },
+ "com-131": {
+  "why": "Fidelity guarantee insurance covers an employer against employee dishonesty.",
+  "B": "Accident insurance covers injury.",
+  "C": "Group life covers deaths.",
+  "D": "Endowment pays at a set date."
+ },
+ "com-132": {
+  "why": "An ex gratia payment is made by the insurer as a goodwill gesture, not legally required.",
+  "A": "A premium is paid by the insured.",
+  "C": "Surrender value is paid when a policy is ended early.",
+  "D": "Sum assured is the agreed payout."
+ },
+ "com-133": {
+  "why": "Socially, tourism brings people of different cultures together.",
+  "B": "Jobs are an economic reason.",
+  "C": "Balance of payments is an economic reason.",
+  "D": "International relations are political."
+ },
+ "com-134": {
+  "why": "Pipelines carry a narrow range of products (oil, gas, water) along fixed routes.",
+  "A": "Waterways carry many products.",
+  "B": "Roads carry many products.",
+  "C": "Rail carries many products."
+ },
+ "com-135": {
+  "why": "Weather forecasting needs very fast, complex calculations, done by digital computers.",
+  "A": "Hybrid computers are used in hospitals.",
+  "B": "Analog computers measure physical quantities.",
+  "C": "Mainframes serve many users."
+ },
+ "com-136": {
+  "why": "Planning is setting goals and deciding how to achieve them.",
+  "A": "Social responsibility is a firm's duty to society.",
+  "C": "Organising is arranging resources.",
+  "D": "Decision making is choosing between options."
+ },
+ "com-137": {
+  "why": "Sales promotion uses free gifts, coupons and discounts to boost buying.",
+  "A": "Advertising is paid communication.",
+  "B": "Personal selling is face to face.",
+  "C": "Publicity is free media coverage."
+ },
+ "com-138": {
+  "why": "Span of control is the number of people a supervisor can effectively manage.",
+  "B": "Delegation is passing authority down.",
+  "C": "Chain of command is the line of authority.",
+  "D": "Authority and responsibility are general principles."
+ },
+ "com-139": {
+  "why": "Good customer service attracts and keeps buyers.",
+  "A": "PR builds image.",
+  "B": "Sales promotion attracts buyers briefly.",
+  "C": "Pre sales service is limited."
+ },
+ "com-140": {
+  "why": "An irredeemable bond is never repaid; holders only receive interest.",
+  "A": "A long term loan is repaid.",
+  "B": "Development bonds are repaid.",
+  "C": "Redeemable bonds are repaid."
+ },
+ "com-144": {
+  "why": "The Federal Mortgage Bank finances housing development, so it is a development bank. The others are commercial banks.",
+  "A": "Union Bank is a commercial bank.",
+  "B": "First Bank is a commercial bank.",
+  "C": "FCMB is a commercial bank."
+ },
+ "com-145": {
+  "why": "A floating policy covers a series of shipments up to a total value, so it is a type of marine insurance.",
+  "B": "\"Actuaries insurance\" is not a class of insurance.",
+  "C": "Motor insurance covers vehicles.",
+  "D": "Fire insurance covers fire damage."
+ },
+ "com-146": {
+  "why": "Insurance's main benefit is protection against risks by spreading losses across many people.",
+  "A": "Insurance does not control activities.",
+  "B": "The insured pays the premium; he has no right to it.",
+  "C": "Not all policies give full compensation."
+ },
+ "com-147": {
+  "why": "The keyboard is used to enter data, so it is an input device.",
+  "A": "Output units include the monitor and printer.",
+  "B": "The logic unit is inside the CPU.",
+  "D": "The control unit is inside the CPU."
+ },
+ "com-148": {
+  "why": "The Lake Chad Basin Commission was set up in 1964 by Nigeria, Niger, Chad and Cameroon.",
+  "A": "1974 is ten years too late.",
+  "B": "1984 is too late.",
+  "C": "1954 is before the members were independent."
+ },
+ "com-149": {
+  "why": "After privatisation the government no longer directs those enterprises, so it loses some control of the economy.",
+  "A": "A private sector led economy is a goal, not a disadvantage.",
+  "B": "This is a vague effect.",
+  "C": "More money in circulation is not a key disadvantage."
+ },
+ "com-150": {
+  "why": "Job security is the most important right, so the worker can work without fear of unfair dismissal.",
+  "A": "Pay is important but security is keyed.",
+  "C": "Facilities are needed but not the main right.",
+  "D": "Leave is a benefit."
+ },
+ "com-153": {
+  "why": "Under the principle of indemnity, compensation depends on the actual loss (risk) suffered, up to the sum insured.",
+  "A": "The economy does not decide the amount.",
+  "B": "The premium sets the cover, but payout depends on the loss.",
+  "D": "The insurer's wealth does not decide the claim."
+ },
+ "com-154": {
+  "why": "A digital computer works with discrete numbers (digits) and performs calculations.",
+  "A": "A mainframe is a large computer type by size.",
+  "C": "A hybrid combines analogue and digital.",
+  "D": "An analogue computer works with continuous quantities."
+ },
+ "com-155": {
+  "why": "Commercialised government firms must run like businesses, which increases competition among operators.",
+  "A": "Money supply is not directly affected.",
+  "B": "Distrust is not the result.",
+  "D": "Social responsibility is not increased."
+ },
+ "com-156": {
+  "why": "Personal selling is face to face communication with customers.",
+  "A": "Posters are a form of advertising.",
+  "C": "Premium programmes are sales promotion.",
+  "D": "Booklets are advertising."
+ },
+ "com-157": {
+  "why": "Communication from a superior to a subordinate flows downward.",
+  "A": "Horizontal is between equals.",
+  "B": "Lateral is the same as horizontal.",
+  "D": "Upward is from subordinate to superior."
+ },
+ "com-158": {
+  "why": "A procedure is a step by step way of doing office work.",
+  "B": "Organising is arranging resources.",
+  "C": "A policy is a general guide.",
+  "D": "A programme is a plan of activities."
+ },
+ "com-160": {
+  "why": "Memos, circulars and telephone calls are used for communication between departments.",
+  "A": "Advertisements are for the public.",
+  "C": "Advertising is external.",
+  "D": "The grapevine is informal and unreliable."
+ },
+ "com-161": {
+  "why": "Ocean liners sail fixed routes on a fixed timetable.",
+  "A": "Ferries cross short distances.",
+  "C": "Tramp steamers have no fixed route or timetable.",
+  "D": "Coastal liners sail along coasts."
+ },
+ "com-162": {
+  "why": "Gambling is a risk you choose to take, so it cannot be insured.",
+  "B": "Property damage is insurable.",
+  "C": "Death is insured through life assurance.",
+  "D": "Marine risks are insurable."
+ },
+ "com-163": {
+  "why": "The operating system is system software that runs the computer.",
+  "A": "Micro programs are low level instructions.",
+  "B": "A flowchart is a diagram.",
+  "D": "Syntax is the grammar of a language."
+ },
+ "com-165": {
+  "why": "Insurance covers events that may or may not happen, such as fire or theft.",
+  "B": "Assurance covers events that are certain, like death.",
+  "C": "A warranty is a product guarantee.",
+  "D": "Reinsurance is insurance for insurers."
+ },
+ "com-166": {
+  "why": "Particular average is partial loss affecting only one party, like accidental damage to a ship from a defect.",
+  "A": "A voyage policy covers one journey.",
+  "B": "Total loss means the whole ship is lost.",
+  "C": "\"Emergency\" is not an insurance term."
+ },
+ "com-167": {
+  "why": "Communication links producers and consumers, helping them exchange information.",
+  "B": "Media houses are not the focus.",
+  "C": "Moving goods is transport.",
+  "D": "Keeping goods safe is warehousing."
+ },
+ "com-168": {
+  "why": "Computers are most useful in managing information: storing, processing and retrieving data.",
+  "A": "Finance is one area of information.",
+  "B": "Marketing is one area of information.",
+  "C": "Education is not business."
+ },
+ "com-169": {
+  "why": "Promotion's main purpose is to inform consumers about a product.",
+  "A": "Persuasion is important but follows informing.",
+  "B": "Conviction is not the main use.",
+  "D": "Education is not the main use."
+ },
+ "com-170": {
+  "why": "The National Council on Privatisation (NCP) is the highest policy making body; the BPE is its secretariat.",
+  "B": "The SEC regulates the capital market.",
+  "C": "NIPC promotes investment.",
+  "D": "The BPE implements the NCP's decisions."
+ },
+ "com-171": {
+  "why": "Burkina Faso, Guinea and Nigeria are all members of the Niger Basin Authority.",
+  "A": "Ghana is not a member.",
+  "C": "The Gambia is not a member.",
+  "D": "The Gambia is not a member."
+ },
+ "com-172": {
+  "why": "The business environment is everything outside the organisation that affects its operations.",
+  "B": "Internal and irrelevant factors are not the environment.",
+  "C": "Internal factors are not the external environment.",
+  "D": "They are directly relevant, not only indirectly."
+ },
+ "com-173": {
+  "why": "Consumers have the right to redress: compensation for faulty goods or poor service.",
+  "A": "Credit is not a right.",
+  "B": "Free samples are not a right.",
+  "D": "Profit shares belong to owners."
+ },
+ "com-174": {
+  "why": "A country must be independent to join ECOWAS.",
+  "A": "Integrity is not a formal requirement.",
+  "C": "Land size is not required.",
+  "D": "Population is not required."
+ },
+ "com-176": {
+  "why": "An agent of necessity acts without authority in an emergency to protect the owner's goods, like selling perishable goods.",
+  "A": "Agency by conduct arises from behaviour.",
+  "C": "Ratification approves an act after it is done.",
+  "D": "Estoppel stops someone denying an agency."
+ },
+ "com-177": {
+  "why": "The Nigerian Bar Association represents lawyers, who provide services.",
+  "B": "Miners are extractive.",
+  "C": "Cocoa farmers are agricultural.",
+  "D": "Manufacturers make goods."
+ },
+ "com-178": {
+  "why": "Trade imbalance (persistent deficits) creates payment problems between countries.",
+  "B": "Local markets are not an obstacle.",
+  "C": "Labour issues are domestic.",
+  "D": "Finance costs are a smaller issue."
+ },
+ "com-179": {
+  "why": "Title is the legal right of ownership of goods or property.",
+  "A": "Right of occupancy is a land use right.",
+  "B": "A proxy acts for another.",
+  "D": "A certificate of occupancy is a land document."
+ },
+ "com-180": {
+  "why": "Chambers of commerce and trade associations exist to protect and promote the interests of their members.",
+  "A": "They are not government bodies.",
+  "B": "Consumer associations protect consumers.",
+  "C": "They are not profit making businesses."
+ },
+ "com-181": {
+  "why": "The channel structure shows the participants: producers, middlemen and consumers.",
+  "A": "Selection is choosing.",
+  "B": "Strategy is a plan.",
+  "D": "Synergy is combined effort."
+ },
+ "com-182": {
+  "why": "Future goods are manufactured or acquired after the contract is made.",
+  "A": "Specialty goods are unique products.",
+  "C": "Specific goods are identified at the time of contract.",
+  "D": "General goods is not a legal term."
+ },
+ "com-183": {
+  "why": "Total = 200,000 + 75,000 + 150,000 = 425,000. Less 10% trade discount: 382,500. Less 5% cash discount: 363,375.",
+  "A": "N382,500 is before the cash discount.",
+  "B": "N425,000 is before any discount.",
+  "D": "N61,625 is the total of both discounts."
+ },
+ "com-184": {
+  "why": "Trade discount = 10% of 425,000 = N42,500.",
+  "B": "N27,500 is not 10% of the total.",
+  "C": "N22,500 is not 10% of the total.",
+  "D": "N20,000 is 10% of the milk only."
+ },
+ "com-185": {
+  "why": "The NPA coordinates and manages all seaports in the country.",
+  "A": "Hiring is not its main function.",
+  "B": "Shipping is regulated by other bodies.",
+  "C": "Movement of goods is controlled by customs."
+ },
+ "com-186": {
+  "why": "Trade is the buying, selling or exchange of goods and services.",
+  "A": "Industry is production.",
+  "C": "A tariff is a tax on imports.",
+  "D": "Marketing is broader."
+ },
+ "com-187": {
+  "why": "Fidelity guarantee assures that a person is honest.",
+  "B": "Term assurance covers death for a period.",
+  "C": "Subrogation is taking over rights.",
+  "D": "Indemnity restores the insured."
+ },
+ "com-188": {
+  "why": "The marketing concept means satisfying customers better than competitors do.",
+  "A": "Price concept is not a recognised term.",
+  "B": "Distribution concept is not a recognised term.",
+  "C": "The product concept focuses on quality only."
+ },
+ "com-189": {
+  "why": "A premium is the regular payment for insurance cover.",
+  "A": "A bond is a debt.",
+  "B": "Commission is the agent's pay.",
+  "D": "Surrender value is paid on early cancellation."
+ },
+ "com-190": {
+  "why": "NIPOST's main service is mail delivery.",
+  "A": "E-mail is internet based.",
+  "B": "Courier is offered by private firms mainly.",
+  "C": "Telephone is a telecom service."
+ },
+ "com-191": {
+  "why": "Marketing centres on the buyer: identifying and satisfying customer needs.",
+  "A": "Competitors matter, but not as the focus.",
+  "C": "Profit is a result.",
+  "D": "Sales is the selling concept, not marketing."
+ },
+ "com-192": {
+  "why": "Hull insurance covers the ship itself and damage it causes to other ships.",
+  "B": "Time insurance covers a period.",
+  "C": "Freight insurance covers freight charges.",
+  "D": "Cargo insurance covers goods."
+ },
+ "com-193": {
+  "why": "Lack of infrastructure (roads, power, communication) slowed commerce in Nigeria.",
+  "A": "Communication is part of infrastructure.",
+  "B": "Entrepreneurs existed.",
+  "D": "Markets existed."
+ },
+ "com-194": {
+  "why": "Secondary production changes the physical form of raw materials into finished goods.",
+  "A": "Construction is one part.",
+  "C": "Engineering is one process.",
+  "D": "Manufacturing is one process."
+ },
+ "com-195": {
+  "why": "The entrepreneur brings together and employs all the other factors of production.",
+  "B": "Coordinating is part of it.",
+  "C": "Planning is management.",
+  "D": "Directing is management."
+ },
+ "com-196": {
+  "why": "Commerce covers all exchanges relating to industry and commercial activities.",
+  "A": "Manufacturing is industry.",
+  "B": "Construction is industry.",
+  "D": "Extraction is industry."
+ },
+ "com-197": {
+  "why": "Capital is man made goods used to produce other goods.",
+  "A": "Money is a store of value.",
+  "B": "This is too vague.",
+  "D": "Services that satisfy are consumer services."
+ },
+ "com-198": {
+  "why": "The Bureau of Public Enterprises implements privatisation and commercialisation.",
+  "A": "SEC regulates capital markets.",
+  "B": "TCPC was the earlier body.",
+  "C": "The Stock Exchange is a market."
+ },
+ "com-199": {
+  "why": "The contract became impossible through no fault of either party, so it is ended by frustration.",
+  "A": "Bankruptcy is inability to pay debts.",
+  "C": "No fraud is involved.",
+  "D": "There was no breach."
+ },
+ "com-200": {
+  "why": "Niger and Cameroon are members of the Lake Chad Basin Commission.",
+  "B": "Benin is not a member.",
+  "C": "Benin is not a member.",
+  "D": "Mali is not a member."
+ },
+ "com-201": {
+  "why": "A core investor buys a large share and brings capital to run the enterprise.",
+  "B": "This is a literal reading.",
+  "C": "Foreign currency is not the definition.",
+  "D": "Know-how is part, but buying power is key."
+ },
+ "com-202": {
+  "why": "The Standards Organisation of Nigeria (SON) ensures products meet quality standards.",
+  "B": "The consumers' association advocates for consumers.",
+  "C": "MAN represents manufacturers.",
+  "D": "The chamber promotes trade."
+ },
+ "com-203": {
+  "why": "Scholarships and sports sponsorship are examples of social responsibility.",
+  "A": "Advertising promotes products.",
+  "B": "Economic responsibility is making profit.",
+  "C": "Marketing strategy is about selling."
+ },
+ "com-204": {
+  "why": "Commercialisation aims to make public enterprises efficient and self sufficient.",
+  "B": "Advertising is not the aim.",
+  "C": "Patronage is not the aim.",
+  "D": "Selling is not the aim."
+ },
+ "com-205": {
+  "why": "Copyright is an author's exclusive right to their works.",
+  "A": "\"Author's right\" is not the legal term.",
+  "B": "Constitutional rights are general.",
+  "C": "A patent protects inventions."
+ },
+ "com-206": {
+  "why": "An endowment policy pays a lump sum at maturity or death.",
+  "A": "Indemnity is restoring a loss.",
+  "B": "Surrender value is paid on cancellation.",
+  "D": "The premium is paid by the insured."
+ },
+ "com-207": {
+  "why": "Telex messages are sent with a teleprinter.",
+  "A": "Radar detects objects.",
+  "B": "A fax sends copies of documents.",
+  "C": "A dictaphone records speech."
+ },
+ "com-208": {
+  "why": "Proximate cause requires that the loss be directly caused by the insured risk.",
+  "A": "Indemnity is about restoring the insured.",
+  "C": "Contribution shares a loss between insurers.",
+  "D": "Subrogation is taking over rights."
+ },
+ "com-209": {
+  "why": "Trade is the pivot of commerce; all commercial activities exist to make trade possible.",
+  "A": "Tariffs are taxes on trade.",
+  "C": "Taxation is government revenue.",
+  "D": "Price is part of trade."
+ },
+ "com-210": {
+  "why": "Labour is mobile: workers can move between jobs and places.",
+  "A": "Labour is not constant.",
+  "B": "Expense varies.",
+  "D": "Cheapness varies."
+ },
+ "com-211": {
+  "why": "Land is fixed in total supply: its quantity cannot be increased. Its quality, nature and cost can vary.",
+  "B": "Land varies in nature, such as swamp, desert or forest.",
+  "C": "Land varies in quality and fertility.",
+  "D": "Land costs (rent) vary by location."
+ },
+ "com-212": {
+  "why": "A lawyer serves clients personally, so the service is direct.",
+  "A": "Industrial services relate to production.",
+  "B": "Indirect services serve society as a whole, like the police.",
+  "D": "Commercial services relate to trade."
+ },
+ "com-213": {
+  "why": "A dormant (sleeping) partner contributes capital but takes no part in running the business.",
+  "A": "Passive partner is not the standard term.",
+  "B": "An active partner manages the business.",
+  "D": "A nominal partner lends only his name."
+ },
+ "com-214": {
+  "why": "Thrift and credit cooperatives make members save regularly, building a saving habit.",
+  "A": "Many businesses can seek government loans.",
+  "C": "Cooperatives are legally regulated.",
+  "D": "Voting is a feature, not the main advantage."
+ },
+ "com-215": {
+  "why": "A joint venture combines the strengths of two partners to cover each other's weaknesses.",
+  "A": "Joint partnership is not the standard term.",
+  "B": "A cooperative is owned by members with a common interest.",
+  "C": "A corporation is a single legal entity."
+ },
+ "com-216": {
+  "why": "A liquidator is appointed to sell the assets and pay creditors when a business is wound up.",
+  "A": "A broker brings buyers and sellers together.",
+  "B": "An auctioneer sells goods by auction.",
+  "D": "An auditor checks accounts."
+ },
+ "com-218": {
+  "why": "A mortgage bond is secured on property worth more than the loan.",
+  "A": "Trust certificates are a different instrument.",
+  "B": "Detachable warrants give rights to buy shares.",
+  "D": "Convertible securities can turn into shares."
+ },
+ "com-219": {
+  "why": "Retained earnings and accrued taxes are generated inside the company, so they are internal sources.",
+  "A": "Personal savings belong to individuals, not the company.",
+  "B": "Personal savings are not company funds.",
+  "D": "Personal savings are not company funds."
+ },
+ "com-220": {
+  "why": "Working capital = current assets − current liabilities.",
+  "A": "The quick ratio excludes stock and is a ratio.",
+  "B": "The liquidity ratio is a ratio, not a difference.",
+  "D": "Circulating capital means current assets."
+ },
+ "com-221": {
+  "why": "Wholesalers bridge the gap between manufacturers and retailers.",
+  "A": "Tax is not a reason for wholesaling.",
+  "B": "Creating scarcity is a criticism.",
+  "C": "Technical advice is minor."
+ },
+ "com-223": {
+  "why": "A pro forma invoice tells the buyer the price of goods in advance, often to request payment before delivery.",
+  "A": "Quantity is shown, but price is the purpose.",
+  "C": "Designation is not the purpose.",
+  "D": "Quality is not stated mainly."
+ },
+ "com-224": {
+  "why": "The balance of payments is a systematic record of all economic transactions between a country and others over a period.",
+  "A": "Imports and exports alone is the balance of trade.",
+  "C": "These are its parts, not its definition.",
+  "D": "This is too vague."
+ },
+ "com-225": {
+  "why": "Banking, insurance and transport are the main aids that make trading possible.",
+  "A": "Communication and advertising are aids too, but this set is keyed.",
+  "B": "Production is not an aid to trade.",
+  "C": "Management is not an aid to trade."
+ },
+ "com-226": {
+  "why": "Production includes changing goods' form, moving them and making them available where needed.",
+  "A": "This is only distribution.",
+  "C": "This is too narrow.",
+  "D": "Assembly is one type."
+ },
+ "com-227": {
+  "why": "Division of labour increases the quantity of goods and services produced.",
+  "B": "Variety may fall, not rise.",
+  "C": "Cheapness may follow from more output.",
+  "D": "Efficiency follows too, but more output is the main effect."
+ },
+ "com-228": {
+  "why": "Plc (public limited company) shares are sold publicly on the stock exchange.",
+  "A": "Shares are not sold at the company office.",
+  "B": "They are not private.",
+  "D": "Banks do not sell shares."
+ },
+ "com-229": {
+  "why": "More partners bring more capital and skills (merit) but also more disagreements (demerit).",
+  "B": "Unlimited liability is only a demerit.",
+  "C": "Shared risk is a merit.",
+  "D": "Withdrawal is only a demerit."
+ },
+ "com-230": {
+  "why": "In a consortium the firms keep their independence; in an amalgamation they become one firm.",
+  "A": "Integration types differ in production stage.",
+  "B": "In both mergers and acquisitions the firms lose independence.",
+  "D": "Trusts and cartels differ in other ways."
+ },
+ "com-231": {
+  "why": "Business policies aim to improve the overall economy.",
+  "A": "Profits are not the goal of policy.",
+  "C": "Spread is one aim.",
+  "D": "Expansion is one aim."
+ },
+ "com-232": {
+  "why": "Ordinary shareholders are paid last, receiving what is left after creditors and preference shareholders.",
+  "A": "Creditors are paid first.",
+  "C": "Preference shareholders come before ordinary.",
+  "D": "Debenture holders are creditors."
+ },
+ "com-233": {
+  "why": "An overdraft is repayable within a year, so it is a current liability.",
+  "A": "This describes it, but not as a source of funds.",
+  "B": "New accounts usually cannot get one.",
+  "C": "It is short term."
+ },
+ "com-234": {
+  "why": "The paid up share capital appears in the balance sheet total.",
+  "B": "Called up may not all be paid.",
+  "C": "Authorised capital is shown as a note.",
+  "D": "Issued capital may not all be paid."
+ },
+ "com-235": {
+  "why": "Poor transport and high start up capital slow trade growth in Nigeria.",
+  "B": "Motivation is not the main factor.",
+  "C": "Insecurity is part, but this set is keyed.",
+  "D": "Government attitude is not main."
+ },
+ "com-236": {
+  "why": "Retail competition in Nigeria uses advertising and sales promotion.",
+  "B": "Enterprising is not a retail strategy.",
+  "C": "These are features but not the keyed set.",
+  "D": "This set is incomplete."
+ },
+ "com-237": {
+  "why": "A merchant wholesaler buys in bulk, stores and sells to retailers.",
+  "B": "This is similar, but buying in bulk is the key function.",
+  "C": "Bringing buyers and sellers together is broking.",
+  "D": "Finding markets is an agent's role."
+ },
+ "com-238": {
+  "why": "An invoice lists the quantity, description, prices and total value of goods sold.",
+  "A": "A contract is a different document.",
+  "C": "A receipt confirms payment.",
+  "D": "An invoice is not a letter."
+ },
+ "com-239": {
+  "why": "Ocean liners are either passenger liners or cargo liners.",
+  "B": "Coastal liners are separate.",
+  "C": "Tramps are not liners.",
+  "D": "Tramps are not liners."
+ },
+ "com-240": {
+  "why": "Poste restante holds letters at the post office until collected.",
+  "A": "Recorded delivery is proof of delivery.",
+  "C": "Parcel post sends parcels.",
+  "D": "A postmaster runs the office."
+ },
+ "com-241": {
+  "why": "Commercialisation creates competition and efficiency.",
+  "B": "Higher cost of living is a disadvantage.",
+  "C": "Job loss is a disadvantage.",
+  "D": "Uneven wealth is a disadvantage."
+ },
+ "com-242": {
+  "why": "Gathering feedback on products is market research, which retailers pass to producers.",
+  "A": "After sales service comes after buying.",
+  "B": "Credit is a payment service.",
+  "D": "Stocking variety is a different function."
+ },
+ "com-243": {
+  "why": "Personal selling is direct contact with buyers to make a sale.",
+  "A": "Advertising is paid and impersonal.",
+  "C": "PR builds image.",
+  "D": "Publicity is unpaid media coverage."
+ },
+ "com-244": {
+  "why": "Market segmentation divides the market into groups with similar needs.",
+  "A": "Functions are marketing activities.",
+  "B": "The mix is the 4 Ps.",
+  "C": "Research gathers information."
+ },
+ "com-245": {
+  "why": "The consumer is the final link in the distribution chain.",
+  "A": "An agent is a middleman.",
+  "C": "The manufacturer is the first link.",
+  "D": "The retailer is just before the consumer."
+ },
+ "com-246": {
+  "why": "Platinum Habib Bank was a commercial bank serving the public.",
+  "A": "The CBN is the central bank.",
+  "C": "Development banks finance projects.",
+  "D": "Merchant banks serve companies."
+ },
+ "com-247": {
+  "why": "A standing order is a bank service, not a post office payment method.",
+  "A": "Giro is used through the post office.",
+  "B": "Money orders are sold at the post office.",
+  "C": "Stamps can be used for small payments."
+ },
+ "com-248": {
+  "why": "In chain stores, the head office controls goods and prices, so branch managers have little say.",
+  "B": "Department managers have more control.",
+  "C": "Mail order has no branch managers.",
+  "D": "Supermarket managers have more say."
+ },
+ "com-249": {
+  "why": "Bank money (cheques) is used in place of cash but is not legal tender and is not freely accepted.",
+  "B": "Commodity money is goods like salt.",
+  "C": "Gold backed money is legal tender.",
+  "D": "Representative money is backed by gold."
+ },
+ "com-250": {
+  "why": "In an annuity, a person pays a lump sum and receives regular income from retirement.",
+  "B": "An endowment pays at maturity.",
+  "C": "Life assurance pays at death.",
+  "D": "Term assurance covers a set period."
+ },
+ "com-251": {
+  "why": "Holding surplus stock until demand improves keeps supply steady, so prices are stabilised.",
+  "A": "Jobs are a side benefit.",
+  "C": "Warehouses do not plan production.",
+  "D": "Storage is the activity; stabilising prices is the function asked."
+ },
+ "com-252": {
+  "why": "Gross profit = sales − cost of goods sold = 115,000 − 75,000 = 40,000. Net profit = 40,000 − rent 2,000 = 38,000.",
+  "A": "30,000 subtracts more than the rent.",
+  "B": "33,000 subtracts the prepayment too.",
+  "D": "40,000 is gross profit, before rent."
+ },
+ "com-253": {
+  "why": "Liabilities = creditors 15,000 + overdraft 5,000 + debenture 35,000 = 55,000.",
+  "A": "40,000 leaves out the creditors.",
+  "B": "50,000 leaves out the overdraft.",
+  "D": "57,000 wrongly adds the rent."
+ },
+ "com-254": {
+  "why": "Current assets = stock 10,000 + prepayments 5,000 = 15,000.",
+  "B": "20,000 adds the overdraft, which is a liability.",
+  "C": "30,000 adds creditors, a liability.",
+  "D": "45,000 adds the debenture."
+ },
+ "com-255": {
+  "why": "ECOWAS aims to remove barriers so factors of production move freely between members.",
+  "B": "LCBC manages Lake Chad.",
+  "C": "NBC manages the Niger basin.",
+  "D": "The OAU was a political body."
+ },
+ "com-256": {
+  "why": "Commerce is trade plus aids to trade.",
+  "A": "Advertising is one aid.",
+  "C": "Wholesaling is part of trade.",
+  "D": "Retailing is part of trade."
+ },
+ "com-257": {
+  "why": "Debentures are issued only by companies, not sole proprietors.",
+  "A": "Trade credit is available to sole traders.",
+  "B": "Overdrafts are available to sole traders.",
+  "D": "Equipment leasing is available to sole traders."
+ },
+ "com-258": {
+  "why": "Nominal partners lend their names but do not manage.",
+  "A": "Active partners manage.",
+  "B": "Limited partners have limited liability.",
+  "C": "General partners manage and have unlimited liability."
+ },
+ "com-259": {
+  "why": "A private company restricts the transfer of its shares.",
+  "A": "Private companies need not publish accounts.",
+  "B": "Floating shares is for public companies.",
+  "D": "The maximum was 50 members."
+ },
+ "com-260": {
+  "why": "A vertical merger joins firms at different stages of production.",
+  "A": "A horizontal merger joins firms at the same stage.",
+  "C": "Amalgamation is a general merger.",
+  "D": "A cartel is a price agreement."
+ },
+ "com-261": {
+  "why": "Capital employed is taken as fixed assets plus current assets in this question.",
+  "A": "Working capital is current assets minus current liabilities.",
+  "C": "Fixed capital is fixed assets only.",
+  "D": "Capital owned is the owner's equity."
+ },
+ "com-262": {
+  "why": "Gross profit = (Sales + closing stock) − (opening stock + purchases). So P is sales.",
+  "A": "Purchases returns are minor adjustments.",
+  "B": "Net profit comes after expenses.",
+  "D": "Carriage outwards is an expense."
+ },
+ "com-263": {
+  "why": "G is purchases, added to opening stock as goods available for sale.",
+  "A": "Sales returns reduce sales.",
+  "B": "Carriage inwards is added to purchases.",
+  "D": "Sales are on the other side."
+ },
+ "com-264": {
+  "why": "Commerce has two main divisions: trade and aids (auxiliaries) to trade.",
+  "A": "These are examples.",
+  "B": "These are examples.",
+  "D": "These are general economic activities."
+ },
+ "com-265": {
+  "why": "This is the false statement: commercial services, like banking and transport, are used during production, not just after it.",
+  "A": "This is true.",
+  "C": "This is true.",
+  "D": "This is true."
+ },
+ "com-266": {
+  "why": "Production divides into industrial, commercial and services.",
+  "A": "Banking is part of commerce.",
+  "C": "Transport is part of commerce.",
+  "D": "Manufacturing is part of industry."
+ },
+ "com-267": {
+  "why": "Storing goods (warehousing) is an aid to trade, so it is a commercial function.",
+  "A": "Manufacturing is industry.",
+  "B": "Growing tomatoes is extraction.",
+  "D": "Road construction is industry."
+ },
+ "com-268": {
+  "why": "Insuring is a service, not extraction.",
+  "A": "Farming is extractive.",
+  "C": "Mining is extractive.",
+  "D": "Drilling is extractive."
+ },
+ "com-269": {
+  "why": "Average stock = (opening + closing) ÷ 2 = (1,000 + 9,000) ÷ 2 = N5,000.",
+  "A": "2,000 is not the average.",
+  "B": "3,000 is not the average.",
+  "D": "6,000 is the cost of goods sold."
+ },
+ "com-270": {
+  "why": "Cost of goods sold = opening stock + purchases − closing stock = 1,000 + 14,000 − 9,000 = N6,000.",
+  "B": "10,000 is the sum of the stocks.",
+  "C": "42,000 has no basis.",
+  "D": "16,000 adds the closing stock wrongly."
+ }
+}

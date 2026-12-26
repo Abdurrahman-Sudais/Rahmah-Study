@@ -65388,7 +65388,7 @@
         "C": "consumer orientation",
         "D": "market penetration"
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "com-003",
@@ -65523,7 +65523,7 @@
         "C": "target",
         "D": "reach"
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "com-012",
@@ -65538,7 +65538,7 @@
         "C": "drop shipment",
         "D": "truck. wholesaler"
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "com-013",
@@ -65568,7 +65568,7 @@
         "C": "payer",
         "D": "payee"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "com-015",
@@ -65673,7 +65673,7 @@
         "C": "balance of trade",
         "D": "terms of trade"
       },
-      "answer": "A"
+      "answer": "C"
     },
     {
       "id": "com-022",
@@ -65718,7 +65718,7 @@
         "C": "bill of lading",
         "D": "closed indent"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "com-025",
@@ -65796,21 +65796,6 @@
       "answer": "B"
     },
     {
-      "id": "com-030",
-      "subject": "commerce",
-      "source": "JAMB 2013",
-      "exam": "JAMB",
-      "year": 2013,
-      "question": "If Mr. N takes a fire insurance policy with average clause, his compensation will be",
-      "options": {
-        "A": "N5, 000",
-        "B": "N7, 500",
-        "C": "N70, 000",
-        "D": "N75,000"
-      },
-      "answer": "B"
-    },
-    {
       "id": "com-031",
       "subject": "commerce",
       "source": "JAMB 2013",
@@ -65868,7 +65853,7 @@
         "C": "car assembling",
         "D": "shoemaking"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "com-035",
@@ -65991,21 +65976,6 @@
       "answer": "B"
     },
     {
-      "id": "com-043",
-      "subject": "commerce",
-      "source": "JAMB 2012",
-      "exam": "JAMB",
-      "year": 2012,
-      "question": "If a customer pays within nine days of receiving goods and takes advantage of 3% off the invoice price, this is stated as",
-      "options": {
-        "A": "3/9; net 3.",
-        "B": "9/27; net 30",
-        "C": "30; net 9/3",
-        "D": "9/30; net 3."
-      },
-      "answer": "D"
-    },
-    {
       "id": "com-044",
       "subject": "commerce",
       "source": "JAMB 2012",
@@ -66032,21 +66002,6 @@
         "B": "rejected",
         "C": "discounted",
         "D": "dishonoured"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "com-046",
-      "subject": "commerce",
-      "source": "JAMB 2012",
-      "exam": "JAMB",
-      "year": 2012,
-      "question": "The most effective type of advertising for branding products is",
-      "options": {
-        "A": "mass advertising",
-        "B": "persuasive advertising",
-        "C": "informative advertising",
-        "D": "competitive advertising"
       },
       "answer": "C"
     },
@@ -66156,21 +66111,6 @@
       "answer": "C"
     },
     {
-      "id": "com-054",
-      "subject": "commerce",
-      "source": "JAMB 2011",
-      "exam": "JAMB",
-      "year": 2011,
-      "question": "Which of the following is a limitation of division of labour?",
-      "options": {
-        "A": "decline in craftsmanship",
-        "B": "monotony of work",
-        "C": "reduction in output",
-        "D": "reduction in labour force"
-      },
-      "answer": "D"
-    },
-    {
       "id": "com-055",
       "subject": "commerce",
       "source": "JAMB 2011",
@@ -66183,7 +66123,7 @@
         "C": "direct production",
         "D": "secondary production."
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "com-056",
@@ -66213,7 +66153,7 @@
         "C": "provision of jobs for customers",
         "D": "breaking of bulk"
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "com-058",
@@ -66273,7 +66213,7 @@
         "C": "documentary evidence",
         "D": "negotiable instrument"
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "com-062",
@@ -66288,7 +66228,7 @@
         "C": "export invoice",
         "D": "ship report"
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "com-063",
@@ -66303,7 +66243,7 @@
         "C": "Free on Board",
         "D": "Free on Rail"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "com-064",
@@ -66318,7 +66258,7 @@
         "C": "payment must be made on the spot.",
         "D": "cash must be paid on the spot"
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "com-065",
@@ -66498,7 +66438,7 @@
         "C": "balance of trade",
         "D": "terms of payment"
       },
-      "answer": "C"
+      "answer": "A"
     },
     {
       "id": "com-077",
@@ -66528,7 +66468,7 @@
         "C": "importing goods among countries",
         "D": "exporting goods to be re-exported"
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "com-079",
@@ -66558,7 +66498,7 @@
         "C": "an invoice",
         "D": "a certificate of origin"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "com-081",
@@ -66666,21 +66606,6 @@
       "answer": "A"
     },
     {
-      "id": "com-088",
-      "subject": "commerce",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "One of the functions of the wholesalers is to",
-      "options": {
-        "A": "forecast prices",
-        "B": "reduce prices of goods",
-        "C": "political unrest",
-        "D": "analyse sales periodically"
-      },
-      "answer": "C"
-    },
-    {
       "id": "com-089",
       "subject": "commerce",
       "source": "JAMB 2009",
@@ -66709,21 +66634,6 @@
         "D": "balance sheet, receipts, invoices and manifests."
       },
       "answer": "B"
-    },
-    {
-      "id": "com-091",
-      "subject": "commerce",
-      "source": "JAMB 2009",
-      "exam": "JAMB",
-      "year": 2009,
-      "question": "The term free on board means that the price includes",
-      "options": {
-        "A": "costs and insurance only",
-        "B": "costs and freight only",
-        "C": "freight and insurance only",
-        "D": "costs, insurance and freight"
-      },
-      "answer": "D"
     },
     {
       "id": "com-092",
@@ -66783,7 +66693,7 @@
         "C": "trade fair",
         "D": "mechanizing"
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "com-096",
@@ -66993,37 +66903,7 @@
         "C": "share capital and long-term debts",
         "D": "share capital and current liabilities."
       },
-      "answer": "B"
-    },
-    {
-      "id": "com-110",
-      "subject": "commerce",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Maimani Plc, whose nominal capital is made up of 500 000 ordinary shares of 50k each, decided to offer 80% of it to the public and realized only 50% of the amount due. What is the company’s authorized share capital?",
-      "options": {
-        "A": "N2500 000",
-        "B": "N4000 0000",
-        "C": "N5000 000",
-        "D": "N7500 000"
-      },
       "answer": "A"
-    },
-    {
-      "id": "com-111",
-      "subject": "commerce",
-      "source": "JAMB 2008",
-      "exam": "JAMB",
-      "year": 2008,
-      "question": "Maimani Plc, whose nominal capital is made up of 500 000 ordinary shares of 50k each, decided to offer 80% of it to the public and realized only 50% of the amount due. Determine the company’s reserve share capital",
-      "options": {
-        "A": "N2500 000",
-        "B": "N1000 000",
-        "C": "N1500 000",
-        "D": "N2000 000"
-      },
-      "answer": "B"
     },
     {
       "id": "com-112",
@@ -67188,7 +67068,7 @@
         "C": "marketing concepts",
         "D": "marketing functions."
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "com-123",
@@ -67264,21 +67144,6 @@
         "D": "encourages thrift among members."
       },
       "answer": "D"
-    },
-    {
-      "id": "com-128",
-      "subject": "commerce",
-      "source": "JAMB 2007",
-      "exam": "JAMB",
-      "year": 2007,
-      "question": "The making of doors from timber planks is a type of",
-      "options": {
-        "A": "manufacturing",
-        "B": "tertiary production",
-        "C": "secondary production",
-        "D": "primary production."
-      },
-      "answer": "C"
     },
     {
       "id": "com-129",
@@ -67461,51 +67326,6 @@
       "answer": "D"
     },
     {
-      "id": "com-141",
-      "subject": "commerce",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "A public company has 2 000 000 ordinary shares of 50k each and offers 50% for subscription at N2 per share. If the shares were fully subscribed, calculate the issued capital.",
-      "options": {
-        "A": "N4 000 000",
-        "B": "N2 000 000",
-        "C": "N1 000 000",
-        "D": "N500 000."
-      },
-      "answer": "B"
-    },
-    {
-      "id": "com-142",
-      "subject": "commerce",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "The main requirement for admission to the second-tier securities market is the",
-      "options": {
-        "A": "provision of a three-year trading record",
-        "B": "disclosure of all trading activities",
-        "C": "creation of a good atmosphere for growth and development",
-        "D": "guaranteeing of dividends to shareholders."
-      },
-      "answer": "B"
-    },
-    {
-      "id": "com-143",
-      "subject": "commerce",
-      "source": "JAMB 2006",
-      "exam": "JAMB",
-      "year": 2006,
-      "question": "What is the capital employed?",
-      "options": {
-        "A": "N200 000",
-        "B": "N340 000",
-        "C": "N170 000",
-        "D": "N300 000"
-      },
-      "answer": "D"
-    },
-    {
       "id": "com-144",
       "subject": "commerce",
       "source": "JAMB 2006",
@@ -67533,7 +67353,7 @@
         "C": "motor insurance",
         "D": "fire insurance."
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "com-146",
@@ -67611,36 +67431,6 @@
       "answer": "B"
     },
     {
-      "id": "com-151",
-      "subject": "commerce",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "The most dangerous pollution is",
-      "options": {
-        "A": "water",
-        "B": "noise pollution",
-        "C": "soil pollution",
-        "D": "air pollution."
-      },
-      "answer": "D"
-    },
-    {
-      "id": "com-152",
-      "subject": "commerce",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "The primary objective of consumer protection laws is to ensure that consumers derive maximum satisfaction from goods and services",
-      "options": {
-        "A": "consumers buy goods and services at cheap rates",
-        "B": "manufacturers of goods and service providers overcome",
-        "C": "Internal competition",
-        "D": "manufacturers of goods and service providers get optimum profit"
-      },
-      "answer": "A"
-    },
-    {
       "id": "com-153",
       "subject": "commerce",
       "source": "JAMB 2005",
@@ -67653,7 +67443,7 @@
         "C": "risk suffered",
         "D": "insurer's buoyancy"
       },
-      "answer": "B"
+      "answer": "C"
     },
     {
       "id": "com-154",
@@ -67668,7 +67458,7 @@
         "C": "hybride",
         "D": "analogue."
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "com-155",
@@ -67731,21 +67521,6 @@
       "answer": "A"
     },
     {
-      "id": "com-159",
-      "subject": "commerce",
-      "source": "JAMB 2005",
-      "exam": "JAMB",
-      "year": 2005,
-      "question": "The best means of sending unwritten messages simultaneously to many branches of an organization within a country is the",
-      "options": {
-        "A": "television",
-        "B": "telephone",
-        "C": "telegraph",
-        "D": "radio."
-      },
-      "answer": "C"
-    },
-    {
       "id": "com-160",
       "subject": "commerce",
       "source": "JAMB 2005",
@@ -67802,21 +67577,6 @@
         "B": "system flowchart",
         "C": "system software",
         "D": "syntax"
-      },
-      "answer": "C"
-    },
-    {
-      "id": "com-164",
-      "subject": "commerce",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "When an organization studies a market that is underserved by others and creates a product or service for the segment, it is engaged in",
-      "options": {
-        "A": "market integration",
-        "B": "market positioning",
-        "C": "market orchestration",
-        "D": "product differentiation"
       },
       "answer": "C"
     },
@@ -67908,7 +67668,7 @@
         "C": "Nigeria Investment Promotion Commission",
         "D": "Bureau of Public Enterprises"
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "com-171",
@@ -67923,7 +67683,7 @@
         "C": "The Gambia, Benin Republic and Chad Republic",
         "D": "Nigeria, The Gambia and Cameroon"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "com-172",
@@ -67938,7 +67698,7 @@
         "C": "internal to an organization and relevant to its operations",
         "D": "external to an organization but indirectly related to its operations"
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "com-173",
@@ -67969,21 +67729,6 @@
         "D": "population"
       },
       "answer": "B"
-    },
-    {
-      "id": "com-175",
-      "subject": "commerce",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "In Nigeria, the body that ensures that its members operate according to their professional ethics is the",
-      "options": {
-        "A": "SON",
-        "B": "NPF",
-        "C": "MAN",
-        "D": "NAFDAC"
-      },
-      "answer": "A"
     },
     {
       "id": "com-176",
@@ -68058,7 +67803,7 @@
         "C": "maximize profit",
         "D": "protect and promote the interests of members"
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "com-181",
@@ -68073,7 +67818,7 @@
         "C": "structure",
         "D": "synergy"
       },
-      "answer": "B"
+      "answer": "C"
     },
     {
       "id": "com-182",
@@ -68088,7 +67833,7 @@
         "C": "specific goods",
         "D": "general goods"
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "com-183",
@@ -68223,7 +67968,7 @@
         "C": "profit-making",
         "D": "sales"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "com-192",
@@ -68403,7 +68148,7 @@
         "C": "marketing strategy",
         "D": "social responsibility"
       },
-      "answer": "C"
+      "answer": "D"
     },
     {
       "id": "com-204",
@@ -68463,7 +68208,7 @@
         "C": "Dictaphone",
         "D": "teleprinter."
       },
-      "answer": "B"
+      "answer": "D"
     },
     {
       "id": "com-208",
@@ -68493,7 +68238,7 @@
         "C": "taxation",
         "D": "price."
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "com-210",
@@ -68523,7 +68268,7 @@
         "C": "quality .",
         "D": "cost."
       },
-      "answer": "B"
+      "answer": "A"
     },
     {
       "id": "com-212",
@@ -68583,7 +68328,7 @@
         "C": "corporation",
         "D": "joint venture."
       },
-      "answer": "A"
+      "answer": "D"
     },
     {
       "id": "com-216",
@@ -68597,21 +68342,6 @@
         "B": "an auctioneer",
         "C": "a liquidator",
         "D": "an auditor."
-      },
-      "answer": "C"
-    },
-    {
-      "id": "com-217",
-      "subject": "commerce",
-      "source": "JAMB 2001",
-      "exam": "JAMB",
-      "year": 2001,
-      "question": "Entrusting the management of a company to the courts to enable the settlement of the company’s obligations is an indication of",
-      "options": {
-        "A": "distress",
-        "B": "closure",
-        "C": "bankruptcy",
-        "D": "liquidation."
       },
       "answer": "C"
     },
@@ -68676,21 +68406,6 @@
       "answer": "D"
     },
     {
-      "id": "com-222",
-      "subject": "commerce",
-      "source": "JAMB 2001",
-      "exam": "JAMB",
-      "year": 2001,
-      "question": "A merchant wholesaler is referred to as",
-      "options": {
-        "A": "del-credere agent",
-        "B": "a broker",
-        "C": "rack jobber",
-        "D": "a factor."
-      },
-      "answer": "A"
-    },
-    {
       "id": "com-223",
       "subject": "commerce",
       "source": "JAMB 2001",
@@ -68703,7 +68418,7 @@
         "C": "designation of goods",
         "D": "quality of goods."
       },
-      "answer": "C"
+      "answer": "B"
     },
     {
       "id": "com-224",
@@ -68718,7 +68433,7 @@
         "C": "the current and the capital accounts and their payments",
         "D": "the trade relationships and payments among nations."
       },
-      "answer": "A"
+      "answer": "B"
     },
     {
       "id": "com-225",
@@ -68808,7 +68523,7 @@
         "C": "consortium and amalgamation",
         "D": "trust and cartel."
       },
-      "answer": "B"
+      "answer": "C"
     },
     {
       "id": "com-231",
@@ -68988,7 +68703,7 @@
         "C": "market research",
         "D": "stocking variety of goods"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "com-243",
@@ -69093,7 +68808,7 @@
         "C": "gold - backed",
         "D": "representative"
       },
-      "answer": "D"
+      "answer": "A"
     },
     {
       "id": "com-250",
@@ -69123,7 +68838,7 @@
         "C": "production planning",
         "D": "storage"
       },
-      "answer": "D"
+      "answer": "B"
     },
     {
       "id": "com-252",
@@ -69138,7 +68853,7 @@
         "C": "38,000",
         "D": "40,000"
       },
-      "answer": "B"
+      "answer": "C"
     },
     {
       "id": "com-253",
@@ -69213,7 +68928,7 @@
         "C": "Debentures",
         "D": "Leasing of equipment"
       },
-      "answer": "D"
+      "answer": "C"
     },
     {
       "id": "com-258",

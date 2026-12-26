@@ -7,7 +7,7 @@ const { explanationsFor, subjectOfId } = await import('@/lib/explanations')
 
 type Raw = { id: string; subject: string; answer: Choice }
 // Subjects added from past papers whose explanations are still being written.
-const PENDING = new Set(['accounting', 'crs', 'government', 'commerce', 'geography', 'literature', 'civic_education']) 
+const PENDING = new Set(['accounting', 'crs', 'government', 'geography', 'literature', 'civic_education']) 
 const all = Object.entries(questions as unknown as Record<string, Raw[]>)
   .filter(([s]) => !PENDING.has(s))
   .flatMap(([, qs]) => qs)

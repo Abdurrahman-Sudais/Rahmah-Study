@@ -70,16 +70,35 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
     )
   }
 
-  if (state === 'their-turn' || state === 'declined' || state === 'expired') {
-    const myScore = iAmC ? c.c_score : c.o_score
+  if (state === 'their-turn') {
+    const myScore = (iAmC ? c.c_score : c.o_score) ?? 0
+    const myTime = iAmC ? c.c_time_s : c.o_time_s
+    const first = themName.split(' ')[0]
+    return (
+      <div className="mx-auto flex max-w-[640px] flex-col gap-5">
+        <h1 className="sr-only">Challenge: {subject}</h1>
+        {head}
+        <section className="flex flex-col items-center gap-1 rounded-md border border-border bg-surface px-5 py-6 text-center">
+          <span className="text-small text-muted">Your score</span>
+          <span className="text-display tabular-nums">
+            {myScore}/{CHALLENGE.questions}
+          </span>
+          {myTime !== null && <span className="text-small text-muted">in {myTime}s</span>}
+          <p className="mt-4 text-body font-semibold break-words [overflow-wrap:anywhere]">{first}’s turn</p>
+          <p className="text-small text-muted break-words [overflow-wrap:anywhere]">You’ll see who won once {first} has played.</p>
+        </section>
+        {back}
+      </div>
+    )
+  }
+
+  if (state === 'declined' || state === 'expired') {
     const text =
-      state === 'their-turn'
-        ? `You got ${myScore ?? 0}/${CHALLENGE.questions}. Now it’s ${themName}’s turn. We’ll let you know when they’ve played.`
-        : state === 'declined'
-          ? iAmC
-            ? `${themName} said no to this one. Try someone else, or ask again later.`
-            : `You turned this one down. ${themName} won’t get any XP for it.`
-          : `This challenge ran out of time. Challenges last ${CHALLENGE.expireHours} hours, so try another one!`
+      state === 'declined'
+        ? iAmC
+          ? `${themName} passed on this one.`
+          : 'You passed on this one.'
+        : `Time ran out on this one. Challenges stay open for ${CHALLENGE.expireHours} hours.`
     return (
       <div className="mx-auto flex max-w-[640px] flex-col gap-5">
         <h1 className="sr-only">Challenge: {subject}</h1>

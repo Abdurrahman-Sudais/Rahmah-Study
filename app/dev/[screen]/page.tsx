@@ -19,6 +19,7 @@ import { AdminOverview, AttemptDetail, StudentDetail } from '@/components/admin/
 import { ReminderAdminCard } from '@/components/admin/ReminderAdminCard'
 import { adminAttemptFixture, adminStudents } from '../admin-fixtures'
 import { CompeteView } from '@/components/views/CompeteView'
+import { MockCard } from '@/components/test/MockCard'
 import type { ChallengeRow, Player } from '@/lib/compete-data'
 
 const LONG = 'Oluwadamilareoluwaseun Adebayo-Ogunleye'
@@ -76,6 +77,12 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
       return (
         <Shell>
           <SetupForm name="Rahmah" initialSubjects={['physics', 'chemistry']} counts={PREVIEW_COUNTS} />
+        </Shell>
+      )
+    case 'mock':
+      return (
+        <Shell>
+          <MockCard counts={PREVIEW_COUNTS} initial={['physics', 'chemistry', 'biology']} />
         </Shell>
       )
     case 'test':

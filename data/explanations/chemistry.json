@@ -2998,5 +2998,47 @@
   "B": "CₙH₂ₙ is the alkene formula.",
   "C": "CₙH₂ₙ₊₂ is the alkane formula.",
   "D": "CₙH₂ₙ₋₂ is the alkyne formula."
+ },
+ "chem-702": {
+  "why": "The longest chain has four carbons, so it is a butane. Numbering from the end nearer the branch puts both the Cl and the CH₃ on carbon 2: 2-chloro-2-methylbutane.",
+  "A": "Numbering from the wrong end gives position 3. Choose the numbering that gives the lowest numbers.",
+  "B": "There is only one chlorine atom, so it cannot be dichloro.",
+  "C": "The position of the chlorine must be given, and the name must use the lowest possible numbers."
+ },
+ "chem-704": {
+  "why": "For an ideal gas at constant temperature PV stays the same at every pressure (Boyle's law). On a PV against P graph that is a horizontal straight line, which is Z.",
+  "A": "X curves upward, showing PV rising with pressure. That is how a real gas behaves at high pressure.",
+  "B": "Y dips and then rises, the typical shape for a real gas such as CO₂ or N₂.",
+  "D": "W rises steadily, so PV is not constant. It is a real gas like hydrogen or helium."
+ },
+ "chem-705": {
+  "why": "An ideal gas obeys Boyle's law, so PV does not change with pressure at constant temperature. The horizontal line N shows this.",
+  "A": "M dips and then rises, the usual shape for a real gas.",
+  "C": "K dips slightly and then rises steeply. It is a real gas.",
+  "D": "L rises steadily, so PV changes with pressure. It is a real gas."
+ },
+ "chem-706": {
+  "why": "The graph is a straight line showing that volume rises in step with temperature in kelvin. At constant pressure V is proportional to T, which is Charles's law.",
+  "A": "Boyle's law links volume and pressure at constant temperature, and its V against P graph is a curve.",
+  "C": "Gay-Lussac's law (pressure law) links pressure and temperature at constant volume. This graph plots volume.",
+  "D": "Graham's law is about the rate of diffusion of gases, not volume and temperature."
+ },
+ "chem-707": {
+  "why": "Count the electrons in the boxes: 2 in 1s, 2 in 2s and 4 in 2p, which is 8 in all. The element with 8 electrons is oxygen.",
+  "A": "Carbon has 6 electrons, 1s² 2s² 2p², with only two electrons in 2p.",
+  "B": "Nitrogen has 7 electrons, 1s² 2s² 2p³, with three single electrons in 2p.",
+  "D": "Fluorine has 9 electrons, 1s² 2s² 2p⁵, with five electrons in 2p."
+ },
+ "chem-708": {
+  "why": "The line passes through the origin: volume is proportional to temperature in kelvin. At constant pressure that is Charles's law.",
+  "A": "Boyle's law relates volume to pressure at constant temperature, and V against P is a curve, not this line.",
+  "C": "Graham's law compares rates of diffusion, not volume and temperature.",
+  "D": "Gay-Lussac's law (pressure law) relates pressure to temperature at constant volume. This graph shows volume."
+ },
+ "chem-709": {
+  "why": "Read the solubility in moles per dm³ from the line: about 6.9 at 55°C and about 5.9 at 40°C, a fall of about 1.0 mol per dm³. In 200 cm³ (0.2 dm³), 1.0 × 0.2 = 0.20 mole comes out of solution.",
+  "A": "0.10 mole uses only half the drop in solubility.",
+  "C": "0.01 mole is a factor of 20 too small. Check you converted 200 cm³ to 0.2 dm³, not 0.01 dm³.",
+  "D": "0.02 mole is ten times too small. 200 cm³ is 0.2 dm³, not 0.02 dm³."
  }
 }

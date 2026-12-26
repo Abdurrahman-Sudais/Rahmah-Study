@@ -3064,5 +3064,89 @@
   "B": "True: it is shorter than a terrestrial telescope.",
   "C": "True: the image is erect.",
   "D": "True: its field of view is small."
+ },
+ "phy-701": {
+  "why": "Straight wavefronts pass through a narrow gap and spread out as curved wavefronts on the other side. Bending of waves around an opening or edge is diffraction.",
+  "B": "Refraction is a change of direction when a wave enters a different medium. Here the wave stays in the same medium and only passes a gap.",
+  "C": "Polarisation restricts the vibrations of a transverse wave to one plane. It does not make waves spread out from a slit.",
+  "D": "Interference needs two sets of waves overlapping. The diagram shows only one gap and one set of waves."
+ },
+ "phy-702": {
+  "why": "At the knot, only T₁ has a vertical part, so T₁ sin 38° = mg = 220 × 9.8 = 2156 N, giving T₁ = 2156 ÷ 0.616 ≈ 3502 N. Horizontally T₂ = T₁ cos 38° = 3502 × 0.788 ≈ 2760 N.",
+  "A": "These numbers do not satisfy T₁ sin 38° = 2156 N.",
+  "B": "These numbers do not satisfy T₁ sin 38° = 2156 N, and T₂ must be smaller than T₁ because it equals T₁ cos 38°.",
+  "D": "This swaps the two tensions. T₁ is the slanted cord carrying all the weight, so it must be the larger one."
+ },
+ "phy-703": {
+  "why": "The machine is a wedge. Its mechanical advantage is its length divided by its thickness: 15 cm ÷ 0.5 cm = 30.",
+  "A": "7.5 is 15 ÷ 2, which uses neither dimension correctly.",
+  "B": "15.5 comes from adding the two lengths. Mechanical advantage is a ratio, so you divide.",
+  "D": "60 is double the correct ratio. Use the full thickness of 0.5 cm, not half of it."
+ },
+ "phy-704": {
+  "why": "Relative humidity = actual vapour pressure ÷ saturated vapour pressure at the same temperature × 100. From the table, the s.v.p. at 40°C is 55.3 mmHg, so 38.8 ÷ 55.3 × 100 ≈ 70%.",
+  "B": "62% does not come from 38.8 ÷ 55.3. Check you used the s.v.p. at 40°C.",
+  "C": "80% is too high. It would need a s.v.p. of about 48.5 mmHg, which is not in the table at 40°C.",
+  "D": "42% comes from dividing by the s.v.p. at 50°C (92.5 mmHg). The air is at 40°C."
+ },
+ "phy-705": {
+  "why": "The two 2 Ω resistors are in parallel: 2 × 2 ÷ (2 + 2) = 1 Ω. That 1 Ω is in series with the 3 Ω and 4 Ω resistors, so the total is 3 + 1 + 4 = 8 Ω.",
+  "B": "11 Ω treats every resistor as being in series. The two 2 Ω resistors share the same two points, so they are in parallel.",
+  "C": "4 Ω leaves out one of the series resistors.",
+  "D": "3.6 Ω treats more of the network as parallel than it really is. Only the two 2 Ω resistors are in parallel."
+ },
+ "phy-706": {
+  "why": "Each cord makes 30° with the horizontal, so each pulls upward with T sin 30° = T ÷ 2. The two vertical parts hold up the 40 N weight: 2 × T ÷ 2 = 40, so T = 40 N.",
+  "A": "30 N would give an upward pull of only 30 N in total.",
+  "B": "10 N is far too small. Two cords of 10 N at 30° give just 10 N upward.",
+  "C": "20 N assumes each cord pulls straight up and shares the load equally. At 30° each cord gives only half its tension upward."
+ },
+ "phy-707": {
+  "why": "With K open, current flows through one 8 Ω resistor and the 2 Ω resistor: I = 6 ÷ 10 = 0.6 A. Closing K puts the second 8 Ω in parallel, making 4 Ω, so the total is 6 Ω and I = 6 ÷ 6 = 1.0 A. The current rises by 0.4 A.",
+  "B": "Closing K adds a parallel path, which lowers the resistance, so the current goes up, not down.",
+  "C": "0.6 A is the current before the key is closed, not the change.",
+  "D": "The current increases when K is closed, and the change is 0.4 A, not 0.6 A."
+ },
+ "phy-708": {
+  "why": "The block and tackle has 6 pulleys, so its velocity ratio is 6. Efficiency = MA ÷ VR, so MA = 0.4 × 6 = 2.4. Effort W = load ÷ MA = 120 ÷ 2.4 = 50 N.",
+  "A": "28 N would mean MA = 120 ÷ 28 ≈ 4.3, an efficiency of about 71%, not 40%.",
+  "B": "48 N would mean MA = 2.5, which is an efficiency of about 42%, not 40%.",
+  "C": "233 N is more than the load itself. A pulley system with efficiency 40% and VR 6 still gives a mechanical advantage above 1."
+ },
+ "phy-709": {
+  "why": "Ball A sits on a hilltop: a small push makes it roll away, so it is unstable. Ball B sits in a hollow: pushed, it rolls back, so it is stable. Ball C is on flat ground: pushed, it stays where it stops, so it is neutral.",
+  "A": "B is in a hollow and returns when displaced, so it is stable, not neutral. C on level ground is neutral, not stable.",
+  "B": "A is on a peak, which is unstable, not stable.",
+  "C": "A on a peak is unstable, and B in a hollow is stable. This option reverses them."
+ },
+ "phy-710": {
+  "why": "The field lines are concentric circles centred on the wire, with the circles getting further apart away from it. That pattern belongs to a long straight conductor carrying current.",
+  "A": "A solenoid gives nearly parallel field lines inside the coil, like a bar magnet, not circles around one wire.",
+  "B": "A circular coil gives lines that loop through the coil and are almost straight near its centre.",
+  "D": "The earth's field near the ground is roughly uniform, shown as parallel lines, not circles."
+ },
+ "phy-711": {
+  "why": "The multiplier R is in series with the galvanometer. At full scale the current is 20 mA, so the total resistance must be V ÷ I = 40 ÷ 0.020 = 2000 Ω. Subtract the meter's own 10 Ω: R = 2000 − 10 = 1990 Ω.",
+  "A": "1885 Ω does not come from 40 ÷ 0.020 − 10.",
+  "C": "1995 Ω subtracts only 5 Ω. The galvanometer resistance is 10 Ω.",
+  "D": "1100 Ω gives a total of 1110 Ω, which would read up to only about 22 V."
+ },
+ "phy-712": {
+  "why": "On the verge of sliding, the friction on m₁ equals the pull of the string, which is the weight of m₂. So μ m₁ g = m₂ g, and μ = m₂ ÷ m₁.",
+  "A": "This is upside down. Friction depends on m₁ pressing on the table, so m₁ goes on the bottom.",
+  "B": "The coefficient of friction has no units. m₁g ÷ m₂ has units of acceleration and is also upside down.",
+  "D": "m₂g ÷ m₁ has units of acceleration. The g cancels from both sides, leaving a plain ratio."
+ },
+ "phy-713": {
+  "why": "The load is 200 × 10 = 2000 N at 10 m from P, and the effort is at 110 − 10 = 100 m. The ideal effort from moments is 2000 × 10 ÷ 100 = 200 N. At 80% efficiency you need 200 ÷ 0.8 = 250 N.",
+  "B": "300 N does not match 80% efficiency. It would mean an efficiency of about 67%.",
+  "C": "450 N is far too large for a lever with such a long effort arm.",
+  "D": "200 N is the effort for a perfect lever. At 80% efficiency you need more effort than that."
+ },
+ "phy-714": {
+  "why": "The liquid in the open arm stands 10 − 3 = 7 cm (70 mm) higher than on the side joined to G. So the gas in G pushes harder than the air: 760 + 70 = 830 mm.",
+  "A": "660 mm subtracts 100 mm. The level difference is 70 mm, and since the open side is higher the gas pressure is above atmospheric.",
+  "C": "690 mm subtracts the difference. The liquid is pushed up the open arm, which means the gas pressure is greater than atmospheric.",
+  "D": "860 mm adds 100 mm, using the full 10 cm instead of the difference in levels."
  }
 }

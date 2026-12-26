@@ -11,6 +11,7 @@ import { formatDuration } from '@/lib/messages'
 import { percent } from '@/lib/scoring'
 import { CHOICES } from '@/lib/types'
 import { cx } from '@/lib/cx'
+import { QuestionImage } from '@/components/test/QuestionImage'
 
 const TZ = 'Africa/Lagos'
 const whenFmt = new Intl.DateTimeFormat('en-GB', { timeZone: TZ, weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
@@ -371,6 +372,7 @@ export function AttemptDetail({ a, who, questions }: { a: AdminAttempt; who: { i
                   </span>
                 </div>
                 <p className="text-body">{q.question}</p>
+                <QuestionImage id={q.id} />
                 <ul className="grid gap-1 sm:grid-cols-2">
                   {CHOICES.map((c) => {
                     const isAnswer = c === q.answer

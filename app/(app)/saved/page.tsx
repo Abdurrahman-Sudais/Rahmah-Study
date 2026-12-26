@@ -8,6 +8,7 @@ import { explanationsFor } from '@/lib/explanations'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { topicTitle } from '@/lib/topics'
 import { CHOICES, isSubject, SUBJECT_LABEL, type Choice, type Subject } from '@/lib/types'
+import { QuestionImage } from '@/components/test/QuestionImage'
 
 export const metadata: Metadata = { title: 'Saved' }
 export const dynamic = 'force-dynamic'
@@ -83,6 +84,7 @@ export default async function SavedPage() {
                 <BookmarkStar item={`q:${q.id}`} />
               </div>
               <p className="whitespace-pre-line text-body">{q.question}</p>
+              <QuestionImage id={q.id} />
               <ul className="flex flex-col gap-1">
                 {CHOICES.map((c) => (
                   <li key={c} className={c === q.answer ? 'flex gap-2 rounded-sm bg-mint px-2 py-1 font-semibold text-ink' : 'flex gap-2 px-2 py-1 text-muted'}>

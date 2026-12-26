@@ -8,6 +8,7 @@ import { playSound, setSoundOn, soundOn } from '@/lib/sounds'
 import { CHOICES, type Choice, type PublicQuestion } from '@/lib/types'
 import { refreshWaiting } from '@/components/waiting-store'
 import { answerQuestion, startChallenge, submitChallenge } from '../actions'
+import { QuestionImage } from '@/components/test/QuestionImage'
 
 type Result = { picked: Choice; correct: boolean; answer: Choice }
 
@@ -165,6 +166,7 @@ export function ChallengePlay({ id, opponentName, resumed, seconds }: { id: stri
         <div className={left <= 10 ? 'h-full bg-wrong transition-[width] duration-300' : 'h-full bg-primary transition-[width] duration-300'} style={{ width: `${pct}%` }} />
       </div>
       <p className="text-body font-semibold whitespace-pre-line break-words">{q.question}</p>
+      <QuestionImage id={q.id} />
       <div className="flex flex-col gap-3">
         {CHOICES.map((c) => (
           <OptionTile key={c} letter={c} text={q.options[c]} state={stateOf(c)} readOnly={Boolean(res)} onSelect={res ? undefined : (l) => pick(q, l, last)} />

@@ -10,6 +10,7 @@ import { cx } from '@/lib/cx'
 import { CHALLENGE, challengeSeconds } from '@/lib/compete'
 import { SUBJECT_LABEL, type Choice, type TestSubject } from '@/lib/types'
 import { ChallengePlay } from './ChallengePlay'
+import { QuestionImage } from '@/components/test/QuestionImage'
 
 export const metadata: Metadata = { title: 'Challenge' }
 export const dynamic = 'force-dynamic'
@@ -118,6 +119,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
             <li key={qid} className="flex flex-col gap-2 rounded-md border border-border bg-surface p-4">
               <p className="text-small text-muted">Question {n + 1}</p>
               <p className="text-body font-semibold whitespace-pre-line">{q.question}</p>
+              <QuestionImage id={q.id} />
               <p className="text-body">
                 <span className="font-semibold text-primary">Answer: {q.answer}.</span> {q.options[q.answer]}
               </p>

@@ -2,6 +2,7 @@
 // This is an alternative to `npm run seed`: it needs no secret key on your machine. Safe to re-run (upserts by id).
 // Usage: npm run seed:sql            (every subject → supabase/seed.sql)
 //        npm run seed:sql -- more    (only the subjects added in migration 0011 → supabase/seed-more-subjects.sql)
+//        npm run seed:sql -- images  (only questions that come with a picture → supabase/seed-image-questions.sql)
 import { readFileSync, writeFileSync } from 'node:fs'
 import { parseSource } from '../lib/source.ts'
 
@@ -10,9 +11,11 @@ type Raw = { id: string; source: string; question: string; options: Record<'A' |
 const FIRST = ['biology', 'physics', 'chemistry', 'english', 'computer_studies', 'mathematics']
 const MORE = ['economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education']
 const onlyMore = process.argv.includes('more')
+const onlyImages = process.argv.includes('images')
 const SUBJECTS = onlyMore ? MORE : [...FIRST, ...MORE]
-const OUT = onlyMore ? 'supabase/seed-more-subjects.sql' : 'supabase/seed.sql'
+const OUT = onlyImages ? 'supabase/seed-image-questions.sql' : onlyMore ? 'supabase/seed-more-subjects.sql' : 'supabase/seed.sql'
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
+const pictured = new Set(Object.keys(JSON.parse(readFileSync('data/question-images.json', 'utf8')) as Record<string, unknown>))
 
 // A quoted SQL string. `$` and `;` are written as chr(36) / chr(59) so editors that split scripts into statements
 // (or look for dollar quotes) before sending them, like the Supabase SQL editor, can't misread the text.
@@ -23,6 +26,7 @@ const lit = (s: string) => {
 const values: string[] = []
 for (const subject of SUBJECTS) {
   for (const q of data[subject] ?? []) {
+    if (onlyImages && !pictured.has(q.id)) continue
     const { exam, year } = parseSource(q.source)
     if (!exam || !year || !['A', 'B', 'C', 'D'].includes(q.answer)) throw new Error(`Bad question ${q.id}`)
     const options = JSON.stringify({ A: q.options.A, B: q.options.B, C: q.options.C, D: q.options.D })

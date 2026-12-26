@@ -14,6 +14,7 @@ import { clearTest, loadTest, saveTest, secondsLeft as calcLeft, storedTestLabel
 import { CHOICES, orderSubjects, SUBJECT_LABEL, type Choice } from '@/lib/types'
 import { loadBank, markOffline, newLocalId, saveResult, syncResults } from '@/lib/offline'
 import { useSwipe } from '@/lib/use-swipe'
+import { QuestionImage } from '@/components/test/QuestionImage'
 
 type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
 
@@ -267,6 +268,7 @@ export function TestRunner({ name }: { name: string }) {
               </h2>
             </div>
             <p className="whitespace-pre-line text-body-lg text-ink lg:text-h3 lg:font-normal">{q.question}</p>
+            <QuestionImage id={q.id} />
           </article>
 
           <div key={`o-${q.id}`} role="group" aria-label={`Options for question ${test.current + 1}`} className="flex flex-col gap-3 animate-slide-in [animation-delay:50ms]">

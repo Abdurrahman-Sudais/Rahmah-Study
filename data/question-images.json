@@ -1,0 +1,107 @@
+{
+  "chem-702": {
+    "src": "/qimg/chem-702.png",
+    "w": 900,
+    "h": 600
+  },
+  "chem-704": {
+    "src": "/qimg/chem-704.png",
+    "w": 457,
+    "h": 367
+  },
+  "chem-705": {
+    "src": "/qimg/chem-705.png",
+    "w": 292,
+    "h": 188
+  },
+  "chem-706": {
+    "src": "/qimg/chem-706.png",
+    "w": 900,
+    "h": 600
+  },
+  "chem-707": {
+    "src": "/qimg/chem-707.png",
+    "w": 174,
+    "h": 128
+  },
+  "chem-708": {
+    "src": "/qimg/chem-708.png",
+    "w": 388,
+    "h": 256
+  },
+  "chem-709": {
+    "src": "/qimg/chem-709.png",
+    "w": 608,
+    "h": 273
+  },
+  "phy-701": {
+    "src": "/qimg/phy-701.png",
+    "w": 285,
+    "h": 195
+  },
+  "phy-702": {
+    "src": "/qimg/phy-702.png",
+    "w": 318,
+    "h": 221
+  },
+  "phy-703": {
+    "src": "/qimg/phy-703.png",
+    "w": 900,
+    "h": 900
+  },
+  "phy-704": {
+    "src": "/qimg/phy-704.png",
+    "w": 400,
+    "h": 87
+  },
+  "phy-705": {
+    "src": "/qimg/phy-705.png",
+    "w": 389,
+    "h": 210
+  },
+  "phy-706": {
+    "src": "/qimg/phy-706.png",
+    "w": 390,
+    "h": 346
+  },
+  "phy-707": {
+    "src": "/qimg/phy-707.png",
+    "w": 300,
+    "h": 133
+  },
+  "phy-708": {
+    "src": "/qimg/phy-708.png",
+    "w": 177,
+    "h": 400
+  },
+  "phy-709": {
+    "src": "/qimg/phy-709.png",
+    "w": 502,
+    "h": 203
+  },
+  "phy-710": {
+    "src": "/qimg/phy-710.png",
+    "w": 900,
+    "h": 1350
+  },
+  "phy-711": {
+    "src": "/qimg/phy-711.png",
+    "w": 900,
+    "h": 600
+  },
+  "phy-712": {
+    "src": "/qimg/phy-712.png",
+    "w": 400,
+    "h": 181
+  },
+  "phy-713": {
+    "src": "/qimg/phy-713.png",
+    "w": 400,
+    "h": 183
+  },
+  "phy-714": {
+    "src": "/qimg/phy-714.png",
+    "w": 300,
+    "h": 182
+  }
+}

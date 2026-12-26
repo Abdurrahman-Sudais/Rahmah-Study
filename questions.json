@@ -15271,6 +15271,216 @@
         "D": "It has a small field of view"
       },
       "answer": "A"
+    },
+    {
+      "id": "phy-701",
+      "subject": "physics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "The property of wave shown in the diagram above is?",
+      "options": {
+        "A": "Diffraction",
+        "B": "Refraction",
+        "C": "Polarisation",
+        "D": "Interference"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "phy-702",
+      "subject": "physics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "Find the tension in the two cords shown in the figure above. Neglect the mass of the cords, and assume that the angle is 38° and the mass m is 220 kg\n[Take g = 9.8 ms⁻²]",
+      "options": {
+        "A": "T₁ = 2864 N, T₂= 3612 N",
+        "B": "T₁= 3612 N, T₂ = 2864 N",
+        "C": "T₁= 3502 N, T₂= 2760 N",
+        "D": "T₁ = 2760 N, T₂ = 3502 N"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "phy-703",
+      "subject": "physics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "The mechanical advantage of the machine shown above",
+      "options": {
+        "A": "7.5",
+        "B": "15.5",
+        "C": "30",
+        "D": "60"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "phy-704",
+      "subject": "physics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "On a particular hot day, the temperature is 40°C and the partial pressure of water vapor in the air is 38.8 mmHg. What is the relative humidity?",
+      "options": {
+        "A": "70%",
+        "B": "62%",
+        "C": "80%",
+        "D": "42%"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "phy-705",
+      "subject": "physics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "What is the resultant resistance of the circuit in the image shown?",
+      "options": {
+        "A": "8Ω",
+        "B": "11Ω",
+        "C": "4Ω",
+        "D": "3.6Ω"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "phy-706",
+      "subject": "physics",
+      "source": "JAMB 2019",
+      "exam": "JAMB",
+      "year": 2019,
+      "question": "The value of T in the figure above is",
+      "options": {
+        "A": "30N",
+        "B": "10.0N",
+        "C": "20N",
+        "D": "40N"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "phy-707",
+      "subject": "physics",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "The effect of closing the key K in the circuit shown in the figure above would be to?",
+      "options": {
+        "A": "increase the current by 0.4A",
+        "B": "reduce the current by 0.4A",
+        "C": "increase the current by 0.6A",
+        "D": "reduce the current by 0.6A"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "phy-708",
+      "subject": "physics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "The diagram shown represents a block-and-tackle pulley system on which an effort of W Newtons supports a load of 120.0N. If the efficiency of the machine is 40%, then the value of W is?",
+      "options": {
+        "A": "28.0N",
+        "B": "48.0N",
+        "C": "233.0N",
+        "D": "50.0N"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "phy-709",
+      "subject": "physics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "Name the type of equilibrium for each position of the ball",
+      "options": {
+        "A": "A - unstable, B - neutral, C - stable",
+        "B": "A - stable, B - neutral, C - unstable",
+        "C": "A - stable, B - unstable, C - neutral",
+        "D": "A - unstable, B - stable, C - neutral"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "phy-710",
+      "subject": "physics",
+      "source": "JAMB 2025",
+      "exam": "JAMB",
+      "year": 2025,
+      "question": "The diagram above shows a magnetic field due to a",
+      "options": {
+        "A": "solenoid",
+        "B": "circular coil",
+        "C": "current-carrying straight conductor",
+        "D": "the earth's meridian"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "phy-711",
+      "subject": "physics",
+      "source": "JAMB 2024",
+      "exam": "JAMB",
+      "year": 2024,
+      "question": "The value of R required to make the galvanometer measure voltage up to 40V in the diagram above is?",
+      "options": {
+        "A": "1885Ω",
+        "B": "1990Ω",
+        "C": "1995Ω",
+        "D": "1100Ω"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "phy-712",
+      "subject": "physics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "In the diagram given, the hanging mass m₂ is adjusted until m₁ is on the verge of sliding. The coefficient of static friction between m₁ and the table is",
+      "options": {
+        "A": "m₁/m₂",
+        "B": "m₁g/m₂",
+        "C": "m₂/m₁",
+        "D": "m₂g/m₁"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "phy-713",
+      "subject": "physics",
+      "source": "JAMB 2023",
+      "exam": "JAMB",
+      "year": 2023,
+      "question": "A 200 kg load is raised using a 110 m long lever as shown in the diagram above. The load is 10m from the pivot P. If the efficiency of the lever is 80%, find the effort E required to lift the load. [Take g = 10ms⁻²]",
+      "options": {
+        "A": "250 N",
+        "B": "300 N",
+        "C": "450 N",
+        "D": "200 N"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "phy-714",
+      "subject": "physics",
+      "source": "JAMB 2018",
+      "exam": "JAMB",
+      "year": 2018,
+      "question": "In the diagram given if the atmospheric pressure is 760mm, the pressure in the chamber G Is",
+      "options": {
+        "A": "660mm",
+        "B": "830mm",
+        "C": "690mm",
+        "D": "860mm"
+      },
+      "answer": "B"
     }
   ],
   "chemistry": [
@@ -22773,6 +22983,111 @@
         "D": "CₙH₂ₙ₋₂"
       },
       "answer": "A"
+    },
+    {
+      "id": "chem-702",
+      "subject": "chemistry",
+      "source": "JAMB 2022",
+      "exam": "JAMB",
+      "year": 2022,
+      "question": "The IUPAC nomenclature of the structure CH₃-C(Cl)(CH₃)-CH₂-CH₃ is?",
+      "options": {
+        "A": "3-chloro-3-methylbutane",
+        "B": "2,2-dichloro-3-methylbutane",
+        "C": "3-methylchlorobutane",
+        "D": "2-chloro-2-methylbutane"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "chem-704",
+      "subject": "chemistry",
+      "source": "JAMB 2013",
+      "exam": "JAMB",
+      "year": 2013,
+      "question": "From the diagram above, an ideal gas is represented by",
+      "options": {
+        "A": "X",
+        "B": "Y",
+        "C": "Z",
+        "D": "W"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "chem-705",
+      "subject": "chemistry",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "From the diagram above, an ideal gas can be represented by",
+      "options": {
+        "A": "M",
+        "B": "N",
+        "C": "K",
+        "D": "L"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "chem-706",
+      "subject": "chemistry",
+      "source": "JAMB 2020",
+      "exam": "JAMB",
+      "year": 2020,
+      "question": "Which of the gas laws does this graph illustrate?",
+      "options": {
+        "A": "Boyle",
+        "B": "Charles",
+        "C": "Gay-Lussac",
+        "D": "Graham"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "chem-707",
+      "subject": "chemistry",
+      "source": "JAMB 2008",
+      "exam": "JAMB",
+      "year": 2008,
+      "question": "The diagram represents the electron sub-level for [1s² 2s² 2p⁴ shown]. The element is",
+      "options": {
+        "A": "carbon",
+        "B": "nitrogen",
+        "C": "oxygen",
+        "D": "fluorine"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "chem-708",
+      "subject": "chemistry",
+      "source": "JAMB 2026",
+      "exam": "JAMB",
+      "year": 2026,
+      "question": "Which of the gas laws does the graph beside illustrate?",
+      "options": {
+        "A": "Boyle",
+        "B": "Charles",
+        "C": "Graham",
+        "D": "Gay-Lussac"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "chem-709",
+      "subject": "chemistry",
+      "source": "JAMB 2011",
+      "exam": "JAMB",
+      "year": 2011,
+      "question": "From the diagram above, find the amount of solute deposited when 200cm³ of the solution is cooled from 55°C to 40°C",
+      "options": {
+        "A": "0.10 mole",
+        "B": "0.20 mole",
+        "C": "0.01 mole",
+        "D": "0.02 mole"
+      },
+      "answer": "B"
     }
   ],
   "english": [

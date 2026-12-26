@@ -12,6 +12,7 @@ import type { CellState } from '@/components/ui/GridCell'
 import { QuestionGrid } from './QuestionGrid'
 import { useSwipe } from '@/lib/use-swipe'
 import { CHOICES, SUBJECT_LABEL, type Choice, type Explanation, type Subject, type TestSubject } from '@/lib/types'
+import { QuestionImage } from '@/components/test/QuestionImage'
 
 export interface ReviewItem {
   id: string
@@ -126,6 +127,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
                   </div>
                 </div>
                 <p className="whitespace-pre-line text-body-lg lg:text-h3 lg:font-normal">{item.question}</p>
+                <QuestionImage id={item.id} />
               </article>
               <div key={`o-${item.id}`} className="flex flex-col gap-3 animate-slide-in [animation-delay:50ms]" aria-label="Options">
                 {CHOICES.map((c) => (

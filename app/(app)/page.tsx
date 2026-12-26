@@ -1,4 +1,5 @@
 import { HomeView } from '@/components/views/HomeView'
+import { mySubjects } from '@/lib/types'
 import { bestBySubject, getAttempts, getProfile, getQuestionCounts, practiceDays, requireUser } from '@/lib/data'
 import { ReminderPrompt } from '@/components/reminders/ReminderPrompt'
 import { getReminder } from '@/lib/push'
@@ -22,6 +23,7 @@ export default async function HomePage() {
         week={lastSevenDays(practiceDays(attempts), today)}
         best={bestBySubject(attempts)}
         counts={counts}
+        mine={mySubjects(profile.subjects)}
       />
     </>
   )

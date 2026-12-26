@@ -6,7 +6,7 @@ import { SubjectCard } from '@/components/ui/SubjectCard'
 import { ButtonLink } from '@/components/ui/Button'
 import { Greeting } from '@/components/Greeting'
 import { daysUntil } from '@/lib/messages'
-import { CORE_SUBJECTS, SUBJECTS, type Subject } from '@/lib/types'
+import { CORE_SUBJECTS, type Subject } from '@/lib/types'
 import { cx } from '@/lib/cx'
 
 export interface HomeViewProps {
@@ -20,10 +20,12 @@ export interface HomeViewProps {
   best: Record<Subject, number | null>
   /** Questions per subject; a subject with none is shown as Coming soon. */
   counts?: Record<Subject, number>
+  /** The subjects they chose; the original six if not given. */
+  mine?: readonly Subject[]
 }
 
 /** 01 Home (Figma frame "01 Home"). */
-export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, week, best, counts }: HomeViewProps) {
+export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, week, best, counts, mine = CORE_SUBJECTS }: HomeViewProps) {
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <section className="flex flex-col gap-1" aria-label="Greeting">
@@ -75,10 +77,12 @@ export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, 
       <section className="flex flex-col gap-4" aria-labelledby="subjects-title">
         <div className="flex items-center justify-between">
           <h2 id="subjects-title" className="text-h3">Your subjects</h2>
-          <span className="text-small text-muted">Best scores</span>
+          <Link href="/settings#subjects" className="min-h-11 content-center text-small font-semibold text-primary underline-offset-4 hover:underline">
+            Change
+          </Link>
         </div>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 max-sm:[&>*:last-child:nth-child(odd)]:col-span-2">
-          {SUBJECTS.filter((s) => (CORE_SUBJECTS as readonly string[]).includes(s) || best[s] !== null).map((s) => (
+          {mine.map((s) => (
             <SubjectCard key={s} subject={s} best={best[s]} comingSoon={counts ? !counts[s] : false} />
           ))}
         </div>

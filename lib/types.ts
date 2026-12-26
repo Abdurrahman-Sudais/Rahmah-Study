@@ -2,8 +2,28 @@ export const SUBJECTS = [
   'mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies',
   'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education',
 ] as const
-/** The original six: always shown on Home. Other subjects show there once they've been practised. */
+/** The original six: shown on Home until a student picks their own subjects. */
 export const CORE_SUBJECTS = ['mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
+
+/** Quick picks for the usual JAMB/WAEC combinations. */
+export const SUBJECT_GROUPS: { name: string; subjects: readonly Subject[] }[] = [
+  { name: 'Science', subjects: ['english', 'mathematics', 'biology', 'chemistry', 'physics'] },
+  { name: 'Arts', subjects: ['english', 'literature', 'government', 'crs', 'civic_education'] },
+  { name: 'Commercial', subjects: ['english', 'mathematics', 'economics', 'commerce', 'accounting'] },
+  { name: 'Social science', subjects: ['english', 'economics', 'government', 'geography'] },
+]
+
+/** The valid subjects from a submitted form (the "subjects" checkboxes), in the app's order. */
+export function pickedSubjects(form: FormData): Subject[] {
+  const sent = form.getAll('subjects').map(String)
+  return SUBJECTS.filter((s) => sent.includes(s))
+}
+
+/** A student's chosen subjects, in the app's usual order; the original six if they haven't chosen. */
+export function mySubjects(chosen: readonly string[] | null | undefined): Subject[] {
+  const picked = SUBJECTS.filter((s) => chosen?.includes(s))
+  return picked.length ? picked : [...CORE_SUBJECTS]
+}
 export type Subject = (typeof SUBJECTS)[number]
 /** The four UTME subjects: the "UTME four" quick pick on Practise. */
 export const MIX_SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as const satisfies readonly Subject[]

@@ -4,6 +4,7 @@ import { getProfile, requireUser } from '@/lib/data'
 import { isAdminEmail } from '@/lib/env'
 import { AvatarPicker } from '@/app/(app)/settings/AvatarPicker'
 import { WelcomeForm } from './WelcomeForm'
+import { mySubjects } from '@/lib/types'
 
 export const metadata: Metadata = { title: 'Welcome' }
 
@@ -24,7 +25,7 @@ export default async function WelcomePage() {
           <AvatarPicker name={profile.display_name} url={profile.avatar_url ?? null} />
           <p className="text-small text-muted">Tap the circle to add a photo</p>
         </div>
-        <WelcomeForm name={profile.display_name} jambDate={profile.jamb_date} />
+        <WelcomeForm name={profile.display_name} jambDate={profile.jamb_date} subjects={profile.subjects?.length ? mySubjects(profile.subjects) : []} />
       </section>
     </main>
   )

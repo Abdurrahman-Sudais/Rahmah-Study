@@ -20,6 +20,8 @@ export interface Profile {
   on_leaderboard?: boolean
   /** false until the welcome screen is done; missing before migration 0010, which counts as done. */
   onboarded?: boolean
+  /** Their own subject combination; missing or empty means not chosen (see mySubjects). */
+  subjects?: string[] | null
 }
 
 export interface AttemptRow {

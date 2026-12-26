@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Icon } from '@/components/ui/Icon'
-import { DarkModeRow, ExpandRow, LeaderboardRow, JambDateForm, NameForm, ResetProgress } from '@/app/(app)/settings/SettingsClient'
+import { mySubjects } from '@/lib/types'
+import { DarkModeRow, ExpandRow, LeaderboardRow, JambDateForm, NameForm, ResetProgress, SubjectsForm } from '@/app/(app)/settings/SettingsClient'
 import { AvatarPicker } from '@/app/(app)/settings/AvatarPicker'
 import { signOut } from '@/app/(app)/settings/actions'
 import { ReminderSettingsCard } from '@/components/reminders/ReminderSettings'
@@ -45,7 +46,7 @@ export function SettingsView({
   stats,
 }: {
   email: string | null
-  profile: { display_name: string; jamb_date: string | null; dark_mode: boolean; avatar_url?: string | null; on_leaderboard?: boolean }
+  profile: { display_name: string; jamb_date: string | null; dark_mode: boolean; avatar_url?: string | null; on_leaderboard?: boolean; subjects?: string[] | null }
   /** null while reminders aren't set up on the server: the row is hidden. */
   reminder: ReminderSettings | null
   stats: SettingsStats
@@ -80,6 +81,11 @@ export function SettingsView({
         <NeedsInternet>
           <ExpandRow id="jamb" label="JAMB date" value={formatDate(profile.jamb_date)}>
             <JambDateForm initial={profile.jamb_date} />
+          </ExpandRow>
+        </NeedsInternet>
+        <NeedsInternet>
+          <ExpandRow id="subjects" label="My subjects" value={`${mySubjects(profile.subjects).length} subjects`}>
+            <SubjectsForm initial={mySubjects(profile.subjects)} />
           </ExpandRow>
         </NeedsInternet>
       </Group>

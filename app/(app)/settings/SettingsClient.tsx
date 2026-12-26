@@ -5,7 +5,9 @@ import { Button } from '@/components/ui/Button'
 import { Toggle } from '@/components/ui/Toggle'
 import { clearTest } from '@/lib/test-storage'
 import { setOnLeaderboard } from '@/app/(app)/compete/actions'
-import { resetProgress, saveJambDate, saveName, setDarkMode } from './actions'
+import { SubjectPicker } from '@/components/subjects/SubjectPicker'
+import type { Subject } from '@/lib/types'
+import { resetProgress, saveJambDate, saveName, saveSubjects, setDarkMode } from './actions'
 
 export function NameForm({ initial }: { initial: string }) {
   const [state, action, pending] = useActionState(saveName, null)
@@ -29,6 +31,22 @@ export function NameForm({ initial }: { initial: string }) {
           {pending ? 'Saving…' : 'Save'}
         </Button>
       </div>
+      <p role="status" className={state?.ok === false ? 'text-small text-wrong' : 'text-small text-primary'}>
+        {state?.message}
+      </p>
+    </form>
+  )
+}
+
+export function SubjectsForm({ initial }: { initial: Subject[] }) {
+  const [state, action, pending] = useActionState(saveSubjects, null)
+  return (
+    <form action={action} className="flex flex-col gap-3">
+      <p className="text-small text-muted">The subjects you’re writing. They show on Home.</p>
+      <SubjectPicker initial={initial} />
+      <Button type="submit" variant="primary" disabled={pending}>
+        {pending ? 'Saving…' : 'Save subjects'}
+      </Button>
       <p role="status" className={state?.ok === false ? 'text-small text-wrong' : 'text-small text-primary'}>
         {state?.message}
       </p>

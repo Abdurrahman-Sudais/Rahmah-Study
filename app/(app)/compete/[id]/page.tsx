@@ -7,7 +7,7 @@ import { explanationsFor } from '@/lib/explanations'
 import { Avatar } from '@/components/ui/Avatar'
 import { ButtonLink } from '@/components/ui/Button'
 import { cx } from '@/lib/cx'
-import { CHALLENGE, challengeLabel, challengeSeconds } from '@/lib/compete'
+import { CHALLENGE, challengeLabel, challengeSeconds, challengeSubjects } from '@/lib/compete'
 import type { Choice } from '@/lib/types'
 import { ChallengePlay } from './ChallengePlay'
 import { DeclineButton } from '../CompeteClient'
@@ -58,6 +58,9 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
         <h1 className="sr-only">Challenge: {subject}</h1>
         {head}
         <p className="mx-auto w-fit max-w-full rounded-full bg-mint px-3 py-1 text-center text-label text-primary break-words">{subject}</p>
+        {!iAmC && me?.subjects && challengeSubjects(c).some((s) => !me.subjects?.includes(s)) && (
+          <p className="-mt-3 text-center text-small text-muted">Not one of your subjects. You can decline if you like.</p>
+        )}
         <p className="text-center text-body text-muted break-words [overflow-wrap:anywhere]">You’ll see {iAmC ? 'their' : `${themName}’s`} score after your turn.</p>
         <ChallengePlay
           id={c.id}

@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { stateFor, winnerOf, type ChallengeRow, type Player } from '@/lib/compete-data'
-import { challengeLabel, XP, type BoardRow, type Period } from '@/lib/compete'
+import { challengeLabel, challengeSubjects, XP, type BoardRow, type Period } from '@/lib/compete'
 import { Avatar } from '@/components/ui/Avatar'
 import { ButtonLink } from '@/components/ui/Button'
 import { NeedsInternet } from '@/components/Offline'
@@ -34,6 +34,8 @@ export function CompeteView({
   const nameOf = (id: string) => players.get(id)?.name ?? 'A student'
   const other = (c: ChallengeRow) => (c.challenger === uid ? c.opponent : c.challenger)
   const badge = (id: string) => (champions.has(id) ? <VerifiedBadge /> : null)
+  // A challenge in a subject they don't take: they can see why it might be hard before they decide.
+  const notMine = (c: ChallengeRow) => Boolean(me?.subjects) && challengeSubjects(c).some((s) => !me?.subjects?.includes(s))
 
   const now = new Date()
   const yourTurn = challenges.filter((c) => stateFor(c, uid, now) === 'your-turn')
@@ -66,6 +68,7 @@ export function CompeteView({
                     </span>
                     <span className="truncate text-small text-muted">{c.challenger === uid ? 'Your challenge: play your turn' : 'challenged you'}</span>
                     <span className="mt-1 w-fit max-w-full rounded-full bg-mint px-2.5 py-0.5 text-caption text-primary break-words">{challengeLabel(c)}</span>
+                    {c.opponent === uid && notMine(c) && <span className="mt-1 text-caption text-muted">Not one of your subjects</span>}
                   </div>
                 </div>
                 <div className="flex shrink-0 justify-end gap-2">

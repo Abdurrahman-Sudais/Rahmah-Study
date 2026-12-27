@@ -11,11 +11,11 @@ import { cx } from '@/lib/cx'
 import { splitEvenly } from '@/lib/selection'
 import { clearTest, loadTest, saveTest, storedTestLabel, type StoredTest } from '@/lib/test-storage'
 import { buildOfflineTest, loadBank, newLocalId, refreshBank } from '@/lib/offline'
-import { MIX_SUBJECTS, orderSubjects, QUESTION_COUNTS, SUBJECT_LABEL, SUBJECTS, subjectsLabel, TIME_LIMITS_MIN, type Subject } from '@/lib/types'
+import { orderSubjects, QUESTION_COUNTS, SUBJECT_LABEL, SUBJECTS, subjectsLabel, TIME_LIMITS_MIN, type Subject } from '@/lib/types'
 
 const same = (a: readonly Subject[], b: readonly Subject[]) => a.length === b.length && a.every((s) => b.includes(s))
 
-export function SetupForm({ name, initialSubjects, counts }: { name: string; initialSubjects: Subject[]; counts: Record<Subject, number> }) {
+export function SetupForm({ name, initialSubjects, utme, counts }: { name: string; initialSubjects: Subject[]; utme: Subject[]; counts: Record<Subject, number> }) {
   const router = useRouter()
   const available = SUBJECTS.filter((s) => counts[s] > 0)
   const [subjects, setSubjects] = useState<Subject[]>(orderSubjects(initialSubjects.filter((s) => counts[s] > 0)))
@@ -32,9 +32,9 @@ export function SetupForm({ name, initialSubjects, counts }: { name: string; ini
   }, [])
 
   const toggle = (s: Subject) => setSubjects((cur) => orderSubjects(cur.includes(s) ? cur.filter((x) => x !== s) : [...cur, s]))
-  const utmeReady = MIX_SUBJECTS.every((s) => counts[s] > 0)
+  const utmeReady = utme.length > 1 && utme.every((s) => counts[s] > 0)
   const presets: { label: string; pick: Subject[] }[] = [
-    ...(utmeReady ? [{ label: 'UTME four', pick: [...MIX_SUBJECTS] }] : []),
+    ...(utmeReady ? [{ label: utme.length === 4 ? 'UTME four' : 'My subjects', pick: utme }] : []),
     ...(available.length > 1 ? [{ label: 'All', pick: available }] : []),
   ]
 

@@ -27,6 +27,11 @@ export function mySubjects(chosen: readonly string[] | null | undefined): Subjec
 export type Subject = (typeof SUBJECTS)[number]
 /** The four UTME subjects: the "UTME four" quick pick on Practise. */
 export const MIX_SUBJECTS = ['biology', 'physics', 'chemistry', 'english'] as const satisfies readonly Subject[]
+/** A student's own UTME four: English plus up to three of their other subjects; the science four if they haven't chosen. */
+export function utmeFour(chosen: readonly string[] | null | undefined): Subject[] {
+  const own = SUBJECTS.filter((s) => s !== 'english' && chosen?.includes(s))
+  return own.length ? orderSubjects(['english', ...own.slice(0, 3)]) : [...MIX_SUBJECTS]
+}
 /** How a test is saved: its one subject, or 'mix' for any test of two or more (by_subject says which). */
 export type TestSubject = Subject | 'mix'
 export const CHOICES = ['A', 'B', 'C', 'D'] as const

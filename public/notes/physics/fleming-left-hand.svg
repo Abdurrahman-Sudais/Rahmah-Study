@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Fleming's left-hand rule (motor effect)</text>
+  <line x1="300.0" y1="200.0" x2="300.0" y2="78.0" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <path d="M300.0 70.0 L294.6 82.0 L305.4 82.0 Z" fill="#c0392b" stroke="none"/>
+  <text x="312.0" y="84.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="bold">thuMb: Motion (force)</text>
+  <line x1="300.0" y1="200.0" x2="492.0" y2="200.0" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <path d="M500.0 200.0 L488.0 194.6 L488.0 205.4 Z" fill="#2563eb" stroke="none"/>
+  <text x="505.0" y="206.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">First finger:</text>
+  <text x="505.0" y="226.0" font-size="16" fill="#2563eb" text-anchor="start" font-weight="bold">Field (N to S)</text>
+  <line x1="300.0" y1="200.0" x2="206.6" y2="265.4" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M200.0 270.0 L212.9 267.5 L206.7 258.7 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="190.0" y="280.0" font-size="16" fill="#0f7a4a" text-anchor="end" font-weight="bold">seCond finger: Current</text>
+  <circle cx="300.0" cy="200.0" r="5" fill="#1f2937"/>
+  <text x="40.0" y="120.0" font-size="15" fill="#6b7280" text-anchor="start">All three at right angles</text>
+  <text x="40.0" y="141.0" font-size="15" fill="#6b7280" text-anchor="start">to each other.</text>
+</svg>

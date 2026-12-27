@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="460" fill="#ffffff"/>
+  <text x="320.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">The vacuum flask</text>
+  <rect x="70.0" y="90.0" width="160.0" height="340.0" rx="14" stroke="#1f2937" stroke-width="3" fill="#e5e7eb"/>
+  <path d="M90 110 L90 380 Q90 410 150 410 Q210 410 210 380 L210 110" stroke="#6b7280" stroke-width="3" fill="#ffffff"/>
+  <path d="M102 110 L102 375 Q102 398 150 398 Q198 398 198 375 L198 110" stroke="#6b7280" stroke-width="3" fill="#dbeafe"/>
+  <text x="150.0" y="300.0" font-size="15" fill="#2563eb" text-anchor="middle">hot drink</text>
+  <rect x="102.0" y="70.0" width="96.0" height="44.0" rx="6" stroke="#b7791f" stroke-width="2.5" fill="#fef3c7"/>
+  <text x="150.0" y="98.0" font-size="14" fill="#b7791f" text-anchor="middle" font-weight="bold">stopper</text>
+  <rect x="135.0" y="412.0" width="30.0" height="16.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#fef3c7"/>
+  <line x1="180.0" y1="84.0" x2="300.0" y2="80.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="308.0" y="76.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Cork or plastic stopper</text>
+  <text x="308.0" y="96.0" font-size="14" fill="#6b7280" text-anchor="start">cuts conduction, convection and evaporation</text>
+  <line x1="96.0" y1="180.0" x2="300.0" y2="160.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="308.0" y="156.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Vacuum between the glass walls</text>
+  <text x="308.0" y="176.0" font-size="14" fill="#6b7280" text-anchor="start">cuts conduction and convection</text>
+  <line x1="204.0" y1="240.0" x2="300.0" y2="240.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="308.0" y="236.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Silvered glass surfaces</text>
+  <text x="308.0" y="256.0" font-size="14" fill="#6b7280" text-anchor="start">reflect radiation back</text>
+  <line x1="225.0" y1="330.0" x2="300.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="308.0" y="316.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Outer case</text>
+  <text x="308.0" y="336.0" font-size="14" fill="#6b7280" text-anchor="start">protects the glass</text>
+  <line x1="162.0" y1="420.0" x2="300.0" y2="405.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="308.0" y="401.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Insulating support</text>
+  <text x="308.0" y="421.0" font-size="14" fill="#6b7280" text-anchor="start">cuts conduction</text>
+</svg>

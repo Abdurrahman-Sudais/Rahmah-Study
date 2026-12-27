@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <line x1="30.0" y1="380.0" x2="610.0" y2="380.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <text x="320.0" y="34.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">A 2 kg coconut falling 20 m: PE turns into KE</text>
+  <rect x="60.0" y="90.0" width="26.0" height="290.0" rx="0" stroke="#8b5a2b" stroke-width="2" fill="#d8b48a"/>
+  <circle cx="140.0" cy="100.0" r="14" stroke="#0f7a4a" stroke-width="2.5" fill="#e6f4ec"/>
+  <text x="170.0" y="92.0" font-size="15" fill="#1f2937" text-anchor="start">h = 20 m</text>
+  <text x="170.0" y="114.0" font-size="15" fill="#6b7280" text-anchor="start">v = 0</text>
+  <rect x="300.0" y="72.0" width="240.0" height="26.0" rx="0" stroke="#2563eb" stroke-width="0" fill="#dbeafe"/>
+  <rect x="300.0" y="72.0" width="240.0" height="26.0" rx="0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="420.0" y="90.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">PE 400 J</text>
+  <circle cx="140.0" cy="240.0" r="14" stroke="#0f7a4a" stroke-width="2.5" fill="#e6f4ec"/>
+  <text x="170.0" y="232.0" font-size="15" fill="#1f2937" text-anchor="start">h = 10 m</text>
+  <text x="170.0" y="254.0" font-size="15" fill="#6b7280" text-anchor="start">v = 14.1 m/s</text>
+  <rect x="300.0" y="212.0" width="120.0" height="26.0" rx="0" stroke="#2563eb" stroke-width="0" fill="#dbeafe"/>
+  <rect x="420.0" y="212.0" width="120.0" height="26.0" rx="0" stroke="#c0392b" stroke-width="0" fill="#fde2e2"/>
+  <rect x="300.0" y="212.0" width="240.0" height="26.0" rx="0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="360.0" y="230.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">PE 200 J</text>
+  <text x="480.0" y="230.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">KE 200 J</text>
+  <circle cx="140.0" cy="366.0" r="14" stroke="#0f7a4a" stroke-width="2.5" fill="#e6f4ec"/>
+  <text x="170.0" y="350.0" font-size="15" fill="#1f2937" text-anchor="start">h = 0 m</text>
+  <text x="170.0" y="370.0" font-size="15" fill="#6b7280" text-anchor="start">v = 20 m/s</text>
+  <rect x="300.0" y="316.0" width="240.0" height="26.0" rx="0" stroke="#c0392b" stroke-width="0" fill="#fde2e2"/>
+  <rect x="300.0" y="316.0" width="240.0" height="26.0" rx="0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="420.0" y="334.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">KE 400 J</text>
+  <line x1="110.0" y1="110.0" x2="110.0" y2="332.0" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M110.0 340.0 L115.4 328.0 L104.6 328.0 Z" fill="#6b7280" stroke="none"/>
+</svg>

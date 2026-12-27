@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <line x1="90.0" y1="330.0" x2="602.0" y2="330.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M610.0 330.0 L598.0 324.6 L598.0 335.4 Z" fill="#1f2937" stroke="none"/>
+  <line x1="90.0" y1="330.0" x2="90.0" y2="58.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M90.0 50.0 L84.6 62.0 L95.4 62.0 Z" fill="#1f2937" stroke="none"/>
+  <text x="350.0" y="372.0" font-size="17" fill="#1f2937" text-anchor="middle">Distance from the centre of the Earth, r</text>
+  <text x="50.0" y="190.0" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 50.0 190.0)">g</text>
+  <line x1="90.0" y1="330.0" x2="320.0" y2="90.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M320.0 90.0 L328.0 106.0 L336.1 120.4 L344.1 133.4 L352.2 145.3 L360.2 156.2 L368.3 166.1 L376.4 175.2 L384.4 183.5 L392.4 191.2 L400.5 198.3 L408.6 204.9 L416.6 211.0 L424.7 216.6 L432.7 221.9 L440.8 226.8 L448.8 231.4 L456.9 235.7 L464.9 239.7 L472.9 243.4 L481.0 247.0 L489.1 250.3 L497.1 253.4 L505.2 256.3 L513.2 259.1 L521.2 261.7 L529.3 264.2 L537.4 266.6 L545.4 268.8 L553.5 270.9 L561.5 272.9 L569.5 274.8 L577.6 276.6 L585.7 278.3 L593.7 280.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <line x1="320.0" y1="330.0" x2="320.0" y2="90.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <line x1="90.0" y1="90.0" x2="320.0" y2="90.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <text x="80.0" y="96.0" font-size="17" fill="#1f2937" text-anchor="end">g₀</text>
+  <text x="320.0" y="352.0" font-size="16" fill="#1f2937" text-anchor="middle">R (surface)</text>
+  <text x="82.0" y="352.0" font-size="16" fill="#1f2937" text-anchor="end">0</text>
+  <text x="215.0" y="290.0" font-size="16" fill="#1f2937" text-anchor="start">inside: g ∝ r</text>
+  <text x="410.0" y="170.0" font-size="16" fill="#1f2937" text-anchor="start">outside: g ∝ 1/r²</text>
+  <text x="350.0" y="30.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">How g changes with distance from the Earth's centre</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <circle cx="320.0" cy="220.0" r="145" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <circle cx="320" cy="220" r="60" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="320.0" y="206.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">Earth</text>
+  <circle cx="320.0" cy="220.0" r="4" fill="#1f2937"/>
+  <circle cx="320.0" cy="75.0" r="12" stroke="#1f2937" stroke-width="2" fill="#fef3c7"/>
+  <text x="338.0" y="65.0" font-size="15" fill="#1f2937" text-anchor="start">satellite</text>
+  <line x1="320.0" y1="89.0" x2="320.0" y2="135.0" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <path d="M320.0 143.0 L325.4 131.0 L314.6 131.0 Z" fill="#c0392b" stroke="none"/>
+  <text x="330.0" y="115.0" font-size="15" fill="#c0392b" text-anchor="start" font-weight="bold">gravity</text>
+  <text x="330.0" y="135.0" font-size="15" fill="#c0392b" text-anchor="start" font-weight="bold">F = GMm/r²</text>
+  <line x1="306.0" y1="75.0" x2="218.0" y2="75.0" stroke="#2563eb" stroke-width="3.5" fill="none"/>
+  <path d="M210.0 75.0 L222.0 80.4 L222.0 69.6 Z" fill="#2563eb" stroke="none"/>
+  <text x="202.0" y="81.0" font-size="17" fill="#2563eb" text-anchor="end" font-weight="bold">v</text>
+  <line x1="320.0" y1="220.0" x2="320.0" y2="365.0" stroke="#1f2937" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <text x="334.0" y="330.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" font-style="italic">r</text>
+  <text x="320.0" y="30.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Gravity provides the centripetal force for a satellite</text>
+</svg>

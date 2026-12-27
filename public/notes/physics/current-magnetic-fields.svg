@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Magnetic fields of electric currents</text>
+  <circle cx="140.0" cy="200.0" r="30" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M139.0 170.0 L150.0 174.9 L150.0 165.1 Z" fill="#2563eb" stroke="none"/>
+  <circle cx="140.0" cy="200.0" r="55" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M139.0 145.0 L150.0 149.9 L150.0 140.1 Z" fill="#2563eb" stroke="none"/>
+  <circle cx="140.0" cy="200.0" r="82" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M139.0 118.0 L150.0 123.0 L150.0 113.0 Z" fill="#2563eb" stroke="none"/>
+  <circle cx="140.0" cy="200.0" r="110" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M139.0 90.0 L150.0 95.0 L150.0 85.0 Z" fill="#2563eb" stroke="none"/>
+  <circle cx="140.0" cy="200.0" r="11" stroke="#1f2937" stroke-width="2.5" fill="#ffffff"/>
+  <circle cx="140.0" cy="200.0" r="4" fill="#1f2937"/>
+  <text x="140.0" y="345.0" font-size="15" fill="#1f2937" text-anchor="middle">straight wire, current out of page</text>
+  <text x="140.0" y="366.0" font-size="15" fill="#6b7280" text-anchor="middle">field lines anticlockwise</text>
+  <ellipse cx="350.0" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="372.5" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="395.0" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="417.5" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="440.0" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="462.5" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="485.0" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="507.5" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <ellipse cx="530.0" cy="200" rx="8" ry="40" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <line x1="300.0" y1="180.0" x2="580.0" y2="180.0" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M360.0 180.0 L349.0 175.1 L349.0 184.9 Z" fill="#2563eb" stroke="none"/>
+  <line x1="300.0" y1="200.0" x2="580.0" y2="200.0" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M360.0 200.0 L349.0 195.1 L349.0 204.9 Z" fill="#2563eb" stroke="none"/>
+  <line x1="300.0" y1="220.0" x2="580.0" y2="220.0" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M360.0 220.0 L349.0 215.1 L349.0 224.9 Z" fill="#2563eb" stroke="none"/>
+  <path d="M580 188 C630 130 520 130 440 130 C360 130 250 130 300 188" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M435.0 130.0 L446.0 134.9 L446.0 125.0 Z" fill="#2563eb" stroke="none"/>
+  <path d="M580 176 C630 98 520 98 440 98 C360 98 250 98 300 176" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M435.0 98.0 L446.0 103.0 L446.0 93.0 Z" fill="#2563eb" stroke="none"/>
+  <path d="M580 212 C630 270 520 270 440 270 C360 270 250 270 300 212" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M435.0 270.0 L446.0 274.9 L446.0 265.1 Z" fill="#2563eb" stroke="none"/>
+  <path d="M580 224 C630 302 520 302 440 302 C360 302 250 302 300 224" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M435.0 302.0 L446.0 306.9 L446.0 297.1 Z" fill="#2563eb" stroke="none"/>
+  <text x="288.0" y="206.0" font-size="20" fill="#2563eb" text-anchor="end" font-weight="bold">S</text>
+  <text x="592.0" y="206.0" font-size="20" fill="#c0392b" text-anchor="start" font-weight="bold">N</text>
+  <text x="440.0" y="345.0" font-size="15" fill="#1f2937" text-anchor="middle">solenoid: field like a bar magnet</text>
+  <text x="440.0" y="366.0" font-size="15" fill="#6b7280" text-anchor="middle">current direction gives the poles</text>
+</svg>

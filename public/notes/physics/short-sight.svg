@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Short sight and its correction</text>
+  <circle cx="420.0" cy="130.0" r="80" stroke="#1f2937" stroke-width="2.5" fill="#ffffff"/>
+  <ellipse cx="358" cy="130" rx="12" ry="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <path d="M476 72 A80 80 0 0 1 476 188" stroke="#c0392b" stroke-width="5" fill="none"/>
+  <text x="512.0" y="70.0" font-size="14" fill="#c0392b" text-anchor="start">retina</text>
+  <polyline points="200.0,100.0 358.0,100.0 450.0,130.0 496.0,145.0" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <path d="M284.5 100.0 L273.5 95.0 L273.5 105.0 Z" fill="#b7791f" stroke="none"/>
+  <path d="M409.2 116.7 L400.3 108.6 L397.2 118.0 Z" fill="#b7791f" stroke="none"/>
+  <path d="M478.2 139.2 L469.3 131.1 L466.2 140.5 Z" fill="#b7791f" stroke="none"/>
+  <polyline points="200.0,160.0 358.0,160.0 450.0,130.0 496.0,115.0" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <path d="M284.5 160.0 L273.5 155.1 L273.5 164.9 Z" fill="#b7791f" stroke="none"/>
+  <path d="M409.2 143.3 L397.2 142.0 L400.3 151.4 Z" fill="#b7791f" stroke="none"/>
+  <path d="M478.2 120.8 L466.2 119.5 L469.3 128.9 Z" fill="#b7791f" stroke="none"/>
+  <text x="30.0" y="90.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">Uncorrected:</text>
+  <text x="30.0" y="112.0" font-size="15" fill="#1f2937" text-anchor="start">image forms in</text>
+  <text x="30.0" y="132.0" font-size="15" fill="#1f2937" text-anchor="start">front of the retina</text>
+  <circle cx="420.0" cy="320.0" r="80" stroke="#1f2937" stroke-width="2.5" fill="#ffffff"/>
+  <ellipse cx="358" cy="320" rx="12" ry="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <path d="M476 262 A80 80 0 0 1 476 378" stroke="#c0392b" stroke-width="5" fill="none"/>
+  <text x="512.0" y="260.0" font-size="14" fill="#c0392b" text-anchor="start">retina</text>
+  <path d="M258 270 Q270 320 258 370 L282 370 Q270 320 282 270 Z" stroke="#2563eb" stroke-width="2.5" fill="#dbeafe"/>
+  <polyline points="190.0,298.0 270.0,298.0 358.0,285.9 500.0,320.0" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <path d="M235.5 298.0 L224.5 293.1 L224.5 302.9 Z" fill="#b7791f" stroke="none"/>
+  <path d="M319.4 291.2 L307.9 287.8 L309.2 297.6 Z" fill="#b7791f" stroke="none"/>
+  <path d="M434.3 304.2 L424.8 296.9 L422.5 306.5 Z" fill="#b7791f" stroke="none"/>
+  <polyline points="190.0,342.0 270.0,342.0 358.0,354.1 500.0,320.0" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <path d="M235.5 342.0 L224.5 337.1 L224.5 346.9 Z" fill="#b7791f" stroke="none"/>
+  <path d="M319.4 348.8 L309.2 342.4 L307.9 352.2 Z" fill="#b7791f" stroke="none"/>
+  <path d="M434.3 335.8 L422.5 333.5 L424.8 343.1 Z" fill="#b7791f" stroke="none"/>
+  <text x="30.0" y="280.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">Corrected with a</text>
+  <text x="30.0" y="302.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">diverging lens:</text>
+  <text x="30.0" y="322.0" font-size="15" fill="#1f2937" text-anchor="start">image on the retina</text>
+</svg>

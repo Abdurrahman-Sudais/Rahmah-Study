@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <line x1="20.0" y1="200.0" x2="620.0" y2="200.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M250 80 Q272 200 250 320 Q228 200 250 80 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="166.0" cy="200.0" r="5" fill="#1f2937"/>
+  <text x="166.0" y="224.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
+  <circle cx="334.0" cy="200.0" r="5" fill="#1f2937"/>
+  <text x="334.0" y="224.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
+  <circle cx="82.0" cy="200.0" r="5" fill="#1f2937"/>
+  <text x="82.0" y="224.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2F</text>
+  <circle cx="418.0" cy="200.0" r="5" fill="#1f2937"/>
+  <text x="418.0" y="224.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2F</text>
+  <line x1="124.0" y1="200.0" x2="124.0" y2="171.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M124.0 165.0 L118.6 177.0 L129.4 177.0 Z" fill="#0f7a4a" stroke="none"/>
+  <line x1="502.0" y1="200.0" x2="502.0" y2="264.0" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <path d="M502.0 270.0 L507.4 258.0 L496.6 258.0 Z" fill="#2563eb" stroke="none"/>
+  <text x="124.0" y="155.0" font-size="15" fill="#0f7a4a" text-anchor="middle">object</text>
+  <text x="502.0" y="292.0" font-size="15" fill="#2563eb" text-anchor="middle">real image</text>
+  <polyline points="124.0,165.0 250.0,165.0 502.0,270.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M192.5 165.0 L181.5 160.1 L181.5 169.9 Z" fill="#c0392b" stroke="none"/>
+  <path d="M381.1 219.6 L372.8 210.8 L369.0 220.0 Z" fill="#c0392b" stroke="none"/>
+  <polyline points="124.0,165.0 502.0,270.0" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <path d="M318.3 219.0 L309.0 211.3 L306.4 220.8 Z" fill="#b7791f" stroke="none"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Converging lens: object between F and 2F</text>
+  <text x="30.0" y="380.0" font-size="15" fill="#1f2937" text-anchor="start">Image beyond 2F: real, inverted, magnified (projector)</text>
+</svg>

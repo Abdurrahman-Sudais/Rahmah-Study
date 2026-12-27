@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Maximum kinetic energy of photoelectrons</text>
+  <line x1="120.0" y1="290.0" x2="572.0" y2="290.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M580.0 290.0 L568.0 284.6 L568.0 295.4 Z" fill="#1f2937" stroke="none"/>
+  <line x1="120.0" y1="290.0" x2="120.0" y2="68.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M120.0 60.0 L114.6 72.0 L125.4 72.0 Z" fill="#1f2937" stroke="none"/>
+  <text x="350.0" y="332.0" font-size="17" fill="#1f2937" text-anchor="middle">frequency of light, f</text>
+  <text x="80.0" y="175.0" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 80.0 175.0)">KEmax</text>
+  <line x1="250.0" y1="290.0" x2="560.0" y2="119.5" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <line x1="120.0" y1="361.5" x2="250.0" y2="290.0" stroke="#0f7a4a" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <circle cx="250.0" cy="290.0" r="6" fill="#c0392b"/>
+  <text x="250.0" y="314.0" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="bold">f₀</text>
+  <text x="112.0" y="366.5" font-size="17" fill="#c0392b" text-anchor="end" font-weight="bold">-W</text>
+  <text x="490.0" y="215.0" font-size="16" fill="#0f7a4a" text-anchor="middle" font-weight="bold">gradient = h</text>
+  <text x="250.0" y="120.0" font-size="15" fill="#6b7280" text-anchor="middle">no electrons below f₀,</text>
+  <text x="250.0" y="140.0" font-size="15" fill="#6b7280" text-anchor="middle">however bright the light</text>
+</svg>

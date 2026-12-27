@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Capillarity: water rises, mercury is depressed</text>
+  <rect x="42" y="280" width="256" height="50" fill="#dbeafe"/>
+  <path d="M40 250 L40 330 L300 330 L300 250" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="95.0" y="150" width="10" height="165" fill="#dbeafe"/>
+  <path d="M95.0 150 Q100 158.0 105.0 150" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <line x1="93.0" y1="90.0" x2="93.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="107.0" y1="90.0" x2="107.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <rect x="161.0" y="200" width="18" height="115" fill="#dbeafe"/>
+  <path d="M161.0 200 Q170 214.4 179.0 200" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <line x1="159.0" y1="90.0" x2="159.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="181.0" y1="90.0" x2="181.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <rect x="225.0" y="235" width="30" height="80" fill="#dbeafe"/>
+  <path d="M225.0 235 Q240 259.0 255.0 235" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <line x1="223.0" y1="90.0" x2="223.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="257.0" y1="90.0" x2="257.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="170.0" y="360.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Water: rises, concave meniscus</text>
+  <text x="170.0" y="76.0" font-size="14" fill="#6b7280" text-anchor="middle">narrowest tube, highest rise</text>
+  <rect x="362" y="280" width="236" height="50" fill="#cbd5e1"/>
+  <path d="M360 250 L360 330 L600 330 L600 250" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="415.0" y="312" width="10" height="3" fill="#cbd5e1"/>
+  <rect x="414.0" y="280" width="12" height="32" fill="#ffffff"/>
+  <path d="M415.0 312 Q420 304.0 425.0 312" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="413.0" y1="200.0" x2="413.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="427.0" y1="200.0" x2="427.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <rect x="471.0" y="300" width="18" height="15" fill="#cbd5e1"/>
+  <rect x="470.0" y="280" width="20" height="20" fill="#ffffff"/>
+  <path d="M471.0 300 Q480 285.6 489.0 300" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="469.0" y1="200.0" x2="469.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="491.0" y1="200.0" x2="491.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <rect x="530.0" y="292" width="30" height="23" fill="#cbd5e1"/>
+  <rect x="529.0" y="280" width="32" height="12" fill="#ffffff"/>
+  <path d="M530.0 292 Q545 268.0 560.0 292" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="528.0" y1="200.0" x2="528.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="562.0" y1="200.0" x2="562.0" y2="315.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="480.0" y="360.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Mercury: falls, convex meniscus</text>
+</svg>

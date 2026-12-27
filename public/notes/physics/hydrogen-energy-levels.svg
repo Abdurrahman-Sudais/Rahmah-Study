@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Energy levels of the hydrogen atom</text>
+  <line x1="150.0" y1="360.0" x2="470.0" y2="360.0" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="140.0" y="365.0" font-size="15" fill="#1f2937" text-anchor="end">n = 1</text>
+  <text x="480.0" y="365.0" font-size="15" fill="#1f2937" text-anchor="start">-13.60 eV</text>
+  <line x1="150.0" y1="142.5" x2="470.0" y2="142.5" stroke="#1f2937" stroke-width="2.2" fill="none"/>
+  <text x="140.0" y="147.5" font-size="15" fill="#1f2937" text-anchor="end">n = 2</text>
+  <text x="480.0" y="147.5" font-size="15" fill="#1f2937" text-anchor="start">-3.40 eV</text>
+  <line x1="150.0" y1="102.2" x2="470.0" y2="102.2" stroke="#1f2937" stroke-width="2.2" fill="none"/>
+  <text x="140.0" y="107.2" font-size="15" fill="#1f2937" text-anchor="end">n = 3</text>
+  <text x="480.0" y="107.2" font-size="15" fill="#1f2937" text-anchor="start">-1.51 eV</text>
+  <line x1="150.0" y1="88.1" x2="470.0" y2="88.1" stroke="#1f2937" stroke-width="2.2" fill="none"/>
+  <text x="140.0" y="93.1" font-size="15" fill="#1f2937" text-anchor="end">n = 4</text>
+  <text x="480.0" y="93.1" font-size="15" fill="#1f2937" text-anchor="start">-0.85 eV</text>
+  <line x1="150.0" y1="70.0" x2="470.0" y2="70.0" stroke="#6b7280" stroke-width="2.2" fill="none" stroke-dasharray="6 4"/>
+  <text x="140.0" y="75.0" font-size="15" fill="#1f2937" text-anchor="end">n = ∞</text>
+  <text x="480.0" y="75.0" font-size="15" fill="#1f2937" text-anchor="start">0 eV (ionised)</text>
+  <text x="310.0" y="386.0" font-size="15" fill="#6b7280" text-anchor="middle">ground state</text>
+  <line x1="220.0" y1="142.5" x2="220.0" y2="350.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M220.0 358.0 L225.4 346.0 L214.6 346.0 Z" fill="#c0392b" stroke="none"/>
+  <text x="228.0" y="251.2" font-size="15" fill="#c0392b" text-anchor="start" font-weight="bold">10.2 eV</text>
+  <line x1="330.0" y1="102.2" x2="330.0" y2="132.5" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <path d="M330.0 140.5 L335.4 128.5 L324.6 128.5 Z" fill="#b7791f" stroke="none"/>
+  <text x="338.0" y="128.3" font-size="15" fill="#b7791f" text-anchor="start" font-weight="bold">1.89 eV</text>
+  <line x1="420.0" y1="360.0" x2="420.0" y2="80.0" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <path d="M420.0 72.0 L414.6 84.0 L425.4 84.0 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="410.0" y="219.3" font-size="15" fill="#0f7a4a" text-anchor="end" font-weight="bold">ionisation</text>
+  <text x="410.0" y="238.3" font-size="15" fill="#0f7a4a" text-anchor="end" font-weight="bold">13.6 eV</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Dispersion of white light by a prism</text>
+  <polygon points="300.0,70.0 180.0,300.0 420.0,300.0" stroke="#2563eb" stroke-width="2.5" fill="#dbeafe"/>
+  <polyline points="40.0,240.0 240.0,185.0" stroke="#1f2937" stroke-width="3.5" fill="none"/>
+  <path d="M145.3 211.0 L133.4 209.2 L136.0 218.7 Z" fill="#1f2937" stroke="none"/>
+  <text x="40.0" y="266.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">white light</text>
+  <line x1="240.0" y1="185.0" x2="360.0" y2="185.0" stroke="#d62728" stroke-width="2" fill="none"/>
+  <line x1="360.0" y1="185.0" x2="560.0" y2="205.0" stroke="#d62728" stroke-width="2.5" fill="none"/>
+  <text x="566.0" y="210.0" font-size="14" fill="#d62728" text-anchor="start">red</text>
+  <line x1="240.0" y1="185.0" x2="364.7" y2="194.0" stroke="#ff7f0e" stroke-width="2" fill="none"/>
+  <line x1="364.7" y1="194.0" x2="560.0" y2="227.0" stroke="#ff7f0e" stroke-width="2.5" fill="none"/>
+  <text x="566.0" y="232.0" font-size="14" fill="#ff7f0e" text-anchor="start">orange</text>
+  <line x1="240.0" y1="185.0" x2="369.4" y2="203.0" stroke="#e6c200" stroke-width="2" fill="none"/>
+  <line x1="369.4" y1="203.0" x2="560.0" y2="249.0" stroke="#e6c200" stroke-width="2.5" fill="none"/>
+  <text x="566.0" y="254.0" font-size="14" fill="#e6c200" text-anchor="start">yellow</text>
+  <line x1="240.0" y1="185.0" x2="374.1" y2="212.0" stroke="#2ca02c" stroke-width="2" fill="none"/>
+  <line x1="374.1" y1="212.0" x2="560.0" y2="271.0" stroke="#2ca02c" stroke-width="2.5" fill="none"/>
+  <text x="566.0" y="276.0" font-size="14" fill="#2ca02c" text-anchor="start">green</text>
+  <line x1="240.0" y1="185.0" x2="378.8" y2="221.0" stroke="#1f77b4" stroke-width="2" fill="none"/>
+  <line x1="378.8" y1="221.0" x2="560.0" y2="293.0" stroke="#1f77b4" stroke-width="2.5" fill="none"/>
+  <text x="566.0" y="298.0" font-size="14" fill="#1f77b4" text-anchor="start">blue</text>
+  <line x1="240.0" y1="185.0" x2="383.5" y2="230.0" stroke="#4b0082" stroke-width="2" fill="none"/>
+  <line x1="383.5" y1="230.0" x2="560.0" y2="315.0" stroke="#4b0082" stroke-width="2.5" fill="none"/>
+  <text x="566.0" y="320.0" font-size="14" fill="#4b0082" text-anchor="start">indigo</text>
+  <line x1="240.0" y1="185.0" x2="388.2" y2="239.0" stroke="#8e44ad" stroke-width="2" fill="none"/>
+  <line x1="388.2" y1="239.0" x2="560.0" y2="337.0" stroke="#8e44ad" stroke-width="2.5" fill="none"/>
+  <text x="566.0" y="342.0" font-size="14" fill="#8e44ad" text-anchor="start">violet</text>
+  <text x="300.0" y="330.0" font-size="15" fill="#1f2937" text-anchor="middle">Violet is bent most, red least</text>
+</svg>

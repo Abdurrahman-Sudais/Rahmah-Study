@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <line x1="30.0" y1="320.0" x2="620.0" y2="320.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M60.0 320.0 L72.6 300.5 L85.1 282.0 L97.7 264.5 L110.2 248.0 L122.8 232.5 L135.3 218.0 L147.9 204.5 L160.5 192.0 L173.0 180.5 L185.6 170.0 L198.1 160.5 L210.7 152.0 L223.2 144.5 L235.8 138.0 L248.4 132.5 L260.9 128.0 L273.5 124.5 L286.0 122.0 L298.6 120.5 L311.1 120.0 L323.7 120.5 L336.3 122.0 L348.8 124.5 L361.4 128.0 L373.9 132.5 L386.5 138.0 L399.0 144.5 L411.6 152.0 L424.2 160.5 L436.7 170.0 L449.3 180.5 L461.8 192.0 L474.4 204.5 L487.0 218.0 L499.5 232.5 L512.1 248.0 L524.6 264.5 L537.2 282.0 L549.7 300.5 L562.3 320.0" stroke="#2563eb" stroke-width="3.5" fill="none"/>
+  <line x1="60.0" y1="320.0" x2="148.3" y2="269.0" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <path d="M155.3 265.0 L142.2 266.3 L147.6 275.7 Z" fill="#c0392b" stroke="none"/>
+  <text x="152.0" y="248.0" font-size="18" fill="#c0392b" text-anchor="start" font-weight="bold" font-style="italic">u</text>
+  <path d="M110 320 A50 50 0 0 0 103.3 295.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="116.0" y="312.0" font-size="17" fill="#1f2937" text-anchor="start">θ</text>
+  <line x1="311.1" y1="120.0" x2="311.1" y2="320.0" stroke="#6b7280" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <text x="321.1" y="226.0" font-size="16" fill="#1f2937" text-anchor="start">H (maximum height)</text>
+  <line x1="311.1" y1="120.0" x2="383.1" y2="120.0" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <path d="M391.1 120.0 L379.1 114.6 L379.1 125.4 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="399.1" y="126.0" font-size="15" fill="#0f7a4a" text-anchor="start">velocity is horizontal here</text>
+  <circle cx="311.1" cy="120.0" r="5" fill="#1f2937"/>
+  <line x1="60.0" y1="350.0" x2="562.3" y2="350.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <path d="M562.3 350.0 L552.3 345.5 L552.3 354.5 Z" fill="#1f2937" stroke="none"/>
+  <path d="M60.0 350.0 L70.0 354.5 L70.0 345.5 Z" fill="#1f2937" stroke="none"/>
+  <text x="311.1" y="372.0" font-size="16" fill="#1f2937" text-anchor="middle">R (range)</text>
+  <text x="320.0" y="34.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Path of a projectile: a parabola</text>
+</svg>

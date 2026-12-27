@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <line x1="30.0" y1="190.0" x2="610.0" y2="190.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <path d="M50.0 190.0 L54.0 181.6 L58.0 173.4 L62.0 165.3 L66.0 157.5 L70.0 150.0 L74.0 143.0 L78.0 136.5 L82.0 130.5 L86.0 125.3 L90.0 120.7 L94.0 116.9 L98.0 113.9 L102.0 111.7 L106.0 110.4 L110.0 110.0 L114.0 110.4 L118.0 111.7 L122.0 113.9 L126.0 116.9 L130.0 120.7 L134.0 125.3 L138.0 130.5 L142.0 136.5 L146.0 143.0 L150.0 150.0 L154.0 157.5 L158.0 165.3 L162.0 173.4 L166.0 181.6 L170.0 190.0 L174.0 198.4 L178.0 206.6 L182.0 214.7 L186.0 222.5 L190.0 230.0 L194.0 237.0 L198.0 243.5 L202.0 249.5 L206.0 254.7 L210.0 259.3 L214.0 263.1 L218.0 266.1 L222.0 268.3 L226.0 269.6 L230.0 270.0 L234.0 269.6 L238.0 268.3 L242.0 266.1 L246.0 263.1 L250.0 259.3 L254.0 254.7 L258.0 249.5 L262.0 243.5 L266.0 237.0 L270.0 230.0 L274.0 222.5 L278.0 214.7 L282.0 206.6 L286.0 198.4 L290.0 190.0 L294.0 181.6 L298.0 173.4 L302.0 165.3 L306.0 157.5 L310.0 150.0 L314.0 143.0 L318.0 136.5 L322.0 130.5 L326.0 125.3 L330.0 120.7 L334.0 116.9 L338.0 113.9 L342.0 111.7 L346.0 110.4 L350.0 110.0 L354.0 110.4 L358.0 111.7 L362.0 113.9 L366.0 116.9 L370.0 120.7 L374.0 125.3 L378.0 130.5 L382.0 136.5 L386.0 143.0 L390.0 150.0 L394.0 157.5 L398.0 165.3 L402.0 173.4 L406.0 181.6 L410.0 190.0 L414.0 198.4 L418.0 206.6 L422.0 214.7 L426.0 222.5 L430.0 230.0 L434.0 237.0 L438.0 243.5 L442.0 249.5 L446.0 254.7 L450.0 259.3 L454.0 263.1 L458.0 266.1 L462.0 268.3 L466.0 269.6 L470.0 270.0 L474.0 269.6 L478.0 268.3 L482.0 266.1 L486.0 263.1 L490.0 259.3 L494.0 254.7 L498.0 249.5 L502.0 243.5 L506.0 237.0 L510.0 230.0 L514.0 222.5 L518.0 214.7 L522.0 206.6 L526.0 198.4 L530.0 190.0 L534.0 181.6 L538.0 173.4 L542.0 165.3 L546.0 157.5 L550.0 150.0 L554.0 143.0 L558.0 136.5 L562.0 130.5 L566.0 125.3 L570.0 120.7 L574.0 116.9 L578.0 113.9 L582.0 111.7 L586.0 110.4 L590.0 110.0" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <line x1="110.0" y1="84.0" x2="350.0" y2="84.0" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <path d="M110.0 84.0 L120.0 88.5 L120.0 79.5 Z" fill="#c0392b" stroke="none"/>
+  <path d="M350.0 84.0 L340.0 79.5 L340.0 88.5 Z" fill="#c0392b" stroke="none"/>
+  <line x1="110.0" y1="76.0" x2="110.0" y2="104.0" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+  <line x1="350.0" y1="76.0" x2="350.0" y2="104.0" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+  <text x="230.0" y="74.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="bold">wavelength λ</text>
+  <line x1="350.0" y1="190.0" x2="350.0" y2="110.0" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <path d="M350.0 110.0 L345.5 120.0 L354.5 120.0 Z" fill="#0f7a4a" stroke="none"/>
+  <path d="M350.0 190.0 L354.5 180.0 L345.5 180.0 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="360.0" y="156.0" font-size="16" fill="#0f7a4a" text-anchor="start" font-weight="bold">amplitude A</text>
+  <text x="110.0" y="136.0" font-size="15" fill="#1f2937" text-anchor="middle">crest</text>
+  <text x="230.0" y="296.0" font-size="15" fill="#1f2937" text-anchor="middle">trough</text>
+  <text x="36.0" y="212.0" font-size="14" fill="#6b7280" text-anchor="start">rest position</text>
+  <line x1="440.0" y1="330.0" x2="572.0" y2="330.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M580.0 330.0 L568.0 324.6 L568.0 335.4 Z" fill="#1f2937" stroke="none"/>
+  <text x="430.0" y="336.0" font-size="15" fill="#1f2937" text-anchor="end">direction of travel</text>
+  <text x="320.0" y="26.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">A transverse wave</text>
+</svg>

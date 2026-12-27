@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Critical angle and total internal reflection</text>
+  <rect x="25" y="260" width="180" height="90" fill="#dbeafe"/>
+  <line x1="20.0" y1="260.0" x2="210.0" y2="260.0" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <line x1="115.0" y1="180.0" x2="115.0" y2="350.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <polyline points="72.5,333.6 115.0,260.0 197.5,187.2" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M96.5 292.0 L86.7 299.1 L95.3 304.0 Z" fill="#c0392b" stroke="none"/>
+  <path d="M160.4 220.0 L148.9 223.5 L155.4 231.0 Z" fill="#c0392b" stroke="none"/>
+  <polyline points="115.0,260.0 145.0,312.0" stroke="#c0392b" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+  <text x="115.0" y="80.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">i less than C</text>
+  <text x="103.0" y="310.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+  <text x="115.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+  <rect x="230" y="260" width="180" height="90" fill="#dbeafe"/>
+  <line x1="225.0" y1="260.0" x2="415.0" y2="260.0" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <line x1="320.0" y1="180.0" x2="320.0" y2="350.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <polyline points="263.3,323.4 320.0,260.0 415.0,258.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M295.3 287.6 L284.3 292.5 L291.7 299.1 Z" fill="#c0392b" stroke="none"/>
+  <path d="M373.0 258.9 L361.9 254.2 L362.1 264.1 Z" fill="#c0392b" stroke="none"/>
+  <text x="328.0" y="248.0" font-size="14" fill="#c0392b" text-anchor="start">r = 90°</text>
+  <text x="320.0" y="80.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">i = C</text>
+  <text x="308.0" y="310.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+  <text x="320.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+  <rect x="435" y="260" width="180" height="90" fill="#dbeafe"/>
+  <line x1="430.0" y1="260.0" x2="620.0" y2="260.0" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <line x1="525.0" y1="180.0" x2="525.0" y2="350.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <polyline points="451.4,302.5 525.0,260.0 598.6,302.5" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M493.0 278.5 L481.0 279.7 L485.9 288.3 Z" fill="#c0392b" stroke="none"/>
+  <path d="M566.6 284.0 L559.5 274.2 L554.6 282.8 Z" fill="#c0392b" stroke="none"/>
+  <text x="525.0" y="80.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">i greater than C</text>
+  <text x="513.0" y="310.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+  <text x="525.0" y="372.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+  <text x="115.0" y="104.0" font-size="15" fill="#6b7280" text-anchor="middle">refracts out</text>
+  <text x="320.0" y="104.0" font-size="15" fill="#6b7280" text-anchor="middle">grazes the surface</text>
+  <text x="525.0" y="104.0" font-size="15" fill="#6b7280" text-anchor="middle">totally reflected</text>
+  <text x="30.0" y="245.0" font-size="15" fill="#1f2937" text-anchor="start">air</text>
+  <text x="30.0" y="340.0" font-size="15" fill="#2563eb" text-anchor="start">glass</text>
+</svg>

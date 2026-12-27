@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="260" fill="#ffffff"/>
+  <text x="320.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Clinical thermometer</text>
+  <path d="M70 110 Q40 110 40 130 Q40 150 70 150 L600 150 Q620 150 620 130 Q620 110 600 110 Z" stroke="#1f2937" stroke-width="2.5" fill="#f8fafc"/>
+  <ellipse cx="80" cy="130" rx="34" ry="16" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+  <line x1="114.0" y1="130.0" x2="136.0" y2="130.0" stroke="#9ca3af" stroke-width="5" fill="none"/>
+  <path d="M136 124 L146 129 L146 131 L136 136" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="146.0" y1="130.0" x2="380.0" y2="130.0" stroke="#9ca3af" stroke-width="3" fill="none"/>
+  <line x1="200.0" y1="110.0" x2="200.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="200.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">35</text>
+  <line x1="255.0" y1="110.0" x2="255.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="255.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">36</text>
+  <line x1="310.0" y1="110.0" x2="310.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="310.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">37</text>
+  <line x1="365.0" y1="110.0" x2="365.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="365.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">38</text>
+  <line x1="420.0" y1="110.0" x2="420.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="420.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">39</text>
+  <line x1="475.0" y1="110.0" x2="475.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="475.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">40</text>
+  <line x1="530.0" y1="110.0" x2="530.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="530.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">41</text>
+  <line x1="585.0" y1="110.0" x2="585.0" y2="122.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="585.0" y="104.0" font-size="14" fill="#1f2937" text-anchor="middle">42</text>
+  <text x="80.0" y="186.0" font-size="15" fill="#1f2937" text-anchor="middle">bulb (mercury)</text>
+  <line x1="170.0" y1="200.0" x2="145.4" y2="147.2" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M142.0 140.0 L142.2 153.2 L152.0 148.6 Z" fill="#c0392b" stroke="none"/>
+  <text x="176.0" y="214.0" font-size="15" fill="#c0392b" text-anchor="start">constriction: stops the mercury flowing back</text>
+  <text x="380.0" y="240.0" font-size="15" fill="#6b7280" text-anchor="middle">range about 35 °C to 42 °C; normal body temperature 37 °C</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <rect x="30" y="140" width="300" height="40" fill="#e8d5b0"/>
+  <rect x="330" y="150" width="280" height="30" fill="#dbeafe"/>
+  <text x="180.0" y="166.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">land</text>
+  <text x="470.0" y="172.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">sea</text>
+  <text x="30.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">Sea breeze (daytime): land is warmer</text>
+  <line x1="180.0" y1="130.0" x2="180.0" y2="68.0" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M180.0 60.0 L174.6 72.0 L185.4 72.0 Z" fill="#c0392b" stroke="none"/>
+  <text x="190.0" y="90.0" font-size="14" fill="#c0392b" text-anchor="start">warm air rises</text>
+  <line x1="470.0" y1="60.0" x2="470.0" y2="122.0" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M470.0 130.0 L475.4 118.0 L464.6 118.0 Z" fill="#2563eb" stroke="none"/>
+  <text x="480.0" y="90.0" font-size="14" fill="#2563eb" text-anchor="start">cool air sinks</text>
+  <line x1="220.0" y1="52.0" x2="422.0" y2="52.0" stroke="#6b7280" stroke-width="2.5" fill="none"/>
+  <path d="M430.0 52.0 L418.0 46.6 L418.0 57.4 Z" fill="#6b7280" stroke="none"/>
+  <line x1="430.0" y1="132.0" x2="228.0" y2="132.0" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M220.0 132.0 L232.0 137.4 L232.0 126.6 Z" fill="#2563eb" stroke="none"/>
+  <text x="325.0" y="122.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">breeze</text>
+  <rect x="30" y="350" width="300" height="40" fill="#e8d5b0"/>
+  <rect x="330" y="360" width="280" height="30" fill="#dbeafe"/>
+  <text x="180.0" y="376.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">land</text>
+  <text x="470.0" y="382.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">sea</text>
+  <text x="30.0" y="240.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">Land breeze (night): sea is warmer</text>
+  <line x1="470.0" y1="340.0" x2="470.0" y2="278.0" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M470.0 270.0 L464.6 282.0 L475.4 282.0 Z" fill="#c0392b" stroke="none"/>
+  <text x="480.0" y="300.0" font-size="14" fill="#c0392b" text-anchor="start">warm air rises</text>
+  <line x1="180.0" y1="270.0" x2="180.0" y2="332.0" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M180.0 340.0 L185.4 328.0 L174.6 328.0 Z" fill="#2563eb" stroke="none"/>
+  <text x="190.0" y="300.0" font-size="14" fill="#2563eb" text-anchor="start">cool air sinks</text>
+  <line x1="430.0" y1="262.0" x2="228.0" y2="262.0" stroke="#6b7280" stroke-width="2.5" fill="none"/>
+  <path d="M220.0 262.0 L232.0 267.4 L232.0 256.6 Z" fill="#6b7280" stroke="none"/>
+  <line x1="220.0" y1="342.0" x2="422.0" y2="342.0" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M430.0 342.0 L418.0 336.6 L418.0 347.4 Z" fill="#2563eb" stroke="none"/>
+  <text x="325.0" y="332.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">breeze</text>
+</svg>

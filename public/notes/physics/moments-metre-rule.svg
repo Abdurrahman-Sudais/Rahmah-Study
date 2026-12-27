@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <rect x="50.0" y="140.0" width="540.0" height="20.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#fef3c7"/>
+  <line x1="50.0" y1="140.0" x2="50.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="50.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">0</text>
+  <line x1="104.0" y1="140.0" x2="104.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="104.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">10</text>
+  <line x1="158.0" y1="140.0" x2="158.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="158.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">20</text>
+  <line x1="212.0" y1="140.0" x2="212.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="212.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">30</text>
+  <line x1="266.0" y1="140.0" x2="266.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="266.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">40</text>
+  <line x1="320.0" y1="140.0" x2="320.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="320.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">50</text>
+  <line x1="374.0" y1="140.0" x2="374.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="374.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">60</text>
+  <line x1="428.0" y1="140.0" x2="428.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="428.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">70</text>
+  <line x1="482.0" y1="140.0" x2="482.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="482.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">80</text>
+  <line x1="536.0" y1="140.0" x2="536.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="536.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">90</text>
+  <line x1="590.0" y1="140.0" x2="590.0" y2="148.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="590.0" y="134.0" font-size="14" fill="#6b7280" text-anchor="middle">100</text>
+  <polygon points="320.0,160.0 298.0,200.0 342.0,200.0" stroke="#1f2937" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="320.0" y="222.0" font-size="15" fill="#1f2937" text-anchor="middle">pivot</text>
+  <line x1="104.0" y1="160.0" x2="104.0" y2="190.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <rect x="80.0" y="190.0" width="48.0" height="36.0" rx="0" stroke="#c0392b" stroke-width="2.5" fill="#fde2e2"/>
+  <text x="104.0" y="214.0" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="bold">3 N</text>
+  <line x1="428.0" y1="160.0" x2="428.0" y2="190.0" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <rect x="404.0" y="190.0" width="48.0" height="36.0" rx="0" stroke="#2563eb" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="428.0" y="214.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">6 N</text>
+  <line x1="104.0" y1="260.0" x2="320.0" y2="260.0" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <path d="M104.0 260.0 L114.0 264.5 L114.0 255.5 Z" fill="#c0392b" stroke="none"/>
+  <path d="M320.0 260.0 L310.0 255.5 L310.0 264.5 Z" fill="#c0392b" stroke="none"/>
+  <text x="212.0" y="282.0" font-size="16" fill="#c0392b" text-anchor="middle">40 cm</text>
+  <line x1="320.0" y1="260.0" x2="428.0" y2="260.0" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M428.0 260.0 L418.0 255.5 L418.0 264.5 Z" fill="#2563eb" stroke="none"/>
+  <path d="M320.0 260.0 L330.0 264.5 L330.0 255.5 Z" fill="#2563eb" stroke="none"/>
+  <text x="374.0" y="282.0" font-size="16" fill="#2563eb" text-anchor="middle">20 cm</text>
+  <text x="320.0" y="40.0" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="bold">Anticlockwise moment = 3 × 40 = 120 N cm</text>
+  <text x="320.0" y="68.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">Clockwise moment = 6 × 20 = 120 N cm</text>
+</svg>

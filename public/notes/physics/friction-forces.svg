@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <rect x="30" y="240" width="580" height="16" fill="#e5e7eb"/>
+  <line x1="30.0" y1="240.0" x2="610.0" y2="240.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <rect x="250.0" y="150.0" width="140.0" height="90.0" rx="0" stroke="#1f2937" stroke-width="2.5" fill="#fef3c7"/>
+  <text x="320.0" y="201.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">box</text>
+  <line x1="390.0" y1="195.0" x2="512.0" y2="195.0" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <path d="M520.0 195.0 L508.0 189.6 L508.0 200.4 Z" fill="#2563eb" stroke="none"/>
+  <text x="525.0" y="201.0" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">Pull P</text>
+  <line x1="250.0" y1="226.0" x2="138.0" y2="226.0" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <path d="M130.0 226.0 L142.0 231.4 L142.0 220.6 Z" fill="#c0392b" stroke="none"/>
+  <text x="124.0" y="232.0" font-size="17" fill="#c0392b" text-anchor="end" font-weight="bold">Friction F</text>
+  <line x1="320.0" y1="240.0" x2="320.0" y2="322.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M320.0 330.0 L325.4 318.0 L314.6 318.0 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="330.0" y="320.0" font-size="17" fill="#0f7a4a" text-anchor="start" font-weight="bold">Weight W = mg</text>
+  <line x1="320.0" y1="150.0" x2="320.0" y2="78.0" stroke="#b7791f" stroke-width="4" fill="none"/>
+  <path d="M320.0 70.0 L314.6 82.0 L325.4 82.0 Z" fill="#b7791f" stroke="none"/>
+  <text x="330.0" y="88.0" font-size="17" fill="#b7791f" text-anchor="start" font-weight="bold">Normal reaction R</text>
+  <text x="320.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Forces on a box pulled along a rough floor</text>
+</svg>

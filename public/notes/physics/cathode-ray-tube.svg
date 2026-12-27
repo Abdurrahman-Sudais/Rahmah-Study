@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="350" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">The cathode ray oscilloscope tube</text>
+  <path d="M40 130 L240 130 L560 70 L560 290 L240 230 L40 230 Z" stroke="#1f2937" stroke-width="2.5" fill="#f8fafc"/>
+  <path d="M60 150 L80 160 L60 170 L80 180 L60 190 L80 200 L60 210" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <rect x="95.0" y="150.0" width="12.0" height="60.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#9ca3af"/>
+  <rect x="125.0" y="150.0" width="10.0" height="20.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#6b7280"/>
+  <rect x="125.0" y="190.0" width="10.0" height="20.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#6b7280"/>
+  <rect x="160.0" y="145.0" width="30.0" height="22.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#d1d5db"/>
+  <rect x="160.0" y="193.0" width="30.0" height="22.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#d1d5db"/>
+  <line x1="220.0" y1="158.0" x2="270.0" y2="158.0" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <line x1="220.0" y1="202.0" x2="270.0" y2="202.0" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="300" y="140" width="50" height="60" fill="#e5e7eb" stroke="#1f2937" stroke-width="2" stroke-dasharray="5 3"/>
+  <polyline points="107.0,180.0 270.0,180.0 420.0,150.0 560.0,125.0" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <path d="M194.0 180.0 L183.0 175.1 L183.0 184.9 Z" fill="#0f7a4a" stroke="none"/>
+  <path d="M350.4 163.9 L338.6 161.2 L340.6 170.9 Z" fill="#0f7a4a" stroke="none"/>
+  <path d="M495.4 136.5 L483.7 133.6 L485.5 143.3 Z" fill="#0f7a4a" stroke="none"/>
+  <line x1="558.0" y1="70.0" x2="558.0" y2="290.0" stroke="#0f7a4a" stroke-width="6" fill="none"/>
+  <circle cx="556.0" cy="125.0" r="6" fill="#0f7a4a"/>
+  <line x1="70.0" y1="150.0" x2="70.0" y2="100.0" stroke="#6b7280" stroke-width="1.2" fill="none"/>
+  <text x="70.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="middle">heater</text>
+  <line x1="101.0" y1="150.0" x2="140.0" y2="80.0" stroke="#6b7280" stroke-width="1.2" fill="none"/>
+  <text x="140.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="middle">cathode</text>
+  <line x1="175.0" y1="215.0" x2="150.0" y2="270.0" stroke="#6b7280" stroke-width="1.2" fill="none"/>
+  <text x="150.0" y="288.0" font-size="15" fill="#1f2937" text-anchor="middle">anodes</text>
+  <line x1="245.0" y1="202.0" x2="250.0" y2="300.0" stroke="#6b7280" stroke-width="1.2" fill="none"/>
+  <text x="250.0" y="318.0" font-size="15" fill="#1f2937" text-anchor="middle">Y-plates</text>
+  <line x1="330.0" y1="140.0" x2="360.0" y2="95.0" stroke="#6b7280" stroke-width="1.2" fill="none"/>
+  <text x="360.0" y="89.0" font-size="15" fill="#1f2937" text-anchor="middle">X-plates (one each side of the beam)</text>
+  <line x1="560.0" y1="250.0" x2="560.0" y2="320.0" stroke="#6b7280" stroke-width="1.2" fill="none"/>
+  <text x="560.0" y="338.0" font-size="15" fill="#1f2937" text-anchor="middle">fluorescent screen</text>
+  <text x="400.0" y="220.0" font-size="15" fill="#0f7a4a" text-anchor="middle">electron beam</text>
+</svg>

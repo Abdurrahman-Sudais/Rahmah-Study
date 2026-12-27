@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">The impedance triangle</text>
+  <polygon points="160.0,260.0 400.0,260.0 400.0,80.0" stroke="#1f2937" stroke-width="2.5" fill="#e6f4ec"/>
+  <line x1="160.0" y1="260.0" x2="400.0" y2="260.0" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <line x1="400.0" y1="260.0" x2="400.0" y2="80.0" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <line x1="160.0" y1="260.0" x2="400.0" y2="80.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <text x="280.0" y="290.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">R = 30 Ω</text>
+  <text x="412.0" y="170.0" font-size="17" fill="#c0392b" text-anchor="start" font-weight="bold">XL - XC = 40 Ω</text>
+  <text x="255.0" y="155.0" font-size="17" fill="#0f7a4a" text-anchor="end" font-weight="bold">Z = 50 Ω</text>
+  <path d="M205 260 A45 45 0 0 0 196 233" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="214.0" y="248.0" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">φ</text>
+  <rect x="384.0" y="244.0" width="16.0" height="16.0" rx="0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="560.0" y="100.0" font-size="15" fill="#6b7280" text-anchor="end">Z² = R² + (XL - XC)²</text>
+  <text x="560.0" y="122.0" font-size="15" fill="#6b7280" text-anchor="end">cos φ = R/Z</text>
+</svg>

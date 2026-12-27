@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Penetrating power of alpha, beta and gamma</text>
+  <rect x="40.0" y="90.0" width="60.0" height="180.0" rx="0" stroke="#1f2937" stroke-width="2.5" fill="#fef3c7"/>
+  <text x="70.0" y="296.0" font-size="15" fill="#1f2937" text-anchor="middle">source</text>
+  <rect x="230.0" y="70.0" width="8.0" height="220.0" rx="0" stroke="#1f2937" stroke-width="1.5" fill="#ffffff"/>
+  <text x="234.0" y="310.0" font-size="15" fill="#1f2937" text-anchor="middle">paper</text>
+  <rect x="350.0" y="70.0" width="18.0" height="220.0" rx="0" stroke="#1f2937" stroke-width="1.5" fill="#cbd5e1"/>
+  <text x="359.0" y="310.0" font-size="15" fill="#1f2937" text-anchor="middle">aluminium (few mm)</text>
+  <rect x="490.0" y="70.0" width="50.0" height="220.0" rx="0" stroke="#1f2937" stroke-width="1.5" fill="#6b7280"/>
+  <text x="515.0" y="310.0" font-size="15" fill="#1f2937" text-anchor="middle">thick lead</text>
+  <line x1="102.0" y1="120.0" x2="218.0" y2="120.0" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M226.0 120.0 L214.0 114.6 L214.0 125.4 Z" fill="#c0392b" stroke="none"/>
+  <text x="150.0" y="110.0" font-size="20" fill="#c0392b" text-anchor="middle" font-weight="bold">α</text>
+  <line x1="102.0" y1="180.0" x2="338.0" y2="180.0" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M346.0 180.0 L334.0 174.6 L334.0 185.4 Z" fill="#2563eb" stroke="none"/>
+  <text x="150.0" y="170.0" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">β</text>
+  <line x1="102.0" y1="240.0" x2="492.0" y2="240.0" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <line x1="540.0" y1="240.0" x2="600.0" y2="240.0" stroke="#0f7a4a" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+  <text x="150.0" y="230.0" font-size="20" fill="#0f7a4a" text-anchor="middle" font-weight="bold">γ</text>
+  <text x="630.0" y="266.0" font-size="15" fill="#0f7a4a" text-anchor="end">weakened</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <line x1="90.0" y1="350.0" x2="602.0" y2="350.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M610.0 350.0 L598.0 344.6 L598.0 355.4 Z" fill="#1f2937" stroke="none"/>
+  <line x1="90.0" y1="350.0" x2="90.0" y2="58.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M90.0 50.0 L84.6 62.0 L95.4 62.0 Z" fill="#1f2937" stroke="none"/>
+  <text x="350.0" y="392.0" font-size="17" fill="#1f2937" text-anchor="middle">Time (heat supplied)</text>
+  <text x="50.0" y="200.0" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 50.0 200.0)">Temperature (°C)</text>
+  <polyline points="90.0,350.0 150.0,308.0 240.0,308.0 360.0,98.0 540.0,98.0 590.0,60.2" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <line x1="90.0" y1="308.0" x2="150.0" y2="308.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <text x="80.0" y="314.0" font-size="16" fill="#1f2937" text-anchor="end">0</text>
+  <line x1="90.0" y1="98.0" x2="360.0" y2="98.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <text x="80.0" y="104.0" font-size="16" fill="#1f2937" text-anchor="end">100</text>
+  <text x="80.0" y="356.0" font-size="16" fill="#1f2937" text-anchor="end">-20</text>
+  <text x="195.0" y="296.0" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">melting</text>
+  <text x="195.0" y="332.0" font-size="14" fill="#1f2937" text-anchor="middle">ice + water</text>
+  <text x="450.0" y="86.0" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">boiling</text>
+  <text x="450.0" y="122.0" font-size="14" fill="#1f2937" text-anchor="middle">water + steam</text>
+  <text x="106.0" y="321.6" font-size="14" fill="#1f2937" text-anchor="start">ice</text>
+  <text x="318.0" y="207.0" font-size="14" fill="#1f2937" text-anchor="start">water warms</text>
+  <text x="615.0" y="124.0" font-size="14" fill="#1f2937" text-anchor="middle">steam</text>
+  <text x="350.0" y="28.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Heating curve of water: flat parts are changes of state</text>
+  <text x="350.0" y="390.0" font-size="14" fill="#1f2937" text-anchor="start"></text>
+  <text x="450.0" y="158.0" font-size="15" fill="#0f7a4a" text-anchor="middle">Q = mL (temperature constant)</text>
+  <text x="318.0" y="229.0" font-size="15" fill="#2563eb" text-anchor="start">Q = mcΔθ on the</text>
+  <text x="318.0" y="249.0" font-size="15" fill="#2563eb" text-anchor="start">sloping parts</text>
+</svg>

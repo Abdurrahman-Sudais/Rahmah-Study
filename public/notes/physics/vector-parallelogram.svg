@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <line x1="240.0" y1="320.0" x2="365.0" y2="103.5" stroke="#6b7280" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+  <line x1="215.0" y1="103.5" x2="365.0" y2="103.5" stroke="#6b7280" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+  <line x1="90.0" y1="320.0" x2="232.0" y2="320.0" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <path d="M240.0 320.0 L228.0 314.6 L228.0 325.4 Z" fill="#2563eb" stroke="none"/>
+  <line x1="90.0" y1="320.0" x2="211.0" y2="110.4" stroke="#b7791f" stroke-width="4" fill="none"/>
+  <path d="M215.0 103.5 L204.3 111.2 L213.7 116.6 Z" fill="#b7791f" stroke="none"/>
+  <line x1="90.0" y1="320.0" x2="358.7" y2="108.4" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M365.0 103.5 L352.2 106.7 L358.9 115.2 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="165.0" y="350.0" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">A = 3 N</text>
+  <text x="134.5" y="211.7" font-size="18" fill="#b7791f" text-anchor="end" font-weight="bold">B = 5 N</text>
+  <text x="381.0" y="109.5" font-size="18" fill="#0f7a4a" text-anchor="start" font-weight="bold">R = 7 N</text>
+  <path d="M130 320 A40 40 0 0 0 110.0 285.4" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="138.0" y="306.0" font-size="16" fill="#1f2937" text-anchor="start">60°</text>
+  <text x="330.0" y="36.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Parallelogram law: the diagonal is the resultant</text>
+  <text x="610.0" y="330.0" font-size="17" fill="#1f2937" text-anchor="end">R² = A² + B² + 2AB cos θ</text>
+</svg>

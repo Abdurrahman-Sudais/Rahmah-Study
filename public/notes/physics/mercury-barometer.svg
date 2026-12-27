@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <text x="320.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">A simple mercury barometer</text>
+  <path d="M150 330 L150 400 L370 400 L370 330" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="152.0" y="350.0" width="216.0" height="48.0" rx="0" stroke="none" stroke-width="0" fill="#cbd5e1"/>
+  <line x1="150.0" y1="350.0" x2="370.0" y2="350.0" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <rect x="247.0" y="120.0" width="26.0" height="262.0" rx="0" stroke="none" stroke-width="0" fill="#cbd5e1"/>
+  <path d="M245 382 L245 70 Q260 56 275 70 L275 382" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="290.0" y="96.0" font-size="15" fill="#1f2937" text-anchor="start">Torricellian vacuum</text>
+  <line x1="286.0" y1="92.0" x2="266.0" y2="96.0" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <line x1="255.0" y1="120.0" x2="470.0" y2="120.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <line x1="370.0" y1="350.0" x2="470.0" y2="350.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <line x1="450.0" y1="126.0" x2="450.0" y2="344.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M450.0 120.0 L445.1 131.0 L454.9 131.0 Z" fill="#c0392b" stroke="none"/>
+  <path d="M450.0 350.0 L454.9 339.0 L445.1 339.0 Z" fill="#c0392b" stroke="none"/>
+  <text x="462.0" y="232.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="bold">h = 760 mm</text>
+  <text x="462.0" y="254.0" font-size="15" fill="#c0392b" text-anchor="start">at sea level</text>
+  <text x="140.0" y="380.0" font-size="15" fill="#1f2937" text-anchor="end">mercury</text>
+  <line x1="190.0" y1="290.0" x2="190.0" y2="337.0" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M190.0 345.0 L195.4 333.0 L184.6 333.0 Z" fill="#2563eb" stroke="none"/>
+  <line x1="335.0" y1="290.0" x2="335.0" y2="337.0" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <path d="M335.0 345.0 L340.4 333.0 L329.6 333.0 Z" fill="#2563eb" stroke="none"/>
+  <text x="190.0" y="280.0" font-size="15" fill="#2563eb" text-anchor="middle">air pressure</text>
+  <text x="335.0" y="280.0" font-size="15" fill="#2563eb" text-anchor="middle">air pressure</text>
+</svg>

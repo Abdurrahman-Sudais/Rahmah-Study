@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <line x1="90.0" y1="350.0" x2="602.0" y2="350.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M610.0 350.0 L598.0 344.6 L598.0 355.4 Z" fill="#1f2937" stroke="none"/>
+  <line x1="90.0" y1="350.0" x2="90.0" y2="58.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M90.0 50.0 L84.6 62.0 L95.4 62.0 Z" fill="#1f2937" stroke="none"/>
+  <text x="350.0" y="392.0" font-size="17" fill="#1f2937" text-anchor="middle">Extension</text>
+  <text x="50.0" y="200.0" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 50.0 200.0)">Load (force)</text>
+  <path d="M90 350 L260 170 Q300 125 330 112 Q350 118 370 120 Q470 80 560 105" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <circle cx="260.0" cy="170.0" r="6" fill="#1f2937"/>
+  <text x="274.0" y="192.0" font-size="15" fill="#1f2937" text-anchor="start">P: proportional limit</text>
+  <circle cx="330.0" cy="112.0" r="6" fill="#1f2937"/>
+  <text x="330.0" y="94.0" font-size="15" fill="#1f2937" text-anchor="end">E: elastic limit</text>
+  <circle cx="370.0" cy="120.0" r="6" fill="#1f2937"/>
+  <text x="380.0" y="150.0" font-size="15" fill="#1f2937" text-anchor="start">Y: yield point</text>
+  <circle cx="560.0" cy="105.0" r="6" fill="#1f2937"/>
+  <text x="560.0" y="87.0" font-size="15" fill="#1f2937" text-anchor="middle">B: breaking point</text>
+  <text x="150.0" y="300.0" font-size="15" fill="#2563eb" text-anchor="start">O to P: straight line,</text>
+  <text x="150.0" y="320.0" font-size="15" fill="#2563eb" text-anchor="start">Hooke's law obeyed</text>
+  <text x="82.0" y="372.0" font-size="16" fill="#1f2937" text-anchor="end">O</text>
+  <text x="470.0" y="200.0" font-size="15" fill="#c0392b" text-anchor="middle">plastic region:</text>
+  <text x="470.0" y="220.0" font-size="15" fill="#c0392b" text-anchor="middle">permanent stretch</text>
+  <text x="350.0" y="30.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Load against extension for a metal wire</text>
+</svg>

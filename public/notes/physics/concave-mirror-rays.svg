@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <line x1="30.0" y1="200.0" x2="610.0" y2="200.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <path d="M566 60 Q594 200 566 340" stroke="#1f2937" stroke-width="4" fill="none"/>
+  <circle cx="440.0" cy="200.0" r="5" fill="#1f2937"/>
+  <text x="440.0" y="224.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
+  <circle cx="300.0" cy="200.0" r="5" fill="#1f2937"/>
+  <text x="300.0" y="224.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+  <text x="590.0" y="224.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">P</text>
+  <line x1="370.0" y1="200.0" x2="370.0" y2="166.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M370.0 160.0 L364.6 172.0 L375.4 172.0 Z" fill="#0f7a4a" stroke="none"/>
+  <line x1="160.0" y1="200.0" x2="160.0" y2="274.0" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <path d="M160.0 280.0 L165.4 268.0 L154.6 268.0 Z" fill="#2563eb" stroke="none"/>
+  <text x="370.0" y="150.0" font-size="15" fill="#0f7a4a" text-anchor="middle">object</text>
+  <text x="160.0" y="302.0" font-size="15" fill="#2563eb" text-anchor="middle">real image</text>
+  <polyline points="370.0,160.0 580.0,160.0 160.0,280.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M480.5 160.0 L469.5 155.1 L469.5 164.9 Z" fill="#c0392b" stroke="none"/>
+  <path d="M364.7 221.5 L376.6 223.2 L373.9 213.7 Z" fill="#c0392b" stroke="none"/>
+  <polyline points="370.0,160.0 580.0,280.0 160.0,280.0" stroke="#b7791f" stroke-width="2.5" fill="none"/>
+  <path d="M479.8 222.7 L472.7 213.0 L467.8 221.6 Z" fill="#b7791f" stroke="none"/>
+  <path d="M364.5 280.0 L375.5 284.9 L375.5 275.1 Z" fill="#b7791f" stroke="none"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Concave mirror: object between C and F</text>
+  <text x="40.0" y="370.0" font-size="15" fill="#1f2937" text-anchor="start">Image beyond C: real, inverted, magnified</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <line x1="100.0" y1="320.0" x2="592.0" y2="320.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M600.0 320.0 L588.0 314.6 L588.0 325.4 Z" fill="#1f2937" stroke="none"/>
+  <line x1="100.0" y1="320.0" x2="100.0" y2="58.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M100.0 50.0 L94.6 62.0 L105.4 62.0 Z" fill="#1f2937" stroke="none"/>
+  <text x="350.0" y="362.0" font-size="17" fill="#1f2937" text-anchor="middle">Temperature (°C)</text>
+  <text x="60.0" y="185.0" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 60.0 185.0)">Density</text>
+  <path d="M100.0 153.6 L104.6 150.5 L109.2 147.5 L113.8 144.6 L118.4 141.8 L123.0 139.0 L127.6 136.3 L132.2 133.7 L136.8 131.2 L141.4 128.8 L146.0 126.4 L150.6 124.1 L155.2 121.9 L159.8 119.8 L164.4 117.7 L169.0 115.7 L173.6 113.8 L178.2 112.0 L182.8 110.2 L187.4 108.6 L192.0 107.0 L196.6 105.5 L201.2 104.0 L205.8 102.7 L210.4 101.4 L215.0 100.2 L219.6 99.0 L224.2 98.0 L228.8 97.0 L233.4 96.1 L238.0 95.3 L242.6 94.6 L247.2 93.9 L251.8 93.3 L256.4 92.8 L261.0 92.4 L265.6 92.1 L270.2 91.8 L274.8 91.6 L279.4 91.5 L284.0 91.4 L288.6 91.5 L293.2 91.6 L297.8 91.8 L302.4 92.1 L307.0 92.4 L311.6 92.8 L316.2 93.3 L320.8 93.9 L325.4 94.6 L330.0 95.3 L334.6 96.1 L339.2 97.0 L343.8 98.0 L348.4 99.0 L353.0 100.2 L357.6 101.4 L362.2 102.7 L366.8 104.0 L371.4 105.5 L376.0 107.0 L380.6 108.6 L385.2 110.2 L389.8 112.0 L394.4 113.8 L399.0 115.7 L403.6 117.7 L408.2 119.8 L412.8 121.9 L417.4 124.1 L422.0 126.4 L426.6 128.8 L431.2 131.2 L435.8 133.7 L440.4 136.3 L445.0 139.0 L449.6 141.8 L454.2 144.6 L458.8 147.5 L463.4 150.5 L468.0 153.6 L472.6 156.7 L477.2 160.0 L481.8 163.3 L486.4 166.7 L491.0 170.1 L495.6 173.7 L500.2 177.3 L504.8 181.0 L509.4 184.7 L514.0 188.6 L518.6 192.5 L523.2 196.5 L527.8 200.6 L532.4 204.7 L537.0 209.0 L541.6 213.3 L546.2 217.7 L550.8 222.1 L555.4 226.7 L560.0 231.3" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="100.0" y="342.0" font-size="16" fill="#1f2937" text-anchor="middle">0</text>
+  <text x="192.0" y="342.0" font-size="16" fill="#1f2937" text-anchor="middle">2</text>
+  <text x="284.0" y="342.0" font-size="16" fill="#1f2937" text-anchor="middle">4</text>
+  <text x="376.0" y="342.0" font-size="16" fill="#1f2937" text-anchor="middle">6</text>
+  <text x="468.0" y="342.0" font-size="16" fill="#1f2937" text-anchor="middle">8</text>
+  <text x="560.0" y="342.0" font-size="16" fill="#1f2937" text-anchor="middle">10</text>
+  <line x1="284.0" y1="91.4" x2="284.0" y2="320.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <circle cx="284.0" cy="91.4" r="6" fill="#1f2937"/>
+  <text x="284.0" y="75.4" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">greatest density at 4 °C</text>
+  <text x="113.8" y="187.6" font-size="15" fill="#c0392b" text-anchor="start">expands as it</text>
+  <text x="113.8" y="207.6" font-size="15" fill="#c0392b" text-anchor="start">cools below 4 °C</text>
+  <text x="350.0" y="28.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Density of water near its freezing point</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">E.m.f., internal resistance and terminal p.d.</text>
+  <rect x="220.0" y="60.0" width="200.0" height="70.0" rx="6" stroke="#6b7280" stroke-width="1.5" fill="#fef3c7"/>
+  <text x="320.0" y="150.0" font-size="15" fill="#6b7280" text-anchor="middle">the cell</text>
+  <polyline points="120.0,95.0 254.0,95.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="254.0" y1="75.0" x2="254.0" y2="115.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="270.0" y1="84.0" x2="270.0" y2="106.0" stroke="#1f2937" stroke-width="6" fill="none"/>
+  <text x="262.0" y="126.0" font-size="15" fill="#1f2937" text-anchor="middle">E</text>
+  <polyline points="270.0,95.0 305.0,95.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <rect x="315.0" y="84.0" width="60.0" height="22.0" rx="0" stroke="#b7791f" stroke-width="2.5" fill="#ffffff"/>
+  <text x="345.0" y="79.0" font-size="15" fill="#b7791f" text-anchor="middle">r</text>
+  <polyline points="375.0,95.0 520.0,95.0 520.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="120.0" y1="95.0" x2="120.0" y2="270.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <polyline points="120.0,270.0 280.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <rect x="280.0" y="259.0" width="80.0" height="22.0" rx="0" stroke="#1f2937" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="320.0" y="305.0" font-size="15" fill="#1f2937" text-anchor="middle">external resistor R</text>
+  <polyline points="360.0,270.0 520.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="254.0" y1="95.0" x2="254.0" y2="95.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <rect x="504.0" y="160.0" width="32.0" height="32.0" rx="0" stroke="#ffffff" stroke-width="0" fill="#ffffff"/>
+  <circle cx="520.0" cy="180.0" r="16" stroke="#1f2937" stroke-width="2.5" fill="#ffffff"/>
+  <text x="520.0" y="186.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+  <text x="545.0" y="186.0" font-size="15" fill="#1f2937" text-anchor="start">current I</text>
+  <polyline points="240.0,270.0 240.0,215.0 300.0,215.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <polyline points="340.0,215.0 400.0,215.0 400.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <circle cx="240.0" cy="270.0" r="4.5" fill="#1f2937"/>
+  <circle cx="400.0" cy="270.0" r="4.5" fill="#1f2937"/>
+  <circle cx="320.0" cy="215.0" r="16" stroke="#1f2937" stroke-width="2.5" fill="#ffffff"/>
+  <text x="320.0" y="221.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">V</text>
+  <text x="320.0" y="190.0" font-size="15" fill="#2563eb" text-anchor="middle">terminal p.d. V = IR</text>
+  <text x="110.0" y="190.0" font-size="17" fill="#0f7a4a" text-anchor="end" font-weight="bold">E = V + Ir</text>
+</svg>

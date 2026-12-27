@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320.0" y="30.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Hydraulic press: pressure is passed on equally</text>
+  <path d="M120 160 L170 160 L170 280 L380 280 L380 200 L560 200 L560 330 L120 330 Z" fill="#dbeafe" stroke="none"/>
+  <path d="M120 100 L120 330 L560 330 L560 150 M380 150 L380 280 L170 280 L170 100" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="116.0" y="150.0" width="58.0" height="10.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#6b7280"/>
+  <rect x="376.0" y="190.0" width="188.0" height="10.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#6b7280"/>
+  <line x1="145.0" y1="80.0" x2="145.0" y2="138.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M145.0 146.0 L150.4 134.0 L139.6 134.0 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="155.0" y="96.0" font-size="16" fill="#0f7a4a" text-anchor="start" font-weight="bold">F₁ (effort)</text>
+  <line x1="470.0" y1="186.0" x2="470.0" y2="118.0" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <path d="M470.0 110.0 L464.6 122.0 L475.4 122.0 Z" fill="#c0392b" stroke="none"/>
+  <text x="482.0" y="120.0" font-size="16" fill="#c0392b" text-anchor="start" font-weight="bold">F₂ (load)</text>
+  <text x="145.0" y="360.0" font-size="15" fill="#1f2937" text-anchor="middle">small piston, area A₁</text>
+  <text x="470.0" y="360.0" font-size="15" fill="#1f2937" text-anchor="middle">large piston, area A₂</text>
+  <text x="275.0" y="310.0" font-size="15" fill="#2563eb" text-anchor="middle">liquid (oil)</text>
+  <text x="300.0" y="180.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">F₁/A₁ = F₂/A₂</text>
+</svg>

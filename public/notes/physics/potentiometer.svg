@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Comparing e.m.f.s with a potentiometer</text>
+  <polyline points="90.0,90.0 302.0,90.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="302.0" y1="70.0" x2="302.0" y2="110.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="318.0" y1="79.0" x2="318.0" y2="101.0" stroke="#1f2937" stroke-width="6" fill="none"/>
+  <text x="310.0" y="62.0" font-size="15" fill="#1f2937" text-anchor="middle">driver cell</text>
+  <polyline points="318.0,90.0 550.0,90.0 550.0,170.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="90.0" y1="90.0" x2="90.0" y2="170.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="90.0" y1="170.0" x2="550.0" y2="170.0" stroke="#b7791f" stroke-width="4" fill="none"/>
+  <text x="80.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+  <text x="560.0" y="195.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+  <polyline points="90.0,170.0 90.0,270.0 202.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="202.0" y1="250.0" x2="202.0" y2="290.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="218.0" y1="259.0" x2="218.0" y2="281.0" stroke="#1f2937" stroke-width="6" fill="none"/>
+  <text x="210.0" y="242.0" font-size="15" fill="#1f2937" text-anchor="middle">cell E₁ or E₂</text>
+  <polyline points="218.0,270.0 300.0,270.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <circle cx="316.0" cy="270.0" r="16" stroke="#1f2937" stroke-width="2.5" fill="#ffffff"/>
+  <text x="316.0" y="276.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">G</text>
+  <polyline points="332.0,270.0 380.0,270.0 380.0,220.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <polygon points="372.0,220.0 388.0,220.0 380.0,172.0" stroke="#1f2937" stroke-width="2" fill="#fef3c7"/>
+  <text x="398.0" y="214.0" font-size="15" fill="#1f2937" text-anchor="start">jockey</text>
+  <line x1="90.0" y1="140.0" x2="380.0" y2="140.0" stroke="#0f7a4a" stroke-width="1.8" fill="none"/>
+  <path d="M90.0 140.0 L100.0 144.5 L100.0 135.5 Z" fill="#0f7a4a" stroke="none"/>
+  <path d="M380.0 140.0 L370.0 135.5 L370.0 144.5 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="235.0" y="130.0" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">balance length l</text>
+  <text x="320.0" y="312.0" font-size="15" fill="#6b7280" text-anchor="middle">at balance G reads zero, so no current is drawn from the test cell</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">A resistor in series with a parallel pair</text>
+  <polyline points="100.0,80.0 312.0,80.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="312.0" y1="60.0" x2="312.0" y2="100.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="328.0" y1="69.0" x2="328.0" y2="91.0" stroke="#1f2937" stroke-width="6" fill="none"/>
+  <text x="320.0" y="52.0" font-size="15" fill="#1f2937" text-anchor="middle">12 V</text>
+  <polyline points="328.0,80.0 540.0,80.0 540.0,200.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="100.0" y1="80.0" x2="100.0" y2="200.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <polyline points="100.0,200.0 160.0,200.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <rect x="160.0" y="189.0" width="80.0" height="22.0" rx="0" stroke="#1f2937" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="200.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="middle">4 Ω</text>
+  <polyline points="240.0,200.0 330.0,200.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <circle cx="330.0" cy="200.0" r="4.5" fill="#1f2937"/>
+  <circle cx="470.0" cy="200.0" r="4.5" fill="#1f2937"/>
+  <polyline points="330.0,200.0 330.0,150.0 360.0,150.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <polyline points="440.0,150.0 470.0,150.0 470.0,200.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <rect x="360.0" y="139.0" width="80.0" height="22.0" rx="0" stroke="#1f2937" stroke-width="2.5" fill="#e6f4ec"/>
+  <text x="400.0" y="132.0" font-size="15" fill="#1f2937" text-anchor="middle">6 Ω</text>
+  <polyline points="330.0,200.0 330.0,250.0 360.0,250.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <polyline points="440.0,250.0 470.0,250.0 470.0,200.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <rect x="360.0" y="239.0" width="80.0" height="22.0" rx="0" stroke="#1f2937" stroke-width="2.5" fill="#e6f4ec"/>
+  <text x="400.0" y="286.0" font-size="15" fill="#1f2937" text-anchor="middle">3 Ω</text>
+  <polyline points="470.0,200.0 540.0,200.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="130.0" y1="215.0" x2="142.0" y2="215.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M150.0 215.0 L138.0 209.6 L138.0 220.4 Z" fill="#c0392b" stroke="none"/>
+  <text x="140.0" y="240.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">2 A</text>
+  <text x="400.0" y="122.0" font-size="15" fill="#1f2937" text-anchor="start"></text>
+  <text x="505.0" y="140.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">0.67 A</text>
+  <line x1="470.0" y1="150.0" x2="470.0" y2="150.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <text x="505.0" y="272.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">1.33 A</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <line x1="70.0" y1="300.0" x2="282.0" y2="300.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M290.0 300.0 L278.0 294.6 L278.0 305.4 Z" fill="#1f2937" stroke="none"/>
+  <line x1="70.0" y1="300.0" x2="70.0" y2="78.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M70.0 70.0 L64.6 82.0 L75.4 82.0 Z" fill="#1f2937" stroke="none"/>
+  <text x="180.0" y="342.0" font-size="17" fill="#1f2937" text-anchor="middle">Volume V</text>
+  <text x="30.0" y="185.0" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 30.0 185.0)">Pressure P</text>
+  <path d="M90.0 100.0 L94.0 123.5 L98.0 142.1 L102.0 157.1 L106.0 169.6 L110.0 180.0 L114.0 188.9 L118.0 196.6 L122.0 203.2 L126.0 209.1 L130.0 214.3 L134.0 218.9 L138.0 223.1 L142.0 226.8 L146.0 230.2 L150.0 233.3 L154.0 236.2 L158.0 238.8 L162.0 241.2 L166.0 243.4 L170.0 245.5 L174.0 247.4 L178.0 249.2 L182.0 250.8 L186.0 252.4 L190.0 253.8 L194.0 255.2 L198.0 256.5 L202.0 257.7 L206.0 258.9 L210.0 260.0 L214.0 261.0 L218.0 262.0 L222.0 263.0 L226.0 263.9 L230.0 264.7 L234.0 265.5 L238.0 266.3 L242.0 267.0 L246.0 267.7 L250.0 268.4 L254.0 269.1 L258.0 269.7 L262.0 270.3 L266.0 270.9 L270.0 271.4 L274.0 272.0 L278.0 272.5" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <text x="180.0" y="50.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Boyle's law (constant T)</text>
+  <text x="200.0" y="200.0" font-size="15" fill="#0f7a4a" text-anchor="start">PV = constant</text>
+  <line x1="340.0" y1="300.0" x2="620.0" y2="300.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M628.0 300.0 L616.0 294.6 L616.0 305.4 Z" fill="#1f2937" stroke="none"/>
+  <line x1="460.0" y1="300.0" x2="460.0" y2="78.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M460.0 70.0 L454.6 82.0 L465.4 82.0 Z" fill="#1f2937" stroke="none"/>
+  <text x="450.0" y="190.0" font-size="17" fill="#1f2937" text-anchor="end">V</text>
+  <line x1="350.0" y1="300.0" x2="460.0" y2="240.0" stroke="#0f7a4a" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <line x1="460.0" y1="240.0" x2="600.0" y2="150.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <circle cx="350.0" cy="300.0" r="6" fill="#c0392b"/>
+  <text x="350.0" y="324.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">-273 °C</text>
+  <text x="460.0" y="324.0" font-size="15" fill="#1f2937" text-anchor="middle">0 °C</text>
+  <text x="500.0" y="346.0" font-size="16" fill="#1f2937" text-anchor="middle">Temperature θ (°C)</text>
+  <text x="490.0" y="50.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Charles' law (constant P)</text>
+  <text x="580.0" y="252.0" font-size="15" fill="#0f7a4a" text-anchor="middle">V ∝ T (kelvin)</text>
+</svg>

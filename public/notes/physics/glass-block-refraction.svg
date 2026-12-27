@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="470" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Refraction through a rectangular glass block</text>
+  <rect x="150.0" y="180.0" width="300.0" height="140.0" rx="0" stroke="#2563eb" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="440.0" y="308.0" font-size="15" fill="#2563eb" text-anchor="end">glass</text>
+  <polyline points="120.0,70.0 230.0,180.0 304.8,320.0 414.8,430.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M178.9 128.9 L174.6 117.6 L167.6 124.6 Z" fill="#c0392b" stroke="none"/>
+  <path d="M270.0 254.9 L269.2 242.8 L260.5 247.5 Z" fill="#c0392b" stroke="none"/>
+  <path d="M363.7 378.9 L359.4 367.6 L352.4 374.6 Z" fill="#c0392b" stroke="none"/>
+  <line x1="230.0" y1="120.0" x2="230.0" y2="240.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <line x1="304.8" y1="260.0" x2="304.8" y2="380.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5"/>
+  <text x="204.0" y="144.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" font-style="italic">i</text>
+  <text x="246.0" y="230.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" font-style="italic">r</text>
+  <text x="328.8" y="366.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" font-style="italic">e</text>
+  <text x="138.0" y="74.0" font-size="15" fill="#1f2937" text-anchor="start">incident ray</text>
+  <text x="404.8" y="434.0" font-size="15" fill="#1f2937" text-anchor="end">emergent ray</text>
+  <text x="234.0" y="116.0" font-size="14" fill="#6b7280" text-anchor="middle">normal</text>
+  <line x1="230.0" y1="180.0" x2="490.0" y2="440.0" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="4 5"/>
+  <text x="470.0" y="200.0" font-size="15" fill="#1f2937" text-anchor="start">Bends towards the</text>
+  <text x="470.0" y="220.0" font-size="15" fill="#1f2937" text-anchor="start">normal going in,</text>
+  <text x="470.0" y="240.0" font-size="15" fill="#1f2937" text-anchor="start">away from it coming</text>
+  <text x="470.0" y="260.0" font-size="15" fill="#1f2937" text-anchor="start">out. The emergent ray</text>
+  <text x="470.0" y="280.0" font-size="15" fill="#1f2937" text-anchor="start">is parallel to the</text>
+  <text x="470.0" y="300.0" font-size="15" fill="#1f2937" text-anchor="start">incident ray (e = i).</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Copper plating by electrolysis</text>
+  <polyline points="200.0,140.0 200.0,70.0 308.0,70.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="312.0" y1="50.0" x2="312.0" y2="90.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="328.0" y1="59.0" x2="328.0" y2="81.0" stroke="#1f2937" stroke-width="6" fill="none"/>
+  <polyline points="328.0,70.0 440.0,70.0 440.0,140.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <text x="300.0" y="58.0" font-size="18" fill="#c0392b" text-anchor="end" font-weight="bold">+</text>
+  <text x="340.0" y="58.0" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">−</text>
+  <path d="M130 150 L130 360 L510 360 L510 150" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="132" y="190" width="376" height="168" fill="#dbeafe"/>
+  <line x1="132.0" y1="190.0" x2="508.0" y2="190.0" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+  <rect x="188.0" y="140.0" width="24.0" height="190.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#d08c5a"/>
+  <rect x="428.0" y="140.0" width="24.0" height="190.0" rx="0" stroke="#1f2937" stroke-width="2" fill="#d1d5db"/>
+  <rect x="424" y="200" width="4" height="130" fill="#d08c5a"/><rect x="452" y="200" width="4" height="130" fill="#d08c5a"/>
+  <text x="200.0" y="125.0" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">anode (+)</text>
+  <text x="440.0" y="125.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">cathode (−)</text>
+  <text x="200.0" y="380.0" font-size="15" fill="#1f2937" text-anchor="middle">copper plate</text>
+  <text x="440.0" y="380.0" font-size="15" fill="#1f2937" text-anchor="middle">object to be plated</text>
+  <circle cx="290.0" cy="230.0" r="14" stroke="#c0392b" stroke-width="2" fill="#fde2e2"/>
+  <text x="290.0" y="235.0" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="bold">Cu²⁺</text>
+  <line x1="308.0" y1="230.0" x2="372.0" y2="230.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M380.0 230.0 L368.0 224.6 L368.0 235.4 Z" fill="#c0392b" stroke="none"/>
+  <circle cx="290.0" cy="290.0" r="14" stroke="#c0392b" stroke-width="2" fill="#fde2e2"/>
+  <text x="290.0" y="295.0" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="bold">Cu²⁺</text>
+  <line x1="308.0" y1="290.0" x2="372.0" y2="290.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M380.0 290.0 L368.0 284.6 L368.0 295.4 Z" fill="#c0392b" stroke="none"/>
+  <circle cx="330.0" cy="260.0" r="15" stroke="#2563eb" stroke-width="2" fill="#ffffff"/>
+  <text x="330.0" y="265.0" font-size="11" fill="#2563eb" text-anchor="middle" font-weight="bold">SO₄²⁻</text>
+  <line x1="312.0" y1="260.0" x2="253.0" y2="260.0" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <path d="M245.0 260.0 L257.0 265.4 L257.0 254.6 Z" fill="#2563eb" stroke="none"/>
+  <text x="320.0" y="345.0" font-size="15" fill="#1f2937" text-anchor="middle">copper(II) sulphate solution</text>
+</svg>

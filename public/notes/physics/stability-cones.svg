@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <line x1="30.0" y1="230.0" x2="610.0" y2="230.0" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <polygon points="70.0,230.0 170.0,230.0 120.0,100.0" stroke="#1f2937" stroke-width="2.5" fill="#dbeafe"/>
+  <circle cx="120.0" cy="198.0" r="6" fill="#c0392b"/>
+  <polygon points="270.0,100.0 370.0,100.0 320.0,230.0" stroke="#1f2937" stroke-width="2.5" fill="#dbeafe"/>
+  <circle cx="320.0" cy="132.0" r="6" fill="#c0392b"/>
+  <polygon points="445.0,230.0 584.3,230.0 548.4,136.7" stroke="#1f2937" stroke-width="2.5" fill="#dbeafe"/>
+  <circle cx="536.0" cy="195.0" r="6" fill="#c0392b"/>
+  <text x="120.0" y="264.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Stable</text>
+  <text x="120.0" y="288.0" font-size="15" fill="#6b7280" text-anchor="middle">on its base</text>
+  <text x="320.0" y="264.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Unstable</text>
+  <text x="320.0" y="288.0" font-size="15" fill="#6b7280" text-anchor="middle">on its tip</text>
+  <text x="510.0" y="264.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Neutral</text>
+  <text x="510.0" y="288.0" font-size="15" fill="#6b7280" text-anchor="middle">on its side</text>
+  <circle cx="160.0" cy="40.0" r="6" fill="#c0392b"/>
+  <text x="172.0" y="46.0" font-size="15" fill="#1f2937" text-anchor="start">= centre of gravity</text>
+</svg>

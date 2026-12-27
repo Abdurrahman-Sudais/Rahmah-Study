@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="320.0" y="28.0" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Image in a plane mirror</text>
+  <line x1="330.0" y1="60.0" x2="330.0" y2="340.0" stroke="#1f2937" stroke-width="4" fill="none"/>
+  <line x1="330.0" y1="66.0" x2="342.0" y2="56.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="80.0" x2="342.0" y2="70.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="94.0" x2="342.0" y2="84.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="108.0" x2="342.0" y2="98.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="122.0" x2="342.0" y2="112.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="136.0" x2="342.0" y2="126.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="150.0" x2="342.0" y2="140.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="164.0" x2="342.0" y2="154.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="178.0" x2="342.0" y2="168.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="192.0" x2="342.0" y2="182.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="206.0" x2="342.0" y2="196.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="220.0" x2="342.0" y2="210.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="234.0" x2="342.0" y2="224.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="248.0" x2="342.0" y2="238.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="262.0" x2="342.0" y2="252.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="276.0" x2="342.0" y2="266.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="290.0" x2="342.0" y2="280.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="304.0" x2="342.0" y2="294.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="318.0" x2="342.0" y2="308.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="330.0" y1="332.0" x2="342.0" y2="322.0" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <line x1="190.0" y1="220.0" x2="190.0" y2="160.0" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M190.0 154.0 L184.6 166.0 L195.4 166.0 Z" fill="#0f7a4a" stroke="none"/>
+  <line x1="470.0" y1="220.0" x2="470.0" y2="160.0" stroke="#0f7a4a" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+  <path d="M470.0 154.0 L464.6 166.0 L475.4 166.0 Z" fill="#0f7a4a" stroke="none"/>
+  <text x="190.0" y="244.0" font-size="15" fill="#1f2937" text-anchor="middle">object</text>
+  <text x="470.0" y="244.0" font-size="15" fill="#1f2937" text-anchor="middle">virtual image</text>
+  <polyline points="190.0,154.0 330.0,128.1 70.0,80.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M265.4 140.0 L253.7 137.2 L255.5 146.9 Z" fill="#c0392b" stroke="none"/>
+  <path d="M194.6 103.0 L204.5 109.9 L206.3 100.2 Z" fill="#c0392b" stroke="none"/>
+  <line x1="330.0" y1="128.1" x2="470.0" y2="154.0" stroke="#c0392b" stroke-width="1.5" fill="none" stroke-dasharray="5 5"/>
+  <polyline points="190.0,154.0 330.0,142.1 70.0,120.0" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M265.5 147.6 L254.1 143.6 L254.9 153.4 Z" fill="#c0392b" stroke="none"/>
+  <path d="M194.5 130.6 L205.1 136.4 L205.9 126.6 Z" fill="#c0392b" stroke="none"/>
+  <line x1="330.0" y1="142.1" x2="470.0" y2="154.0" stroke="#c0392b" stroke-width="1.5" fill="none" stroke-dasharray="5 5"/>
+  <path d="M48 100 Q62 86 76 100 Q62 114 48 100 Z" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <circle cx="64.0" cy="100.0" r="3" fill="#1f2937"/>
+  <text x="64.0" y="136.0" font-size="15" fill="#1f2937" text-anchor="middle">eye</text>
+  <line x1="190.0" y1="300.0" x2="330.0" y2="300.0" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <line x1="330.0" y1="300.0" x2="470.0" y2="300.0" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="260.0" y="322.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">u</text>
+  <text x="400.0" y="322.0" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">v = u</text>
+  <text x="334.0" y="356.0" font-size="15" fill="#1f2937" text-anchor="middle">mirror</text>
+</svg>

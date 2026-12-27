@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <line x1="500" y1="300" x2="500" y2="70" stroke="#1f2937" stroke-width="5" fill="none"/>
+  <text x="512" y="190" font-size="16" fill="#1f2937">mast</text>
+  <line x1="60" y1="300" x2="600" y2="300" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="120" y1="300" x2="500" y2="70" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="8 5" fill="none"/>
+  <line x1="500" y1="70" x2="200" y2="70" stroke="#6b7280" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+  <text x="210" y="92" font-size="15" fill="#6b7280">horizontal</text>
+  <path d="M120 300 L170 300 A50 50 0 0 0 162.8 274.1 Z" fill="#e6f4ec"/>
+  <path d="M170 300 A50 50 0 0 0 162.8 274.1" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <text x="212.5" y="279.4" font-size="15" fill="#0f7a4a" font-weight="bold" text-anchor="middle">elevation</text>
+  <path d="M500 70 L450 70 A50 50 0 0 0 457.2 95.9 Z" fill="#dbeafe"/>
+  <path d="M450 70 A50 50 0 0 0 457.2 95.9" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="430" y="40" font-size="15" fill="#2563eb" font-weight="bold" text-anchor="end">depression</text>
+  <line x1="436" y1="44" x2="466" y2="80" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M466 80 L458.9 76.3 L463.7 72.3 Z" fill="#2563eb"/>
+  <circle cx="120" cy="300" r="6" fill="#1f2937"/>
+  <text x="120" y="324" font-size="16" fill="#1f2937" text-anchor="middle">observer</text>
+  <text x="320" y="345" font-size="16" fill="#1f2937" text-anchor="middle">The two angles are equal (alternate angles),</text>
+  <text x="320" y="367" font-size="16" fill="#1f2937" text-anchor="middle">and both are measured from the horizontal.</text>
+</svg>

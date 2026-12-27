@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <text x="320" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Row 1 of A times column 1 of B</text>
+  <path d="M46 74 h100 v36 h-100 Z" fill="#dbeafe"/>
+  <path d="M50 70 h-10 v88 h10" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M140 70 h10 v88 h-10" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <text x="70" y="100" font-size="22" fill="#1f2937" text-anchor="middle">2</text>
+  <text x="120" y="100" font-size="22" fill="#1f2937" text-anchor="middle">1</text>
+  <text x="70" y="144" font-size="22" fill="#1f2937" text-anchor="middle">3</text>
+  <text x="120" y="144" font-size="22" fill="#1f2937" text-anchor="middle">4</text>
+  <text x="175" y="122" font-size="26" fill="#1f2937" text-anchor="middle">×</text>
+  <path d="M210 74 h42 v80 h-42 Z" fill="#fef3c7"/>
+  <path d="M210 70 h-10 v88 h10" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M300 70 h10 v88 h-10" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <text x="230" y="100" font-size="22" fill="#1f2937" text-anchor="middle">1</text>
+  <text x="280" y="100" font-size="22" fill="#1f2937" text-anchor="middle">0</text>
+  <text x="230" y="144" font-size="22" fill="#1f2937" text-anchor="middle">2</text>
+  <text x="280" y="144" font-size="22" fill="#1f2937" text-anchor="middle">−1</text>
+  <text x="335" y="122" font-size="26" fill="#1f2937" text-anchor="middle">=</text>
+  <path d="M370 74 h42 v36 h-42 Z" fill="#e6f4ec"/>
+  <path d="M370 70 h-10 v88 h10" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M460 70 h10 v88 h-10" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <text x="390" y="100" font-size="22" fill="#1f2937" text-anchor="middle">4</text>
+  <text x="440" y="100" font-size="22" fill="#1f2937" text-anchor="middle">−1</text>
+  <text x="390" y="144" font-size="22" fill="#1f2937" text-anchor="middle">11</text>
+  <text x="440" y="144" font-size="22" fill="#1f2937" text-anchor="middle">−4</text>
+  <text x="320" y="210" font-size="20" fill="#0f7a4a" font-weight="bold" text-anchor="middle">2 × 1 + 1 × 2 = 4</text>
+  <text x="320" y="244" font-size="16" fill="#6b7280" text-anchor="middle">Multiply matching entries, then add.</text>
+  <text x="320" y="270" font-size="16" fill="#6b7280" text-anchor="middle">Row i of A with column j of B gives the entry in row i, column j.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 436" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="436" fill="#ffffff"/>
+  <text x="320" y="32" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Changing 89 to base two</text>
+  <text x="185" y="54" font-size="15" fill="#6b7280" text-anchor="middle">divide by 2</text>
+  <text x="380" y="54" font-size="15" fill="#6b7280" text-anchor="middle">remainder</text>
+  <text x="110" y="86" font-size="20" fill="#1f2937" text-anchor="end">2</text>
+  <path d="M118 62 V94 H250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="86" font-size="20" fill="#1f2937" text-anchor="middle">89</text>
+  <text x="380" y="86" font-size="22" fill="#0f7a4a" font-weight="bold" text-anchor="middle">1</text>
+  <text x="110" y="128" font-size="20" fill="#1f2937" text-anchor="end">2</text>
+  <path d="M118 104 V136 H250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="128" font-size="20" fill="#1f2937" text-anchor="middle">44</text>
+  <text x="380" y="128" font-size="22" fill="#0f7a4a" font-weight="bold" text-anchor="middle">0</text>
+  <text x="110" y="170" font-size="20" fill="#1f2937" text-anchor="end">2</text>
+  <path d="M118 146 V178 H250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="170" font-size="20" fill="#1f2937" text-anchor="middle">22</text>
+  <text x="380" y="170" font-size="22" fill="#0f7a4a" font-weight="bold" text-anchor="middle">0</text>
+  <text x="110" y="212" font-size="20" fill="#1f2937" text-anchor="end">2</text>
+  <path d="M118 188 V220 H250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="212" font-size="20" fill="#1f2937" text-anchor="middle">11</text>
+  <text x="380" y="212" font-size="22" fill="#0f7a4a" font-weight="bold" text-anchor="middle">1</text>
+  <text x="110" y="254" font-size="20" fill="#1f2937" text-anchor="end">2</text>
+  <path d="M118 230 V262 H250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="254" font-size="20" fill="#1f2937" text-anchor="middle">5</text>
+  <text x="380" y="254" font-size="22" fill="#0f7a4a" font-weight="bold" text-anchor="middle">1</text>
+  <text x="110" y="296" font-size="20" fill="#1f2937" text-anchor="end">2</text>
+  <path d="M118 272 V304 H250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="296" font-size="20" fill="#1f2937" text-anchor="middle">2</text>
+  <text x="380" y="296" font-size="22" fill="#0f7a4a" font-weight="bold" text-anchor="middle">0</text>
+  <text x="110" y="338" font-size="20" fill="#1f2937" text-anchor="end">2</text>
+  <path d="M118 314 V346 H250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="338" font-size="20" fill="#1f2937" text-anchor="middle">1</text>
+  <text x="380" y="338" font-size="22" fill="#0f7a4a" font-weight="bold" text-anchor="middle">1</text>
+  <text x="185" y="380" font-size="20" fill="#1f2937" text-anchor="middle">0</text>
+  <line x1="440" y1="338" x2="440" y2="76" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M440 76 L444.3 86.1 L435.7 86.1 Z" fill="#c0392b"/>
+  <text x="456" y="190" font-size="16" fill="#c0392b">read the</text>
+  <text x="456" y="212" font-size="16" fill="#c0392b">remainders</text>
+  <text x="456" y="234" font-size="16" fill="#c0392b">from the</text>
+  <text x="456" y="256" font-size="16" fill="#c0392b">bottom up</text>
+  <text x="320" y="420" font-size="20" fill="#0f7a4a" font-weight="bold" text-anchor="middle">89 = 1011001₂</text>
+</svg>

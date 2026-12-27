@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <circle cx="60" cy="200" r="7" fill="#1f2937"/>
+  <text x="220" y="30" font-size="16" fill="#6b7280" font-weight="bold" text-anchor="middle">First ball</text>
+  <text x="400" y="30" font-size="16" fill="#6b7280" font-weight="bold" text-anchor="middle">Second ball</text>
+  <text x="560" y="30" font-size="16" fill="#6b7280" font-weight="bold" text-anchor="middle">Probability</text>
+  <line x1="66" y1="200" x2="202" y2="110" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="134" y="143" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">5/8</text>
+  <circle cx="220" cy="110" r="17" stroke="#c0392b" stroke-width="2.5" fill="#fde2e2"/>
+  <text x="220" y="116" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">R</text>
+  <line x1="237" y1="110" x2="383" y2="65" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="310" y="77.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">4/7</text>
+  <circle cx="400" cy="65" r="17" stroke="#c0392b" stroke-width="2.5" fill="#fde2e2"/>
+  <text x="400" y="71" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">R</text>
+  <text x="560" y="71" font-size="16" fill="#0f7a4a" font-weight="bold" text-anchor="middle">20/56</text>
+  <line x1="237" y1="110" x2="383" y2="155" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="310" y="154.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">3/7</text>
+  <circle cx="400" cy="155" r="17" stroke="#2563eb" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="400" y="161" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">B</text>
+  <text x="560" y="161" font-size="16" fill="#1f2937" text-anchor="middle">15/56</text>
+  <line x1="66" y1="200" x2="202" y2="290" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="134" y="271" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">3/8</text>
+  <circle cx="220" cy="290" r="17" stroke="#2563eb" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="220" y="296" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">B</text>
+  <line x1="237" y1="290" x2="383" y2="245" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="310" y="257.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">5/7</text>
+  <circle cx="400" cy="245" r="17" stroke="#c0392b" stroke-width="2.5" fill="#fde2e2"/>
+  <text x="400" y="251" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">R</text>
+  <text x="560" y="251" font-size="16" fill="#1f2937" text-anchor="middle">15/56</text>
+  <line x1="237" y1="290" x2="383" y2="335" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="310" y="334.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">2/7</text>
+  <circle cx="400" cy="335" r="17" stroke="#2563eb" stroke-width="2.5" fill="#dbeafe"/>
+  <text x="400" y="341" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">B</text>
+  <text x="560" y="341" font-size="16" fill="#1f2937" text-anchor="middle">6/56</text>
+  <text x="320" y="385" font-size="15" fill="#6b7280" text-anchor="middle">R = red, B = blue. Multiply along each path; the four results add to 1.</text>
+</svg>

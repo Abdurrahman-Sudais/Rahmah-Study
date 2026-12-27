@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="250" fill="#ffffff"/>
+  <text x="320" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Determinant of a 2 × 2 matrix</text>
+  <path d="M194 60 v120" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M326 60 v120" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <text x="230" y="102" font-size="28" fill="#1f2937" font-style="italic" text-anchor="middle">a</text>
+  <text x="290" y="102" font-size="28" fill="#1f2937" font-style="italic" text-anchor="middle">b</text>
+  <text x="230" y="162" font-size="28" fill="#1f2937" font-style="italic" text-anchor="middle">c</text>
+  <text x="290" y="162" font-size="28" fill="#1f2937" font-style="italic" text-anchor="middle">d</text>
+  <line x1="240" y1="106" x2="282" y2="148" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <path d="M282 148 L272.7 144.2 L278.2 138.7 Z" fill="#0f7a4a"/>
+  <line x1="280" y1="106" x2="240" y2="148" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M240 148 L243.5 138.6 L249.2 144 Z" fill="#c0392b"/>
+  <text x="370" y="120" font-size="26" fill="#1f2937" font-weight="bold">= ad − bc</text>
+  <text x="370" y="152" font-size="15" fill="#6b7280">green diagonal minus red</text>
+  <text x="320" y="230" font-size="17" fill="#0f7a4a" font-weight="bold" text-anchor="middle">Example: |2 1; 3 4| = 2 × 4 − 1 × 3 = 5</text>
+</svg>

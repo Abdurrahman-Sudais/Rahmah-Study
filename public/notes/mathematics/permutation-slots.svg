@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="230" fill="#ffffff"/>
+  <rect x="60" y="70" width="110" height="80" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <text x="115" y="125" font-size="34" fill="#1f2937" font-weight="bold" text-anchor="middle">5</text>
+  <text x="115" y="55" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Gold</text>
+  <text x="115" y="178" font-size="15" fill="#6b7280" text-anchor="middle">5 runners</text>
+  <text x="195" y="122" font-size="28" fill="#1f2937" text-anchor="middle">×</text>
+  <rect x="220" y="70" width="110" height="80" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <text x="275" y="125" font-size="34" fill="#1f2937" font-weight="bold" text-anchor="middle">4</text>
+  <text x="275" y="55" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Silver</text>
+  <text x="275" y="178" font-size="15" fill="#6b7280" text-anchor="middle">4 left</text>
+  <text x="355" y="122" font-size="28" fill="#1f2937" text-anchor="middle">×</text>
+  <rect x="380" y="70" width="110" height="80" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <text x="435" y="125" font-size="34" fill="#1f2937" font-weight="bold" text-anchor="middle">3</text>
+  <text x="435" y="55" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Bronze</text>
+  <text x="435" y="178" font-size="15" fill="#6b7280" text-anchor="middle">3 left</text>
+  <text x="545" y="122" font-size="28" fill="#1f2937" font-weight="bold">= 60</text>
+  <text x="320" y="215" font-size="15" fill="#6b7280" text-anchor="middle">Each box holds the number of choices left for that position</text>
+</svg>

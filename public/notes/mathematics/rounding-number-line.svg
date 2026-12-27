@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="250" fill="#ffffff"/>
+  <text x="320" y="34" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Rounding 3.47 to one decimal place</text>
+  <line x1="40" y1="130" x2="600" y2="130" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="60" y1="116" x2="60" y2="144" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="112" y1="122" x2="112" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="164" y1="122" x2="164" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="216" y1="122" x2="216" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="268" y1="122" x2="268" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="320" y1="116" x2="320" y2="144" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="372" y1="122" x2="372" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="424" y1="122" x2="424" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="476" y1="122" x2="476" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="528" y1="122" x2="528" y2="138" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="580" y1="116" x2="580" y2="144" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="60" y="168" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">3.40</text>
+  <text x="320" y="168" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">3.45</text>
+  <text x="580" y="168" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">3.50</text>
+  <circle cx="424" cy="130" r="8" fill="#c0392b"/>
+  <text x="410" y="112" font-size="18" fill="#c0392b" font-weight="bold" text-anchor="end">3.47</text>
+  <line x1="430" y1="100" x2="576" y2="100" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <path d="M576 100 L565.9 104.3 L565.9 95.7 Z" fill="#0f7a4a"/>
+  <text x="320" y="214" font-size="16" fill="#0f7a4a" text-anchor="middle">Past the halfway mark 3.45, so 3.47 rounds up to 3.5</text>
+</svg>

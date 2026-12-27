@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <line x1="70" y1="110" x2="590" y2="110" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <line x1="70" y1="105" x2="70" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="70" y="134" font-size="15" fill="#1f2937" text-anchor="middle">0</text>
+  <line x1="113.3" y1="105" x2="113.3" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="113.3" y="134" font-size="15" fill="#1f2937" text-anchor="middle">1</text>
+  <line x1="156.7" y1="105" x2="156.7" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="156.7" y="134" font-size="15" fill="#1f2937" text-anchor="middle">2</text>
+  <line x1="200" y1="105" x2="200" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="200" y="134" font-size="15" fill="#1f2937" text-anchor="middle">3</text>
+  <line x1="243.3" y1="105" x2="243.3" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="243.3" y="134" font-size="15" fill="#1f2937" text-anchor="middle">4</text>
+  <line x1="286.7" y1="105" x2="286.7" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="286.7" y="134" font-size="15" fill="#1f2937" text-anchor="middle">5</text>
+  <line x1="330" y1="105" x2="330" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="330" y="134" font-size="15" fill="#1f2937" text-anchor="middle">6</text>
+  <line x1="373.3" y1="105" x2="373.3" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="373.3" y="134" font-size="15" fill="#1f2937" text-anchor="middle">7</text>
+  <line x1="416.7" y1="105" x2="416.7" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="416.7" y="134" font-size="15" fill="#1f2937" text-anchor="middle">8</text>
+  <line x1="460" y1="105" x2="460" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="460" y="134" font-size="15" fill="#1f2937" text-anchor="middle">9</text>
+  <line x1="503.3" y1="105" x2="503.3" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="503.3" y="134" font-size="15" fill="#1f2937" text-anchor="middle">10</text>
+  <line x1="546.7" y1="105" x2="546.7" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="546.7" y="134" font-size="15" fill="#1f2937" text-anchor="middle">11</text>
+  <line x1="590" y1="105" x2="590" y2="115" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="590" y="134" font-size="15" fill="#1f2937" text-anchor="middle">12</text>
+  <line x1="330" y1="48" x2="330" y2="118" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+  <line x1="330" y1="74" x2="243.3" y2="74" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M243.3 74 L251.6 70.5 L251.6 77.5 Z" fill="#2563eb"/>
+  <circle cx="243.3" cy="110" r="7" fill="#2563eb"/>
+  <line x1="330" y1="90" x2="286.7" y2="90" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M286.7 90 L295 86.5 L295 93.5 Z" fill="#2563eb"/>
+  <circle cx="286.7" cy="110" r="7" fill="#2563eb"/>
+  <circle cx="330" cy="110" r="7" fill="#2563eb"/>
+  <line x1="330" y1="90" x2="373.3" y2="90" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M373.3 90 L365 93.5 L365 86.5 Z" fill="#2563eb"/>
+  <circle cx="373.3" cy="110" r="7" fill="#2563eb"/>
+  <line x1="330" y1="74" x2="416.7" y2="74" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M416.7 74 L408.4 77.5 L408.4 70.5 Z" fill="#2563eb"/>
+  <circle cx="416.7" cy="110" r="7" fill="#2563eb"/>
+  <text x="60" y="60" font-size="16" fill="#1f2937" font-weight="bold">Set A</text>
+  <text x="590" y="60" font-size="15" fill="#2563eb" text-anchor="end">distances from mean: 2, 1, 0, 1, 2</text>
+  <line x1="70" y1="240" x2="590" y2="240" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <line x1="70" y1="235" x2="70" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="70" y="264" font-size="15" fill="#1f2937" text-anchor="middle">0</text>
+  <line x1="113.3" y1="235" x2="113.3" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="113.3" y="264" font-size="15" fill="#1f2937" text-anchor="middle">1</text>
+  <line x1="156.7" y1="235" x2="156.7" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="156.7" y="264" font-size="15" fill="#1f2937" text-anchor="middle">2</text>
+  <line x1="200" y1="235" x2="200" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="200" y="264" font-size="15" fill="#1f2937" text-anchor="middle">3</text>
+  <line x1="243.3" y1="235" x2="243.3" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="243.3" y="264" font-size="15" fill="#1f2937" text-anchor="middle">4</text>
+  <line x1="286.7" y1="235" x2="286.7" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="286.7" y="264" font-size="15" fill="#1f2937" text-anchor="middle">5</text>
+  <line x1="330" y1="235" x2="330" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="330" y="264" font-size="15" fill="#1f2937" text-anchor="middle">6</text>
+  <line x1="373.3" y1="235" x2="373.3" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="373.3" y="264" font-size="15" fill="#1f2937" text-anchor="middle">7</text>
+  <line x1="416.7" y1="235" x2="416.7" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="416.7" y="264" font-size="15" fill="#1f2937" text-anchor="middle">8</text>
+  <line x1="460" y1="235" x2="460" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="460" y="264" font-size="15" fill="#1f2937" text-anchor="middle">9</text>
+  <line x1="503.3" y1="235" x2="503.3" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="503.3" y="264" font-size="15" fill="#1f2937" text-anchor="middle">10</text>
+  <line x1="546.7" y1="235" x2="546.7" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="546.7" y="264" font-size="15" fill="#1f2937" text-anchor="middle">11</text>
+  <line x1="590" y1="235" x2="590" y2="245" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <text x="590" y="264" font-size="15" fill="#1f2937" text-anchor="middle">12</text>
+  <line x1="330" y1="178" x2="330" y2="248" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+  <line x1="330" y1="204" x2="156.7" y2="204" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <path d="M156.7 204 L165 200.5 L165 207.5 Z" fill="#0f7a4a"/>
+  <circle cx="156.7" cy="240" r="7" fill="#0f7a4a"/>
+  <line x1="330" y1="220" x2="243.3" y2="220" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <path d="M243.3 220 L251.6 216.5 L251.6 223.5 Z" fill="#0f7a4a"/>
+  <circle cx="243.3" cy="240" r="7" fill="#0f7a4a"/>
+  <circle cx="330" cy="240" r="7" fill="#0f7a4a"/>
+  <line x1="330" y1="220" x2="416.7" y2="220" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <path d="M416.7 220 L408.4 223.5 L408.4 216.5 Z" fill="#0f7a4a"/>
+  <circle cx="416.7" cy="240" r="7" fill="#0f7a4a"/>
+  <line x1="330" y1="204" x2="503.3" y2="204" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <path d="M503.3 204 L495 207.5 L495 200.5 Z" fill="#0f7a4a"/>
+  <circle cx="503.3" cy="240" r="7" fill="#0f7a4a"/>
+  <text x="60" y="190" font-size="16" fill="#1f2937" font-weight="bold">Set B</text>
+  <text x="590" y="190" font-size="15" fill="#0f7a4a" text-anchor="end">distances from mean: 4, 2, 0, 2, 4</text>
+  <text x="330" y="40" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">mean = 6</text>
+  <text x="320" y="310" font-size="15" fill="#6b7280" text-anchor="middle">Both sets have mean 6, but Set B is more spread out</text>
+</svg>

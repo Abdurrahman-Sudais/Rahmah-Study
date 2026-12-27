@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <path d="M120 270 L460 270 L460 70 Z" stroke="#1f2937" stroke-width="3" fill="#dbeafe"/>
+  <path d="M444 270 L444 254 L460 254" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <path d="M160 270 A40 40 0 0 0 154.5 249.7" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="176" y="261.8" font-size="20" fill="#c0392b" font-weight="bold" text-anchor="middle">θ</text>
+  <text x="290" y="300" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">adjacent (next to θ)</text>
+  <text x="474" y="170" font-size="17" fill="#1f2937" font-weight="bold">opposite</text>
+  <text x="474" y="192" font-size="15" fill="#6b7280">(across from θ)</text>
+  <text x="276" y="158" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="end">hypotenuse</text>
+  <text x="276" y="180" font-size="15" fill="#6b7280" text-anchor="end">(longest side)</text>
+</svg>

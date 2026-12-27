@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <line x1="220" y1="350" x2="220" y2="40" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M220 40 L224.3 50.1 L215.7 50.1 Z" fill="#1f2937"/>
+  <text x="220" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">N</text>
+  <line x1="220" y1="330" x2="476" y2="330" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <line x1="476" y1="330" x2="476" y2="138" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <text x="348" y="354" font-size="16" fill="#2563eb" font-weight="bold" text-anchor="middle">8 km east</text>
+  <text x="486" y="238" font-size="16" fill="#2563eb" font-weight="bold">6 km north</text>
+  <path d="M463 330 L463 317 L476 317" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <line x1="220" y1="330" x2="476" y2="138" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <path d="M220 330 L268 294 A60 60 0 0 0 220 270 Z" fill="#fde2e2"/>
+  <path d="M268 294 A60 60 0 0 0 220 270" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="257.6" y="260.5" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">53.1°</text>
+  <line x1="476" y1="168" x2="476" y2="58" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M476 58 L480.3 68.1 L471.7 68.1 Z" fill="#6b7280"/>
+  <text x="476" y="50" font-size="16" fill="#6b7280" font-weight="bold" text-anchor="middle">N</text>
+  <circle cx="220" cy="330" r="6" fill="#1f2937"/>
+  <circle cx="476" cy="138" r="6" fill="#0f7a4a"/>
+  <text x="208" y="336" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="end">J</text>
+  <text x="488" y="134" font-size="18" fill="#0f7a4a" font-weight="bold">P</text>
+  <text x="336" y="224" font-size="16" fill="#0f7a4a" font-weight="bold" text-anchor="end">10 km</text>
+  <text x="470" y="380" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">bearing of P from J = 053°</text>
+  <text x="470" y="402" font-size="15" fill="#6b7280" text-anchor="middle">(clockwise from north)</text>
+</svg>

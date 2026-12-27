@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="200" fill="#ffffff"/>
+  <line x1="60" y1="100" x2="580" y2="100" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <line x1="60" y1="90" x2="60" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="60" y="80" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">0</text>
+  <text x="60" y="132" font-size="15" fill="#6b7280" text-anchor="middle">impossible</text>
+  <line x1="190" y1="90" x2="190" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="190" y="80" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">1/4</text>
+  <text x="190" y="132" font-size="15" fill="#6b7280" text-anchor="middle">unlikely</text>
+  <line x1="320" y1="90" x2="320" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="320" y="80" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">1/2</text>
+  <text x="320" y="132" font-size="15" fill="#6b7280" text-anchor="middle">even chance</text>
+  <line x1="450" y1="90" x2="450" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="450" y="80" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">3/4</text>
+  <text x="450" y="132" font-size="15" fill="#6b7280" text-anchor="middle">likely</text>
+  <line x1="580" y1="90" x2="580" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="580" y="80" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">1</text>
+  <text x="580" y="132" font-size="15" fill="#6b7280" text-anchor="middle">certain</text>
+  <rect x="60" y="96" width="520" height="8" fill="#dbeafe"/>
+  <line x1="60" y1="100" x2="580" y2="100" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <line x1="60" y1="90" x2="60" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <line x1="190" y1="90" x2="190" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <line x1="320" y1="90" x2="320" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <line x1="450" y1="90" x2="450" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <line x1="580" y1="90" x2="580" y2="110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="146.7" y="162" font-size="15" fill="#1f2937">↑ rolling a 1 on a die (1/6)</text>
+  <line x1="146.7" y1="104" x2="146.7" y2="144" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+  <circle cx="146.7" cy="100" r="6" fill="#c0392b"/>
+</svg>

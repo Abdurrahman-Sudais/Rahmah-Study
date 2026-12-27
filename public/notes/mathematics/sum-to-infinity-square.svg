@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <path d="M170 30 h300 v300 h-300 Z" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M170 30 h150 v300 h-150 Z" stroke="#1f2937" stroke-width="1.5" fill="#e6f4ec"/>
+  <text x="245" y="187" font-size="20" fill="#1f2937" font-weight="bold" text-anchor="middle">1/2</text>
+  <path d="M320 30 h150 v150 h-150 Z" stroke="#1f2937" stroke-width="1.5" fill="#dbeafe"/>
+  <text x="395" y="112" font-size="20" fill="#1f2937" font-weight="bold" text-anchor="middle">1/4</text>
+  <path d="M320 180 h75 v150 h-75 Z" stroke="#1f2937" stroke-width="1.5" fill="#fef3c7"/>
+  <text x="357.5" y="262" font-size="20" fill="#1f2937" font-weight="bold" text-anchor="middle">1/8</text>
+  <path d="M395 180 h75 v75 h-75 Z" stroke="#1f2937" stroke-width="1.5" fill="#fde2e2"/>
+  <text x="432.5" y="224.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">1/16</text>
+  <path d="M395 255 h37.5 v75 h-37.5 Z" stroke="#1f2937" stroke-width="1.5" fill="#e6f4ec"/>
+  <path d="M432.5 255 h37.5 v37.5 h-37.5 Z" stroke="#1f2937" stroke-width="1.5" fill="#dbeafe"/>
+  <path d="M432.5 292.5 h18.8 v37.5 h-18.8 Z" stroke="#1f2937" stroke-width="1.5" fill="#fef3c7"/>
+  <path d="M451.2 292.5 h18.8 v18.8 h-18.8 Z" stroke="#1f2937" stroke-width="1.5" fill="#fde2e2"/>
+  <text x="150" y="160" font-size="16" fill="#1f2937" text-anchor="end">Each piece is</text>
+  <text x="150" y="182" font-size="16" fill="#1f2937" text-anchor="end">half of what</text>
+  <text x="150" y="204" font-size="16" fill="#1f2937" text-anchor="end">is left</text>
+  <text x="320" y="362" font-size="16" fill="#0f7a4a" font-weight="bold" text-anchor="middle">1/2 + 1/4 + 1/8 + 1/16 + … fills the square: the sum is 1</text>
+</svg>

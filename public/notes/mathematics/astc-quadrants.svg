@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <path d="M320 200 h230 v-170 h-230 Z" fill="#e6f4ec"/>
+  <path d="M320 200 h-230 v-170 h230 Z" fill="#dbeafe"/>
+  <path d="M320 200 h-230 v170 h230 Z" fill="#fef3c7"/>
+  <path d="M320 200 h230 v170 h-230 Z" fill="#fde2e2"/>
+  <line x1="70" y1="200" x2="580" y2="200" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M580 200 L569.9 204.3 L569.9 195.7 Z" fill="#1f2937"/>
+  <line x1="320" y1="380" x2="320" y2="18" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M320 18 L324.3 28.1 L315.7 28.1 Z" fill="#1f2937"/>
+  <text x="435" y="109" font-size="24" fill="#0f7a4a" font-weight="bold" text-anchor="middle">All</text>
+  <text x="435" y="135" font-size="15" fill="#1f2937" text-anchor="middle">0° to 90°</text>
+  <text x="205" y="109" font-size="24" fill="#2563eb" font-weight="bold" text-anchor="middle">Sine</text>
+  <text x="205" y="135" font-size="15" fill="#1f2937" text-anchor="middle">90° to 180°</text>
+  <text x="205" y="279" font-size="24" fill="#b7791f" font-weight="bold" text-anchor="middle">Tangent</text>
+  <text x="205" y="305" font-size="15" fill="#1f2937" text-anchor="middle">180° to 270°</text>
+  <text x="435" y="279" font-size="24" fill="#c0392b" font-weight="bold" text-anchor="middle">Cosine</text>
+  <text x="435" y="305" font-size="15" fill="#1f2937" text-anchor="middle">270° to 360°</text>
+  <text x="588" y="206" font-size="16" fill="#1f2937">0°</text>
+  <text x="328" y="26" font-size="16" fill="#1f2937">90°</text>
+  <text x="64" y="192" font-size="16" fill="#1f2937" text-anchor="end">180°</text>
+  <text x="328" y="392" font-size="16" fill="#1f2937">270°</text>
+</svg>

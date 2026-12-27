@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <path d="M48 70 V230 A62 18 0 0 0 172 230 V70" stroke="#1f2937" stroke-width="2.5" fill="#dbeafe"/>
+  <ellipse cx="110" cy="70" rx="62" ry="18" fill="#dbeafe" stroke="#1f2937" stroke-width="2.5"/>
+  <path d="M48 230 A62 18 0 0 1 172 230" stroke="#6b7280" stroke-width="1.8" fill="none" stroke-dasharray="5 4"/>
+  <line x1="110" y1="70" x2="172" y2="70" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <text x="141" y="106" font-size="18" fill="#c0392b" font-style="italic" text-anchor="middle">r</text>
+  <line x1="188" y1="70" x2="188" y2="230" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+  <text x="196" y="156" font-size="18" fill="#1f2937" font-style="italic">h</text>
+  <text x="110" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Cylinder</text>
+  <text x="110" y="304" font-size="16" fill="#1f2937" text-anchor="middle">V = πr²h</text>
+  <text x="110" y="326" font-size="15" fill="#6b7280" text-anchor="middle">curved area = 2πrh</text>
+  <path d="M254 230 L320 60 L386 230 A66 18 0 0 1 254 230" stroke="#1f2937" stroke-width="2.5" fill="#e6f4ec"/>
+  <path d="M254 230 A66 18 0 0 1 386 230" stroke="#6b7280" stroke-width="1.8" fill="none" stroke-dasharray="5 4"/>
+  <line x1="320" y1="60" x2="320" y2="230" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+  <line x1="320" y1="230" x2="386" y2="230" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <path d="M320 219 L331 219 L331 230" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+  <text x="306" y="160" font-size="18" fill="#1f2937" font-style="italic" text-anchor="end">h</text>
+  <text x="353" y="266" font-size="18" fill="#c0392b" font-style="italic" text-anchor="middle">r</text>
+  <text x="369" y="140" font-size="19" fill="#0f7a4a" font-weight="bold" font-style="italic">l</text>
+  <text x="320" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Cone</text>
+  <text x="320" y="304" font-size="16" fill="#1f2937" text-anchor="middle">V = ⅓πr²h, l² = r² + h²</text>
+  <text x="320" y="326" font-size="15" fill="#6b7280" text-anchor="middle">curved area = πrl</text>
+  <circle cx="530" cy="150" r="72" stroke="#1f2937" stroke-width="2.5" fill="#fef3c7"/>
+  <path d="M458 150 A72 20 0 0 0 602 150" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+  <path d="M458 150 A72 20 0 0 1 602 150" stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+  <circle cx="530" cy="150" r="4" fill="#1f2937"/>
+  <line x1="530" y1="150" x2="602" y2="150" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <text x="566" y="142" font-size="18" fill="#c0392b" font-style="italic" text-anchor="middle">r</text>
+  <text x="530" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Sphere</text>
+  <text x="530" y="304" font-size="16" fill="#1f2937" text-anchor="middle">V = (4/3)πr³</text>
+  <text x="530" y="326" font-size="15" fill="#6b7280" text-anchor="middle">surface area = 4πr²</text>
+</svg>

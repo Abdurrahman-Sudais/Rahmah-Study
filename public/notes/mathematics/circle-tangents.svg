@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <circle cx="110" cy="150" r="62" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="110" y1="150" x2="172" y2="150" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <line x1="172" y1="50" x2="172" y2="250" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <path d="M159 150 L159 137 L172 137" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <circle cx="110" cy="150" r="4" fill="#1f2937"/>
+  <text x="104" y="142" font-size="16" fill="#1f2937" text-anchor="end">O</text>
+  <text x="180" y="172" font-size="17" fill="#1f2937" font-weight="bold">T</text>
+  <text x="180" y="66" font-size="15" fill="#0f7a4a">tangent</text>
+  <text x="110" y="290" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Tangent ⊥ radius</text>
+  <circle cx="275" cy="150" r="62" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="415" y1="150" x2="302.5" y2="94.4" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <line x1="415" y1="150" x2="302.5" y2="205.6" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <line x1="275" y1="150" x2="302.5" y2="94.4" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <line x1="275" y1="150" x2="302.5" y2="205.6" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <path d="M297.6 104.3 L307.4 109.1 L312.3 99.3" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <path d="M297.6 195.7 L307.4 190.9 L312.3 200.7" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <line x1="354.7" y1="115.2" x2="362.7" y2="129.2" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <line x1="354.7" y1="170.8" x2="362.7" y2="184.8" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <circle cx="275" cy="150" r="4" fill="#1f2937"/>
+  <text x="269" y="155" font-size="16" fill="#1f2937" text-anchor="end">O</text>
+  <text x="421" y="156" font-size="17" fill="#1f2937" font-weight="bold">P</text>
+  <text x="298.5" y="84.4" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">A</text>
+  <text x="298.5" y="229.6" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">B</text>
+  <text x="320" y="290" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">PA = PB</text>
+  <circle cx="530" cy="140" r="62" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="445" y1="202" x2="625" y2="202" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <path d="M530 202 L583.7 109" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M530 202 L476.3 109 L583.7 109" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <path d="M530 202 L552 202 A22 22 0 0 0 541 182.9 Z" fill="#e6f4ec"/>
+  <path d="M552 202 A22 22 0 0 0 541 182.9" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <text x="561.2" y="189.6" font-size="16" fill="#0f7a4a" font-weight="bold" text-anchor="middle">x</text>
+  <path d="M476.3 109 L487.3 128.1 A22 22 0 0 0 498.3 109 Z" fill="#dbeafe"/>
+  <path d="M487.3 128.1 A22 22 0 0 0 498.3 109" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="507.5" y="132.6" font-size="16" fill="#2563eb" font-weight="bold" text-anchor="middle">x</text>
+  <text x="530" y="224" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">T</text>
+  <text x="595.7" y="105" font-size="17" fill="#1f2937" font-weight="bold">A</text>
+  <text x="464.3" y="105" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="end">B</text>
+  <text x="530" y="290" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Alternate segment</text>
+  <text x="530" y="312" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">theorem</text>
+</svg>

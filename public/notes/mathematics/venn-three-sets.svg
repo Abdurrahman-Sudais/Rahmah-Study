@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="460" fill="#ffffff"/>
+  <path d="M40 20 h560 v420 h-560 Z" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="56" y="46" font-size="17" fill="#1f2937" font-weight="bold">U = 50 traders</text>
+  <circle cx="255" cy="170" r="118" fill="#fef3c7" fill-opacity="0.6"/>
+  <circle cx="385" cy="170" r="118" fill="#dbeafe" fill-opacity="0.6"/>
+  <circle cx="320" cy="280" r="118" fill="#e6f4ec" fill-opacity="0.6"/>
+  <circle cx="255" cy="170" r="118" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <circle cx="385" cy="170" r="118" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <circle cx="320" cy="280" r="118" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <text x="56" y="76" font-size="18" fill="#b7791f" font-weight="bold">Yam (30)</text>
+  <text x="588" y="76" font-size="18" fill="#2563eb" font-weight="bold" text-anchor="end">Garri (25)</text>
+  <text x="320" y="425" font-size="18" fill="#0f7a4a" font-weight="bold" text-anchor="middle">Beans (20)</text>
+  <text x="215" y="158" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="middle">15</text>
+  <text x="425" y="158" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="middle">8</text>
+  <text x="320" y="353" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="middle">7</text>
+  <text x="320" y="138" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="middle">7</text>
+  <text x="262" y="260" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="middle">3</text>
+  <text x="378" y="260" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="middle">5</text>
+  <text x="320" y="223" font-size="24" fill="#1f2937" font-weight="bold" text-anchor="middle">5</text>
+  <text x="560" y="410" font-size="17" fill="#1f2937" text-anchor="end">none: 0</text>
+</svg>

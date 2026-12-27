@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <circle cx="165" cy="175" r="110" stroke="#6b7280" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <path d="M165 175 L268.4 137.4 A110 110 0 0 0 145.9 66.7 Z" fill="#e6f4ec"/>
+  <path d="M268.4 137.4 A110 110 0 0 0 145.9 66.7" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <line x1="165" y1="175" x2="268.4" y2="137.4" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="165" y1="175" x2="145.9" y2="66.7" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M187.6 166.8 A24 24 0 0 0 160.8 151.4" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="185" y="146.7" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">θ</text>
+  <circle cx="165" cy="175" r="4" fill="#1f2937"/>
+  <text x="159" y="195" font-size="16" fill="#1f2937" text-anchor="end">O</text>
+  <text x="220.7" y="178.2" font-size="18" fill="#1f2937" font-style="italic" text-anchor="middle">r</text>
+  <text x="230" y="62.4" font-size="16" fill="#0f7a4a" font-weight="bold">arc</text>
+  <text x="165" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Sector</text>
+  <text x="165" y="330" font-size="16" fill="#0f7a4a" text-anchor="middle">area = (θ/360) × πr²</text>
+  <circle cx="480" cy="175" r="110" stroke="#6b7280" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+  <path d="M583.4 137.4 L582.7 135.6 L582 133.8 L581.3 132 L580.5 130.3 L579.7 128.5 L578.9 126.8 L578 125.1 L577.1 123.4 L576.2 121.7 L575.3 120 L574.3 118.3 L573.3 116.7 L572.3 115.1 L571.2 113.5 L570.1 111.9 L569 110.3 L567.8 108.8 L566.7 107.3 L565.5 105.8 L564.3 104.3 L563 102.8 L561.7 101.4 L560.4 100 L559.1 98.6 L557.8 97.2 L556.4 95.9 L555 94.6 L553.6 93.3 L552.2 92 L550.7 90.7 L549.2 89.5 L547.7 88.3 L546.2 87.2 L544.7 86 L543.1 84.9 L541.5 83.8 L539.9 82.7 L538.3 81.7 L536.7 80.7 L535 79.7 L533.3 78.8 L531.6 77.9 L529.9 77 L528.2 76.1 L526.5 75.3 L524.7 74.5 L523 73.7 L521.2 73 L519.4 72.3 L517.6 71.6 L515.8 71 L514 70.4 L512.2 69.8 L510.3 69.3 L508.5 68.7 L506.6 68.3 L504.7 67.8 L502.9 67.4 L501 67 L499.1 66.7 L497.2 66.4 L495.3 66.1 L493.4 65.8 L491.5 65.6 L489.6 65.4 L487.7 65.3 L485.8 65.2 L483.8 65.1 L481.9 65 L480 65 L478.1 65 L476.2 65.1 L474.2 65.2 L472.3 65.3 L470.4 65.4 L468.5 65.6 L466.6 65.8 L464.7 66.1 L462.8 66.4 L460.9 66.7 Z" fill="#dbeafe"/>
+  <path d="M583.4 137.4 L582.7 135.6 L582 133.8 L581.3 132 L580.5 130.3 L579.7 128.5 L578.9 126.8 L578 125.1 L577.1 123.4 L576.2 121.7 L575.3 120 L574.3 118.3 L573.3 116.7 L572.3 115.1 L571.2 113.5 L570.1 111.9 L569 110.3 L567.8 108.8 L566.7 107.3 L565.5 105.8 L564.3 104.3 L563 102.8 L561.7 101.4 L560.4 100 L559.1 98.6 L557.8 97.2 L556.4 95.9 L555 94.6 L553.6 93.3 L552.2 92 L550.7 90.7 L549.2 89.5 L547.7 88.3 L546.2 87.2 L544.7 86 L543.1 84.9 L541.5 83.8 L539.9 82.7 L538.3 81.7 L536.7 80.7 L535 79.7 L533.3 78.8 L531.6 77.9 L529.9 77 L528.2 76.1 L526.5 75.3 L524.7 74.5 L523 73.7 L521.2 73 L519.4 72.3 L517.6 71.6 L515.8 71 L514 70.4 L512.2 69.8 L510.3 69.3 L508.5 68.7 L506.6 68.3 L504.7 67.8 L502.9 67.4 L501 67 L499.1 66.7 L497.2 66.4 L495.3 66.1 L493.4 65.8 L491.5 65.6 L489.6 65.4 L487.7 65.3 L485.8 65.2 L483.8 65.1 L481.9 65 L480 65 L478.1 65 L476.2 65.1 L474.2 65.2 L472.3 65.3 L470.4 65.4 L468.5 65.6 L466.6 65.8 L464.7 66.1 L462.8 66.4 L460.9 66.7" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <line x1="583.4" y1="137.4" x2="460.9" y2="66.7" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <line x1="480" y1="175" x2="583.4" y2="137.4" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/>
+  <line x1="480" y1="175" x2="460.9" y2="66.7" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/>
+  <circle cx="480" cy="175" r="4" fill="#1f2937"/>
+  <text x="474" y="195" font-size="16" fill="#1f2937" text-anchor="end">O</text>
+  <text x="480" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Segment</text>
+  <text x="480" y="322" font-size="16" fill="#2563eb" text-anchor="middle">segment = sector − triangle</text>
+  <text x="480" y="346" font-size="16" fill="#2563eb" text-anchor="middle">= (θ/360)πr² − ½r² sin θ</text>
+</svg>

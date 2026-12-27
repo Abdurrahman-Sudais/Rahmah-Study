@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="460" fill="#ffffff"/>
+  <text x="250" y="26" font-size="16" fill="#6b7280" font-weight="bold" text-anchor="middle">Rice choice</text>
+  <text x="430" y="26" font-size="16" fill="#6b7280" font-weight="bold" text-anchor="middle">Drink</text>
+  <circle cx="70" cy="230" r="7" fill="#1f2937"/>
+  <line x1="76" y1="230" x2="204" y2="100" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <rect x="206" y="85" width="88" height="30" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="250" y="106" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Jollof</text>
+  <line x1="294" y1="100" x2="390" y2="55" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="60" font-size="15" fill="#1f2937">Zobo</text>
+  <text x="500" y="60" font-size="15" fill="#6b7280">meal 1</text>
+  <line x1="294" y1="100" x2="390" y2="85" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="90" font-size="15" fill="#1f2937">Kunu</text>
+  <text x="500" y="90" font-size="15" fill="#6b7280">meal 2</text>
+  <line x1="294" y1="100" x2="390" y2="115" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="120" font-size="15" fill="#1f2937">Water</text>
+  <text x="500" y="120" font-size="15" fill="#6b7280">meal 3</text>
+  <line x1="294" y1="100" x2="390" y2="145" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="150" font-size="15" fill="#1f2937">Malt</text>
+  <text x="500" y="150" font-size="15" fill="#6b7280">meal 4</text>
+  <line x1="76" y1="230" x2="204" y2="230" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <rect x="206" y="215" width="88" height="30" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="250" y="236" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Fried</text>
+  <line x1="294" y1="230" x2="390" y2="185" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="190" font-size="15" fill="#1f2937">Zobo</text>
+  <text x="500" y="190" font-size="15" fill="#6b7280">meal 5</text>
+  <line x1="294" y1="230" x2="390" y2="215" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="220" font-size="15" fill="#1f2937">Kunu</text>
+  <text x="500" y="220" font-size="15" fill="#6b7280">meal 6</text>
+  <line x1="294" y1="230" x2="390" y2="245" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="250" font-size="15" fill="#1f2937">Water</text>
+  <text x="500" y="250" font-size="15" fill="#6b7280">meal 7</text>
+  <line x1="294" y1="230" x2="390" y2="275" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="280" font-size="15" fill="#1f2937">Malt</text>
+  <text x="500" y="280" font-size="15" fill="#6b7280">meal 8</text>
+  <line x1="76" y1="230" x2="204" y2="360" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <rect x="206" y="345" width="88" height="30" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="250" y="366" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">White</text>
+  <line x1="294" y1="360" x2="390" y2="315" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="320" font-size="15" fill="#1f2937">Zobo</text>
+  <text x="500" y="320" font-size="15" fill="#6b7280">meal 9</text>
+  <line x1="294" y1="360" x2="390" y2="345" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="350" font-size="15" fill="#1f2937">Kunu</text>
+  <text x="500" y="350" font-size="15" fill="#6b7280">meal 10</text>
+  <line x1="294" y1="360" x2="390" y2="375" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="380" font-size="15" fill="#1f2937">Water</text>
+  <text x="500" y="380" font-size="15" fill="#6b7280">meal 11</text>
+  <line x1="294" y1="360" x2="390" y2="405" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <text x="398" y="410" font-size="15" fill="#1f2937">Malt</text>
+  <text x="500" y="410" font-size="15" fill="#6b7280">meal 12</text>
+  <text x="320" y="448" font-size="15" fill="#6b7280" text-anchor="middle">3 rice choices × 4 drink choices = 12 different meals</text>
+</svg>

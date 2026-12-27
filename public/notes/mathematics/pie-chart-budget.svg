@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <path d="M230 190 L359.9 265 A150 150 0 0 0 230 40 Z" fill="#e6f4ec"/>
+  <path d="M230 190 L155 319.9 A150 150 0 0 0 359.9 265 Z" fill="#dbeafe"/>
+  <path d="M230 190 L80 190 A150 150 0 0 0 155 319.9 Z" fill="#fef3c7"/>
+  <path d="M230 190 L230 40 A150 150 0 0 0 80 190 Z" fill="#fde2e2"/>
+  <line x1="230" y1="190" x2="230" y2="40" stroke="#ffffff" stroke-width="3" fill="none"/>
+  <line x1="230" y1="190" x2="359.9" y2="265" stroke="#ffffff" stroke-width="3" fill="none"/>
+  <line x1="230" y1="190" x2="155" y2="319.9" stroke="#ffffff" stroke-width="3" fill="none"/>
+  <line x1="230" y1="190" x2="80" y2="190" stroke="#ffffff" stroke-width="3" fill="none"/>
+  <circle cx="230" cy="190" r="150" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="305.3" y="142.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Food</text>
+  <text x="305.3" y="162.5" font-size="16" fill="#1f2937" text-anchor="middle">120°</text>
+  <text x="252.5" y="270" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Rent</text>
+  <text x="252.5" y="290" font-size="16" fill="#1f2937" text-anchor="middle">90°</text>
+  <text x="154.7" y="229.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Transport</text>
+  <text x="154.7" y="249.5" font-size="16" fill="#1f2937" text-anchor="middle">60°</text>
+  <text x="168.5" y="124.5" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">Others</text>
+  <text x="168.5" y="144.5" font-size="16" fill="#1f2937" text-anchor="middle">90°</text>
+  <text x="420" y="110" font-size="16" fill="#1f2937" font-weight="bold">Monthly budget</text>
+  <rect x="420" y="127" width="16" height="16" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="444" y="140" font-size="15" fill="#1f2937">Food  ₦12 000</text>
+  <rect x="420" y="157" width="16" height="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="444" y="170" font-size="15" fill="#1f2937">Rent  ₦9 000</text>
+  <rect x="420" y="187" width="16" height="16" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="444" y="200" font-size="15" fill="#1f2937">Transport  ₦6 000</text>
+  <rect x="420" y="217" width="16" height="16" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <text x="444" y="230" font-size="15" fill="#1f2937">Others  ₦9 000</text>
+  <text x="420" y="260" font-size="15" fill="#1f2937" font-weight="bold">Total  ₦36 000</text>
+</svg>

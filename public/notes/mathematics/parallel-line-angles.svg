@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <text x="112" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Corresponding</text>
+  <line x1="20" y1="110" x2="208" y2="110" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M172 110 L163.7 113.5 L163.7 106.5 Z" fill="#1f2937"/>
+  <line x1="20" y1="230" x2="208" y2="230" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M172 230 L163.7 233.5 L163.7 226.5 Z" fill="#1f2937"/>
+  <line x1="64" y1="290" x2="172.2" y2="58" stroke="#6b7280" stroke-width="2.5" fill="none"/>
+  <path d="M147.9 110 L173.9 110 A26 26 0 0 0 158.9 86.4 Z" fill="#e6f4ec"/>
+  <path d="M173.9 110 A26 26 0 0 0 158.9 86.4" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="185" y="92.4" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">65°</text>
+  <path d="M92 230 L118 230 A26 26 0 0 0 103 206.4 Z" fill="#e6f4ec"/>
+  <path d="M118 230 A26 26 0 0 0 103 206.4" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="129.1" y="212.4" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">65°</text>
+  <text x="112" y="322" font-size="16" fill="#6b7280" text-anchor="middle">equal (F shape)</text>
+  <text x="322" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Alternate</text>
+  <line x1="230" y1="110" x2="418" y2="110" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M382 110 L373.7 113.5 L373.7 106.5 Z" fill="#1f2937"/>
+  <line x1="230" y1="230" x2="418" y2="230" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M382 230 L373.7 233.5 L373.7 226.5 Z" fill="#1f2937"/>
+  <line x1="274" y1="290" x2="382.2" y2="58" stroke="#6b7280" stroke-width="2.5" fill="none"/>
+  <path d="M357.9 110 L331.9 110 A26 26 0 0 0 346.9 133.6 Z" fill="#dbeafe"/>
+  <path d="M331.9 110 A26 26 0 0 0 346.9 133.6" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="320.8" y="139.6" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">65°</text>
+  <path d="M302 230 L328 230 A26 26 0 0 0 313 206.4 Z" fill="#dbeafe"/>
+  <path d="M328 230 A26 26 0 0 0 313 206.4" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="339.1" y="212.4" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">65°</text>
+  <text x="322" y="322" font-size="16" fill="#6b7280" text-anchor="middle">equal (Z shape)</text>
+  <text x="532" y="30" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">Co-interior</text>
+  <line x1="440" y1="110" x2="628" y2="110" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M592 110 L583.7 113.5 L583.7 106.5 Z" fill="#1f2937"/>
+  <line x1="440" y1="230" x2="628" y2="230" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M592 230 L583.7 233.5 L583.7 226.5 Z" fill="#1f2937"/>
+  <line x1="484" y1="290" x2="592.2" y2="58" stroke="#6b7280" stroke-width="2.5" fill="none"/>
+  <path d="M567.9 110 L556.9 133.6 A26 26 0 0 0 593.9 110 Z" fill="#fef3c7"/>
+  <path d="M556.9 133.6 A26 26 0 0 0 593.9 110" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="591.6" y="153.1" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">115°</text>
+  <path d="M512 230 L538 230 A26 26 0 0 0 523 206.4 Z" fill="#fef3c7"/>
+  <path d="M538 230 A26 26 0 0 0 523 206.4" stroke="#1f2937" stroke-width="1.5" fill="none"/>
+  <text x="549.1" y="212.4" font-size="16" fill="#1f2937" font-weight="bold" text-anchor="middle">65°</text>
+  <text x="532" y="322" font-size="16" fill="#6b7280" text-anchor="middle">add up to 180°</text>
+</svg>

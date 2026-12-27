@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <circle cx="250" cy="190" r="110" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <line x1="208.6" y1="321.3" x2="549.2" y2="111.6" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <line x1="390" y1="120" x2="470" y2="250" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <circle cx="390" cy="120" r="5" fill="#1f2937"/>
+  <text x="402" y="126" font-size="17" fill="#1f2937" font-weight="bold">A</text>
+  <circle cx="470" cy="250" r="5" fill="#1f2937"/>
+  <text x="482" y="256" font-size="17" fill="#1f2937" font-weight="bold">B</text>
+  <circle cx="250" cy="190" r="5" fill="#1f2937"/>
+  <text x="242" y="210" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="end">O</text>
+  <circle cx="243.4" cy="299.8" r="8" fill="#c0392b"/>
+  <text x="257.4" y="325.8" font-size="18" fill="#c0392b" font-weight="bold">P₁</text>
+  <circle cx="351" cy="233.6" r="8" fill="#c0392b"/>
+  <text x="365" y="259.6" font-size="18" fill="#c0392b" font-weight="bold">P₂</text>
+  <text x="150" y="40" font-size="16" fill="#2563eb" font-weight="bold" text-anchor="middle">circle: 3 cm from O</text>
+  <text x="520" y="345" font-size="16" fill="#0f7a4a" font-weight="bold" text-anchor="middle">perpendicular</text>
+  <text x="520" y="366" font-size="16" fill="#0f7a4a" font-weight="bold" text-anchor="middle">bisector of AB</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="520" fill="#ffffff"/>
+  <circle cx="165" cy="125" r="80" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <circle cx="165" cy="125" r="5" fill="#1f2937"/>
+  <text x="157" y="145" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="end">O</text>
+  <line x1="165" y1="125" x2="234.3" y2="85" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+  <text x="193.3" y="91.3" font-size="18" fill="#1f2937" font-style="italic" text-anchor="middle">r</text>
+  <text x="165" y="232" font-size="15" fill="#1f2937" text-anchor="middle">Fixed distance from a point:</text>
+  <text x="165" y="251" font-size="15" fill="#1f2937" text-anchor="middle">a circle</text>
+  <line x1="410" y1="135" x2="550" y2="135" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="480" y1="32" x2="480" y2="215" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <path d="M492 135 L492 123 L480 123" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <circle cx="410" cy="135" r="5" fill="#1f2937"/>
+  <text x="410" y="159" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">A</text>
+  <circle cx="550" cy="135" r="5" fill="#1f2937"/>
+  <text x="550" y="159" font-size="17" fill="#1f2937" font-weight="bold" text-anchor="middle">B</text>
+  <line x1="442" y1="127" x2="448" y2="143" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <line x1="512" y1="127" x2="518" y2="143" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+  <line x1="410" y1="135" x2="480" y2="60" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/>
+  <line x1="550" y1="135" x2="480" y2="60" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="5 4" fill="none"/>
+  <circle cx="480" cy="60" r="5" fill="#0f7a4a"/>
+  <text x="490" y="56" font-size="16" fill="#0f7a4a" font-weight="bold">P</text>
+  <text x="480" y="232" font-size="15" fill="#1f2937" text-anchor="middle">Equidistant from A and B:</text>
+  <text x="480" y="251" font-size="15" fill="#1f2937" text-anchor="middle">the perpendicular bisector</text>
+  <line x1="40" y1="380" x2="290" y2="380" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="40" y1="325" x2="290" y2="325" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <line x1="40" y1="435" x2="290" y2="435" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <line x1="240" y1="380" x2="240" y2="328" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <path d="M240 328 L243.1 335.4 L236.9 335.4 Z" fill="#c0392b"/>
+  <path d="M240 380 L236.9 372.6 L243.1 372.6 Z" fill="#c0392b"/>
+  <line x1="240" y1="380" x2="240" y2="432" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <path d="M240 432 L236.9 424.6 L243.1 424.6 Z" fill="#c0392b"/>
+  <path d="M240 380 L243.1 387.4 L236.9 387.4 Z" fill="#c0392b"/>
+  <text x="250" y="358" font-size="17" fill="#c0392b" font-style="italic">d</text>
+  <text x="250" y="414" font-size="17" fill="#c0392b" font-style="italic">d</text>
+  <text x="50" y="372" font-size="15" fill="#1f2937">given line</text>
+  <text x="165" y="487" font-size="15" fill="#1f2937" text-anchor="middle">Fixed distance from a line:</text>
+  <text x="165" y="506" font-size="15" fill="#1f2937" text-anchor="middle">two parallel lines</text>
+  <line x1="576.6" y1="354.1" x2="383.4" y2="405.9" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="503.8" y1="291.1" x2="456.2" y2="468.9" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <line x1="545.1" y1="314.9" x2="414.9" y2="445.1" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <line x1="423.4" y1="323.4" x2="536.6" y2="436.6" stroke="#0f7a4a" stroke-width="3.5" stroke-dasharray="9 6" fill="none"/>
+  <path d="M520.6 369.1 A42 42 0 0 0 509.7 350.3" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <path d="M513.9 346.1 A48 48 0 0 0 492.4 333.6" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="480" y="487" font-size="15" fill="#1f2937" text-anchor="middle">Equidistant from two lines:</text>
+  <text x="480" y="506" font-size="15" fill="#1f2937" text-anchor="middle">the two angle bisectors</text>
+</svg>

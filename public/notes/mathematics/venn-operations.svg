@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <defs><clipPath id="cb0"><circle cx="200" cy="105" r="58"/></clipPath><clipPath id="cb1"><circle cx="510" cy="105" r="58"/></clipPath><clipPath id="cb2"><circle cx="200" cy="315" r="58"/></clipPath><clipPath id="cb3"><circle cx="510" cy="315" r="58"/></clipPath></defs>
+  <rect width="640" height="440" fill="#ffffff"/>
+  <circle cx="130" cy="105" r="58" fill="#dbeafe"/>
+  <circle cx="200" cy="105" r="58" fill="#dbeafe"/>
+  <path d="M20 30 h290 v160 h-290 Z" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <circle cx="130" cy="105" r="58" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <circle cx="200" cy="105" r="58" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <text x="68" y="59" font-size="18" fill="#2563eb" font-weight="bold" text-anchor="end">A</text>
+  <text x="262" y="59" font-size="18" fill="#0f7a4a" font-weight="bold">B</text>
+  <text x="30" y="52" font-size="17" fill="#1f2937" font-weight="bold">U</text>
+  <text x="165" y="216" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">A ∪ B</text>
+  <circle cx="440" cy="105" r="58" fill="#dbeafe" clip-path="url(#cb1)"/>
+  <path d="M330 30 h290 v160 h-290 Z" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <circle cx="440" cy="105" r="58" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <circle cx="510" cy="105" r="58" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <text x="378" y="59" font-size="18" fill="#2563eb" font-weight="bold" text-anchor="end">A</text>
+  <text x="572" y="59" font-size="18" fill="#0f7a4a" font-weight="bold">B</text>
+  <text x="340" y="52" font-size="17" fill="#1f2937" font-weight="bold">U</text>
+  <text x="475" y="216" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">A ∩ B</text>
+  <path d="M20 240 h290 v160 h-290 Z" fill="#dbeafe"/>
+  <circle cx="130" cy="315" r="58" fill="#ffffff"/>
+  <path d="M20 240 h290 v160 h-290 Z" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <circle cx="130" cy="315" r="58" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <circle cx="200" cy="315" r="58" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <text x="68" y="269" font-size="18" fill="#2563eb" font-weight="bold" text-anchor="end">A</text>
+  <text x="262" y="269" font-size="18" fill="#0f7a4a" font-weight="bold">B</text>
+  <text x="30" y="262" font-size="17" fill="#1f2937" font-weight="bold">U</text>
+  <text x="165" y="426" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">A′</text>
+  <circle cx="440" cy="315" r="58" fill="#dbeafe"/>
+  <circle cx="510" cy="315" r="58" fill="#ffffff"/>
+  <path d="M330 240 h290 v160 h-290 Z" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <circle cx="440" cy="315" r="58" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <circle cx="510" cy="315" r="58" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+  <text x="378" y="269" font-size="18" fill="#2563eb" font-weight="bold" text-anchor="end">A</text>
+  <text x="572" y="269" font-size="18" fill="#0f7a4a" font-weight="bold">B</text>
+  <text x="340" y="262" font-size="17" fill="#1f2937" font-weight="bold">U</text>
+  <text x="475" y="426" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">A ∩ B′ (A only)</text>
+</svg>

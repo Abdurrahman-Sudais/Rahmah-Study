@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <path d="M40 270 L230.5 270 L230.5 160 Z" stroke="#1f2937" stroke-width="3" fill="#e6f4ec"/>
+  <path d="M216.5 270 L216.5 256 L230.5 256" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <path d="M80 270 A40 40 0 0 0 74.6 250" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="99.9" y="259.6" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">30°</text>
+  <path d="M208 173 A26 26 0 0 0 230.5 186" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="207.5" y="205.4" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">60°</text>
+  <text x="135.3" y="298" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="middle">√3</text>
+  <text x="242.5" y="221" font-size="19" fill="#1f2937" font-weight="bold">1</text>
+  <text x="127.3" y="205" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="end">2</text>
+  <path d="M380 270 L530 270 L530 120 Z" stroke="#1f2937" stroke-width="3" fill="#fef3c7"/>
+  <path d="M516 270 L516 256 L530 256" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <path d="M420 270 A40 40 0 0 0 408.3 241.7" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="437.3" y="251.9" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">45°</text>
+  <path d="M508.8 141.2 A30 30 0 0 0 530 150" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="510.9" y="171.8" font-size="16" fill="#c0392b" font-weight="bold" text-anchor="middle">45°</text>
+  <text x="455" y="298" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="middle">1</text>
+  <text x="542" y="201" font-size="19" fill="#1f2937" font-weight="bold">1</text>
+  <text x="447" y="185" font-size="19" fill="#1f2937" font-weight="bold" text-anchor="end">√2</text>
+  <text x="150" y="60" font-size="16" fill="#6b7280" text-anchor="middle">Half of an equilateral triangle</text>
+  <text x="490" y="60" font-size="16" fill="#6b7280" text-anchor="middle">Half of a square</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <circle cx="260" cy="220" r="160" stroke="#1f2937" stroke-width="2.5" fill="#f8fafc"/>
+  <line x1="100" y1="220" x2="420" y2="220" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+  <ellipse cx="260" cy="220" rx="160" ry="28" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <ellipse cx="260" cy="117.2" rx="122.6" ry="20" fill="none" stroke="#0f7a4a" stroke-width="2.5"/>
+  <line x1="260" y1="60" x2="260" y2="380" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <line x1="260" y1="220" x2="382.6" y2="117.2" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <line x1="260" y1="117.2" x2="382.6" y2="117.2" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <path d="M294 220 A34 34 0 0 0 286 198.1" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <text x="307" y="209.2" font-size="18" fill="#c0392b" font-weight="bold" text-anchor="middle">θ</text>
+  <path d="M271 117.2 L271 128.2 L260 128.2" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+  <circle cx="260" cy="220" r="4.5" fill="#1f2937"/>
+  <circle cx="382.6" cy="117.2" r="6" fill="#c0392b"/>
+  <text x="252" y="242" font-size="17" fill="#1f2937" text-anchor="end">O</text>
+  <text x="392.6" y="113.2" font-size="18" fill="#c0392b" font-weight="bold">P</text>
+  <text x="260" y="50" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">N</text>
+  <text x="260" y="404" font-size="18" fill="#1f2937" font-weight="bold" text-anchor="middle">S</text>
+  <text x="331.3" y="186.6" font-size="18" fill="#c0392b" font-weight="bold" font-style="italic">R</text>
+  <text x="321.3" y="89.2" font-size="18" fill="#0f7a4a" font-weight="bold" font-style="italic" text-anchor="middle">r</text>
+  <text x="92" y="225" font-size="16" fill="#2563eb" text-anchor="end">equator</text>
+  <text x="450" y="120" font-size="16" fill="#0f7a4a">circle of latitude θ</text>
+  <text x="450" y="142" font-size="16" fill="#0f7a4a">has radius</text>
+  <text x="450" y="168" font-size="19" fill="#0f7a4a" font-weight="bold">r = R cos θ</text>
+</svg>

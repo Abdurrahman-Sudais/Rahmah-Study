@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- upper bone -->
+  <path d="M230 20 H330 V150 C360 160 370 200 330 210 H230 C190 200 200 160 230 150 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="3"/>
+  <!-- lower bone -->
+  <path d="M230 420 H330 V290 C360 280 370 240 330 230 H230 C190 240 200 280 230 290 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="3"/>
+  <!-- marrow hint -->
+  <path d="M260 20 V140 M300 20 V140 M260 420 V300 M300 420 V300" stroke="#d6b26a" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <!-- articular cartilage -->
+  <path d="M212 196 C240 214 320 214 348 196 L346 206 C320 222 240 222 214 206 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <path d="M212 244 C240 226 320 226 348 244 L346 234 C320 218 240 218 214 234 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <!-- synovial fluid space -->
+  <path d="M200 214 C230 226 330 226 360 214 L360 226 C330 214 230 214 200 226 Z" fill="#e6f4ec" stroke="none"/>
+  <!-- capsule / synovial membrane -->
+  <path d="M206 140 C160 170 160 270 206 300" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+  <path d="M354 140 C400 170 400 270 354 300" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+  <path d="M214 148 C176 176 176 264 214 292" stroke="#b7791f" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+  <path d="M346 148 C384 176 384 264 346 292" stroke="#b7791f" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+  <!-- ligament outside -->
+  <path d="M232 110 C140 150 140 290 232 330" stroke="#c0392b" stroke-width="6" fill="none"/>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M280 60 L440 50"/>
+    <path d="M340 202 L440 150"/>
+    <path d="M330 220 L440 220"/>
+    <path d="M388 200 L440 290"/>
+    <path d="M380 255 L440 350"/>
+    <path d="M160 190 L115 162"/>
+    <path d="M280 380 L440 400"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="444" y="55">Bone</text>
+    <text x="444" y="146">Articular cartilage</text>
+    <text x="444" y="225">Synovial fluid</text>
+    <text x="444" y="295">Capsule</text>
+    <text x="444" y="345">Synovial membrane</text>
+    <text x="444" y="363" font-size="15" fill="#6b7280">(makes the fluid)</text>
+    <text x="10" y="142">Ligament</text>
+    <text x="10" y="160" font-size="15" fill="#6b7280">(bone to bone)</text>
+    <text x="444" y="405">Bone</text>
+  </g>
+</svg>

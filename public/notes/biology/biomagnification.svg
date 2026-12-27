@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="270" fill="#ffffff"/>
+  <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+  <text x="320" y="26" font-size="16" fill="#1f2937" text-anchor="middle">Each red dot stands for some DDT stored in body fat</text>
+  <rect x="15" y="50" width="130" height="120" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <circle cx="54" cy="72" r="5" fill="#c0392b"/>
+  <circle cx="70" cy="77" r="5" fill="#c0392b"/>
+  <text x="80" y="196" font-size="16" fill="#1f2937" text-anchor="middle">Plankton</text>
+  <text x="80" y="244" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">0.04 ppm</text>
+  <path d="M147 110 L173 110" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#k)"/>
+  <rect x="175" y="50" width="130" height="120" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <circle cx="197" cy="101" r="5" fill="#c0392b"/>
+  <circle cx="282" cy="139" r="5" fill="#c0392b"/>
+  <circle cx="267" cy="83" r="5" fill="#c0392b"/>
+  <circle cx="244" cy="89" r="5" fill="#c0392b"/>
+  <circle cx="207" cy="72" r="5" fill="#c0392b"/>
+  <circle cx="211" cy="151" r="5" fill="#c0392b"/>
+  <text x="240" y="196" font-size="16" fill="#1f2937" text-anchor="middle">Small fish</text>
+  <text x="240" y="244" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">0.5 ppm</text>
+  <path d="M307 110 L333 110" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#k)"/>
+  <rect x="335" y="50" width="130" height="120" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <circle cx="433" cy="139" r="5" fill="#c0392b"/>
+  <circle cx="430" cy="81" r="5" fill="#c0392b"/>
+  <circle cx="381" cy="122" r="5" fill="#c0392b"/>
+  <circle cx="438" cy="70" r="5" fill="#c0392b"/>
+  <circle cx="411" cy="126" r="5" fill="#c0392b"/>
+  <circle cx="401" cy="79" r="5" fill="#c0392b"/>
+  <circle cx="405" cy="91" r="5" fill="#c0392b"/>
+  <circle cx="441" cy="117" r="5" fill="#c0392b"/>
+  <circle cx="410" cy="103" r="5" fill="#c0392b"/>
+  <circle cx="366" cy="91" r="5" fill="#c0392b"/>
+  <circle cx="355" cy="122" r="5" fill="#c0392b"/>
+  <circle cx="450" cy="81" r="5" fill="#c0392b"/>
+  <circle cx="386" cy="134" r="5" fill="#c0392b"/>
+  <circle cx="356" cy="84" r="5" fill="#c0392b"/>
+  <text x="400" y="196" font-size="16" fill="#1f2937" text-anchor="middle">Large fish</text>
+  <text x="400" y="244" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">2 ppm</text>
+  <path d="M467 110 L493 110" fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#k)"/>
+  <rect x="495" y="50" width="130" height="120" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <circle cx="587" cy="121" r="5" fill="#c0392b"/>
+  <circle cx="534" cy="94" r="5" fill="#c0392b"/>
+  <circle cx="528" cy="106" r="5" fill="#c0392b"/>
+  <circle cx="514" cy="129" r="5" fill="#c0392b"/>
+  <circle cx="600" cy="154" r="5" fill="#c0392b"/>
+  <circle cx="583" cy="154" r="5" fill="#c0392b"/>
+  <circle cx="512" cy="90" r="5" fill="#c0392b"/>
+  <circle cx="607" cy="136" r="5" fill="#c0392b"/>
+  <circle cx="551" cy="153" r="5" fill="#c0392b"/>
+  <circle cx="572" cy="141" r="5" fill="#c0392b"/>
+  <circle cx="539" cy="80" r="5" fill="#c0392b"/>
+  <circle cx="554" cy="75" r="5" fill="#c0392b"/>
+  <circle cx="543" cy="63" r="5" fill="#c0392b"/>
+  <circle cx="588" cy="97" r="5" fill="#c0392b"/>
+  <circle cx="608" cy="103" r="5" fill="#c0392b"/>
+  <circle cx="531" cy="68" r="5" fill="#c0392b"/>
+  <circle cx="578" cy="76" r="5" fill="#c0392b"/>
+  <circle cx="514" cy="109" r="5" fill="#c0392b"/>
+  <circle cx="535" cy="158" r="5" fill="#c0392b"/>
+  <circle cx="593" cy="110" r="5" fill="#c0392b"/>
+  <circle cx="533" cy="145" r="5" fill="#c0392b"/>
+  <circle cx="600" cy="125" r="5" fill="#c0392b"/>
+  <circle cx="589" cy="133" r="5" fill="#c0392b"/>
+  <circle cx="544" cy="125" r="5" fill="#c0392b"/>
+  <circle cx="575" cy="128" r="5" fill="#c0392b"/>
+  <circle cx="606" cy="69" r="5" fill="#c0392b"/>
+  <circle cx="516" cy="78" r="5" fill="#c0392b"/>
+  <circle cx="598" cy="81" r="5" fill="#c0392b"/>
+  <circle cx="557" cy="113" r="5" fill="#c0392b"/>
+  <circle cx="513" cy="65" r="5" fill="#c0392b"/>
+  <text x="560" y="196" font-size="16" fill="#1f2937" text-anchor="middle">Fish-eating</text>
+  <text x="560" y="214" font-size="16" fill="#1f2937" text-anchor="middle">bird</text>
+  <text x="560" y="244" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">25 ppm</text>
+</svg>

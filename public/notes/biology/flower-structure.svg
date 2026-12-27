@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <!-- pedicel -->
+  <path d="M320 470 L320 360" stroke="#0f7a4a" stroke-width="12" fill="none"/>
+  <!-- receptacle -->
+  <path d="M280 360 Q320 330 360 360 Q345 378 320 378 Q295 378 280 360 Z" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <!-- sepals -->
+  <path d="M290 356 C250 360 215 330 205 300 C240 310 270 330 296 346 Z" fill="#0f7a4a" stroke="#0b5c37" stroke-width="1.5"/>
+  <path d="M350 356 C390 360 425 330 435 300 C400 310 370 330 344 346 Z" fill="#0f7a4a" stroke="#0b5c37" stroke-width="1.5"/>
+  <!-- petals -->
+  <path d="M296 344 C230 320 170 220 190 120 C240 150 280 250 306 336 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <path d="M344 344 C410 320 470 220 450 120 C400 150 360 250 334 336 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- nectaries -->
+  <ellipse cx="302" cy="346" rx="7" ry="4" fill="#b7791f"/><ellipse cx="338" cy="346" rx="7" ry="4" fill="#b7791f"/>
+  <!-- stamens -->
+  <g stroke="#b7791f" stroke-width="3" fill="none">
+    <path d="M306 342 C290 280 262 220 250 180"/>
+    <path d="M334 342 C350 280 378 220 390 180"/>
+  </g>
+  <g fill="#fef3c7" stroke="#b7791f" stroke-width="2.5">
+    <ellipse cx="248" cy="168" rx="9" ry="18" transform="rotate(-20 248 168)"/>
+    <ellipse cx="392" cy="168" rx="9" ry="18" transform="rotate(20 392 168)"/>
+  </g>
+  <!-- carpel: ovary, style, stigma -->
+  <path d="M300 344 C290 300 300 270 320 262 C340 270 350 300 340 344 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <g fill="#ffffff" stroke="#2563eb" stroke-width="1.8">
+    <ellipse cx="314" cy="290" rx="5" ry="7"/><ellipse cx="326" cy="290" rx="5" ry="7"/>
+    <ellipse cx="314" cy="315" rx="5" ry="7"/><ellipse cx="326" cy="315" rx="5" ry="7"/>
+  </g>
+  <path d="M320 262 L320 130" stroke="#2563eb" stroke-width="5" fill="none"/>
+  <path d="M302 128 Q320 100 338 128 Q320 120 302 128 Z" fill="#2563eb"/>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M330 116 L470 60"/>
+    <path d="M322 200 L480 220"/>
+    <path d="M340 300 L480 300"/>
+    <path d="M326 315 L480 340"/>
+    <path d="M440 160 L500 140"/>
+    <path d="M418 320 L480 380"/>
+    <path d="M252 160 L150 70"/>
+    <path d="M272 230 L150 180"/>
+    <path d="M300 346 L150 330"/>
+    <path d="M286 362 L150 390"/>
+    <path d="M320 440 L150 440"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="474" y="58">Stigma</text>
+    <text x="484" y="225">Style</text>
+    <text x="484" y="296">Ovary</text>
+    <text x="484" y="345">Ovule</text>
+    <text x="504" y="138">Petal</text>
+    <text x="484" y="385">Sepal</text>
+    <text x="146" y="66" text-anchor="end">Anther</text>
+    <text x="146" y="176" text-anchor="end">Filament</text>
+    <text x="146" y="326" text-anchor="end">Nectary</text>
+    <text x="146" y="394" text-anchor="end">Receptacle</text>
+    <text x="146" y="445" text-anchor="end">Pedicel</text>
+  </g>
+  <g font-size="15" fill="#6b7280">
+    <text x="146" y="84" text-anchor="end">stamen =</text>
+    <text x="146" y="100" text-anchor="end">anther + filament</text>
+    <text x="474" y="76">carpel = stigma,</text>
+    <text x="474" y="92">style + ovary</text>
+  </g>
+</svg>

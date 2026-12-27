@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="gk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0f7a4a"/></marker>
+    <marker id="rd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker>
+    <marker id="ik" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker>
+  </defs>
+  <!-- bronchiole -->
+  <path d="M120 20 L182 78 M90 50 L160 100" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="20" y="30" font-size="16" fill="#1f2937">Bronchiole</text>
+  <!-- alveolus -->
+  <circle cx="260" cy="150" r="110" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="3"/>
+  <circle cx="260" cy="150" r="100" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M160 100 L182 78" stroke="#e6f4ec" stroke-width="8" fill="none"/>
+  <text x="260" y="120" font-size="16" fill="#1f2937" text-anchor="middle">Air in alveolus</text>
+  <!-- capillary -->
+  <rect x="40" y="262" width="560" height="40" rx="20" fill="#fde2e2" stroke="#c0392b" stroke-width="3"/>
+  <g fill="#c0392b"><ellipse cx="120" cy="282" rx="14" ry="8"/><ellipse cx="420" cy="282" rx="14" ry="8"/><ellipse cx="520" cy="282" rx="14" ry="8"/></g>
+  <path d="M150 282 H210" stroke="#1f2937" stroke-width="2" fill="none" marker-end="url(#ik)"/>
+  <text x="180" y="326" font-size="15" fill="#6b7280" text-anchor="middle">blood flow</text>
+  <!-- gas exchange arrows -->
+  <path d="M225 190 V278" stroke="#0f7a4a" stroke-width="4" fill="none" marker-end="url(#gk)"/>
+  <path d="M300 282 V196" stroke="#c0392b" stroke-width="4" fill="none" marker-end="url(#rd)"/>
+  <text x="214" y="225" font-size="17" font-weight="bold" fill="#0f7a4a" text-anchor="end">O₂</text>
+  <text x="292" y="250" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="end">CO₂</text>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M367 122 L420 100"/>
+    <path d="M354 184 L420 170"/>
+    <path d="M520 290 L540 330"/>
+    <path d="M600 270 L610 240"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="424" y="96">Alveolus wall,</text>
+    <text x="424" y="114">one cell thick</text>
+    <text x="424" y="170">Moist lining</text>
+    <text x="424" y="188" font-size="15" fill="#6b7280">(O₂ dissolves here)</text>
+    <text x="620" y="232" text-anchor="end">Capillary</text>
+    <text x="540" y="346" text-anchor="middle">Red blood cell</text>
+  </g>
+</svg>

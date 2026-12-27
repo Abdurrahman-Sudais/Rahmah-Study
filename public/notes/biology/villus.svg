@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- villus outline (epithelium) -->
+  <path d="M220 400 L220 120 C220 40 380 40 380 120 L380 400" fill="#fef3c7" stroke="#b7791f" stroke-width="8"/>
+  <path d="M220 400 L220 120 C220 40 380 40 380 120 L380 400" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <!-- microvilli fringe -->
+  <path d="M216 380 L216 120 C216 34 384 34 384 120 L384 380" fill="none" stroke="#6b7280" stroke-width="5" stroke-dasharray="2 4"/>
+  <!-- lacteal -->
+  <path d="M290 420 L290 130 Q300 112 310 130 L310 420" fill="#ffffff" stroke="#0f7a4a" stroke-width="3"/>
+  <!-- capillaries -->
+  <path d="M245 420 L245 120 C245 70 355 70 355 120 L355 420" fill="none" stroke="#c0392b" stroke-width="4"/>
+  <path d="M355 120 L355 420" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <!-- arrows at base -->
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="245" y="436">blood in</text>
+    <text x="300" y="436">lymph</text>
+    <text x="365" y="436">blood out</text>
+  </g>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M384 90 L460 70"/>
+    <path d="M378 150 L460 140"/>
+    <path d="M355 260 L460 260"/>
+    <path d="M310 320 L460 340"/>
+    <path d="M245 200 L150 200"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="464" y="75">Microvilli</text>
+    <text x="464" y="138">Epithelium</text>
+    <text x="464" y="156" font-size="15" fill="#6b7280">(one cell thick)</text>
+    <text x="464" y="258">Venule to</text>
+    <text x="464" y="276">hepatic portal vein</text>
+    <text x="464" y="338">Lacteal</text>
+    <text x="464" y="356" font-size="15" fill="#6b7280">(absorbs fatty acids</text>
+    <text x="464" y="373" font-size="15" fill="#6b7280">and glycerol)</text>
+    <text x="146" y="196" text-anchor="end">Blood</text>
+    <text x="146" y="214" text-anchor="end">capillaries</text>
+    <text x="146" y="232" text-anchor="end" font-size="15" fill="#6b7280">(glucose,</text>
+    <text x="146" y="249" text-anchor="end" font-size="15" fill="#6b7280">amino acids)</text>
+  </g>
+</svg>

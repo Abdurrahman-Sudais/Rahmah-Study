@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="500" fill="#ffffff"/>
+  <!-- nasal cavity / mouth hint -->
+  <path d="M290 30 Q320 14 350 30" stroke="#9ca3af" stroke-width="2" fill="none"/>
+  <!-- larynx -->
+  <rect x="306" y="40" width="28" height="26" rx="6" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <!-- trachea -->
+  <rect x="308" y="66" width="24" height="120" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+  <g stroke="#6b7280" stroke-width="3" fill="none">
+    <path d="M308 80 H332 M308 96 H332 M308 112 H332 M308 128 H332 M308 144 H332 M308 160 H332 M308 176 H332"/>
+  </g>
+  <!-- lungs -->
+  <path d="M296 196 C250 170 190 190 170 260 C155 320 165 390 200 405 C240 415 290 395 300 380 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <path d="M344 196 C390 170 450 190 470 260 C485 320 475 390 440 405 C400 415 350 395 340 380 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- pleural membrane outline -->
+  <path d="M300 188 C246 162 182 182 162 260 C150 320 160 390 198 410 C246 420 296 400 306 384" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 4" fill="none"/>
+  <!-- bronchi and bronchioles -->
+  <g stroke="#1f2937" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M320 184 L270 230"/><path d="M320 184 L370 230"/>
+  </g>
+  <g stroke="#1f2937" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M270 230 L230 260 L205 300"/><path d="M270 230 L255 290 L240 340"/><path d="M230 260 L200 255"/><path d="M255 290 L215 330"/>
+    <path d="M370 230 L410 260 L435 300"/><path d="M370 230 L385 290 L400 340"/><path d="M410 260 L440 255"/><path d="M385 290 L425 330"/>
+  </g>
+  <g fill="#c0392b"><circle cx="205" cy="302" r="5"/><circle cx="240" cy="343" r="5"/><circle cx="198" cy="255" r="5"/><circle cx="213" cy="332" r="5"/>
+  <circle cx="435" cy="302" r="5"/><circle cx="400" cy="343" r="5"/><circle cx="442" cy="255" r="5"/><circle cx="427" cy="332" r="5"/></g>
+  <!-- ribs in section with intercostal muscles -->
+  <g stroke="#0f7a4a" stroke-width="4" fill="none">
+    <path d="M140 232 V410 M500 232 V410"/>
+  </g>
+  <g fill="#fef3c7" stroke="#b7791f" stroke-width="2.5">
+    <ellipse cx="140" cy="220" rx="10" ry="14"/><ellipse cx="500" cy="220" rx="10" ry="14"/>
+    <ellipse cx="140" cy="270" rx="10" ry="14"/><ellipse cx="500" cy="270" rx="10" ry="14"/>
+    <ellipse cx="140" cy="320" rx="10" ry="14"/><ellipse cx="500" cy="320" rx="10" ry="14"/>
+    <ellipse cx="140" cy="370" rx="10" ry="14"/><ellipse cx="500" cy="370" rx="10" ry="14"/>
+  </g>
+  <!-- diaphragm -->
+  <path d="M130 420 Q320 380 510 420" stroke="#0f7a4a" stroke-width="6" fill="none"/>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M334 52 L470 40"/>
+    <path d="M332 120 L470 100"/>
+    <path d="M355 215 L470 165"/>
+    
+    <path d="M510 220 L540 225"/>
+    <path d="M500 295 L540 290"/>
+    <path d="M450 405 L470 460"/>
+    <path d="M200 255 L120 220"/>
+    <path d="M200 302 L120 300"/>
+    <path d="M168 300 L120 360"/>
+    <path d="M158 410 L120 420"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="474" y="44">Larynx</text>
+    <text x="474" y="98">Trachea with</text>
+    <text x="474" y="116">cartilage rings</text>
+    <text x="474" y="160">Bronchus</text>
+    
+    <text x="544" y="228">Rib</text>
+    <text x="544" y="288">Intercostal</text>
+    <text x="544" y="306">muscle</text>
+    <text x="474" y="472">Diaphragm</text>
+    <text x="116" y="218" text-anchor="end">Bronchiole</text>
+    <text x="116" y="296" text-anchor="end">Alveoli</text><text x="116" y="313" text-anchor="end" font-size="15" fill="#6b7280">(air sacs)</text>
+    <text x="116" y="364" text-anchor="end">Lung</text>
+    <text x="116" y="420" text-anchor="end">Pleural</text>
+    <text x="116" y="438" text-anchor="end">membranes</text>
+  </g>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <path d="M40 152 L200 152" stroke="#c0392b" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <path d="M218 140 L335 134" stroke="#b7791f" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M218 164 L335 170" stroke="#6b7280" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <g fill="#e6f4ec" stroke="#1f2937" stroke-width="1.5">
+    <rect x="348" y="122" width="16" height="16" rx="4"/>
+    <rect x="348" y="142" width="16" height="16" rx="4"/>
+    <rect x="348" y="162" width="16" height="16" rx="4"/>
+    <rect x="368" y="114" width="16" height="16" rx="4"/>
+    <rect x="368" y="134" width="16" height="16" rx="4"/>
+    <rect x="368" y="154" width="16" height="16" rx="4"/>
+    <rect x="368" y="174" width="16" height="16" rx="4"/>
+  </g>
+  <path d="M396 114 L441 88" stroke="#2563eb" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M451 82 L479 66" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M489 60 L510 48" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M404 134 L454 121" stroke="#2563eb" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M466 118 L501 109" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M512 107 L540 100" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M551 97 L571 92" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M406 152 L458 152" stroke="#2563eb" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M470 152 L506 152" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M518 152 L546 152" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M558 152 L578 152" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M404 170 L454 183" stroke="#2563eb" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M466 186 L501 195" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M512 197 L540 204" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M551 207 L571 212" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M397 188 L443 212" stroke="#2563eb" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M454 218 L485 235" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M496 240 L521 253" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <path d="M531 259 L549 268" stroke="#0f7a4a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M120 144 L120 92"/>
+    <path d="M276 132 L276 92"/>
+    <path d="M276 172 L276 222"/>
+    <path d="M366 190 L366 250"/>
+    <path d="M430 122 L430 60"/>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="120" y="84">Humerus</text>
+    <text x="276" y="84">Radius</text>
+    <text x="276" y="240">Ulna</text>
+    <text x="366" y="268">Carpals (wrist)</text>
+    <text x="430" y="52">Metacarpals</text>
+  
+  </g>
+  <text x="592" y="262" font-size="16" fill="#1f2937" text-anchor="middle">Phalanges</text>
+  <text x="588" y="281" font-size="15" fill="#6b7280" text-anchor="middle">(five digits)</text>
+  <text x="320" y="320" font-size="15" fill="#6b7280" text-anchor="middle">The same plan is found in the human arm, bat wing, whale flipper and bird wing</text>
+  <text x="120" y="190" font-size="15" fill="#6b7280" text-anchor="middle">upper arm</text>
+</svg>

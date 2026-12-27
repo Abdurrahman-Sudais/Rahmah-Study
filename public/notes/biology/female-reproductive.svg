@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <!-- oviducts -->
+  <path d="M262 110 C220 80 170 80 140 110" stroke="#c0392b" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M262 110 C220 80 170 80 140 110" stroke="#fde2e2" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M378 110 C420 80 470 80 500 110" stroke="#c0392b" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M378 110 C420 80 470 80 500 110" stroke="#fde2e2" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- fimbriae (funnels) -->
+  <path d="M140 110 l-18 6 M140 110 l-16 16 M140 110 l-6 22 M140 110 l6 22" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M500 110 l18 6 M500 110 l16 16 M500 110 l6 22 M500 110 l-6 22" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <!-- ovaries -->
+  <ellipse cx="150" cy="160" rx="34" ry="22" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <ellipse cx="490" cy="160" rx="34" ry="22" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <circle cx="140" cy="158" r="6" fill="#ffffff" stroke="#b7791f" stroke-width="1.5"/>
+  <circle cx="500" cy="162" r="6" fill="#ffffff" stroke="#b7791f" stroke-width="1.5"/>
+  <!-- uterus wall -->
+  <path d="M250 90 C250 80 390 80 390 90 C395 180 360 240 340 260 L300 260 C280 240 245 180 250 90 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="3"/>
+  <!-- uterus cavity with lining -->
+  <path d="M272 104 C300 100 340 100 368 104 C365 170 340 220 325 240 L315 240 C300 220 275 170 272 104 Z" fill="#ffffff" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 3"/>
+  <!-- cervix -->
+  <path d="M300 260 H340 V292 H300 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="3"/>
+  <path d="M320 240 V292" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <!-- vagina -->
+  <path d="M296 292 L288 400 M344 292 L352 400" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M190 88 L190 40"/>
+    <path d="M124 128 L60 100"/>
+    <path d="M120 166 L60 200"/>
+    <path d="M378 150 L520 250"/>
+    <path d="M284 170 L130 288"/>
+    <path d="M340 276 L520 310"/>
+    <path d="M350 360 L520 370"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="190" y="32" text-anchor="middle">Oviduct (Fallopian tube)</text>
+    <text x="56" y="96" text-anchor="end">Funnel</text>
+    <text x="56" y="205" text-anchor="end">Ovary</text>
+    <text x="524" y="248">Uterus wall</text>
+    <text x="524" y="266" font-size="15" fill="#6b7280">(muscle)</text>
+    <text x="10" y="294">Uterus lining</text>
+    <text x="10" y="312" font-size="15" fill="#6b7280">(shed monthly)</text>
+    <text x="524" y="315">Cervix</text>
+    <text x="524" y="375">Vagina</text>
+  </g>
+</svg>

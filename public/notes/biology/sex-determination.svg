@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="200" y="36">Father (male)</text>
+    <text x="440" y="36">Mother (female)</text>
+  </g>
+  <g font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="200" y="70">XY</text>
+    <text x="320" y="70">×</text>
+    <text x="440" y="70">XX</text>
+  </g>
+  <g stroke="#6b7280" stroke-width="2" fill="none">
+    <path d="M192 80 L166 126"/>
+    <path d="M208 80 L234 126"/>
+    <path d="M432 80 L406 126"/>
+    <path d="M448 80 L474 126"/>
+  </g>
+  <g stroke-width="2">
+    <circle cx="160" cy="146" r="20" fill="#fde2e2" stroke="#c0392b"/>
+    <circle cx="240" cy="146" r="20" fill="#dbeafe" stroke="#2563eb"/>
+    <circle cx="400" cy="146" r="20" fill="#fde2e2" stroke="#c0392b"/>
+    <circle cx="480" cy="146" r="20" fill="#fde2e2" stroke="#c0392b"/>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="160" y="152">X</text>
+    <text x="240" y="152">Y</text>
+    <text x="400" y="152">X</text>
+    <text x="480" y="152">X</text>
+  </g>
+  <g font-size="15" fill="#6b7280" text-anchor="middle">
+    <text x="200" y="190">sperm: half X, half Y</text>
+    <text x="440" y="190">eggs: all X</text>
+  </g>
+  <g font-size="16" fill="#6b7280" text-anchor="middle">
+    <text x="370" y="226">sperm</text>
+    <text x="190" y="314" text-anchor="end">eggs</text>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="310" y="250">X</text>
+    <text x="430" y="250">Y</text>
+    <text x="230" y="296">X</text>
+    <text x="230" y="352">X</text>
+  </g>
+  <g stroke="#1f2937" stroke-width="2">
+    <rect x="250" y="262" width="120" height="56" fill="#fde2e2"/>
+    <rect x="370" y="262" width="120" height="56" fill="#dbeafe"/>
+    <rect x="250" y="318" width="120" height="56" fill="#fde2e2"/>
+    <rect x="370" y="318" width="120" height="56" fill="#dbeafe"/>
+  </g>
+  <g fill="#1f2937" text-anchor="middle">
+    <text x="310" y="288" font-size="18" font-weight="bold">XX</text>
+    <text x="310" y="308" font-size="15">girl</text>
+    <text x="430" y="288" font-size="18" font-weight="bold">XY</text>
+    <text x="430" y="308" font-size="15">boy</text>
+    <text x="310" y="344" font-size="18" font-weight="bold">XX</text>
+    <text x="310" y="364" font-size="15">girl</text>
+    <text x="430" y="344" font-size="18" font-weight="bold">XY</text>
+    <text x="430" y="364" font-size="15">boy</text>
+  </g>
+  <text x="320" y="404" font-size="16" fill="#1f2937" text-anchor="middle">1 girl : 1 boy, so each child has a 50% chance of being a boy</text>
+</svg>

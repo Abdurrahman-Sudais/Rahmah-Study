@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <!-- cocci -->
+  <g fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5">
+    <circle cx="55" cy="90" r="14"/><circle cx="85" cy="90" r="14"/>
+    <circle cx="125" cy="70" r="14"/><circle cx="125" cy="100" r="14"/><circle cx="155" cy="85" r="14"/>
+    <circle cx="40" cy="150" r="12"/><circle cx="64" cy="150" r="12"/><circle cx="88" cy="150" r="12"/><circle cx="112" cy="150" r="12"/><circle cx="136" cy="150" r="12"/>
+  </g>
+  <!-- bacilli -->
+  <g fill="#dbeafe" stroke="#2563eb" stroke-width="2.5">
+    <rect x="200" y="60" width="70" height="24" rx="12"/>
+    <rect x="215" y="105" width="70" height="24" rx="12" transform="rotate(-20 250 117)"/>
+    <rect x="200" y="145" width="70" height="24" rx="12"/>
+  </g>
+  <path d="M270 157 q12 -10 22 0 q10 10 22 0" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <!-- spirilla -->
+  <path d="M350 80 q15 -25 30 0 q15 25 30 0 q15 -25 30 0 q15 25 30 0" stroke="#c0392b" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M360 150 q12 -20 24 0 q12 20 24 0 q12 -20 24 0" stroke="#c0392b" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- vibrio -->
+  <g stroke="#b7791f" stroke-width="12" stroke-linecap="round" fill="none">
+    <path d="M520 70 q25 10 40 35"/>
+    <path d="M520 140 q25 10 40 35"/>
+  </g>
+  <path d="M560 105 q8 15 25 12 q12 -3 20 10" stroke="#b7791f" stroke-width="2" fill="none"/>
+  <path d="M560 175 q8 15 25 12 q12 -3 20 10" stroke="#b7791f" stroke-width="2" fill="none"/>
+  <!-- labels -->
+  <g font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="95" y="215">Coccus</text>
+    <text x="250" y="215">Bacillus</text>
+    <text x="410" y="215">Spirillum</text>
+    <text x="555" y="215">Vibrio</text>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="95" y="238">round</text>
+    <text x="250" y="238">rod</text>
+    <text x="410" y="238">spiral</text>
+    <text x="555" y="238">comma</text>
+  </g>
+  <g font-size="15" fill="#6b7280" text-anchor="middle">
+    <text x="95" y="262">pneumonia, boils</text>
+    <text x="250" y="262">typhoid, TB</text>
+    <text x="410" y="262">syphilis (spiral)</text>
+    <text x="555" y="262">cholera</text>
+  </g>
+  <text x="320" y="290" font-size="15" fill="#6b7280" text-anchor="middle">Thin wavy lines are flagella</text>
+</svg>

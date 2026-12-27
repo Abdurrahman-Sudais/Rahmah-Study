@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="500" fill="#ffffff"/>
+  <defs>
+    <marker id="n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker>
+  </defs>
+  <!-- cortex / medulla -->
+  <rect x="0" y="0" width="640" height="210" fill="#fde2e2" opacity="0.45"/>
+  <rect x="0" y="210" width="640" height="290" fill="#fef3c7" opacity="0.6"/>
+  <path d="M0 210 H640" stroke="#9ca3af" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
+  <text x="440" y="200" font-size="15" fill="#6b7280" text-anchor="middle">CORTEX</text>
+  <text x="440" y="232" font-size="15" fill="#6b7280" text-anchor="middle">MEDULLA</text>
+  <!-- afferent and efferent arterioles -->
+  <path d="M20 75 H130" stroke="#c0392b" stroke-width="10" fill="none"/>
+  <path d="M130 105 H20" stroke="#c0392b" stroke-width="5" fill="none"/>
+  <!-- Bowman's capsule -->
+  <path d="M115 55 A50 50 0 1 1 115 125" stroke="#0f7a4a" stroke-width="12" fill="none"/>
+  <path d="M115 55 A50 50 0 1 1 115 125" stroke="#e6f4ec" stroke-width="6" fill="none"/>
+  <!-- glomerulus -->
+  <g stroke="#c0392b" stroke-width="3.5" fill="none">
+    <path d="M130 75 C160 58 178 75 160 84 C140 93 172 98 176 90 C182 112 160 120 148 108 C140 100 136 110 130 105"/>
+  </g>
+  <!-- tubule: PCT -> loop -> DCT -> collecting duct -->
+  <path d="M188 116 C215 130 228 100 212 80 C196 60 232 34 262 56 C292 78 272 120 300 136 C310 142 310 160 310 190 L310 440 Q330 470 350 440 L350 200 C350 170 370 150 400 160 C430 170 420 120 450 110 C480 100 500 130 520 120 L540 110 L540 480" stroke="#0f7a4a" stroke-width="12" fill="none" stroke-linejoin="round"/>
+  <path d="M188 116 C215 130 228 100 212 80 C196 60 232 34 262 56 C292 78 272 120 300 136 C310 142 310 160 310 190 L310 440 Q330 470 350 440 L350 200 C350 170 370 150 400 160 C430 170 420 120 450 110 C480 100 500 130 520 120 L540 110 L540 480" stroke="#e6f4ec" stroke-width="6" fill="none" stroke-linejoin="round"/>
+  <!-- collecting duct thicker -->
+  <path d="M540 40 V480" stroke="#0f7a4a" stroke-width="18" fill="none"/>
+  <path d="M540 40 V480" stroke="#e6f4ec" stroke-width="11" fill="none"/>
+  <path d="M520 120 L534 112" stroke="#e6f4ec" stroke-width="6" fill="none"/>
+  <!-- flow arrows -->
+  <g stroke="#1f2937" stroke-width="2" fill="none" marker-end="url(#n)">
+    <path d="M30 63 H70"/>
+    <path d="M70 117 H30"/>
+    <path d="M296 300 V340"/>
+    <path d="M364 340 V300"/>
+    <path d="M520 420 V460"/>
+  </g>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M160 90 L200 180"/>
+    <path d="M110 136 L80 176"/>
+    <path d="M262 56 L300 36"/>
+    <path d="M455 110 L450 94"/>
+    <path d="M320 400 L230 420"/>
+    <path d="M531 300 L500 300"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="10" y="26">Afferent arteriole (wide)</text>
+    <text x="10" y="160">Efferent arteriole (narrow)</text>
+    <text x="10" y="192">Bowman's capsule</text>
+    <text x="205" y="196">Glomerulus</text>
+    <text x="304" y="34">Proximal convoluted tubule</text>
+    <text x="345" y="88">Distal convoluted tubule</text>
+    <text x="226" y="425" text-anchor="end">Loop of Henle</text>
+    <text x="496" y="296" text-anchor="end">Collecting</text>
+    <text x="496" y="314" text-anchor="end">duct</text>
+    <text x="510" y="480" font-size="15" fill="#6b7280" text-anchor="end">urine to pelvis</text>
+  </g>
+</svg>

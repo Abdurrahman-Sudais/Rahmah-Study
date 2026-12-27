@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- cell wall -->
+  <rect x="170" y="50" width="300" height="330" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="4"/>
+  <!-- cell membrane + cytoplasm -->
+  <rect x="182" y="62" width="276" height="306" rx="6" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+  <!-- vacuole -->
+  <rect x="215" y="100" width="210" height="235" rx="40" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- nucleus pushed to side -->
+  <ellipse cx="200" cy="215" rx="13" ry="34" fill="#c7d7f5" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="200" cy="215" r="6" fill="#2563eb"/>
+  <!-- chloroplasts -->
+  <g fill="#0f7a4a" stroke="#0b5c37" stroke-width="1.5">
+    <ellipse cx="250" cy="80" rx="18" ry="8"/>
+    <ellipse cx="330" cy="81" rx="18" ry="8"/>
+    <ellipse cx="410" cy="80" rx="18" ry="8"/>
+    <ellipse cx="441" cy="160" rx="8" ry="18"/>
+    <ellipse cx="441" cy="260" rx="8" ry="18"/>
+    <ellipse cx="290" cy="350" rx="18" ry="8"/>
+    <ellipse cx="390" cy="350" rx="18" ry="8"/>
+  </g>
+  <!-- mitochondrion -->
+  <ellipse cx="200" cy="320" rx="8" ry="16" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <!-- starch grain -->
+  <ellipse cx="200" cy="120" rx="8" ry="10" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M410 80 L490 60"/>
+    <path d="M470 120 L490 110"/>
+    <path d="M458 200 L490 200"/>
+    <path d="M425 300 L490 290"/>
+    <path d="M380 230 L490 240"/>
+    <path d="M200 215 L150 215"/>
+    <path d="M200 120 L150 120"/>
+    <path d="M200 320 L150 320"/>
+    <path d="M198 160 L150 165"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="494" y="64">Chloroplast</text>
+    <text x="494" y="115">Cell wall</text>
+    <text x="494" y="198">Cell membrane</text>
+    <text x="494" y="218" fill="#6b7280" font-size="15">(inside the wall)</text>
+    <text x="494" y="244">Vacuole with</text>
+    <text x="494" y="263">cell sap</text>
+    <text x="494" y="295">Tonoplast</text>
+    <text x="146" y="220" text-anchor="end">Nucleus</text>
+    <text x="146" y="125" text-anchor="end">Starch grain</text>
+    <text x="146" y="325" text-anchor="end">Mitochondrion</text>
+    <text x="146" y="170" text-anchor="end">Cytoplasm</text>
+  </g>
+  <text x="320" y="425" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Plant cell (for example, a palisade cell)</text>
+</svg>

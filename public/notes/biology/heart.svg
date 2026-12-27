@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- heart muscle outline -->
+  <path d="M160 140 Q160 120 180 120 H472 Q492 120 492 140 Q496 380 326 490 Q160 380 160 140 Z" fill="#f3f4f6" stroke="#1f2937" stroke-width="3"/>
+  <!-- superior vena cava -->
+  <path d="M182 28 H216 V140 H182 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- inferior vena cava -->
+  <path d="M132 490 V198 Q132 184 146 184 H184 V210 H158 V490 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- right atrium -->
+  <rect x="170" y="130" width="82" height="94" rx="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <path d="M184 132 H214 M172 186 V208" stroke="#dbeafe" stroke-width="6" fill="none"/>
+  <!-- pulmonary artery -->
+  <path d="M262 244 V84 H232 V66 H322 V84 H292 V244 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- right ventricle cavity: thin outer wall -->
+  <path d="M172 246 H292 V410 Q262 432 236 408 Q186 360 172 300 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <path d="M264 246 H290" stroke="#dbeafe" stroke-width="6" fill="none"/>
+  <!-- aorta -->
+  <path d="M352 244 V70 Q352 36 392 36 H428 Q470 36 470 72 V104 H440 V74 Q440 64 428 64 H394 Q382 64 382 74 V244 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- left atrium -->
+  <rect x="396" y="130" width="80" height="94" rx="24" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- pulmonary veins -->
+  <path d="M474 150 H512 V166 H474 Z M474 186 H512 V202 H474 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <path d="M474 152 V164 M474 188 V200" stroke="#fde2e2" stroke-width="5" fill="none"/>
+  <!-- left ventricle cavity: thick wall -->
+  <path d="M352 246 H440 Q434 330 396 396 Q372 420 352 396 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <path d="M354 246 H380" stroke="#fde2e2" stroke-width="6" fill="none"/>
+  <!-- atrioventricular valves and chordae -->
+  <g stroke="#1f2937" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M182 226 L198 258"/><path d="M240 226 L226 258"/>
+    <path d="M404 226 L414 258"/><path d="M466 226 L440 254"/>
+  </g>
+  <g stroke="#1f2937" stroke-width="1.5" fill="none">
+    <path d="M198 258 L208 330"/><path d="M226 258 L224 330"/>
+    <path d="M414 258 L404 330"/><path d="M440 254 L418 330"/>
+  </g>
+  <!-- semilunar valves -->
+  <g stroke="#1f2937" stroke-width="3" fill="none">
+    <path d="M262 236 Q270 226 277 236 Q284 226 292 236"/>
+    <path d="M352 236 Q360 226 367 236 Q374 226 382 236"/>
+  </g>
+  <!-- flow arrows -->
+  <g stroke="#1f2937" stroke-width="2" fill="none" marker-end="url(#h)">
+    <path d="M199 50 V100"/>
+    <path d="M145 470 V400"/>
+    <path d="M277 200 V110"/>
+    <path d="M367 110 V200" transform="rotate(180 367 155)"/>
+    <path d="M455 70 V100"/>
+    <path d="M560 158 H518"/>
+    <path d="M560 194 H518"/>
+  </g>
+  <text x="277" y="56" font-size="15" fill="#6b7280" text-anchor="middle">to lungs</text>
+  <text x="455" y="124" font-size="15" fill="#6b7280" text-anchor="middle"></text>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M182 40 L150 40"/>
+    <path d="M262 100 L150 100"/>
+    <path d="M172 155 L150 155"/>
+    <path d="M190 240 L150 245"/>
+    <path d="M190 330 L150 330"/>
+    <path d="M132 430 L118 430"/>
+    <path d="M318 400 L326 470"/>
+    <path d="M430 40 L504 40"/>
+    <path d="M474 140 L504 130"/>
+    <path d="M460 205 L504 240"/>
+    <path d="M452 245 L504 290"/>
+    <path d="M425 330 L504 345"/>
+    <path d="M378 232 L504 405"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="146" y="38" text-anchor="end">Superior</text>
+    <text x="146" y="56" text-anchor="end">vena cava</text>
+    <text x="146" y="105" text-anchor="end">Pulmonary artery</text>
+    <text x="146" y="160" text-anchor="end">Right atrium</text>
+    <text x="146" y="250" text-anchor="end">Tricuspid valve</text>
+    <text x="146" y="335" text-anchor="end">Right ventricle</text>
+    <text x="114" y="426" text-anchor="end">Inferior</text>
+    <text x="114" y="444" text-anchor="end">vena cava</text>
+    <text x="326" y="510" text-anchor="middle">Septum</text>
+  </g>
+  <g font-size="15" fill="#1f2937">
+    <text x="508" y="45">Aorta (to body)</text>
+    <text x="508" y="126">Pulmonary veins</text>
+    <text x="566" y="181" fill="#6b7280">from lungs</text>
+    <text x="508" y="245">Left atrium</text>
+    <text x="508" y="295">Bicuspid valve</text>
+    <text x="508" y="350">Left ventricle</text>
+    <text x="508" y="367" fill="#6b7280">(thickest wall)</text>
+    <text x="508" y="410">Semilunar</text>
+    <text x="508" y="427">valves</text>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <g stroke="#e5e7eb" stroke-width="2" fill="none">
+    <path d="M320 10 V470"/>
+    <path d="M10 240 H630"/>
+  </g>
+
+  <!-- 1 PROPHASE -->
+  <circle cx="160" cy="100" r="80" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="160" cy="100" r="50" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 6"/>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M136 80 Q140 95 136 110 M144 80 Q140 95 144 110" stroke="#c0392b"/>
+    <path d="M172 82 Q176 97 172 112 M180 82 Q176 97 180 112" stroke="#2563eb" transform="rotate(30 176 97)"/>
+    <path d="M146 118 Q150 127 146 136 M154 118 Q150 127 154 136" stroke="#c0392b" transform="rotate(-40 150 127)"/>
+    <path d="M178 116 Q182 125 178 134 M186 116 Q182 125 186 134" stroke="#2563eb"/>
+  </g>
+  <g fill="#6b7280"><rect x="70" y="96" width="10" height="8"/><rect x="240" y="96" width="10" height="8"/></g>
+  <text x="160" y="205" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">1. Prophase</text>
+  <text x="160" y="226" font-size="15" fill="#1f2937" text-anchor="middle">Chromosomes coil up; envelope breaks</text>
+
+  <!-- 2 METAPHASE -->
+  <ellipse cx="480" cy="100" rx="100" ry="80" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="none">
+    <path d="M395 100 Q440 40 476 50 M565 100 Q520 40 484 50"/>
+    <path d="M395 100 Q440 75 476 82 M565 100 Q520 75 484 82"/>
+    <path d="M395 100 Q440 115 476 118 M565 100 Q520 115 484 118"/>
+    <path d="M395 100 Q440 150 476 150 M565 100 Q520 150 484 150"/>
+  </g>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M476 36 Q480 50 476 64 M484 36 Q480 50 484 64" stroke="#c0392b"/>
+    <path d="M476 74 Q480 82 476 90 M484 74 Q480 82 484 90" stroke="#2563eb"/>
+    <path d="M476 104 Q480 118 476 132 M484 104 Q480 118 484 132" stroke="#2563eb"/>
+    <path d="M476 142 Q480 150 476 158 M484 142 Q480 150 484 158" stroke="#c0392b"/>
+  </g>
+  <g fill="#6b7280"><rect x="388" y="96" width="10" height="8"/><rect x="562" y="96" width="10" height="8"/></g>
+  <text x="480" y="205" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">2. Metaphase</text>
+  <text x="480" y="226" font-size="15" fill="#1f2937" text-anchor="middle">Chromosomes line up at the equator</text>
+
+  <!-- 3 ANAPHASE -->
+  <ellipse cx="160" cy="335" rx="115" ry="75" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <g stroke="#9ca3af" stroke-width="1.5" fill="none">
+    <path d="M52 335 L95 305 M52 335 L95 325 M52 335 L95 345 M52 335 L95 365"/>
+    <path d="M268 335 L225 305 M268 335 L225 325 M268 335 L225 345 M268 335 L225 365"/>
+    <path d="M110 300 Q160 285 210 300 M110 370 Q160 385 210 370"/>
+  </g>
+  <g stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M120 295 L95 305 L120 315" stroke="#c0392b"/>
+    <path d="M110 320 L95 325 L110 330" stroke="#2563eb"/>
+    <path d="M120 335 L95 345 L120 355" stroke="#2563eb"/>
+    <path d="M110 360 L95 365 L110 370" stroke="#c0392b"/>
+    <path d="M200 295 L225 305 L200 315" stroke="#c0392b"/>
+    <path d="M210 320 L225 325 L210 330" stroke="#2563eb"/>
+    <path d="M200 335 L225 345 L200 355" stroke="#2563eb"/>
+    <path d="M210 360 L225 365 L210 370" stroke="#c0392b"/>
+  </g>
+  <g fill="#6b7280"><rect x="45" y="331" width="10" height="8"/><rect x="265" y="331" width="10" height="8"/></g>
+  <text x="160" y="435" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">3. Anaphase</text>
+  <text x="160" y="456" font-size="15" fill="#1f2937" text-anchor="middle">Chromatids pulled to opposite poles</text>
+
+  <!-- 4 TELOPHASE -->
+  <path d="M480 285 C520 255 590 265 595 335 C590 405 520 415 480 385 C440 415 370 405 365 335 C370 265 440 255 480 285 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <circle cx="420" cy="335" r="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="540" cy="335" r="34" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <g stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M405 315 q6 10 0 22 q-5 8 2 14" stroke="#c0392b"/>
+    <path d="M420 318 q6 8 0 16" stroke="#2563eb"/>
+    <path d="M432 325 q-6 12 2 26" stroke="#2563eb"/>
+    <path d="M418 342 q5 6 0 12" stroke="#c0392b"/>
+    <path d="M525 315 q6 10 0 22 q-5 8 2 14" stroke="#c0392b"/>
+    <path d="M540 318 q6 8 0 16" stroke="#2563eb"/>
+    <path d="M552 325 q-6 12 2 26" stroke="#2563eb"/>
+    <path d="M538 342 q5 6 0 12" stroke="#c0392b"/>
+  </g>
+  <path d="M480 292 V300 M480 370 V378" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="480" y="435" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">4. Telophase</text>
+  <text x="480" y="456" font-size="15" fill="#1f2937" text-anchor="middle">Two nuclei form; cytoplasm divides</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="580" fill="#ffffff"/>
+  <!-- head outline -->
+  <path d="M280 90 C270 40 370 40 360 90" stroke="#9ca3af" stroke-width="2" fill="none"/>
+  <!-- mouth -->
+  <path d="M305 78 Q320 88 335 78" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <!-- salivary gland -->
+  <ellipse cx="292" cy="98" rx="12" ry="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <!-- oesophagus -->
+  <path d="M320 86 C320 130 330 160 345 196" stroke="#b7791f" stroke-width="12" fill="none"/>
+  <path d="M320 86 C320 130 330 160 345 196" stroke="#fef3c7" stroke-width="7" fill="none"/>
+  <!-- liver -->
+  <path d="M180 190 C220 160 330 165 360 185 C350 215 300 250 250 262 C210 268 180 240 180 190 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- gall bladder -->
+  <ellipse cx="292" cy="258" rx="11" ry="15" fill="#0f7a4a" stroke="#0b5c37" stroke-width="1.5"/>
+  <!-- stomach -->
+  <path d="M343 194 C385 178 452 192 454 240 C456 290 405 302 352 291 C338 288 336 278 345 270 C362 258 372 245 362 228 C354 214 344 206 343 194 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <!-- duodenum C loop -->
+  <path d="M342 282 C310 285 300 300 305 320 C310 340 340 345 360 338" stroke="#b7791f" stroke-width="12" fill="none"/>
+  <path d="M342 282 C310 285 300 300 305 320 C310 340 340 345 360 338" stroke="#fef3c7" stroke-width="7" fill="none"/>
+  <!-- pancreas -->
+  <path d="M322 316 C350 300 400 300 440 296 C446 304 440 312 430 314 C400 318 360 322 330 328 Z" fill="#fef3c7" stroke="#6b7280" stroke-width="2"/>
+  <!-- large intestine (colon frame) -->
+  <path d="M232 478 L232 362 Q232 350 246 350 L424 350 Q438 350 438 364 L438 470 Q438 492 400 500 L345 505" stroke="#c0392b" stroke-width="22" fill="none" stroke-linejoin="round"/>
+  <path d="M232 478 L232 362 Q232 350 246 350 L424 350 Q438 350 438 364 L438 470 Q438 492 400 500 L345 505" stroke="#fde2e2" stroke-width="16" fill="none" stroke-linejoin="round"/>
+  <!-- rectum and anus -->
+  <path d="M345 505 L330 512 L325 545" stroke="#c0392b" stroke-width="16" fill="none"/>
+  <path d="M345 505 L330 512 L325 545" stroke="#fde2e2" stroke-width="10" fill="none"/>
+  <!-- caecum + appendix -->
+  <circle cx="232" cy="482" r="14" fill="#fde2e2" stroke="#c0392b" stroke-width="3"/>
+  <path d="M228 495 q-6 14 4 24" stroke="#c0392b" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- small intestine coils -->
+  <path d="M360 338 C400 340 410 370 380 375 C340 380 280 370 270 390 C262 410 300 412 340 405 C380 398 410 400 410 420 C410 440 350 440 300 438 C270 437 262 455 280 465 C300 474 250 482 246 480" stroke="#b7791f" stroke-width="12" fill="none"/>
+  <path d="M360 338 C400 340 410 370 380 375 C340 380 280 370 270 390 C262 410 300 412 340 405 C380 398 410 400 410 420 C410 440 350 440 300 438 C270 437 262 455 280 465 C300 474 250 482 246 480" stroke="#fef3c7" stroke-width="7" fill="none"/>
+
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M335 80 L470 60"/>
+    <path d="M280 98 L170 98"/>
+    <path d="M328 140 L470 130"/>
+    <path d="M210 205 L170 190"/>
+    <path d="M282 262 L170 265"/>
+    <path d="M440 240 L470 205"/>
+    <path d="M308 312 L170 320"/>
+    <path d="M425 306 L470 290"/>
+    <path d="M400 420 L470 405"/>
+    <path d="M438 400 L470 355"/>
+    <path d="M232 410 L170 410"/>
+    <path d="M222 482 L170 470"/>
+    <path d="M226 515 L170 520"/>
+    <path d="M330 510 L470 485"/>
+    <path d="M325 545 L470 548"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="474" y="65">Mouth</text>
+    <text x="166" y="103" text-anchor="end">Salivary gland</text>
+    <text x="474" y="135">Oesophagus</text>
+    <text x="166" y="190" text-anchor="end">Liver</text>
+    <text x="166" y="270" text-anchor="end">Gall bladder</text>
+    <text x="474" y="205">Stomach</text>
+    <text x="166" y="325" text-anchor="end">Duodenum</text>
+    <text x="474" y="290">Pancreas</text>
+    <text x="474" y="350">Colon (large</text>
+    <text x="474" y="368">intestine)</text>
+    <text x="474" y="410">Ileum (small</text>
+    <text x="474" y="428">intestine)</text>
+    <text x="166" y="415" text-anchor="end">Ascending colon</text>
+    <text x="166" y="475" text-anchor="end">Caecum</text>
+    <text x="166" y="525" text-anchor="end">Appendix</text>
+    <text x="474" y="490">Rectum</text>
+    <text x="474" y="553">Anus</text>
+  </g>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="460" fill="#ffffff"/>
+  <!-- optic nerve -->
+  <path d="M440 262 L560 300 L560 340 L436 290 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <!-- sclera -->
+  <circle cx="320" cy="220" r="150" fill="#ffffff" stroke="#1f2937" stroke-width="4"/>
+  <!-- choroid -->
+  <circle cx="320" cy="220" r="143" fill="none" stroke="#6b7280" stroke-width="6"/>
+  <!-- retina -->
+  <circle cx="320" cy="220" r="136" fill="#e6f4ec" stroke="#c0392b" stroke-width="5"/>
+  <!-- front opening: cover the back layers at the front -->
+  <path d="M178 160 A150 150 0 0 0 178 280 L200 280 L200 160 Z" fill="#ffffff"/>
+  <!-- cornea -->
+  <path d="M180 150 C110 175 110 265 180 290" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <!-- aqueous humour region -->
+  <path d="M180 152 C118 178 118 262 180 288 L196 288 L196 152 Z" fill="#dbeafe" opacity="0.6"/>
+  <!-- iris -->
+  <path d="M186 150 L190 196" stroke="#b7791f" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M186 290 L190 244" stroke="#b7791f" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- ciliary body -->
+  <path d="M180 150 L200 140 L208 160 Z M180 290 L200 300 L208 280 Z" fill="#6b7280"/>
+  <!-- suspensory ligaments -->
+  <path d="M204 156 L212 182 M204 284 L212 258" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <!-- lens -->
+  <ellipse cx="216" cy="220" rx="22" ry="44" fill="#fef3c7" stroke="#b7791f" stroke-width="3"/>
+  <!-- fovea and blind spot -->
+  <path d="M452 210 q6 10 0 20" stroke="#c0392b" stroke-width="5" fill="none"/>
+  <path d="M438 270 L446 285" stroke="#ffffff" stroke-width="8" fill="none"/>
+  <text x="330" y="226" font-size="16" fill="#1f2937" text-anchor="middle">Vitreous humour</text>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M122 200 L80 160"/>
+    <path d="M150 190 L80 120"/>
+    <path d="M190 175 L100 60"/>
+    <path d="M200 145 L180 40"/>
+    <path d="M190 222 L80 300"/>
+    <path d="M230 240 L80 360"/>
+    <path d="M382 92 L470 50"/>
+    <path d="M400 110 L500 90"/>
+    <path d="M414 120 L530 130"/>
+    <path d="M456 220 L530 210"/>
+    <path d="M442 278 L520 260"/>
+    <path d="M520 320 L540 390"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="76" y="158" text-anchor="end">Cornea</text>
+    <text x="76" y="112" text-anchor="end">Aqueous</text>
+    <text x="76" y="130" text-anchor="end">humour</text>
+    <text x="100" y="52" text-anchor="middle">Iris</text>
+    <text x="180" y="32" text-anchor="middle">Ciliary body</text>
+    <text x="76" y="305" text-anchor="end">Pupil</text>
+    <text x="76" y="365" text-anchor="end">Lens</text>
+    <text x="474" y="46">Sclera</text>
+    <text x="504" y="86">Choroid</text>
+    <text x="534" y="128">Retina</text>
+    <text x="534" y="208">Fovea</text>
+    <text x="524" y="256">Blind spot</text>
+    <text x="545" y="408" text-anchor="middle">Optic nerve</text>
+  </g>
+  <text x="320" y="448" font-size="15" fill="#6b7280" text-anchor="middle">Horizontal section through the human eye</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="580" fill="#ffffff"/>
+  <g font-size="16" fill="#6b7280">
+    <text x="20" y="62">Parents</text>
+    <text x="20" y="146">Gametes</text>
+    <text x="20" y="218">F₁</text>
+    <text x="20" y="282">F₁ × F₁</text>
+    <text x="20" y="340">Gametes</text>
+    <text x="20" y="470">F₂</text>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="240" y="40">Tall</text>
+    <text x="440" y="40">Dwarf</text>
+  </g>
+  <g font-size="22" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="240" y="70">TT</text>
+    <text x="340" y="70">×</text>
+    <text x="440" y="70">tt</text>
+    <text x="340" y="212">Tt</text>
+    <text x="340" y="284">Tt  ×  Tt</text>
+  </g>
+  <g stroke="#6b7280" stroke-width="2" fill="none">
+    <path d="M240 80 L240 118"/>
+    <path d="M440 80 L440 118"/>
+    <path d="M254 154 L322 194"/>
+    <path d="M426 154 L358 194"/>
+    <path d="M300 292 L230 318"/>
+    <path d="M300 292 L290 318"/>
+    <path d="M380 292 L390 318"/>
+    <path d="M380 292 L450 318"/>
+  </g>
+  <g stroke-width="2">
+    <circle cx="240" cy="140" r="20" fill="#e6f4ec" stroke="#0f7a4a"/>
+    <circle cx="440" cy="140" r="20" fill="#fef3c7" stroke="#b7791f"/>
+    <circle cx="230" cy="338" r="20" fill="#e6f4ec" stroke="#0f7a4a"/>
+    <circle cx="290" cy="338" r="20" fill="#fef3c7" stroke="#b7791f"/>
+    <circle cx="390" cy="338" r="20" fill="#e6f4ec" stroke="#0f7a4a"/>
+    <circle cx="450" cy="338" r="20" fill="#fef3c7" stroke="#b7791f"/>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="240" y="146">T</text>
+    <text x="440" y="146">t</text>
+    <text x="230" y="344">T</text>
+    <text x="290" y="344">t</text>
+    <text x="390" y="344">T</text>
+    <text x="450" y="344">t</text>
+  </g>
+  <text x="340" y="234" font-size="16" fill="#1f2937" text-anchor="middle">all tall</text>
+  <!-- Punnett square -->
+  <g font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="305" y="396">T</text>
+    <text x="415" y="396">t</text>
+    <text x="232" y="446">T</text>
+    <text x="232" y="506">t</text>
+  </g>
+  <g stroke="#1f2937" stroke-width="2">
+    <rect x="250" y="410" width="110" height="60" fill="#e6f4ec"/>
+    <rect x="360" y="410" width="110" height="60" fill="#e6f4ec"/>
+    <rect x="250" y="470" width="110" height="60" fill="#e6f4ec"/>
+    <rect x="360" y="470" width="110" height="60" fill="#fef3c7"/>
+  </g>
+  <g fill="#1f2937" text-anchor="middle">
+    <text x="305" y="437" font-size="18" font-weight="bold">TT</text>
+    <text x="305" y="458" font-size="15">tall</text>
+    <text x="415" y="437" font-size="18" font-weight="bold">Tt</text>
+    <text x="415" y="458" font-size="15">tall</text>
+    <text x="305" y="497" font-size="18" font-weight="bold">Tt</text>
+    <text x="305" y="518" font-size="15">tall</text>
+    <text x="415" y="497" font-size="18" font-weight="bold">tt</text>
+    <text x="415" y="518" font-size="15">dwarf</text>
+  </g>
+  <text x="320" y="562" font-size="16" fill="#1f2937" text-anchor="middle">3 tall : 1 dwarf   (genotypes 1 TT : 2 Tt : 1 tt)</text>
+</svg>

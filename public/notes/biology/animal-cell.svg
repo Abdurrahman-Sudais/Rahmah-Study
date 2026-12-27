@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- cell body -->
+  <path d="M320 60 C420 55 490 110 495 200 C500 290 450 370 340 380 C230 390 150 340 140 240 C130 140 210 65 320 60 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="3"/>
+  <!-- nucleus -->
+  <ellipse cx="315" cy="215" rx="62" ry="52" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="330" cy="205" r="16" fill="#2563eb"/>
+  <!-- mitochondria -->
+  <g stroke="#c0392b" stroke-width="2.5">
+    <ellipse cx="205" cy="160" rx="30" ry="14" fill="#fde2e2" transform="rotate(-25 205 160)"/>
+    <ellipse cx="410" cy="310" rx="30" ry="14" fill="#fde2e2" transform="rotate(20 410 310)"/>
+    <path d="M184 166 l8 -12 l8 14 l8 -14 l8 12 l6 -8" fill="none" transform="rotate(-25 205 160)"/>
+    <path d="M389 316 l8 -12 l8 14 l8 -14 l8 12 l6 -8" fill="none" transform="rotate(20 410 310)"/>
+  </g>
+  <!-- rough ER -->
+  <g stroke="#0f7a4a" stroke-width="2.5" fill="none">
+    <path d="M395 150 C420 160 430 185 425 210"/>
+    <path d="M405 135 C440 148 452 180 447 212"/>
+  </g>
+  <g fill="#0f7a4a">
+    <circle cx="410" cy="160" r="2.5"/><circle cx="422" cy="178" r="2.5"/><circle cx="427" cy="196" r="2.5"/>
+    <circle cx="425" cy="140" r="2.5"/><circle cx="441" cy="160" r="2.5"/><circle cx="448" cy="185" r="2.5"/>
+  </g>
+  <!-- Golgi body -->
+  <g stroke="#b7791f" stroke-width="3" fill="none">
+    <path d="M230 270 C250 260 275 262 290 275"/>
+    <path d="M225 282 C248 272 278 274 294 288"/>
+    <path d="M222 294 C246 285 280 287 296 301"/>
+  </g>
+  <!-- lysosome -->
+  <circle cx="230" cy="330" r="12" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <!-- centrioles -->
+  <g fill="#6b7280">
+    <rect x="370" y="88" width="20" height="8" rx="2"/>
+    <rect x="392" y="80" width="8" height="20" rx="2"/>
+  </g>
+  <!-- free ribosomes -->
+  <g fill="#1f2937">
+    <circle cx="260" cy="110" r="2.5"/><circle cx="270" cy="118" r="2.5"/><circle cx="300" cy="300" r="2.5"/><circle cx="350" cy="340" r="2.5"/><circle cx="185" cy="230" r="2.5"/>
+  </g>
+  <!-- leader lines -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M330 205 L500 40"/>
+    <path d="M377 215 L520 240"/>
+    <path d="M430 175 L520 140"/>
+    <path d="M394 90 L520 90"/>
+    <path d="M185 160 L130 120"/>
+    <path d="M140 250 L130 210"/>
+    <path d="M222 285 L130 290"/>
+    <path d="M220 335 L130 360"/>
+    <path d="M261 110 L200 50"/>
+    <path d="M200 200 L130 160"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="504" y="38">Nucleolus</text>
+    <text x="524" y="245">Nucleus</text>
+    <text x="524" y="138">Rough ER</text>
+    <text x="524" y="95">Centrioles</text>
+    <text x="126" y="118" text-anchor="end">Mitochondrion</text>
+    <text x="126" y="208" text-anchor="end">Cell membrane</text>
+    <text x="126" y="164" text-anchor="end">Cytoplasm</text>
+    <text x="126" y="295" text-anchor="end">Golgi body</text>
+    <text x="126" y="365" text-anchor="end">Lysosome</text>
+    <text x="196" y="44" text-anchor="end">Ribosomes</text>
+  </g>
+  <text x="320" y="422" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Animal cell (as seen under an electron microscope)</text>
+</svg>

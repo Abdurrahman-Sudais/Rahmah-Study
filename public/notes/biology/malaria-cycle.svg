@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker>
+  </defs>
+  <text x="155" y="26" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="middle">In the human</text>
+  <text x="485" y="26" font-size="17" font-weight="bold" fill="#b7791f" text-anchor="middle">In the mosquito</text>
+  <g stroke-width="2.5">
+    <rect x="20" y="40" width="270" height="56" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="20" y="130" width="270" height="56" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="20" y="220" width="270" height="76" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="20" y="330" width="270" height="56" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="350" y="40" width="270" height="56" rx="8" fill="#fef3c7" stroke="#b7791f"/>
+    <rect x="350" y="130" width="270" height="56" rx="8" fill="#fef3c7" stroke="#b7791f"/>
+    <rect x="350" y="230" width="270" height="56" rx="8" fill="#fef3c7" stroke="#b7791f"/>
+    <rect x="350" y="330" width="270" height="56" rx="8" fill="#fef3c7" stroke="#b7791f"/>
+  </g>
+  <g fill="none" stroke="#1f2937" stroke-width="2.5" marker-end="url(#k)">
+    <path d="M155 96 L155 128"/>
+    <path d="M155 186 L155 218"/>
+    <path d="M155 296 L155 328"/>
+    <path d="M290 358 L348 358"/>
+    <path d="M485 330 L485 288"/>
+    <path d="M485 230 L485 188"/>
+    <path d="M485 130 L485 98"/>
+    <path d="M350 68 L292 68"/>
+  </g>
+  <text x="320" y="60" font-size="15" fill="#1f2937" text-anchor="middle">bite</text>
+  <text x="320" y="350" font-size="15" fill="#1f2937" text-anchor="middle">bite</text>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="155" y="63">Sporozoites enter the blood</text>
+    <text x="155" y="83">in the mosquito's saliva</text>
+    <text x="155" y="153">They multiply inside</text>
+    <text x="155" y="173">liver cells</text>
+    <text x="155" y="243">They invade red blood cells</text>
+    <text x="155" y="263">and multiply; the cells burst</text>
+    <text x="155" y="283">together, causing fever</text>
+    <text x="155" y="353">Some form gametocytes</text>
+    <text x="155" y="373">in the blood</text>
+    <text x="485" y="353">A female <tspan font-style="italic">Anopheles</tspan> sucks</text>
+    <text x="485" y="373">blood with gametocytes</text>
+    <text x="485" y="253">Gametes fuse in the</text>
+    <text x="485" y="273">mosquito's stomach</text>
+    <text x="485" y="153">The zygote grows on the</text>
+    <text x="485" y="173">stomach wall into sporozoites</text>
+    <text x="485" y="63">Sporozoites move to the</text>
+    <text x="485" y="83">salivary glands</text>
+  </g>
+</svg>

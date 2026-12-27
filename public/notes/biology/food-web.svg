@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker>
+  </defs>
+  <g stroke="#1f2937" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M120 330 L92 274"/>
+    <path d="M140 330 L245 274"/>
+    <path d="M360 330 L275 274"/>
+    <path d="M380 330 L425 274"/>
+    <path d="M95 230 L125 174"/>
+    <path d="M420 230 L380 174"/>
+    <path d="M280 230 L355 174"/>
+    <path d="M190 151 L308 151"/>
+    <path d="M140 130 L235 74"/>
+    <path d="M360 130 L265 74"/>
+  </g>
+  <g stroke-width="2.5">
+    <rect x="190" y="30" width="120" height="42" rx="8" fill="#fde2e2" stroke="#c0392b"/>
+    <rect x="70" y="130" width="120" height="42" rx="8" fill="#fef3c7" stroke="#b7791f"/>
+    <rect x="310" y="130" width="120" height="42" rx="8" fill="#fef3c7" stroke="#b7791f"/>
+    <rect x="30" y="230" width="120" height="42" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="200" y="230" width="120" height="42" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="370" y="230" width="120" height="42" rx="8" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="70" y="330" width="120" height="42" rx="8" fill="#e6f4ec" stroke="#0f7a4a"/>
+    <rect x="310" y="330" width="120" height="42" rx="8" fill="#e6f4ec" stroke="#0f7a4a"/>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="250" y="57">Hawk</text>
+    <text x="130" y="157">Lizard</text>
+    <text x="370" y="157">Snake</text>
+    <text x="90" y="257">Grasshopper</text>
+    <text x="260" y="257">Grasscutter</text>
+    <text x="430" y="257">Rat</text>
+    <text x="130" y="357">Grass</text>
+    <text x="370" y="357">Maize</text>
+  </g>
+  <g font-size="15" fill="#6b7280">
+    <text x="520" y="48">Tertiary</text>
+    <text x="520" y="66">consumer</text>
+    <text x="520" y="148">Secondary</text>
+    <text x="520" y="166">consumers</text>
+    <text x="520" y="248">Primary</text>
+    <text x="520" y="266">consumers</text>
+    <text x="520" y="357">Producers</text>
+  </g>
+  <text x="20" y="20" font-size="15" fill="#6b7280">Arrows point from the food to the feeder</text>
+</svg>

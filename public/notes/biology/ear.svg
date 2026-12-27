@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <!-- region bands -->
+  <g font-size="15" fill="#6b7280" text-anchor="middle">
+    <text x="110" y="24">OUTER EAR</text>
+    <text x="290" y="24">MIDDLE EAR</text>
+    <text x="470" y="24">INNER EAR</text>
+  </g>
+  <path d="M230 34 V400 M350 34 V400" stroke="#e5e7eb" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <!-- pinna -->
+  <path d="M60 120 C20 140 20 260 60 290 C80 300 90 270 80 250 C60 230 60 170 85 150 C95 140 85 115 60 120 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- ear canal -->
+  <path d="M80 190 H236 M80 230 H236" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- eardrum -->
+  <path d="M240 175 Q232 210 240 245" stroke="#2563eb" stroke-width="5" fill="none"/>
+  <!-- middle ear cavity -->
+  <path d="M244 160 H350 V270 H300 L290 300 L270 300 L262 270 H244" stroke="#9ca3af" stroke-width="2" fill="none"/>
+  <!-- Eustachian tube -->
+  <path d="M270 300 L250 400 M290 300 L272 400" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- ossicles -->
+  <path d="M242 210 L268 190" stroke="#b7791f" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="272" cy="186" r="8" fill="#b7791f"/>
+  <path d="M276 186 L300 196 L300 214" stroke="#b7791f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M300 214 L330 214 M318 206 L318 222 M330 202 L330 226" stroke="#b7791f" stroke-width="5" fill="none"/>
+  <!-- oval window -->
+  <path d="M352 200 V228" stroke="#2563eb" stroke-width="5" fill="none"/>
+  <!-- vestibule + semicircular canals -->
+  <path d="M352 196 C380 190 400 190 410 200" stroke="#0f7a4a" stroke-width="10" fill="none"/>
+  <g stroke="#0f7a4a" stroke-width="7" fill="none">
+    <path d="M395 192 C370 140 400 90 440 110 C470 125 450 170 420 190"/>
+    <path d="M415 188 C440 110 500 100 505 150 C508 180 470 195 430 196"/>
+    <path d="M410 200 C470 170 540 200 520 240 C505 260 460 240 430 215"/>
+  </g>
+  <!-- cochlea spiral -->
+  <path d="M380 236 C400 280 470 300 490 270 C505 245 480 225 460 235 C445 243 450 262 465 262 C475 262 478 250 470 246" stroke="#c0392b" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M352 222 C362 228 372 232 380 236" stroke="#c0392b" stroke-width="9" fill="none"/>
+  <!-- auditory nerve -->
+  <path d="M480 280 C520 300 560 300 600 300" stroke="#b7791f" stroke-width="6" fill="none"/>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M40 200 L30 330"/>
+    <path d="M150 230 L150 330"/>
+    <path d="M240 175 L200 90"/>
+    <path d="M262 198 L250 60"/>
+    <path d="M300 200 L300 60"/>
+    <path d="M330 214 L360 120"/>
+    <path d="M352 214 L370 340"/>
+    <path d="M440 110 L470 60"/>
+    <path d="M482 280 L470 370"/>
+    <path d="M580 300 L590 340"/>
+    <path d="M262 380 L180 380"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="30" y="350" text-anchor="middle">Pinna</text>
+    <text x="150" y="350" text-anchor="middle">Ear canal</text>
+    <text x="200" y="82" text-anchor="middle">Eardrum</text>
+    <text x="250" y="52" text-anchor="middle">Malleus</text>
+    <text x="304" y="52" text-anchor="middle">Incus</text>
+    <text x="368" y="112" text-anchor="middle">Stapes</text>
+    <text x="370" y="360" text-anchor="middle">Oval window</text>
+    <text x="520" y="52" text-anchor="middle">Semicircular canals</text>
+    <text x="520" y="70" text-anchor="middle" font-size="15" fill="#6b7280">(balance)</text>
+    <text x="470" y="390" text-anchor="middle">Cochlea</text>
+    <text x="470" y="408" text-anchor="middle" font-size="15" fill="#6b7280">(hearing)</text>
+    <text x="590" y="360" text-anchor="middle">Auditory</text>
+    <text x="590" y="378" text-anchor="middle">nerve</text>
+    <text x="176" y="385" text-anchor="end">Eustachian tube</text>
+    <text x="176" y="403" text-anchor="end" font-size="15" fill="#6b7280">(to throat)</text>
+  </g>
+</svg>

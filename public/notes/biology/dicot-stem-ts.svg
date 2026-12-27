@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="410" fill="#ffffff"/>
+  <circle cx="300" cy="220" r="150" fill="#fef3c7" stroke="#1f2937" stroke-width="3"/>
+  <circle cx="300" cy="220" r="142" fill="none" stroke="#b7791f" stroke-width="1.5"/>
+  <circle cx="300" cy="220" r="132" fill="none" stroke="#d6b26a" stroke-width="6" stroke-dasharray="3 3"/>
+  <circle cx="300" cy="220" r="68" fill="#ffffff" stroke="#d6b26a" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <g transform="translate(395.0 220.0) rotate(90.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g transform="translate(367.2 287.2) rotate(135.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g transform="translate(300.0 315.0) rotate(180.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g transform="translate(232.8 287.2) rotate(225.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g transform="translate(205.0 220.0) rotate(270.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g transform="translate(232.8 152.8) rotate(315.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g transform="translate(300.0 125.0) rotate(360.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g transform="translate(367.2 152.8) rotate(405.0)">
+    <path d="M-16 -4 Q0 -26 16 -4 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <path d="M-16 -2 H16" stroke="#0f7a4a" stroke-width="2.5" fill="none"/>
+    <path d="M-16 0 L16 0 L0 24 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  </g>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M440 165 L500 110"/>
+    <path d="M425 190 L500 170"/>
+    <path d="M413 214 L500 225"/>
+    <path d="M397 224 L500 280"/>
+    <path d="M386 232 L500 335"/>
+    <path d="M280 228 L140 285"/>
+    <path d="M225 150 L140 120"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="504" y="105">Epidermis</text>
+    <text x="504" y="165">Cortex</text>
+    <text x="504" y="183" font-size="15" fill="#6b7280">(collenchyma, then</text>
+    <text x="504" y="200" font-size="15" fill="#6b7280">parenchyma)</text>
+    <text x="504" y="230">Phloem</text>
+    <text x="504" y="285">Cambium</text>
+    <text x="504" y="340">Xylem</text>
+    <text x="136" y="290" text-anchor="end">Pith</text>
+    <text x="136" y="110" text-anchor="end">Vascular</text>
+    <text x="136" y="128" text-anchor="end">bundles</text>
+    <text x="136" y="146" text-anchor="end" font-size="15" fill="#6b7280">in a ring</text>
+  </g>
+  <text x="300" y="400" font-size="15" fill="#6b7280" text-anchor="middle">Transverse section of a dicot stem</text>
+</svg>

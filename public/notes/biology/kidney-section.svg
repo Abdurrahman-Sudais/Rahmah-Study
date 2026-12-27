@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <g transform="translate(70 0)">
+    <!-- capsule and cortex -->
+    <path d="M260 40 C120 40 90 170 100 230 C110 330 170 400 270 400 C330 400 350 360 340 320 C334 290 300 270 300 220 C300 170 334 150 340 120 C350 80 320 40 260 40 Z" fill="#fde2e2" stroke="#1f2937" stroke-width="3"/>
+    <!-- medulla -->
+    <path d="M255 70 C155 75 128 170 134 230 C140 310 190 370 265 370 C305 370 312 345 305 320 C285 290 270 260 270 220 C270 180 290 160 305 130 C315 95 295 70 255 70 Z" fill="#fef3c7"/>
+    <!-- pyramids -->
+    <g fill="#f5c6a5" stroke="#b7791f" stroke-width="2">
+      <path d="M170 110 L230 100 L262 168 Z"/>
+      <path d="M140 190 L190 160 L258 200 Z"/>
+      <path d="M140 270 L148 222 L258 238 Z"/>
+      <path d="M180 340 L160 290 L260 262 Z"/>
+    </g>
+    <!-- renal artery and vein -->
+    <path d="M300 180 H560" stroke="#c0392b" stroke-width="12" fill="none"/>
+    <path d="M300 205 H560" stroke="#2563eb" stroke-width="12" fill="none"/>
+    <!-- pelvis funnel into ureter -->
+    <path d="M262 160 C290 175 300 210 318 228 C330 236 340 240 340 250 L340 430 L322 430 L322 262 C300 262 280 270 262 280 C250 250 248 190 262 160 Z" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  </g>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M220 70 L130 40"/>
+    <path d="M190 150 L130 140"/>
+    <path d="M270 200 L130 210"/>
+    <path d="M345 225 L130 300"/>
+    <path d="M410 400 L450 400"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="126" y="44" text-anchor="end">Capsule</text>
+    <text x="126" y="145" text-anchor="end">Cortex</text>
+    <text x="126" y="210" text-anchor="end">Medulla</text>
+    <text x="126" y="228" text-anchor="end" font-size="15" fill="#6b7280">(pyramids)</text>
+    <text x="126" y="305" text-anchor="end">Pelvis</text>
+    <text x="454" y="405">Ureter</text>
+    <text x="454" y="423" font-size="15" fill="#6b7280">(to bladder)</text>
+    <text x="450" y="166">Renal artery</text>
+    <text x="450" y="236">Renal vein</text>
+  </g>
+</svg>

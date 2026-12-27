@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 40 V330 H600"/>
+    <path d="M84 52 L90 40 L96 52"/>
+    <path d="M588 324 L600 330 L588 336"/>
+  </g>
+  <text x="30" y="185" font-size="17" fill="#1f2937" transform="rotate(-90 30 185)" text-anchor="middle">Rate of photosynthesis</text>
+  <text x="345" y="370" font-size="17" fill="#1f2937" text-anchor="middle">Light intensity</text>
+  <!-- high CO2 curve -->
+  <path d="M90 330 L300 120 Q330 92 380 88 L580 88" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <!-- low CO2 curve -->
+  <path d="M90 330 L230 190 Q255 168 290 166 L580 166" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="575" y="78" font-size="16" fill="#0f7a4a" text-anchor="end">High CO₂</text>
+  <text x="575" y="156" font-size="16" fill="#2563eb" text-anchor="end">Low CO₂</text>
+  <!-- region labels -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none" stroke-dasharray="6 5">
+    <path d="M250 175 V330"/>
+  </g>
+  <text x="165" y="300" font-size="15" fill="#1f2937" text-anchor="middle">Light is</text>
+  <text x="165" y="318" font-size="15" fill="#1f2937" text-anchor="middle">limiting</text>
+  <text x="420" y="210" font-size="15" fill="#1f2937" text-anchor="middle">Flat part: light no longer limits;</text>
+  <text x="420" y="228" font-size="15" fill="#1f2937" text-anchor="middle">CO₂ (or temperature) is limiting</text>
+</svg>

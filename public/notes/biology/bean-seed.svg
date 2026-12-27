@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <path d="M300 20 V320" stroke="#e5e7eb" stroke-width="2" fill="none"/>
+  <!-- external view -->
+  <path d="M60 150 C60 80 140 60 190 90 C240 120 250 190 200 230 C150 270 60 240 60 150 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="3"/>
+  <ellipse cx="205" cy="160" rx="10" ry="26" fill="#ffffff" stroke="#1f2937" stroke-width="2.5" transform="rotate(10 205 160)"/>
+  <circle cx="212" cy="200" r="3.5" fill="#1f2937"/>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M100 110 L80 50"/>
+    <path d="M210 140 L250 70"/>
+    <path d="M214 202 L250 260"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="60" y="44">Testa (seed coat)</text>
+    <text x="230" y="64">Hilum</text>
+    <text x="230" y="278">Micropyle</text>
+  </g>
+  <text x="150" y="330" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Outside view</text>
+
+  <!-- opened seed: one cotyledon seen from inside, embryo at the hilum edge -->
+  <path d="M370 160 C370 80 460 60 510 95 C540 115 545 140 530 150 C515 158 515 178 530 188 C545 200 535 230 505 245 C450 270 370 240 370 160 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="3"/>
+  <!-- radicle: cone pointing out at the edge -->
+  <path d="M512 160 L548 196 L520 178 Z" fill="#b7791f" stroke="#7c4a1e" stroke-width="2" stroke-linejoin="round"/>
+  <!-- plumule: tucked inside, with two tiny leaves -->
+  <path d="M512 160 C500 150 488 140 476 132" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M476 132 q-10 -14 -20 -6 q8 10 20 6 Z M476 132 q-4 -18 -16 -16 q2 12 16 16 Z" fill="#0f7a4a"/>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M420 200 L390 280"/>
+    <path d="M462 124 L470 60"/>
+    <path d="M540 190 L570 250"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="330" y="298">Cotyledon (food store)</text>
+    <text x="470" y="40" text-anchor="middle">Plumule (becomes</text>
+    <text x="470" y="58" text-anchor="middle">the shoot)</text>
+    <text x="560" y="268">Radicle</text>
+    <text x="560" y="286" font-size="15" fill="#6b7280">(root)</text>
+  </g>
+  <text x="470" y="330" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Testa removed, opened</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <!-- parent cell -->
+  <circle cx="85" cy="190" r="62" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M58 150 Q62 168 58 186 M66 150 Q62 168 66 186" stroke="#c0392b"/>
+    <path d="M78 150 Q82 168 78 186 M86 150 Q82 168 86 186" stroke="#2563eb"/>
+    <path d="M86 177 L86 186" stroke="#c0392b"/>
+    <path d="M66 177 L66 186" stroke="#2563eb"/>
+    <path d="M90 200 Q94 212 90 224 M98 200 Q94 212 98 224" stroke="#c0392b"/>
+    <path d="M110 200 Q114 212 110 224 M118 200 Q114 212 118 224" stroke="#2563eb"/>
+  </g>
+  <text x="85" y="280" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Parent cell</text>
+  <text x="85" y="300" font-size="16" fill="#1f2937" text-anchor="middle">2n = 4</text>
+  <text x="85" y="320" font-size="15" fill="#6b7280" text-anchor="middle">pairs cross over</text>
+
+  <!-- arrows to meiosis I -->
+  <path d="M150 170 L238 112" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+  <path d="M150 210 L238 268" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+  <text x="195" y="196" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Meiosis I</text>
+
+  <!-- meiosis I cells -->
+  <circle cx="290" cy="100" r="48" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M272 80 Q276 98 272 116 M280 80 Q276 98 280 116" stroke="#c0392b"/>
+    <path d="M280 107 L280 116" stroke="#2563eb"/>
+    <path d="M300 88 Q304 100 300 112 M308 88 Q304 100 308 112" stroke="#2563eb"/>
+  </g>
+  <circle cx="290" cy="280" r="48" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M272 260 Q276 278 272 296 M280 260 Q276 278 280 296" stroke="#2563eb"/>
+    <path d="M280 287 L280 296" stroke="#c0392b"/>
+    <path d="M300 268 Q304 280 300 292 M308 268 Q304 280 308 292" stroke="#c0392b"/>
+  </g>
+  <text x="290" y="190" font-size="15" fill="#1f2937" text-anchor="middle">n = 2 each</text>
+
+  <!-- arrows to meiosis II -->
+  <g stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ar)">
+    <path d="M342 88 L462 50"/>
+    <path d="M342 112 L462 140"/>
+    <path d="M342 268 L462 240"/>
+    <path d="M342 292 L462 330"/>
+  </g>
+  <text x="400" y="196" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Meiosis II</text>
+
+  <!-- four gametes -->
+  <g fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5">
+    <circle cx="500" cy="45" r="34"/>
+    <circle cx="500" cy="145" r="34"/>
+    <circle cx="500" cy="235" r="34"/>
+    <circle cx="500" cy="335" r="34"/>
+  </g>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M490 28 Q494 45 490 62" stroke="#c0392b"/>
+    <path d="M510 36 Q513 46 510 56" stroke="#2563eb"/>
+    <path d="M490 128 Q494 145 490 162" stroke="#c0392b"/>
+    <path d="M490 153 L490 162" stroke="#2563eb"/>
+    <path d="M510 136 Q513 146 510 156" stroke="#2563eb"/>
+    <path d="M490 218 Q494 235 490 252" stroke="#2563eb"/>
+    <path d="M510 226 Q513 236 510 246" stroke="#c0392b"/>
+    <path d="M490 318 Q494 335 490 352" stroke="#2563eb"/>
+    <path d="M490 343 L490 352" stroke="#c0392b"/>
+    <path d="M510 326 Q513 336 510 346" stroke="#c0392b"/>
+  </g>
+  <text x="548" y="180" font-size="16" fill="#1f2937" font-weight="bold">4 gametes</text>
+  <text x="548" y="200" font-size="16" fill="#1f2937">n = 2</text>
+  <text x="548" y="220" font-size="15" fill="#6b7280">all different</text>
+  <text x="320" y="390" font-size="15" fill="#6b7280" text-anchor="middle">Red = chromosomes from mother, blue = from father</text>
+</svg>

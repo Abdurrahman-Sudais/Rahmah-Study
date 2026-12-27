@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker>
+    <marker id="t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker>
+  </defs>
+  <!-- spinal cord: white matter -->
+  <ellipse cx="470" cy="210" rx="110" ry="95" fill="#f3f4f6" stroke="#1f2937" stroke-width="3"/>
+  <!-- grey matter butterfly -->
+  <path d="M470 160 C440 120 400 130 410 165 C418 190 440 200 452 210 C440 222 410 240 412 265 C420 295 450 280 470 255 C490 280 520 295 528 265 C530 240 500 222 488 210 C500 200 522 190 530 165 C540 130 500 120 470 160 Z" fill="#d1d5db" stroke="#6b7280" stroke-width="2"/>
+  <circle cx="470" cy="210" r="5" fill="#ffffff" stroke="#6b7280" stroke-width="1.5"/>
+  <!-- dorsal root with ganglion (top), ventral root (bottom) -->
+  <ellipse cx="330" cy="120" rx="22" ry="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- sensory neurone: skin receptor -> dorsal root -> grey matter -->
+  <path d="M90 90 C180 90 260 110 310 118" stroke="#2563eb" stroke-width="3.5" fill="none" marker-end="url(#s)"/>
+  <path d="M352 120 C390 125 410 140 430 165" stroke="#2563eb" stroke-width="3.5" fill="none"/>
+  <circle cx="330" cy="120" r="6" fill="#2563eb"/>
+  <!-- relay neurone -->
+  <path d="M432 168 C440 200 450 230 455 248" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <circle cx="442" cy="205" r="6" fill="#0f7a4a"/>
+  <!-- motor neurone: cell body in ventral horn -> ventral root -> muscle -->
+  <circle cx="460" cy="256" r="8" fill="#c0392b"/>
+  <path d="M452 260 C410 290 360 310 300 318 C220 328 150 330 110 330" stroke="#c0392b" stroke-width="3.5" fill="none" marker-end="url(#t)"/>
+  <!-- receptor in skin -->
+  <rect x="20" y="60" width="70" height="60" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <circle cx="80" cy="90" r="7" fill="#b7791f"/>
+  <!-- effector muscle -->
+  <path d="M20 330 C40 295 80 295 100 330 C80 365 40 365 20 330 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- stimulus -->
+  <text x="55" y="40" font-size="15" fill="#b7791f" text-anchor="middle" font-weight="bold">Stimulus (heat)</text>
+  <!-- labels -->
+  <g font-size="16" fill="#1f2937">
+    <text x="55" y="140" text-anchor="middle">Receptor</text>
+    <text x="55" y="158" text-anchor="middle" font-size="15" fill="#6b7280">in skin</text>
+    <text x="200" y="84" fill="#2563eb">Sensory neurone</text>
+    <text x="312" y="152" text-anchor="end" font-size="15">Dorsal root</text><text x="312" y="169" text-anchor="end" font-size="15">ganglion</text>
+    <text x="60" y="385" text-anchor="middle">Effector</text>
+    <text x="10" y="403" font-size="15" fill="#6b7280">(muscle contracts)</text>
+    <text x="230" y="355" fill="#c0392b">Motor neurone</text>
+  </g>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M444 205 L600 60"/>
+    <path d="M520 160 L600 110"/>
+    <path d="M565 230 L600 330"/>
+    <path d="M300 318 L300 280"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="630" y="52" text-anchor="end">Relay neurone</text>
+    <text x="630" y="104" text-anchor="end">Grey matter</text>
+    <text x="630" y="350" text-anchor="end">White matter</text>
+    <text x="300" y="272" text-anchor="middle" font-size="15">Ventral root</text>
+  </g>
+  <text x="470" y="400" font-size="15" fill="#6b7280" text-anchor="middle">Spinal cord in cross-section</text>
+</svg>

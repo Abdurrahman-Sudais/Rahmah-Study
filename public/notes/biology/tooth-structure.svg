@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <defs>
+    <clipPath id="crown"><rect x="0" y="0" width="640" height="205"/></clipPath>
+  </defs>
+  <!-- jaw bone -->
+  <rect x="190" y="240" width="250" height="220" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+  <!-- gum -->
+  <path d="M190 190 Q225 180 244 212 L248 262 L190 262 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <path d="M440 190 Q395 180 377 212 L372 262 L440 262 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <!-- outer tooth: cement colour on root -->
+  <path id="outer" d="M240 200 C230 140 235 80 270 62 Q310 48 350 62 C385 80 390 140 380 200 C375 290 340 400 312 432 C282 400 245 290 240 200 Z" fill="#e6f4ec" stroke="#1f2937" stroke-width="3"/>
+  <!-- enamel on crown -->
+  <path d="M240 200 C230 140 235 80 270 62 Q310 48 350 62 C385 80 390 140 380 200 C375 290 340 400 312 432 C282 400 245 290 240 200 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="3" clip-path="url(#crown)"/>
+  <!-- dentine -->
+  <path d="M256 205 C248 150 252 95 280 80 Q310 70 340 80 C368 95 372 150 364 205 C358 290 330 390 312 418 C292 390 262 290 256 205 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <!-- pulp -->
+  <path d="M290 120 Q310 106 330 120 C337 160 335 220 326 260 L314 416 L308 416 L295 260 C286 220 284 160 290 120 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <!-- nerve and vessels -->
+  <path d="M304 130 C302 200 304 300 309 416 L306 452" stroke="#b7791f" stroke-width="2" fill="none"/>
+  <path d="M316 130 C318 200 316 300 313 416 L316 452" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <!-- brackets -->
+  <g stroke="#1f2937" stroke-width="2" fill="none">
+    <path d="M170 56 h-8 v149 h8"/>
+    <path d="M170 207 h-8 v33 h8"/>
+    <path d="M170 242 h-8 v190 h8"/>
+  </g>
+  <g font-size="17" font-weight="bold" fill="#1f2937" text-anchor="end">
+    <text x="154" y="136">Crown</text>
+    <text x="154" y="229">Neck</text>
+    <text x="154" y="343">Root</text>
+  </g>
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M377 120 L470 90"/>
+    <path d="M352 170 L470 145"/>
+    <path d="M320 190 L470 200"/>
+    <path d="M420 215 L470 250"/>
+    <path d="M359 300 L470 300"/>
+    <path d="M425 390 L470 355"/>
+    <path d="M315 340 L470 410"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="474" y="95">Enamel</text>
+    <text x="474" y="150">Dentine</text>
+    <text x="474" y="205">Pulp cavity</text>
+    <text x="474" y="255">Gum</text>
+    <text x="474" y="305">Cement</text>
+    <text x="474" y="360">Jaw bone</text>
+    <text x="474" y="415">Nerve and</text>
+    <text x="474" y="433">blood vessels</text>
+  </g>
+  <text x="320" y="474" font-size="15" fill="#6b7280" text-anchor="middle">Vertical section through a tooth</text>
+</svg>

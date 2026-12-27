@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <!-- scapula -->
+  <path d="M60 40 L140 30 L150 110 L80 140 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+  <!-- humerus -->
+  <path d="M130 70 L330 250" stroke="#1f2937" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <path d="M130 70 L330 250" stroke="#fef3c7" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <!-- radius/ulna (forearm, bent upward) -->
+  <path d="M332 262 L540 140" stroke="#1f2937" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M332 262 L540 140" stroke="#fef3c7" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M322 270 L520 175" stroke="#1f2937" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M322 270 L520 175" stroke="#fef3c7" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- biceps: origin scapula, insertion radius -->
+  <path d="M140 76 C200 10 330 60 368 240 L360 246 C320 120 230 70 150 84 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <!-- triceps: below humerus, insertion on ulna behind elbow -->
+  <path d="M120 100 C150 200 240 290 312 286 L316 276 C250 270 170 190 136 96 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <!-- tendons -->
+  <path d="M362 244 L376 236" stroke="#6b7280" stroke-width="4" fill="none"/>
+  <path d="M312 286 L320 282" stroke="#6b7280" stroke-width="4" fill="none"/>
+  <!-- elbow -->
+  <circle cx="330" cy="262" r="6" fill="#1f2937"/>
+  <!-- leaders -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M250 60 L300 30"/>
+    <path d="M200 210 L160 280"/>
+    <path d="M330 262 L330 340"/>
+    <path d="M440 200 L470 250"/>
+    <path d="M100 80 L60 170"/>
+    <path d="M370 240 L420 300"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="304" y="28">Biceps contracts</text>
+    <text x="304" y="46" font-size="15" fill="#c0392b">(flexor, shortens)</text>
+    <text x="160" y="300" text-anchor="middle">Triceps relaxes</text>
+    <text x="160" y="318" text-anchor="middle" font-size="15" fill="#2563eb">(extensor)</text>
+    <text x="330" y="360" text-anchor="middle">Elbow (hinge joint, fulcrum)</text>
+    <text x="474" y="268">Radius and ulna</text>
+    <text x="60" y="190" text-anchor="middle">Scapula</text>
+    <text x="424" y="318">Tendon</text>
+  </g>
+  <text x="320" y="392" font-size="15" fill="#6b7280" text-anchor="middle">Bending the arm at the elbow</text>
+</svg>

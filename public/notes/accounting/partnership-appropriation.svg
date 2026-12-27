@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="470" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+<text x="320" y="26" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Appropriation of Ada and Bola's profit (₦)</text>
+<rect x="120" y="42" width="400" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="136" y="68" font-size="16" font-weight="bold" fill="#1f2937">Net profit</text>
+<text x="504" y="68" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="end">327,000</text>
+<rect x="120" y="92" width="400" height="40" rx="7" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="136" y="118" font-size="16" fill="#1f2937">+ Interest on drawings</text>
+<text x="504" y="118" font-size="16" fill="#1f2937" text-anchor="end">7,000</text>
+<rect x="120" y="142" width="400" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="136" y="168" font-size="16" font-weight="bold" fill="#1f2937">= Available to share</text>
+<text x="504" y="168" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="end">334,000</text>
+<rect x="120" y="192" width="400" height="40" rx="7" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="136" y="218" font-size="16" fill="#1f2937">- Interest on capital</text>
+<text x="504" y="218" font-size="16" fill="#1f2937" text-anchor="end">100,000</text>
+<rect x="120" y="242" width="400" height="40" rx="7" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="136" y="268" font-size="16" fill="#1f2937">- Partner's salary (Bola)</text>
+<text x="504" y="268" font-size="16" fill="#1f2937" text-anchor="end">50,000</text>
+<rect x="120" y="292" width="400" height="40" rx="7" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+<text x="136" y="318" font-size="16" font-weight="bold" fill="#1f2937">= Residual profit</text>
+<text x="504" y="318" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="end">184,000</text>
+<text x="530" y="218" font-size="15" fill="#6b7280">to the</text><text x="530" y="236" font-size="15" fill="#6b7280">partners</text>
+<g stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ah)"><path d="M280 344 L190 384"/><path d="M360 344 L450 384"/></g>
+<rect x="40" y="390" width="240" height="64" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="160" y="416" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Ada: 3/5</text>
+<text x="160" y="440" font-size="16" fill="#1f2937" text-anchor="middle">₦110,400</text>
+<rect x="360" y="390" width="240" height="64" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="480" y="416" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Bola: 2/5</text>
+<text x="480" y="440" font-size="16" fill="#1f2937" text-anchor="middle">₦73,600</text>
+<text x="320" y="370" font-size="15" fill="#6b7280" text-anchor="middle">ratio 3 : 2</text>
+</svg>

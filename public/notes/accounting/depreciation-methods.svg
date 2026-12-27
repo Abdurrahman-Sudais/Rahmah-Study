@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="430" fill="#ffffff"/>
+<text x="340" y="28" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Net book value of a ₦800,000 van</text>
+<path d="M100 285.0 H600" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+<text x="90" y="290.0" font-size="15" fill="#1f2937" text-anchor="end">₦200k</text>
+<path d="M100 210.0 H600" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+<text x="90" y="215.0" font-size="15" fill="#1f2937" text-anchor="end">₦400k</text>
+<path d="M100 135.0 H600" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+<text x="90" y="140.0" font-size="15" fill="#1f2937" text-anchor="end">₦600k</text>
+<path d="M100 60.0 H600" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+<text x="90" y="65.0" font-size="15" fill="#1f2937" text-anchor="end">₦800k</text>
+<text x="90" y="365" font-size="15" fill="#1f2937" text-anchor="end">0</text>
+<g stroke="#1f2937" stroke-width="2.5" fill="none"><path d="M100 50 V360 H610"/></g>
+<text x="100" y="384" font-size="15" fill="#1f2937" text-anchor="middle">0</text>
+<text x="200" y="384" font-size="15" fill="#1f2937" text-anchor="middle">1</text>
+<text x="300" y="384" font-size="15" fill="#1f2937" text-anchor="middle">2</text>
+<text x="400" y="384" font-size="15" fill="#1f2937" text-anchor="middle">3</text>
+<text x="500" y="384" font-size="15" fill="#1f2937" text-anchor="middle">4</text>
+<text x="600" y="384" font-size="15" fill="#1f2937" text-anchor="middle">5</text>
+<text x="355" y="410" font-size="16" fill="#1f2937" text-anchor="middle">Years</text>
+<path d="M100 60.0 L200 105.0 L300 150.0 L400 195.0 L500 240.0 L600 285.0" stroke="#2563eb" stroke-width="3.5" fill="none"/>
+<circle cx="100" cy="60.0" r="4.5" fill="#2563eb"/>
+<circle cx="200" cy="105.0" r="4.5" fill="#2563eb"/>
+<circle cx="300" cy="150.0" r="4.5" fill="#2563eb"/>
+<circle cx="400" cy="195.0" r="4.5" fill="#2563eb"/>
+<circle cx="500" cy="240.0" r="4.5" fill="#2563eb"/>
+<circle cx="600" cy="285.0" r="4.5" fill="#2563eb"/>
+<path d="M100 60.0 L200 135.0 L300 191.2 L400 233.4 L500 265.1 L600 288.8" stroke="#c0392b" stroke-width="3.5" fill="none" stroke-dasharray="9 6"/>
+<circle cx="100" cy="60.0" r="4.5" fill="#c0392b"/>
+<circle cx="200" cy="135.0" r="4.5" fill="#c0392b"/>
+<circle cx="300" cy="191.2" r="4.5" fill="#c0392b"/>
+<circle cx="400" cy="233.4" r="4.5" fill="#c0392b"/>
+<circle cx="500" cy="265.1" r="4.5" fill="#c0392b"/>
+<circle cx="600" cy="288.8" r="4.5" fill="#c0392b"/>
+<text x="420" y="172" font-size="16" font-weight="bold" fill="#2563eb">Straight line</text>
+<text x="420" y="192" font-size="15" fill="#2563eb">₦120,000 every year</text>
+<text x="150" y="236" font-size="16" font-weight="bold" fill="#c0392b">Reducing balance 25%</text>
+<text x="150" y="256" font-size="15" fill="#c0392b">big fall early, small later</text>
+</svg>

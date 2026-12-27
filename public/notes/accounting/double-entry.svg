@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker>
+  </defs>
+  <rect x="130" y="18" width="380" height="54" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <text x="320" y="44" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Transaction</text>
+  <text x="320" y="64" font-size="16" fill="#1f2937" text-anchor="middle">Bought goods for ₦60,000 by cheque</text>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+    <path d="M230 74 L175 124"/>
+    <path d="M410 74 L465 124"/>
+  </g>
+  <text x="120" y="100" font-size="16" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Debit</text>
+  <text x="520" y="100" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="middle">Credit</text>
+  <!-- left T -->
+  <text x="165" y="150" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Purchases account</text>
+  <g stroke="#1f2937" stroke-width="3" fill="none">
+    <path d="M20 162 H310"/><path d="M165 162 V290"/>
+    <path d="M330 162 H620"/><path d="M475 162 V290"/>
+  </g>
+  <text x="28" y="186" font-size="15" fill="#6b7280">Dr</text>
+  <text x="302" y="186" font-size="15" fill="#6b7280" text-anchor="end">Cr</text>
+  <rect x="24" y="200" width="136" height="34" rx="6" fill="#e6f4ec"/>
+  <text x="30" y="223" font-size="16" fill="#1f2937">Bank</text>
+  <text x="154" y="223" font-size="16" fill="#1f2937" text-anchor="end">60,000</text>
+  <!-- right T -->
+  <text x="475" y="150" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Bank account</text>
+  <text x="338" y="186" font-size="15" fill="#6b7280">Dr</text>
+  <text x="612" y="186" font-size="15" fill="#6b7280" text-anchor="end">Cr</text>
+  <rect x="480" y="200" width="138" height="34" rx="6" fill="#fde2e2"/>
+  <text x="485" y="223" font-size="15" fill="#1f2937">Purchases</text>
+  <text x="612" y="223" font-size="16" fill="#1f2937" text-anchor="end">60,000</text>
+  <text x="165" y="318" font-size="15" fill="#1f2937" text-anchor="middle">Purchases received the goods</text>
+  <text x="475" y="318" font-size="15" fill="#1f2937" text-anchor="middle">Bank gave the money</text>
+  <text x="320" y="360" font-size="15" fill="#6b7280" text-anchor="middle">Each entry names the other account. Debit total = credit total.</text>
+</svg>

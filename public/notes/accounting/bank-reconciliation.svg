@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 475" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="475" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+  <g stroke-width="2.5">
+    <rect x="20" y="20" width="270" height="70" rx="10" fill="#fef3c7" stroke="#b7791f"/>
+    <rect x="20" y="190" width="270" height="70" rx="10" fill="#e6f4ec" stroke="#0f7a4a"/>
+    <rect x="20" y="360" width="270" height="70" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="315" y="86" width="310" height="112" rx="8" fill="#ffffff" stroke="#6b7280" stroke-dasharray="6 4"/>
+    <rect x="315" y="266" width="310" height="88" rx="8" fill="#ffffff" stroke="#6b7280" stroke-dasharray="6 4"/>
+  </g>
+  <g text-anchor="middle" fill="#1f2937">
+    <text x="155" y="48" font-size="16">Cash book balance</text>
+    <text x="155" y="74" font-size="18" font-weight="bold">₦84,000</text>
+    <text x="155" y="218" font-size="16">Adjusted cash book balance</text>
+    <text x="155" y="244" font-size="18" font-weight="bold">₦83,500</text>
+    <text x="155" y="388" font-size="16">Bank statement balance</text>
+    <text x="155" y="414" font-size="18" font-weight="bold">₦96,500</text>
+  </g>
+  <g stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#ah)">
+    <path d="M155 92 V186"/><path d="M155 262 V356"/>
+  </g>
+  <g font-size="15" fill="#1f2937">
+    <text x="327" y="112" font-weight="bold" fill="#0f7a4a">Stage 1: update the cash book</text>
+    <text x="327" y="136">+ credit transfer 15,000, dividend 5,000</text>
+    <text x="327" y="160">- charges 2,500, standing order 12,000,</text>
+        <text x="327" y="290" font-weight="bold" fill="#2563eb">Stage 2: reconciliation statement</text>
+    <text x="327" y="314">+ unpresented cheques 27,000</text>
+    <text x="327" y="336">- uncredited lodgement 14,000</text>
+  </g>
+  <text x="339" y="184" font-size="15" fill="#1f2937">dishonoured cheque 6,000</text>
+  <text x="170" y="146" font-size="15" fill="#6b7280">items only on</text>
+  <text x="170" y="166" font-size="15" fill="#6b7280">the statement</text>
+  <text x="170" y="316" font-size="15" fill="#6b7280">timing</text>
+  <text x="170" y="336" font-size="15" fill="#6b7280">differences</text>
+  <text x="300" y="462" font-size="15" fill="#6b7280" text-anchor="middle">The adjusted cash book balance goes to the statement of financial position.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="520" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+<rect x="120" y="15" width="400" height="58" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="320.0" y="40" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Federally collected revenue</text>
+<text x="320.0" y="60" font-size="15" fill="#1f2937" text-anchor="middle">oil, company income tax, customs duties</text>
+<path d="M320 75 V103" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="170" y="107" width="300" height="46" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="320.0" y="136" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Federation Account</text>
+<path d="M260 155 L130 193" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<path d="M320 155 V193" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<path d="M380 155 L510 193" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="197" width="210" height="46" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="125.0" y="226" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Federal Government</text>
+<rect x="240" y="197" width="160" height="46" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="320.0" y="226" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">States</text>
+<rect x="410" y="197" width="210" height="46" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="515.0" y="226" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Local governments</text>
+<path d="M125 245 V283" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="287" width="300" height="58" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="170.0" y="312" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Consolidated Revenue Fund</text>
+<text x="170.0" y="332" font-size="15" fill="#1f2937" text-anchor="middle">spending needs legislative approval</text>
+<path d="M170 347 V375" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="379" width="300" height="58" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="170.0" y="404" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Appropriation Act + warrants</text>
+<text x="170.0" y="424" font-size="15" fill="#1f2937" text-anchor="middle">authority to spend</text>
+<path d="M170 439 V463" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="467" width="300" height="46" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="170.0" y="496" font-size="17" fill="#1f2937" text-anchor="middle">MDAs spend within their votes</text>
+<rect x="360" y="300" width="260" height="120" rx="10" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="490.0" y="334" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Money is also set aside</text>
+<text x="490.0" y="356" font-size="15" fill="#1f2937" text-anchor="middle">for the Contingencies Fund</text>
+<text x="490.0" y="376" font-size="15" fill="#1f2937" text-anchor="middle">and the Development Fund</text>
+<text x="490.0" y="398" font-size="15" fill="#1f2937" text-anchor="middle">as the law provides</text>
+<path d="M322 316 H356" stroke="#6b7280" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="480" fill="#ffffff"/>
+<text x="320" y="28" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Stock on 15 January before selling 180 units</text>
+<text x="120" y="70" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">FIFO: oldest out first</text>
+<rect x="30" y="130" width="150" height="70" fill="#e6f4ec" stroke="#1f2937" stroke-width="1.5"/>
+<text x="105" y="171.0" font-size="15" fill="#1f2937" text-anchor="middle">70 left @ ₦240</text>
+<rect x="30" y="200" width="150" height="80" fill="#fde2e2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="105" y="246.0" font-size="15" fill="#1f2937" text-anchor="middle">80 sold @ ₦240</text>
+<rect x="30" y="280" width="150" height="100" fill="#fde2e2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="105" y="336.0" font-size="15" fill="#1f2937" text-anchor="middle">100 sold @ ₦200</text>
+<text x="120" y="420" font-size="15" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Left: 70 × 240 = ₦16,800</text>
+<text x="440" y="70" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">LIFO: newest out first</text>
+<rect x="350" y="130" width="150" height="150" fill="#fde2e2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="425" y="211.0" font-size="15" fill="#1f2937" text-anchor="middle">150 sold @ ₦240</text>
+<rect x="350" y="280" width="150" height="30" fill="#fde2e2" stroke="#1f2937" stroke-width="1.5"/>
+<text x="425" y="301.0" font-size="15" fill="#1f2937" text-anchor="middle">30 sold @ ₦200</text>
+<rect x="350" y="310" width="150" height="70" fill="#e6f4ec" stroke="#1f2937" stroke-width="1.5"/>
+<text x="425" y="351.0" font-size="15" fill="#1f2937" text-anchor="middle">70 left @ ₦200</text>
+<text x="440" y="420" font-size="15" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Left: 70 × 200 = ₦14,000</text>
+<path d="M180 132 H196 M180 278 H196 M188 132 V278" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="202" y="200" font-size="15" fill="#6b7280">Jan 10</text><text x="202" y="218" font-size="15" fill="#6b7280">batch</text>
+<path d="M180 282 H196 M180 378 H196 M188 282 V378" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="202" y="326" font-size="15" fill="#6b7280">Jan 1</text><text x="202" y="344" font-size="15" fill="#6b7280">batch</text>
+<path d="M500 132 H516 M500 278 H516 M508 132 V278" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="522" y="200" font-size="15" fill="#6b7280">Jan 10</text><text x="522" y="218" font-size="15" fill="#6b7280">batch</text>
+<path d="M500 282 H516 M500 378 H516 M508 282 V378" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="522" y="326" font-size="15" fill="#6b7280">Jan 1</text><text x="522" y="344" font-size="15" fill="#6b7280">batch</text>
+<rect x="150" y="446" width="22" height="18" fill="#fde2e2" stroke="#1f2937" stroke-width="1.5"/><text x="180" y="461" font-size="15" fill="#1f2937">issued (180 units)</text>
+<rect x="350" y="446" width="22" height="18" fill="#e6f4ec" stroke="#1f2937" stroke-width="1.5"/><text x="380" y="461" font-size="15" fill="#1f2937">still in stock (70)</text>
+</svg>

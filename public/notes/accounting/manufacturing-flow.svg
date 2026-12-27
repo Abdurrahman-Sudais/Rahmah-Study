@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="520" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+<text x="200" y="26" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Manufacturing account (₦)</text>
+<rect x="20" y="40" width="360" height="42" rx="7" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<text x="34" y="67" font-size="16" fill="#1f2937">Direct materials consumed</text>
+<text x="366" y="67" font-size="16" fill="#1f2937" text-anchor="end">380,000</text>
+<rect x="20" y="92" width="360" height="42" rx="7" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<text x="34" y="119" font-size="16" fill="#1f2937">+ Direct labour</text>
+<text x="366" y="119" font-size="16" fill="#1f2937" text-anchor="end">210,000</text>
+<rect x="20" y="144" width="360" height="42" rx="7" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<text x="34" y="171" font-size="16" fill="#1f2937">+ Direct expenses</text>
+<text x="366" y="171" font-size="16" fill="#1f2937" text-anchor="end">18,000</text>
+<rect x="20" y="196" width="360" height="42" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="34" y="223" font-size="16" font-weight="bold" fill="#1f2937">= Prime cost</text>
+<text x="366" y="223" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="end">608,000</text>
+<rect x="20" y="248" width="360" height="42" rx="7" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="34" y="275" font-size="16" fill="#1f2937">+ Factory overheads</text>
+<text x="366" y="275" font-size="16" fill="#1f2937" text-anchor="end">167,000</text>
+<rect x="20" y="300" width="360" height="42" rx="7" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="34" y="327" font-size="16" fill="#1f2937">+ Opening work in progress</text>
+<text x="366" y="327" font-size="16" fill="#1f2937" text-anchor="end">30,000</text>
+<rect x="20" y="352" width="360" height="42" rx="7" fill="#ffffff" stroke="#6b7280" stroke-width="2"/>
+<text x="34" y="379" font-size="16" fill="#1f2937">- Closing work in progress</text>
+<text x="366" y="379" font-size="16" fill="#1f2937" text-anchor="end">41,000</text>
+<rect x="20" y="404" width="360" height="42" rx="7" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+<text x="34" y="431" font-size="16" font-weight="bold" fill="#1f2937">= Cost of production</text>
+<text x="366" y="431" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="end">764,000</text>
+<path d="M386 56 H400 V194 H386" stroke="#b7791f" stroke-width="2" fill="none"/>
+<text x="408" y="122" font-size="15" fill="#b7791f">direct costs</text>
+<path d="M386 264 H400 V402 H386" stroke="#6b7280" stroke-width="2" fill="none"/>
+<text x="408" y="326" font-size="15" fill="#6b7280">indirect costs</text><text x="408" y="344" font-size="15" fill="#6b7280">and part-made goods</text>
+<path d="M382 425 C440 425 470 440 470 454" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<rect x="330" y="460" width="290" height="50" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="475" y="481" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Trading account</text>
+<text x="475" y="501" font-size="15" fill="#1f2937" text-anchor="middle">replaces purchases</text>
+</svg>

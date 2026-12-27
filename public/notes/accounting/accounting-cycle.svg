@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="450" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0f7a4a"/>
+    </marker>
+  </defs>
+  <g stroke-width="2.5">
+    <rect x="215" y="36" width="210" height="66" rx="10" fill="#e6f4ec" stroke="#0f7a4a"/>
+    <rect x="410" y="118" width="210" height="66" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="410" y="270" width="210" height="66" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="215" y="350" width="210" height="66" rx="10" fill="#dbeafe" stroke="#2563eb"/>
+    <rect x="20" y="270" width="210" height="66" rx="10" fill="#fef3c7" stroke="#b7791f"/>
+    <rect x="20" y="118" width="210" height="66" rx="10" fill="#fef3c7" stroke="#b7791f"/>
+  </g>
+  <g font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="320" y="64">1. Source documents</text>
+    <text x="515" y="146">2. Books of original</text>
+    <text x="515" y="298">3. Ledger</text>
+    <text x="320" y="378">4. Trial balance</text>
+    <text x="125" y="298">5. Final accounts</text>
+    <text x="125" y="146">6. Interpretation</text>
+  </g>
+  <g font-size="15" fill="#6b7280" text-anchor="middle">
+    <text x="320" y="88">invoices, receipts, stubs</text>
+    <text x="515" y="170">entry: day books, journal</text>
+    <text x="515" y="322">post and balance accounts</text>
+    <text x="320" y="402">check the arithmetic</text>
+    <text x="125" y="322">P&amp;L, balance sheet</text>
+    <text x="125" y="170">ratios, reports to users</text>
+  </g>
+  <g stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ah)">
+    <path d="M425 80 Q480 86 500 112"/>
+    <path d="M515 186 V264"/>
+    <path d="M500 340 Q480 370 431 380"/>
+    <path d="M209 380 Q160 370 140 342"/>
+    <path d="M125 268 V190"/>
+    <path d="M140 112 Q160 86 209 80"/>
+  </g>
+  <text x="320" y="215" font-size="17" fill="#1f2937" text-anchor="middle">One accounting period,</text>
+  <text x="320" y="238" font-size="17" fill="#1f2937" text-anchor="middle">usually a year.</text>
+  <text x="320" y="261" font-size="15" fill="#6b7280" text-anchor="middle">Then the cycle starts again.</text>
+</svg>

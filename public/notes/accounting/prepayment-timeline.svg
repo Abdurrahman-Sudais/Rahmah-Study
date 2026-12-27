@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<text x="320" y="34" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">₦36,000 paid on 1 January covers 18 months</text>
+<rect x="40" y="90" width="373.3" height="60" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<rect x="413.3" y="90" width="186.7" height="60" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<path d="M71.1 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M102.2 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M133.3 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M164.4 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M195.6 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M226.7 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M257.8 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M288.9 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M320.0 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M351.1 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M382.2 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M444.4 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M475.6 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M506.7 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M537.8 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M568.9 145 V150" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M413.3 62 V180" stroke="#c0392b" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<text x="413.3" y="56" font-size="15" font-weight="bold" fill="#c0392b" text-anchor="middle">Year end 31 Dec</text>
+<text x="226.7" y="114" font-size="17" font-weight="bold" fill="#0f7a4a" text-anchor="middle">12 months</text>
+<text x="226.7" y="135" font-size="15" fill="#1f2937" text-anchor="middle">12 × 2,000</text>
+<text x="506.7" y="114" font-size="17" font-weight="bold" fill="#b7791f" text-anchor="middle">6 months</text>
+<text x="506.7" y="135" font-size="15" fill="#1f2937" text-anchor="middle">6 × 2,000</text>
+<text x="40" y="172" font-size="15" fill="#6b7280">1 Jan</text>
+<text x="600" y="172" font-size="15" fill="#6b7280" text-anchor="end">30 Jun next year</text>
+<text x="226.7" y="216" font-size="17" fill="#1f2937" text-anchor="middle">₦24,000 expense</text>
+<text x="226.7" y="240" font-size="15" fill="#6b7280" text-anchor="middle">charged to profit and loss</text>
+<text x="506.7" y="216" font-size="17" fill="#1f2937" text-anchor="middle">₦12,000 prepaid</text>
+<text x="506.7" y="240" font-size="15" fill="#6b7280" text-anchor="middle">current asset</text>
+<text x="320" y="282" font-size="15" fill="#6b7280" text-anchor="middle">Cost per month = 36,000 ÷ 18 = ₦2,000</text>
+</svg>

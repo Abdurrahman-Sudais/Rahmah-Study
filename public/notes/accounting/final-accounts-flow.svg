@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 485" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="485" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+<text x="470" y="26" font-size="16" font-weight="bold" fill="#6b7280" text-anchor="middle">Items from the trial balance and notes</text>
+<rect x="20" y="40" width="260" height="100" rx="12" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="150" y="84" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Trading account</text>
+<text x="150" y="110" font-size="16" fill="#1f2937" text-anchor="middle">finds gross profit</text>
+<rect x="310" y="40" width="320" height="100" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="322" y="64" font-size="15" fill="#1f2937">sales less returns inwards,</text>
+<text x="322" y="86" font-size="15" fill="#1f2937">opening stock, purchases less</text>
+<text x="322" y="108" font-size="15" fill="#1f2937">returns outwards, carriage</text>
+<text x="322" y="130" font-size="15" fill="#1f2937">inwards, closing stock</text>
+<path d="M308 90 H284" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="190" width="260" height="100" rx="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="150" y="234" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Profit and loss account</text>
+<text x="150" y="260" font-size="16" fill="#1f2937" text-anchor="middle">finds net profit</text>
+<rect x="310" y="190" width="320" height="100" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="322" y="214" font-size="15" fill="#1f2937">other incomes: discount</text>
+<text x="322" y="236" font-size="15" fill="#1f2937">received, commission;</text>
+<text x="322" y="258" font-size="15" fill="#1f2937">expenses: wages, rent, carriage</text>
+<text x="322" y="280" font-size="15" fill="#1f2937">outwards, depreciation</text>
+<path d="M308 240 H284" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="340" width="260" height="100" rx="12" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="150" y="384" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Balance sheet</text>
+<text x="150" y="410" font-size="16" fill="#1f2937" text-anchor="middle">position at the year end</text>
+<rect x="310" y="340" width="320" height="100" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="322" y="364" font-size="15" fill="#1f2937">non-current assets, current</text>
+<text x="322" y="386" font-size="15" fill="#1f2937">assets including closing</text>
+<text x="322" y="408" font-size="15" fill="#1f2937">stock, liabilities, capital,</text>
+<text x="322" y="430" font-size="15" fill="#1f2937">drawings</text>
+<path d="M308 390 H284" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<path d="M150 142 V186" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="164" y="170" font-size="16" font-weight="bold" fill="#c0392b">gross profit</text>
+<path d="M150 292 V336" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="164" y="320" font-size="16" font-weight="bold" fill="#c0392b">net profit</text>
+<text x="320" y="474" font-size="15" fill="#6b7280" text-anchor="middle">Closing stock is used twice: in the trading account and the balance sheet.</text>
+</svg>

@@ -8,7 +8,7 @@ const notes = [...SUBJECTS, 'novel'].filter((s) => existsSync(`data/notes/${s}.j
 const all = notes.flatMap(({ s, topics }) => topics.map((t) => ({ id: `${s}/${t.order}`, ...t, blocks: parseNotes(t.content) })))
 const plain = (n: Inline[]): string => n.map((x) => (typeof x === 'string' ? x : plain(x.children))).join('')
 const texts = (b: Block): string[] =>
-  b.type === 'table' ? [...b.head, ...b.rows.flat()] : b.type === 'list' ? b.items.flatMap((i) => [i.text, ...i.children]) : b.type === 'code' ? [] : [b.text]
+  b.type === 'table' ? [...b.head, ...b.rows.flat()] : b.type === 'list' ? b.items.flatMap((i) => [i.text, ...i.children]) : b.type === 'code' ? [] : b.type === 'figure' ? [b.caption] : [b.text]
 
 describe('study notes', () => {
   it('cover every subject, numbered 1, 2, 3…', () => {
@@ -38,6 +38,20 @@ describe('study notes', () => {
     expect(parseInline('a **b *c* d** e')).toEqual(['a ', { type: 'strong', children: ['b ', { type: 'em', children: ['c'] }, ' d'] }, ' e'])
     expect(parseInline('bl*oo*d')).toEqual(['bl', { type: 'u', children: ['oo'] }, 'd'])
     expect(plain(parseInline('*a*bout, sof*a*, b*a*n*a*n*a*'))).toBe('about, sofa, banana')
+  })
+
+  it('only show diagrams that exist', () => {
+    const missing = all.flatMap((t) => t.blocks.flatMap((b) => (b.type === 'figure' && !existsSync(`public${b.src}`) ? [`${t.id}: ${b.src}`] : [])))
+    expect(missing).toEqual([])
+  })
+
+  it('read figures and the kind of each box', () => {
+    expect(parseNotes('![The demand curve](/notes/economics/demand.svg)')).toEqual([{ type: 'figure', src: '/notes/economics/demand.svg', caption: 'The demand curve' }])
+    expect(parseNotes('> **Exam tip:** Read the graph axes first.')).toEqual([{ type: 'callout', kind: 'tip', label: 'Exam tip', text: 'Read the graph axes first.' }])
+    expect(parseNotes('> **Worked example:** 2 + 2 = 4')[0]).toMatchObject({ kind: 'example', label: 'Worked example' })
+    expect(parseNotes('> **Common mistake:** x')[0]).toMatchObject({ kind: 'warn' })
+    expect(parseNotes('> **Remember:** x')[0]).toMatchObject({ kind: 'key', label: 'Remember' })
+    expect(parseNotes('> plain note')[0]).toMatchObject({ kind: 'key', label: null, text: 'plain note' })
   })
 
   it('keep list numbers that carry on after a table, and nested points', () => {

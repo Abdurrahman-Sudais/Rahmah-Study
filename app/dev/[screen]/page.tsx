@@ -21,6 +21,7 @@ import { adminAttemptFixture, adminStudents } from '../admin-fixtures'
 import { CompeteView } from '@/components/views/CompeteView'
 import { MockCard } from '@/components/test/MockCard'
 import type { ChallengeRow, Player } from '@/lib/compete-data'
+import { isSubject } from '@/lib/types'
 
 const LONG = 'Oluwadamilareoluwaseun Adebayo-Ogunleye'
 const P = (id: string, name: string): Player => ({ id, name, avatarUrl: null, visible: true, subjects: ['english', 'mathematics', 'physics', 'chemistry', 'biology'] })
@@ -52,6 +53,13 @@ function Shell({ children }: { children: React.ReactNode }) {
 export default async function Preview({ params }: { params: Promise<{ screen: string }> }) {
   if (process.env.NODE_ENV === 'production' && process.env.ENABLE_PREVIEW !== '1') notFound()
   const { screen } = await params
+  // Any topic's notes: /dev/note-economics-4
+  const note = /^note-([a-z_]+)-(\d+)$/.exec(screen)
+  if (note && isSubject(note[1])) {
+    const t = await getNotes(note[1])
+    const n = Number(note[2])
+    if (t[n - 1]) return <Shell><TopicNotes shelf={subjectShelf(note[1])} topic={t[n - 1]} prev={t[n - 2]} next={t[n]} /></Shell>
+  }
   // /dev/test-diagram-0 … -7: the test screen on a question with a picture. /dev/review-diagram: answers shown.
   if (screen.startsWith('test-diagram-')) return <PreviewTest fixture={diagramTestFixture(Number(screen.slice(13)) || 0)} />
   if (screen === 'review-diagram') return <ReviewRunner attemptId="r1" label="Diagram questions" items={await diagramReviewFixture()} correct={4} when="8 Dec" />

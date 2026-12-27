@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from 'react'
-import { parseInline, type Block, type Inline } from '@/lib/note-markup'
+import { parseInline, type Block, type CalloutKind, type Inline } from '@/lib/note-markup'
+import { ZoomImage } from '@/components/ui/ZoomImage'
 
 const inline = (nodes: Inline[]): ReactNode =>
   nodes.map((n, i) => {
@@ -14,11 +15,19 @@ const Text = ({ children }: { children: string }) => <>{inline(parseInline(child
 
 export const sectionId = (n: number) => `section-${n}`
 
+/** Each kind of box has its own colour, so a tip never looks like a warning. */
+const BOX: Record<CalloutKind, { box: string; label: string; fallback: string }> = {
+  key: { box: 'border-rose bg-rose-tint', label: 'text-ink', fallback: 'Remember' },
+  example: { box: 'border-primary/40 bg-mint', label: 'text-primary', fallback: 'Example' },
+  tip: { box: 'border-tip/40 bg-tip-tint', label: 'text-tip', fallback: 'Exam tip' },
+  warn: { box: 'border-wrong/40 bg-wrong-tint', label: 'text-wrong', fallback: 'Watch out' },
+}
+
 /** A topic's notes. Wide tables and code scroll inside their own box, never the whole page. */
 export function NoteBody({ blocks }: { blocks: Block[] }) {
   let section = 0
   return (
-    <div className="flex flex-col gap-4 text-body [overflow-wrap:anywhere]">
+    <div className="flex flex-col gap-4 text-body leading-7 [overflow-wrap:anywhere]">
       {blocks.map((b, i) => {
         switch (b.type) {
           case 'h2':
@@ -28,12 +37,21 @@ export function NoteBody({ blocks }: { blocks: Block[] }) {
               </h2>
             )
           case 'h3':
-            return <h3 key={i} className="mt-2 text-h3"><Text>{b.text}</Text></h3>
-          case 'callout':
+            return <h3 key={i} className="mt-3 text-h3 text-primary"><Text>{b.text}</Text></h3>
+          case 'callout': {
+            const k = BOX[b.kind]
             return (
-              <p key={i} className="whitespace-pre-line rounded-md border border-rose bg-rose-tint px-4 py-3">
-                <Text>{b.text}</Text>
-              </p>
+              <aside key={i} className={`flex flex-col gap-1 rounded-md border-l-4 px-4 py-3 ${k.box}`}>
+                <span className={`text-label ${k.label}`}>{b.label ?? k.fallback}</span>
+                <p className="whitespace-pre-line"><Text>{b.text}</Text></p>
+              </aside>
+            )
+          }
+          case 'figure':
+            return (
+              <figure key={i} className="flex flex-col">
+                <ZoomImage src={b.src} alt={b.caption || 'Diagram'} caption={b.caption ? <Text>{b.caption}</Text> : undefined} className="my-0" />
+              </figure>
             )
           case 'code':
             return (

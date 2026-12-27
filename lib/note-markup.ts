@@ -3,10 +3,28 @@
 export type Block =
   | { type: 'h2' | 'h3'; text: string }
   | { type: 'p'; text: string }
-  | { type: 'callout'; text: string }
+  | { type: 'callout'; kind: CalloutKind; label: string | null; text: string }
+  | { type: 'figure'; src: string; caption: string }
   | { type: 'code'; text: string }
   | { type: 'list'; ordered: boolean; start: number; items: { text: string; children: string[] }[] }
   | { type: 'table'; head: string[]; rows: string[][] }
+
+/** Boxes get a colour from their opening label: "> **Exam tip:** ..." is a tip, "> **Example:** ..." an example. */
+export type CalloutKind = 'key' | 'example' | 'tip' | 'warn'
+const KINDS: [RegExp, CalloutKind][] = [
+  [/^(worked example|example|for example|real life|in real life|think of it)/i, 'example'],
+  [/^(exam tip|jamb tip|waec tip|tip|how to remember|memory aid)/i, 'tip'],
+  [/^(common mistake|watch out|careful|trap|warning|don.t confuse)/i, 'warn'],
+]
+function callout(text: string): Block {
+  const m = /^\*\*([^*\n]{1,40}?):?\*\*:?\s*/.exec(text)
+  const label = m ? m[1].replace(/:$/, '') : null
+  const kind = (label && KINDS.find(([re]) => re.test(label))?.[1]) || 'key'
+  return { type: 'callout', kind, label, text: m ? text.slice(m[0].length) : text }
+}
+
+/** Pictures live in /public/notes and are written as ![caption](/notes/subject/name.svg) on a line of their own. */
+const FIGURE = /^!\[([^\]]*)\]\((\/notes\/[a-z0-9_/-]+\.(?:svg|png|jpe?g|webp))\)\s*$/i
 
 export type Inline = string | { type: 'strong' | 'em' | 'u'; children: Inline[] }
 
@@ -22,7 +40,7 @@ export function parseNotes(source: string): Block[] {
     while (i < lines.length && ok(lines[i])) got.push(lines[i++])
     return got
   }
-  const starts = (l: string) => /^(#{2,3} |```|\||> |- |\d+\. )/.test(l)
+  const starts = (l: string) => /^(#{2,3} |```|\||> |- |\d+\. |!\[)/.test(l)
 
   while (i < lines.length) {
     const l = lines[i]
@@ -37,8 +55,12 @@ export function parseNotes(source: string): Block[] {
     } else if (l.startsWith('|')) {
       const [head, , ...rows] = take((x) => x.startsWith('|'))
       out.push({ type: 'table', head: cells(head), rows: rows.map(cells) })
+    } else if (FIGURE.test(l)) {
+      const [, caption, src] = FIGURE.exec(l)!
+      out.push({ type: 'figure', src, caption })
+      i++
     } else if (l.startsWith('> ')) {
-      out.push({ type: 'callout', text: take((x) => x.startsWith('>')).map((x) => x.replace(/^> ?/, '')).join('\n') })
+      out.push(callout(take((x) => x.startsWith('>')).map((x) => x.replace(/^> ?/, '')).join('\n')))
     } else if (/^(- |\d+\. )/.test(l)) {
       const ordered = !l.startsWith('- ')
       const item = ordered ? /^\d+\. / : /^- /

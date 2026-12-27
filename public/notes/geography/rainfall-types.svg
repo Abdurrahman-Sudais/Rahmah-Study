@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="560" fill="#ffffff"/>
+<defs><marker id="r" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker><marker id="b" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker></defs>
+<text x="160" y="26" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Convectional rainfall</text>
+<path d="M20 230 H300" stroke="#1f2937" stroke-width="2.5" fill="none"/><rect x="20" y="230" width="280" height="12" fill="#e6f4ec"/>
+<circle cx="50" cy="60" r="20" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<path d="M130 220 C118 190 142 160 130 120" stroke="#c0392b" stroke-width="2.5" fill="none" marker-end="url(#r)"/>
+<path d="M190 220 C178 190 202 160 190 120" stroke="#c0392b" stroke-width="2.5" fill="none" marker-end="url(#r)"/>
+<circle cx="131.4" cy="95.2" r="20.8" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="160.0" cy="82.2" r="28.6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="188.6" cy="95.2" r="20.8" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M220 115 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M230 115 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M240 115 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M250 115 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M260 115 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="160" y="262" font-size="14" fill="#1f2937" text-anchor="middle">Strong heating makes moist air rise,</text>
+<text x="160" y="280" font-size="14" fill="#1f2937" text-anchor="middle">cool and form thunderclouds</text>
+<text x="480" y="26" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Relief (orographic) rainfall</text>
+<path d="M340 230 L430 230 L490 90 L560 230 L620 230" fill="#fef3c7" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M340 200 L400 200 Q440 170 470 110" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+<circle cx="423" cy="89" r="16" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="445" cy="79" r="22" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="467" cy="89" r="16" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M405 110 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M415 110 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M425 110 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M435 110 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M510 90 Q540 150 590 200" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="6 4" fill="none" marker-end="url(#r)"/>
+<text x="390" y="252" font-size="14" fill="#2563eb" text-anchor="middle">windward: wet</text>
+<text x="632" y="252" font-size="14" fill="#c0392b" text-anchor="end">leeward: rain shadow</text>
+<text x="360" y="180" font-size="14" fill="#2563eb" text-anchor="start">moist wind</text>
+<text x="480" y="280" font-size="14" fill="#1f2937" text-anchor="middle">Moist air is forced up a mountain</text>
+<text x="320" y="330" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Frontal (cyclonic) rainfall</text>
+<path d="M40 520 H600" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M600 520 L600 520 Q420 500 300 400 L300 400" fill="none"/>
+<path d="M600 520 L330 520 Q380 470 600 380 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="530" y="480" font-size="15" fill="#2563eb" text-anchor="middle">cold, heavy air</text>
+<path d="M60 500 L300 500 Q370 460 440 400" stroke="#c0392b" stroke-width="2.5" fill="none" marker-end="url(#r)"/>
+<text x="150" y="480" font-size="15" fill="#c0392b" text-anchor="middle">warm, moist air</text>
+<circle cx="415.8" cy="379.4" r="17.6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="440.0" cy="368.4" r="24.200000000000003" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<circle cx="464.2" cy="379.4" r="17.6" fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M380 400 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M390 400 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M400 400 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M410 400 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M420 400 l-4 14" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="320" y="548" font-size="14" fill="#1f2937" text-anchor="middle">Warm air is lifted over cold air at a front, cools and condenses</text>
+</svg>

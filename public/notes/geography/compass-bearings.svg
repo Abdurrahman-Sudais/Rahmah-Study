@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="440" fill="#ffffff"/>
+<circle cx="220" cy="225" r="150" fill="none" stroke="#6b7280" stroke-width="2"/>
+<path d="M220 225 L220.0 75.0" stroke="#1f2937" stroke-width="3" fill="none"/>
+<path d="M220 225 L265.9 114.1" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M220 225 L326.1 118.9" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<path d="M220 225 L330.9 179.1" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M220 225 L370.0 225.0" stroke="#1f2937" stroke-width="3" fill="none"/>
+<path d="M220 225 L330.9 270.9" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M220 225 L326.1 331.1" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<path d="M220 225 L265.9 335.9" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M220 225 L220.0 375.0" stroke="#1f2937" stroke-width="3" fill="none"/>
+<path d="M220 225 L174.1 335.9" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M220 225 L113.9 331.1" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<path d="M220 225 L109.1 270.9" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M220 225 L70.0 225.0" stroke="#1f2937" stroke-width="3" fill="none"/>
+<path d="M220 225 L109.1 179.1" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<path d="M220 225 L113.9 118.9" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<path d="M220 225 L174.1 114.1" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="220.0" y="53.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">N</text>
+<text x="244.2" y="133.0" font-size="15" fill="#c0392b" text-anchor="middle">000°</text>
+<text x="345.9" y="105.1" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">NE</text>
+<text x="305.7" y="178.5" font-size="15" fill="#c0392b" text-anchor="middle">045°</text>
+<text x="398.0" y="231.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">E</text>
+<text x="317.0" y="254.2" font-size="15" fill="#c0392b" text-anchor="middle">090°</text>
+<text x="345.9" y="356.9" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">SE</text>
+<text x="271.5" y="315.7" font-size="15" fill="#c0392b" text-anchor="middle">135°</text>
+<text x="220.0" y="409.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">S</text>
+<text x="195.8" y="327.0" font-size="15" fill="#c0392b" text-anchor="middle">180°</text>
+<text x="94.1" y="356.9" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">SW</text>
+<text x="134.3" y="281.5" font-size="15" fill="#c0392b" text-anchor="middle">225°</text>
+<text x="42.0" y="231.0" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">W</text>
+<text x="123.0" y="205.8" font-size="15" fill="#c0392b" text-anchor="middle">270°</text>
+<text x="94.1" y="105.1" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">NW</text>
+<text x="168.5" y="144.3" font-size="15" fill="#c0392b" text-anchor="middle">315°</text>
+<circle cx="220" cy="225" r="5" fill="#1f2937"/>
+<defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0f7a4a"/></marker></defs>
+<path d="M220 185 A40 40 0 0 1 260 225" stroke="#0f7a4a" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<text x="440" y="110" font-size="16" fill="#1f2937">Bearings are measured</text>
+<text x="440" y="134" font-size="16" fill="#1f2937">clockwise from north</text>
+<text x="440" y="158" font-size="16" fill="#1f2937">and written with three</text>
+<text x="440" y="182" font-size="16" fill="#1f2937">figures.</text>
+<text x="440" y="230" font-size="16" fill="#c0392b">Red: bearing of each</text>
+<text x="440" y="254" font-size="16" fill="#c0392b">of the 8 main points.</text>
+<text x="440" y="302" font-size="16" fill="#6b7280">Thin grey lines: the</text>
+<text x="440" y="326" font-size="16" fill="#6b7280">16-point extras such as</text>
+<text x="440" y="350" font-size="16" fill="#6b7280">NNE (022½°) and</text>
+<text x="440" y="374" font-size="16" fill="#6b7280">WSW (247½°).</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="560" fill="#ffffff"/>
+<defs><clipPath id="ng"><path d="M38.0 325.2 L38.8 304.0 L39.2 268.0 L38.0 240.0 L42.0 216.0 L54.0 204.0 L64.0 184.0 L74.0 168.0 L73.2 148.0 L80.0 132.0 L74.0 112.0 L76.0 80.0 L88.0 44.0 L106.0 34.0 L142.0 30.0 L170.0 32.8 L188.0 36.8 L210.0 56.0 L242.0 46.8 L274.0 58.0 L290.0 66.8 L314.0 68.0 L330.0 52.0 L358.0 44.8 L390.0 46.0 L422.0 56.8 L454.0 38.0 L475.2 31.6 L493.2 56.8 L498.0 84.0 L514.0 116.0 L494.0 132.0 L482.0 148.0 L474.0 172.0 L460.0 182.0 L450.0 204.0 L442.0 230.0 L420.0 242.0 L406.0 272.0 L392.0 300.0 L374.0 322.0 L354.0 302.0 L336.0 304.0 L322.0 316.0 L310.0 332.0 L286.0 356.0 L282.0 376.0 L270.0 396.0 L250.0 400.0 L230.0 402.0 L210.0 404.0 L190.0 408.0 L172.0 409.2 L154.0 396.0 L142.0 372.0 L130.0 356.0 L122.0 346.0 L102.0 330.0 L82.0 324.0 L66.0 322.8 Z"/></clipPath></defs>
+<path d="M38.0 325.2 L38.8 304.0 L39.2 268.0 L38.0 240.0 L42.0 216.0 L54.0 204.0 L64.0 184.0 L74.0 168.0 L73.2 148.0 L80.0 132.0 L74.0 112.0 L76.0 80.0 L88.0 44.0 L106.0 34.0 L142.0 30.0 L170.0 32.8 L188.0 36.8 L210.0 56.0 L242.0 46.8 L274.0 58.0 L290.0 66.8 L314.0 68.0 L330.0 52.0 L358.0 44.8 L390.0 46.0 L422.0 56.8 L454.0 38.0 L475.2 31.6 L493.2 56.8 L498.0 84.0 L514.0 116.0 L494.0 132.0 L482.0 148.0 L474.0 172.0 L460.0 182.0 L450.0 204.0 L442.0 230.0 L420.0 242.0 L406.0 272.0 L392.0 300.0 L374.0 322.0 L354.0 302.0 L336.0 304.0 L322.0 316.0 L310.0 332.0 L286.0 356.0 L282.0 376.0 L270.0 396.0 L250.0 400.0 L230.0 402.0 L210.0 404.0 L190.0 408.0 L172.0 409.2 L154.0 396.0 L142.0 372.0 L130.0 356.0 L122.0 346.0 L102.0 330.0 L82.0 324.0 L66.0 322.8 Z" fill="#f9fafb" stroke="none"/>
+<g clip-path="url(#ng)">
+<path d="M66.0 300.0 L74.0 264.0 L114.0 252.0 L154.0 268.0 L162.0 300.0 L130.0 308.0 Z" fill="#c0392b" opacity="0.35" stroke="#c0392b" stroke-width="1.5"/>
+<path d="M166.0 368.0 L178.0 316.0 L226.0 304.0 L278.0 320.0 L274.0 376.0 L226.0 384.0 Z" fill="#b7791f" opacity="0.35" stroke="#b7791f" stroke-width="1.5"/>
+<path d="M130.0 344.0 L138.0 308.0 L170.0 304.0 L182.0 340.0 Z" fill="#6b7280" opacity="0.35" stroke="#6b7280" stroke-width="1.5"/>
+<path d="M122.0 140.0 L130.0 64.0 L230.0 60.0 L310.0 80.0 L322.0 140.0 L230.0 164.0 Z" fill="#2563eb" opacity="0.35" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M102.0 244.0 L122.0 172.0 L210.0 196.0 L322.0 208.0 L410.0 220.0 L350.0 268.0 L250.0 292.0 L170.0 264.0 Z" fill="#0f7a4a" opacity="0.35" stroke="#0f7a4a" stroke-width="1.5"/>
+</g>
+<path d="M38.0 325.2 L38.8 304.0 L39.2 268.0 L38.0 240.0 L42.0 216.0 L54.0 204.0 L64.0 184.0 L74.0 168.0 L73.2 148.0 L80.0 132.0 L74.0 112.0 L76.0 80.0 L88.0 44.0 L106.0 34.0 L142.0 30.0 L170.0 32.8 L188.0 36.8 L210.0 56.0 L242.0 46.8 L274.0 58.0 L290.0 66.8 L314.0 68.0 L330.0 52.0 L358.0 44.8 L390.0 46.0 L422.0 56.8 L454.0 38.0 L475.2 31.6 L493.2 56.8 L498.0 84.0 L514.0 116.0 L494.0 132.0 L482.0 148.0 L474.0 172.0 L460.0 182.0 L450.0 204.0 L442.0 230.0 L420.0 242.0 L406.0 272.0 L392.0 300.0 L374.0 322.0 L354.0 302.0 L336.0 304.0 L322.0 316.0 L310.0 332.0 L286.0 356.0 L282.0 376.0 L270.0 396.0 L250.0 400.0 L230.0 402.0 L210.0 404.0 L190.0 408.0 L172.0 409.2 L154.0 396.0 L142.0 372.0 L130.0 356.0 L122.0 346.0 L102.0 330.0 L82.0 324.0 L66.0 322.8 Z" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M74.0 112.0 L90.0 140.0 L108.0 172.0 L114.0 184.0 L122.0 216.0 L150.0 228.0 L174.0 236.0 L200.0 268.0 L200.0 292.0 L201.2 334.0 L194.0 364.0 L178.0 400.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M450.0 206.0 L428.8 212.0 L394.0 220.0 L354.0 240.0 L310.0 252.0 L271.2 270.8 L234.0 268.0 L200.0 268.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M242.0 172.0 L226.0 160.0 L206.0 184.0 L186.0 212.0 L170.0 230.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M182.0 76.0 L139.2 58.0 L114.0 76.0 L94.0 124.0 L90.0 140.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M330.0 100.0 L382.0 68.0 L434.0 50.0 L475.2 36.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<ellipse cx="500.0" cy="52.0" rx="16" ry="12" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="146.0" y="50.0" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<text x="290.0" y="62.0" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<text x="370.0" y="80.0" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<text x="442.0" y="116.0" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<text x="354.0" y="132.0" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<text x="422.0" y="168.0" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<text x="106.0" y="116.0" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<text x="114.0" y="282.0" font-size="14" font-weight="bold" fill="#c0392b" text-anchor="middle">Cocoa</text>
+<text x="234.0" y="350.0" font-size="14" font-weight="bold" fill="#7c5a18" text-anchor="middle">Oil palm</text>
+<text x="154.0" y="326.0" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">Rubber</text>
+<text x="222.0" y="100.0" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">Groundnut, cotton,</text>
+<text x="222.0" y="116.0" font-size="14" font-weight="bold" fill="#2563eb" text-anchor="middle">millet, guinea corn</text>
+<text x="250.0" y="236.0" font-size="14" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Yam, cassava, maize,</text>
+<text x="250.0" y="250.0" font-size="14" font-weight="bold" fill="#0f7a4a" text-anchor="middle">rice, soya beans</text>
+<rect x="30" y="431" width="22" height="18" fill="#c0392b" opacity="0.35" stroke="#c0392b" stroke-width="1.5"/><text x="60" y="445" font-size="15" fill="#1f2937">Cocoa (south-west)</text>
+<rect x="30" y="455" width="22" height="18" fill="#b7791f" opacity="0.35" stroke="#b7791f" stroke-width="1.5"/><text x="60" y="469" font-size="15" fill="#1f2937">Oil palm (south-east, south-south)</text>
+<rect x="30" y="479" width="22" height="18" fill="#6b7280" opacity="0.35" stroke="#6b7280" stroke-width="1.5"/><text x="60" y="493" font-size="15" fill="#1f2937">Rubber (Edo, Delta)</text>
+<rect x="30" y="503" width="22" height="18" fill="#0f7a4a" opacity="0.35" stroke="#0f7a4a" stroke-width="1.5"/><text x="60" y="517" font-size="15" fill="#1f2937">Food crops of the Middle Belt</text>
+<rect x="30" y="527" width="22" height="18" fill="#2563eb" opacity="0.35" stroke="#2563eb" stroke-width="1.5"/><text x="60" y="541" font-size="15" fill="#1f2937">Groundnut, cotton and grains (north)</text>
+<text x="400" y="445" font-size="16" font-weight="bold" fill="#1f2937">C</text><text x="418" y="445" font-size="15" fill="#1f2937">Main cattle areas</text>
+<text x="630" y="40" font-size="14" fill="#6b7280" text-anchor="end">Simplified: main</text><text x="630" y="58" font-size="14" fill="#6b7280" text-anchor="end">producing areas</text>
+</svg>

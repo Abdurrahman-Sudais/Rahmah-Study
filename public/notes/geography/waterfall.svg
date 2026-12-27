@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="390" fill="#ffffff"/>
+<path d="M20 170 L300 170 L284 235 L300 300 L320 300 Q370 352 420 300 L620 300 L620 380 L20 380 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<path d="M20 120 H330 V170 H20 Z" fill="#6b7280" stroke="#1f2937" stroke-width="2"/>
+<path d="M320 300 Q370 352 420 300 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M20 113 H330 Q346 113 352 160 Q358 240 368 306" stroke="#2563eb" stroke-width="5" fill="none"/>
+<path d="M420 295 H620" stroke="#2563eb" stroke-width="5" fill="none"/>
+<path d="M150 145 L150 60" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="150" cy="145" r="3" fill="#1f2937"/>
+<text x="154" y="65" font-size="16" fill="#1f2937" text-anchor="start">Hard, resistant rock (cap rock)</text>
+<path d="M326 166 L430 90" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="326" cy="166" r="3" fill="#1f2937"/>
+<text x="434" y="95" font-size="16" fill="#1f2937" text-anchor="start">Overhang</text>
+<path d="M372 322 L470 355" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="372" cy="322" r="3" fill="#1f2937"/>
+<text x="474" y="360" font-size="16" fill="#1f2937" text-anchor="start">Plunge pool</text>
+<path d="M288 236 L220 226" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="288" cy="236" r="3" fill="#1f2937"/>
+<text x="216" y="231" font-size="16" fill="#1f2937" text-anchor="end">Undercut by</text>
+<text x="216" y="248" font-size="16" fill="#1f2937" text-anchor="end">splashing water</text>
+<text x="40" y="345" font-size="16" fill="#1f2937">Soft rock, worn away faster</text>
+<text x="440" y="215" font-size="15" fill="#6b7280">The overhang collapses</text><text x="440" y="235" font-size="15" fill="#6b7280">and the fall retreats</text><text x="440" y="255" font-size="15" fill="#6b7280">upstream, leaving a gorge</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="430" fill="#ffffff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#c0392b"/></marker></defs>
+<rect width="640" height="430" fill="#dbeafe"/>
+<path d="M0 0 H640 V150 H560 Q540 50 430 50 Q320 50 300 150 H0 Z" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+<path d="M302 150 Q320 56 430 56 Q540 56 558 150 Q430 178 302 150 Z" fill="#bfdbfe"/>
+<path d="M296 146 Q430 178 564 146 L564 158 Q430 192 296 158 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<path d="M40 150 Q130 180 210 210 Q232 222 226 236 Q214 226 196 220 Q120 192 40 162 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<ellipse cx="560" cy="350" rx="40" ry="28" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+<path d="M600 150 Q608 240 578 324 L556 324 Q586 240 586 150 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<path d="M30 290 L50 270 L80 290 L110 270 L140 290 L170 270 L200 290 L230 270 L260 290" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M30 400 L90 340" stroke="#2563eb" stroke-width="3" fill="none"/><path d="M60 410 L120 350" stroke="#2563eb" stroke-width="3" fill="none"/>
+<text x="130" y="245" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Spit</text>
+<text x="430" y="115" font-size="16" fill="#2563eb" text-anchor="middle">Lagoon</text>
+<text x="430" y="212" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Bar</text>
+<text x="570" y="262" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">Tombolo</text>
+<text x="560" y="356" font-size="16" fill="#1f2937" text-anchor="middle">Island</text>
+<text x="160" y="320" font-size="16" fill="#c0392b" text-anchor="middle">Longshore drift moves sand along the coast</text>
+<text x="150" y="40" font-size="16" fill="#0f7a4a" text-anchor="middle">Land</text>
+<text x="320" y="410" font-size="16" fill="#2563eb" text-anchor="middle">Sea</text>
+<text x="130" y="385" font-size="16" fill="#2563eb" text-anchor="start">waves approach at an angle</text>
+</svg>

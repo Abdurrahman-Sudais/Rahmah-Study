@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="480" fill="#ffffff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#1f2937"/></marker></defs>
+<text x="160" y="28" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Barchan (plan view)</text>
+<path d="M70 150 Q160 40 250 150 Q200 110 160 110 Q120 110 70 150 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<path d="M60 70 H120" stroke="none" fill="none"/>
+<text x="160" y="180" font-size="15" fill="#1f2937" text-anchor="middle">horns point downwind</text>
+<path d="M290 60 V120" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="290" y="50" font-size="15" fill="#1f2937" text-anchor="middle">wind</text>
+<text x="480" y="28" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Seif dunes (plan view)</text>
+<path d="M380 70 Q480 56 590 70 Q480 82 380 70 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<path d="M380 110 Q480 96 590 110 Q480 122 380 110 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<path d="M380 150 Q480 136 590 150 Q480 162 380 150 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+<path d="M380 196 H460" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="470" y="201" font-size="15" fill="#1f2937" text-anchor="start">wind</text>
+<text x="480" y="226" font-size="15" fill="#1f2937" text-anchor="middle">ridges lie parallel to the wind</text>
+<path d="M20 430 H620" stroke="#1f2937" stroke-width="2" fill="none"/>
+<rect x="20" y="430" width="600" height="20" fill="#fef3c7"/>
+<path d="M80 430 L95 390 Q90 370 60 360 Q60 330 115 330 Q170 330 170 360 Q140 370 135 390 L150 430 Z" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<text x="115" y="470" font-size="15" fill="#1f2937" text-anchor="middle">Rock pedestal</text>
+<text x="115" y="318" font-size="14" fill="#6b7280" text-anchor="middle">sand-blasted base</text>
+<path d="M210 430 L240 340 H350 L380 430 Z" fill="#fde2e2" stroke="#1f2937" stroke-width="2"/><path d="M240 340 H350 V355 H244 Z" fill="#c0392b" opacity="0.5"/>
+<text x="295" y="470" font-size="15" fill="#1f2937" text-anchor="middle">Mesa</text>
+<path d="M400 430 L418 350 H452 L470 430 Z" fill="#fde2e2" stroke="#1f2937" stroke-width="2"/><path d="M418 350 H452 V364 H420 Z" fill="#c0392b" opacity="0.5"/>
+<text x="435" y="470" font-size="15" fill="#1f2937" text-anchor="middle">Butte</text>
+<path d="M500 430 Q520 410 530 350 Q555 280 580 350 Q590 410 612 430 Z" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<text x="556" y="470" font-size="15" fill="#1f2937" text-anchor="middle">Inselberg</text>
+<text x="320" y="255" font-size="15" fill="#6b7280" text-anchor="middle">Side views: hard cap rock (dark) protects mesas and buttes</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="400" fill="#ffffff"/>
+<rect x="0" y="300" width="640" height="100" fill="#dbeafe"/>
+<path d="M0 300 H640" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M0 120 L280 120 L280 300 L0 300 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<path d="M200 300 Q200 250 230 250 Q260 250 260 300 Z" fill="#1f2937"/>
+<path d="M300 140 H420 V300 H395 Q395 220 360 220 Q325 220 325 300 H300 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<path d="M460 170 H510 V300 H460 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<path d="M560 285 H600 V300 H560 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<path d="M280 300 L280 290" stroke="none" fill="none"/>
+<text x="230" y="240" font-size="16" fill="#1f2937" text-anchor="middle">Cave</text>
+<text x="360" y="130" font-size="16" fill="#1f2937" text-anchor="middle">Arch</text>
+<text x="485" y="160" font-size="16" fill="#1f2937" text-anchor="middle">Stack</text>
+<text x="580" y="275" font-size="16" fill="#1f2937" text-anchor="middle">Stump</text>
+<text x="100" y="110" font-size="16" fill="#1f2937" text-anchor="middle">Cliff</text>
+<path d="M0 340 H640" stroke="#2563eb" stroke-width="1" stroke-dasharray="6 5" fill="none"/>
+<text x="320" y="370" font-size="16" fill="#2563eb" text-anchor="middle">Wave-cut platform exposed at low tide</text>
+<path d="M0 380 L640 380" stroke="none" fill="none"/>
+<text x="320" y="30" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Erosion of a headland: cave, arch, stack and stump</text>
+<text x="320" y="54" font-size="15" fill="#6b7280" text-anchor="middle">Waves widen a crack into a cave, cut through to an arch; the roof falls and leaves a stack</text>
+</svg>

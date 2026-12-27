@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="380" fill="#ffffff"/>
+<text x="20" y="40" font-size="17" font-weight="bold" fill="#1f2937">Solar eclipse: the moon is between the sun and the earth</text>
+<circle cx="80" cy="110" r="50" fill="#fef3c7" stroke="#b7791f" stroke-width="3"/><text x="80" y="116" font-size="16" fill="#b7791f" text-anchor="middle">Sun</text>
+<path d="M80 60 L300 100 M80 160 L300 120" stroke="#b7791f" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M300 100 L436 107 L436 113 L300 120 Z" fill="#6b7280" opacity="0.5"/>
+<circle cx="300" cy="110" r="12" fill="#6b7280" stroke="#1f2937" stroke-width="2"/><text x="300" y="146" font-size="15" fill="#1f2937" text-anchor="middle">Moon</text>
+<circle cx="470" cy="110" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><text x="470" y="166" font-size="15" fill="#1f2937" text-anchor="middle">Earth</text>
+<text x="516" y="96" font-size="14" fill="#6b7280">small dark</text><text x="516" y="114" font-size="14" fill="#6b7280">patch where</text><text x="516" y="132" font-size="14" fill="#6b7280">sun is hidden</text>
+<text x="20" y="220" font-size="17" font-weight="bold" fill="#1f2937">Lunar eclipse: the earth is between the sun and the moon</text>
+<circle cx="80" cy="290" r="50" fill="#fef3c7" stroke="#b7791f" stroke-width="3"/><text x="80" y="296" font-size="16" fill="#b7791f" text-anchor="middle">Sun</text>
+<path d="M80 240 L330 254 M80 340 L330 326" stroke="#b7791f" stroke-width="1.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M330 254 L580 276 L580 304 L330 326 Z" fill="#6b7280" opacity="0.4"/>
+<circle cx="330" cy="290" r="36" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/><text x="330" y="346" font-size="15" fill="#1f2937" text-anchor="middle">Earth</text>
+<circle cx="540" cy="290" r="12" fill="#6b7280" stroke="#1f2937" stroke-width="2"/><text x="540" y="326" font-size="15" fill="#1f2937" text-anchor="middle">Moon in earth's shadow</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="440" fill="#ffffff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+<rect x="30" y="60" width="580" height="270" fill="#fef3c7"/>
+<path d="M30 330 L30 90 Q300 150 500 330 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M30 330 H610" stroke="#1f2937" stroke-width="3" fill="none"/>
+<text x="150" y="250" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="middle">Tropical maritime (mT)</text>
+<text x="150" y="270" font-size="15" fill="#2563eb" text-anchor="middle">warm, moist, from the south-west</text>
+<text x="460" y="120" font-size="17" font-weight="bold" fill="#b7791f" text-anchor="middle">Tropical continental (cT)</text>
+<text x="460" y="140" font-size="15" fill="#b7791f" text-anchor="middle">hot, dry, dusty, from the north-east</text>
+<path d="M90 310 L170 290" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<path d="M590 200 L520 230" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<path d="M500 330 V350" stroke="#c0392b" stroke-width="3" fill="none"/><text x="508" y="352" font-size="15" font-weight="bold" fill="#c0392b" text-anchor="start">ITD at the surface</text>
+<path d="M150 330 V395" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<text x="90.0" y="395" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">D</text>
+<path d="M330 330 V395" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<text x="240.0" y="395" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">C</text>
+<path d="M500 330 V395" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<text x="415.0" y="395" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">B</text>
+
+<text x="555.0" y="395" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">A</text>
+<text x="90" y="414" font-size="14" fill="#1f2937" text-anchor="middle">overcast,</text>
+<text x="90" y="432" font-size="14" fill="#1f2937" text-anchor="middle">light rain</text>
+<text x="240" y="414" font-size="14" fill="#1f2937" text-anchor="middle">thunderstorms,</text>
+<text x="240" y="432" font-size="14" fill="#1f2937" text-anchor="middle">line squalls</text>
+<text x="415" y="414" font-size="14" fill="#1f2937" text-anchor="middle">scattered</text>
+<text x="415" y="432" font-size="14" fill="#1f2937" text-anchor="middle">showers</text>
+<text x="555" y="414" font-size="14" fill="#1f2937" text-anchor="middle">dry, no rain</text>
+<text x="555" y="432" font-size="14" fill="#1f2937" text-anchor="middle">(harmattan)</text>
+<text x="40" y="40" font-size="15" fill="#1f2937">South: Gulf of Guinea</text><text x="600" y="40" font-size="15" fill="#1f2937" text-anchor="end">North: Sahara</text>
+<g fill="#e5e7eb" stroke="#6b7280" stroke-width="1.5"><circle cx="230" cy="180" r="18"/><circle cx="252" cy="170" r="22"/><circle cx="274" cy="182" r="16"/></g>
+<g stroke="#2563eb" stroke-width="2"><path d="M232 205 l-4 14"/><path d="M246 205 l-4 14"/><path d="M260 205 l-4 14"/></g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="380" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+<path d="M20 320 L620 320 L620 360 L20 360 Z" fill="#e5e7eb"/>
+<path d="M20 120 L250 120 L250 320 L20 320 Z" fill="#dbeafe"/>
+<path d="M20 120 L250 120" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M250 90 L290 90 L350 320 L250 320 Z" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<path d="M240 250 L330 290 L400 290" stroke="#1f2937" stroke-width="14" fill="none" stroke-linejoin="round"/>
+<path d="M240 250 L330 290 L400 290" stroke="#93c5fd" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<rect x="370" y="220" width="110" height="100" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<circle cx="410" cy="290" r="18" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+<path d="M398 290 L422 290 M410 278 L410 302" stroke="#c0392b" stroke-width="3"/>
+<rect x="440" y="240" width="30" height="30" fill="#ffffff" stroke="#0f7a4a" stroke-width="3"/>
+<line x1="410" y1="272" x2="440" y2="255" stroke="#1f2937" stroke-width="3"/>
+<path d="M480 300 L620 300 L620 320 L480 320 Z" fill="#dbeafe"/>
+<path d="M500 310 L600 310" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<path d="M470 255 L540 140 L610 140" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-dasharray="8 4"/>
+<path d="M540 140 L540 200 M530 150 L550 150" stroke="#1f2937" stroke-width="2" fill="none"/>
+<text x="40" y="170" font-size="15" fill="#2563eb" text-anchor="start">Reservoir (artificial lake)</text>
+<text x="300" y="70" font-size="15" fill="#1f2937" text-anchor="middle">Dam wall</text>
+<text x="250" y="345" font-size="15" fill="#1f2937" text-anchor="middle">Penstock</text>
+<text x="425" y="210" font-size="15" fill="#1f2937" text-anchor="middle">Power house</text>
+<text x="620" y="125" font-size="15" fill="#b7791f" text-anchor="end">Electricity to the grid</text>
+<text x="550" y="345" font-size="15" fill="#2563eb" text-anchor="middle">River flows on</text>
+<path d="M250 335 L285 272" stroke="#6b7280" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="300" y="30" font-size="15" fill="#1f2937" text-anchor="middle">Falling water spins the turbine, which drives the generator</text>
+<path d="M300 75 L280 95" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="40" y="200" font-size="14" fill="#6b7280">stored water has potential energy</text>
+<text x="410" y="340" font-size="14" fill="#c0392b" text-anchor="middle">Turbine</text><text x="455" y="236" font-size="14" fill="#0f7a4a" text-anchor="middle">Generator</text>
+</svg>

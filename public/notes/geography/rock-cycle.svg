@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="470" fill="#ffffff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#1f2937"/></marker></defs>
+<rect x="255.0" y="386" width="130" height="48" rx="10" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+<text x="320" y="416" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="middle">Magma</text>
+<rect x="15.0" y="226" width="170" height="48" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="100" y="256" font-size="17" font-weight="bold" fill="#b7791f" text-anchor="middle">Igneous rock</text>
+<rect x="255.0" y="36" width="130" height="48" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="320" y="66" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="middle">Sediments</text>
+<rect x="455.0" y="226" width="170" height="48" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="540" y="256" font-size="17" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Sedimentary rock</text>
+<rect x="235.0" y="226" width="170" height="48" rx="10" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+<text x="320" y="256" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Metamorphic rock</text>
+<path d="M255 400 Q110 380 100 280" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="150" y="370" font-size="15" fill="#1f2937" text-anchor="end">Cooling and</text>
+<text x="150" y="388" font-size="15" fill="#1f2937" text-anchor="end">solidifying</text>
+<path d="M100 222 Q110 70 250 62" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="150" y="120" font-size="15" fill="#1f2937" text-anchor="start">Weathering</text>
+<text x="150" y="138" font-size="15" fill="#1f2937" text-anchor="start">and erosion</text>
+<path d="M390 62 Q540 70 540 222" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="500" y="130" font-size="15" fill="#1f2937" text-anchor="end">Deposition and</text>
+<text x="500" y="148" font-size="15" fill="#1f2937" text-anchor="end">compaction</text>
+<path d="M453 250 H411" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="0" y="0" font-size="15" fill="#1f2937" text-anchor="middle"></text>
+<text x="430" y="216" font-size="14" fill="#1f2937" text-anchor="middle">heat and</text><text x="430" y="294" font-size="14" fill="#1f2937" text-anchor="middle">pressure</text>
+<path d="M187 250 H229" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="0" y="0" font-size="15" fill="#1f2937" text-anchor="middle"></text>
+<text x="210" y="216" font-size="14" fill="#1f2937" text-anchor="middle">heat and</text><text x="210" y="294" font-size="14" fill="#1f2937" text-anchor="middle">pressure</text>
+<path d="M320 276 V384" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="332" y="335" font-size="15" fill="#1f2937" text-anchor="start">Melting</text>
+<path d="M540 276 Q530 390 388 408" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="548" y="350" font-size="15" fill="#1f2937" text-anchor="start">Melting</text>
+<text x="548" y="368" font-size="15" fill="#1f2937" text-anchor="start">(deep burial)</text>
+<path d="M290 226 Q290 140 300 86" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+<text x="0" y="0" font-size="15" fill="#1f2937" text-anchor="middle"></text>
+<text x="282" y="160" font-size="14" fill="#1f2937" text-anchor="end">uplift and</text><text x="282" y="178" font-size="14" fill="#1f2937" text-anchor="end">erosion</text>
+</svg>

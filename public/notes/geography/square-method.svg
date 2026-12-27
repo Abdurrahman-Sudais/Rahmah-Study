@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#ffffff"/>
+<rect x="195" y="140" width="50" height="50" fill="#e6f4ec"/>
+<rect x="195" y="190" width="50" height="50" fill="#e6f4ec"/>
+<rect x="245" y="140" width="50" height="50" fill="#e6f4ec"/>
+<rect x="245" y="190" width="50" height="50" fill="#e6f4ec"/>
+<rect x="295" y="90" width="50" height="50" fill="#e6f4ec"/>
+<rect x="295" y="140" width="50" height="50" fill="#e6f4ec"/>
+<rect x="295" y="190" width="50" height="50" fill="#e6f4ec"/>
+<rect x="345" y="90" width="50" height="50" fill="#e6f4ec"/>
+<rect x="345" y="140" width="50" height="50" fill="#e6f4ec"/>
+<rect x="345" y="190" width="50" height="50" fill="#e6f4ec"/>
+<rect x="395" y="190" width="50" height="50" fill="#e6f4ec"/>
+<rect x="95" y="190" width="50" height="50" fill="#fef3c7"/>
+<rect x="95" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="145" y="90" width="50" height="50" fill="#fef3c7"/>
+<rect x="145" y="140" width="50" height="50" fill="#fef3c7"/>
+<rect x="145" y="190" width="50" height="50" fill="#fef3c7"/>
+<rect x="145" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="195" y="90" width="50" height="50" fill="#fef3c7"/>
+<rect x="195" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="245" y="40" width="50" height="50" fill="#fef3c7"/>
+<rect x="245" y="90" width="50" height="50" fill="#fef3c7"/>
+<rect x="245" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="295" y="40" width="50" height="50" fill="#fef3c7"/>
+<rect x="295" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="345" y="40" width="50" height="50" fill="#fef3c7"/>
+<rect x="345" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="395" y="40" width="50" height="50" fill="#fef3c7"/>
+<rect x="395" y="90" width="50" height="50" fill="#fef3c7"/>
+<rect x="395" y="140" width="50" height="50" fill="#fef3c7"/>
+<rect x="395" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="445" y="140" width="50" height="50" fill="#fef3c7"/>
+<rect x="445" y="190" width="50" height="50" fill="#fef3c7"/>
+<rect x="445" y="240" width="50" height="50" fill="#fef3c7"/>
+<rect x="495" y="140" width="50" height="50" fill="#fef3c7"/>
+<rect x="495" y="190" width="50" height="50" fill="#fef3c7"/>
+<g stroke="#6b7280" stroke-width="1.5" fill="none">
+<path d="M95 40 V340"/>
+<path d="M145 40 V340"/>
+<path d="M195 40 V340"/>
+<path d="M245 40 V340"/>
+<path d="M295 40 V340"/>
+<path d="M345 40 V340"/>
+<path d="M395 40 V340"/>
+<path d="M445 40 V340"/>
+<path d="M495 40 V340"/>
+<path d="M545 40 V340"/>
+<path d="M95 40 H545"/>
+<path d="M95 90 H545"/>
+<path d="M95 140 H545"/>
+<path d="M95 190 H545"/>
+<path d="M95 240 H545"/>
+<path d="M95 290 H545"/>
+<path d="M95 340 H545"/>
+</g>
+<path d="M504.5 190.0 L504.8 199.7 L502.7 209.3 L499.2 218.8 L494.9 228.2 L490.3 237.7 L485.4 247.3 L479.5 257.0 L472.0 266.5 L462.1 275.3 L449.4 282.5 L433.9 287.6 L416.2 290.0 L397.4 289.5 L378.5 286.5 L360.9 281.6 L345.3 276.0 L331.8 270.8 L320.0 267.3 L308.9 266.0 L297.3 267.4 L283.8 271.0 L267.8 276.0 L249.2 281.1 L228.5 285.1 L207.0 286.8 L186.4 285.5 L168.4 281.0 L154.4 273.4 L145.1 263.5 L140.5 252.2 L139.8 240.4 L142.0 228.9 L145.6 218.0 L149.2 208.1 L152.3 198.8 L154.5 190.0 L156.1 181.4 L158.0 172.9 L161.1 164.5 L166.0 156.4 L173.1 148.9 L182.3 142.3 L192.8 136.6 L203.9 131.5 L214.6 126.8 L224.5 121.7 L233.2 115.6 L241.2 108.2 L249.4 99.2 L258.8 89.1 L270.3 78.8 L284.5 69.2 L301.3 61.6 L320.0 57.3 L339.4 56.8 L358.0 60.6 L374.4 68.2 L387.6 78.6 L397.1 90.8 L403.5 103.2 L407.8 114.8 L411.4 124.7 L415.9 132.5 L422.5 138.4 L431.8 143.0 L443.6 147.2 L457.0 151.7 L470.9 157.0 L483.6 163.7 L493.9 171.6 L500.9 180.5 Z" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<text x="320.0" y="196" font-size="18" text-anchor="middle" fill="#1f2937" font-weight="bold">Lake</text>
+<rect x="95" y="364" width="22" height="22" fill="#e6f4ec" stroke="#6b7280"/><text x="127" y="380" font-size="16" fill="#1f2937">Full square (11)</text>
+<rect x="315" y="364" width="22" height="22" fill="#fef3c7" stroke="#6b7280"/><text x="347" y="380" font-size="16" fill="#1f2937">Part square (24)</text>
+<text x="95" y="414" font-size="16" fill="#1f2937">Area = 11 + (24 ÷ 2) = 23 squares</text>
+</svg>

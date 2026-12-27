@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="440" fill="#ffffff"/>
+<circle cx="210" cy="220" r="180" fill="#dbeafe" stroke="#1f2937" stroke-width="2.5"/>
+<ellipse cx="210" cy="220" rx="46.6" ry="180" fill="none" stroke="#6b7280" stroke-width="1.3"/>
+<ellipse cx="210" cy="220" rx="90.0" ry="180" fill="none" stroke="#6b7280" stroke-width="1.3"/>
+<ellipse cx="210" cy="220" rx="127.3" ry="180" fill="none" stroke="#6b7280" stroke-width="1.3"/>
+<ellipse cx="210" cy="220" rx="155.9" ry="180" fill="none" stroke="#6b7280" stroke-width="1.3"/>
+<ellipse cx="210" cy="220" rx="173.9" ry="180" fill="none" stroke="#6b7280" stroke-width="1.3"/>
+<path d="M210 40 V400" stroke="#c0392b" stroke-width="2.5" fill="none"/>
+<path d="M30.0 220.0 H390.0" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+<path d="M390.0 220.0 H405" stroke="#0f7a4a" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+<text x="410" y="225.0" font-size="15" fill="#0f7a4a">Equator 0°</text>
+<path d="M44.9 148.2 H375.1" stroke="#b7791f" stroke-width="2" fill="none"/>
+<path d="M375.1 148.2 H405" stroke="#b7791f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+<text x="410" y="153.2" font-size="15" fill="#b7791f">Tropic of Cancer 23½°N</text>
+<path d="M44.9 291.8 H375.1" stroke="#b7791f" stroke-width="2" fill="none"/>
+<path d="M375.1 291.8 H405" stroke="#b7791f" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+<text x="410" y="296.8" font-size="15" fill="#b7791f">Tropic of Capricorn 23½°S</text>
+<path d="M138.2 54.9 H281.8" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M281.8 54.9 H405" stroke="#2563eb" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+<text x="410" y="59.9" font-size="15" fill="#2563eb">Arctic Circle 66½°N</text>
+<path d="M138.2 385.1 H281.8" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M281.8 385.1 H405" stroke="#2563eb" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
+<text x="410" y="390.1" font-size="15" fill="#2563eb">Antarctic Circle 66½°S</text>
+<text x="210" y="30" font-size="16" fill="#1f2937" text-anchor="middle">North Pole 90°N</text>
+<text x="210" y="424" font-size="16" fill="#1f2937" text-anchor="middle">South Pole 90°S</text>
+<text x="410" y="338" font-size="15" fill="#c0392b">Red line: Prime</text><text x="410" y="358" font-size="15" fill="#c0392b">Meridian 0°</text><text x="410" y="96" font-size="15" fill="#6b7280">Grey lines: meridians</text><text x="410" y="116" font-size="15" fill="#6b7280">of longitude</text>
+</svg>

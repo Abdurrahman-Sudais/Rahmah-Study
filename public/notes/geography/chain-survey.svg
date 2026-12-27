@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <!-- triangle of chain lines A B C -->
+  <path d="M80 330 L560 330 L300 70 Z" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <g fill="#c0392b">
+    <circle cx="80" cy="330" r="7"/><circle cx="560" cy="330" r="7"/><circle cx="300" cy="70" r="7"/>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#c0392b">
+    <text x="56" y="352">A</text><text x="570" y="352">B</text><text x="292" y="56">C</text>
+  </g>
+  <text x="320" y="380" font-size="16" fill="#1f2937" text-anchor="middle">Chain line A to B (base line)</text>
+  <!-- house below base line with offsets -->
+  <rect x="200" y="262" width="80" height="40" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <text x="240" y="288" font-size="15" fill="#1f2937" text-anchor="middle">House</text>
+  <g stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="6 4">
+    <path d="M200 302 V330"/><path d="M280 302 V330"/>
+  </g>
+  <!-- road above base offsets -->
+  <path d="M340 252 Q400 240 460 256" stroke="#b7791f" stroke-width="3" fill="none"/>
+  <text x="400" y="232" font-size="15" fill="#b7791f" text-anchor="middle">Footpath</text>
+  <g stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="6 4">
+    <path d="M360 248 V330"/><path d="M440 249 V330"/>
+  </g>
+  <!-- tree -->
+  <circle cx="150" cy="190" r="14" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="150" y="168" font-size="15" fill="#0f7a4a" text-anchor="middle">Tree</text>
+  <!-- offset from AC to tree: AC direction (220,-260) normalised; foot of perpendicular -->
+  <path d="M150 190 L178 214" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+  <!-- legend -->
+  <g font-size="15" fill="#1f2937">
+    <path d="M400 110 H440" stroke="#1f2937" stroke-width="3" fill="none"/><text x="450" y="115">Chain line</text>
+    <path d="M400 140 H440" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="6 4"/><text x="450" y="145">Offset (at 90°)</text>
+    <circle cx="420" cy="170" r="6" fill="#c0392b"/><text x="450" y="175">Station</text>
+  </g>
+</svg>

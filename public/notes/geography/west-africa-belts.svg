@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+<text x="20" y="30" font-size="15" fill="#1f2937">Coast (south)</text><text x="620" y="30" font-size="15" fill="#1f2937" text-anchor="end">Interior (north)</text>
+<path d="M140 25 L500 25" stroke="#1f2937" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="110" y="50" width="104" height="70" fill="#0f7a4a" stroke="#1f2937" stroke-width="1"/>
+<text x="162.0" y="80" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">Rainforest</text><text x="162.0" y="100" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">and swamp</text>
+<rect x="132" y="150" width="60" height="170" fill="#2563eb"/>
+<text x="162.0" y="345" font-size="14" fill="#1f2937" text-anchor="middle">over 1,500</text>
+<text x="162.0" y="395" font-size="14" fill="#1f2937" text-anchor="middle">8 to 10</text>
+<rect x="214" y="50" width="104" height="70" fill="#bfe3a8" stroke="#1f2937" stroke-width="1"/>
+<text x="266.0" y="80" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Guinea</text><text x="266.0" y="100" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">savanna</text>
+<rect x="236" y="190" width="60" height="130" fill="#2563eb"/>
+<text x="266.0" y="345" font-size="14" fill="#1f2937" text-anchor="middle">1,000 to 1,500</text>
+<text x="266.0" y="395" font-size="14" fill="#1f2937" text-anchor="middle">6 to 8</text>
+<rect x="318" y="50" width="104" height="70" fill="#fef3c7" stroke="#1f2937" stroke-width="1"/>
+<text x="370.0" y="80" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Sudan</text><text x="370.0" y="100" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">savanna</text>
+<rect x="340" y="230" width="60" height="90" fill="#2563eb"/>
+<text x="370.0" y="345" font-size="14" fill="#1f2937" text-anchor="middle">500 to 1,000</text>
+<text x="370.0" y="395" font-size="14" fill="#1f2937" text-anchor="middle">4 to 6</text>
+<rect x="422" y="50" width="104" height="70" fill="#f6d58e" stroke="#1f2937" stroke-width="1"/>
+<text x="474.0" y="80" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Sahel</text><text x="474.0" y="100" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">savanna</text>
+<rect x="444" y="265" width="60" height="55" fill="#2563eb"/>
+<text x="474.0" y="345" font-size="14" fill="#1f2937" text-anchor="middle">250 to 500</text>
+<text x="474.0" y="395" font-size="14" fill="#1f2937" text-anchor="middle">2 to 4</text>
+<rect x="526" y="50" width="104" height="70" fill="#fde2e2" stroke="#1f2937" stroke-width="1"/>
+<text x="578.0" y="80" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Sahara</text><text x="578.0" y="100" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">desert</text>
+<rect x="548" y="295" width="60" height="25" fill="#2563eb"/>
+<text x="578.0" y="345" font-size="14" fill="#1f2937" text-anchor="middle">under 250</text>
+<text x="578.0" y="395" font-size="14" fill="#1f2937" text-anchor="middle">0 to 1</text>
+<line x1="110" y1="320" x2="630" y2="320" stroke="#1f2937" stroke-width="1.5"/>
+<text x="100" y="200" font-size="15" fill="#2563eb" text-anchor="end">Annual</text><text x="100" y="218" font-size="15" fill="#2563eb" text-anchor="end">rainfall</text>
+<text x="100" y="345" font-size="14" fill="#6b7280" text-anchor="end">mm a year</text>
+<text x="100" y="387" font-size="14" fill="#6b7280" text-anchor="end">Wet months</text><text x="100" y="403" font-size="14" fill="#6b7280" text-anchor="end">a year</text>
+</svg>

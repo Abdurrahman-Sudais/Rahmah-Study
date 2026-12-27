@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="360" fill="#ffffff"/>
+<path d="M200 185 L200.0 45.0 A140 140 0 0 1 200.0 325.0 Z" fill="#e6f4ec" stroke="#1f2937" stroke-width="2"/>
+<text x="277.0" y="191.0" font-size="18" font-weight="bold" fill="#0f7a4a" text-anchor="middle">180°</text>
+<path d="M200 185 L200.0 325.0 A140 140 0 0 1 78.8 115.0 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<text x="133.3" y="229.5" font-size="18" font-weight="bold" fill="#b7791f" text-anchor="middle">120°</text>
+<path d="M200 185 L78.8 115.0 A140 140 0 0 1 200.0 45.0 Z" fill="#fde2e2" stroke="#1f2937" stroke-width="2"/>
+<text x="161.5" y="124.3" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">60°</text>
+<path d="M200 185 V45" stroke="#1f2937" stroke-width="2" fill="none"/>
+<rect x="400" y="94" width="22" height="22" fill="#e6f4ec" stroke="#1f2937" stroke-width="1.5"/><text x="432" y="110" font-size="17" fill="#1f2937">Cassava 30 ha</text>
+<rect x="400" y="134" width="22" height="22" fill="#fef3c7" stroke="#1f2937" stroke-width="1.5"/><text x="432" y="150" font-size="17" fill="#1f2937">Maize 20 ha</text>
+<rect x="400" y="174" width="22" height="22" fill="#fde2e2" stroke="#1f2937" stroke-width="1.5"/><text x="432" y="190" font-size="17" fill="#1f2937">Yam 10 ha</text>
+<text x="400" y="250" font-size="15" fill="#6b7280">Start at 12 o'clock and</text><text x="400" y="272" font-size="15" fill="#6b7280">draw sectors clockwise,</text><text x="400" y="294" font-size="15" fill="#6b7280">largest first.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="330" fill="#ffffff"/>
+<text x="110" y="30" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Sheet erosion</text>
+<text x="320" y="30" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Rill erosion</text>
+<text x="530" y="30" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Gully erosion</text>
+<path d="M20 120 L200 160 L200 260 L20 260 Z" fill="#c89b5c" stroke="#1f2937" stroke-width="2"/>
+<path d="M20 110 L200 150 L200 160 L20 120 Z" fill="#8b6a3e" opacity="0.35" stroke="#6b7280" stroke-dasharray="4 3"/>
+<path d="M40 120 l20 4" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<path d="M80 129 l20 4" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<path d="M120 138 l20 4" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<path d="M160 147 l20 4" stroke="#2563eb" stroke-width="2.5" fill="none"/>
+<text x="110" y="290" font-size="14" fill="#1f2937" text-anchor="middle">thin, even layer of topsoil</text><text x="110" y="308" font-size="14" fill="#1f2937" text-anchor="middle">washed off by runoff</text>
+<path d="M230 120 L410 160 L410 260 L230 260 Z" fill="#c89b5c" stroke="#1f2937" stroke-width="2"/>
+<path d="M250 124 l6 14 l6 -12" stroke="#1f2937" stroke-width="2" fill="#dbeafe"/>
+<path d="M290 133 l6 14 l6 -12" stroke="#1f2937" stroke-width="2" fill="#dbeafe"/>
+<path d="M330 142 l6 14 l6 -12" stroke="#1f2937" stroke-width="2" fill="#dbeafe"/>
+<path d="M370 151 l6 14 l6 -12" stroke="#1f2937" stroke-width="2" fill="#dbeafe"/>
+<text x="320" y="290" font-size="14" fill="#1f2937" text-anchor="middle">small channels a few</text><text x="320" y="308" font-size="14" fill="#1f2937" text-anchor="middle">centimetres deep</text>
+<path d="M440 120 L505 134 L520 245 L545 245 L560 145 L620 158 L620 260 L440 260 Z" fill="#c89b5c" stroke="#1f2937" stroke-width="2"/>
+<path d="M520 245 Q532 252 545 245" stroke="#2563eb" stroke-width="3" fill="none"/>
+<path d="M612 170 l-8 -4 M606 150 l6 6" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+<rect x="572" y="132" width="16" height="12" fill="#fde2e2" stroke="#c0392b"/><path d="M570 132 l10 -8 l10 8" stroke="#c0392b" stroke-width="1.5" fill="#fde2e2"/>
+<text x="530" y="290" font-size="14" fill="#1f2937" text-anchor="middle">deep, wide channels that</text><text x="530" y="308" font-size="14" fill="#1f2937" text-anchor="middle">eat into farms and roads</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 510" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="510" fill="#ffffff"/>
+<rect x="0" y="300" width="640" height="180" fill="#fef3c7"/>
+<path d="M0 330 H640" stroke="#b7791f" stroke-width="1.2" fill="none"/>
+<path d="M0 360 H640" stroke="#b7791f" stroke-width="1.2" fill="none"/>
+<path d="M0 390 H640" stroke="#b7791f" stroke-width="1.2" fill="none"/>
+<path d="M0 420 H640" stroke="#b7791f" stroke-width="1.2" fill="none"/>
+<path d="M150 300 L290 110 L350 110 L490 300 Z" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M290 110 Q320 140 350 110" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<path d="M312 128 L308 300 L304 440 L336 440 L332 300 L328 128 Z" fill="#c0392b"/>
+<ellipse cx="320" cy="450" rx="160" ry="34" fill="#c0392b"/>
+<path d="M470 440 L478 300 L486 300 L486 440 Z" fill="#c0392b"/>
+<path d="M478 300 L486 300 L520 230 L512 230 Z" fill="none"/>
+<path d="M120 356 H306 V366 H120 Z" fill="#c0392b"/>
+<path d="M510 392 Q560 340 610 392 Z" fill="#c0392b"/><path d="M556 392 V440 H564 V392" fill="#c0392b"/>
+<path d="M500 330 Q560 300 620 330" stroke="#b7791f" stroke-width="1.5" fill="none"/>
+<circle cx="300" cy="70" r="20" fill="#e5e7eb"/><circle cx="330" cy="58" r="26" fill="#e5e7eb"/><circle cx="360" cy="74" r="18" fill="#e5e7eb"/>
+<path d="M350 112 Q380 170 372 230 Q368 270 400 300" stroke="#c0392b" stroke-width="5" fill="none"/>
+<path d="M320 118 L200 60" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="320" cy="118" r="3" fill="#1f2937"/>
+<text x="196" y="65" font-size="16" fill="#1f2937" text-anchor="end">Crater</text>
+<path d="M330 62 L440 40" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="330" cy="62" r="3" fill="#1f2937"/>
+<text x="444" y="45" font-size="16" fill="#1f2937" text-anchor="start">Ash and gas</text>
+<path d="M380 200 L460 150" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="380" cy="200" r="3" fill="#1f2937"/>
+<text x="464" y="155" font-size="16" fill="#1f2937" text-anchor="start">Lava flow</text>
+<path d="M250 200 L178 150" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="250" cy="200" r="3" fill="#1f2937"/>
+<text x="174" y="155" font-size="16" fill="#1f2937" text-anchor="end">Cone of ash and lava</text>
+<path d="M318 250 L220 250" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="318" cy="250" r="3" fill="#1f2937"/>
+<text x="216" y="255" font-size="16" fill="#1f2937" text-anchor="end">Vent</text>
+<path d="M150 361 L60 320" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="150" cy="361" r="3" fill="#1f2937"/>
+<text x="56" y="325" font-size="16" fill="#1f2937" text-anchor="end">Sill</text>
+<path d="M482 400 L430 410" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="482" cy="400" r="3" fill="#1f2937"/>
+<text x="426" y="415" font-size="16" fill="#1f2937" text-anchor="end">Dyke</text>
+<path d="M580 375 L560 280" stroke="#1f2937" stroke-width="1.2" fill="none"/><circle cx="580" cy="375" r="3" fill="#1f2937"/>
+<text x="564" y="285" font-size="16" fill="#1f2937" text-anchor="start">Laccolith</text>
+<text x="320" y="502" font-size="16" fill="#1f2937" text-anchor="middle">Magma chamber (a batholith when it cools)</text>
+</svg>

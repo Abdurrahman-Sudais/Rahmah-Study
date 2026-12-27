@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#ffffff"/>
+<path d="M40 60.0 L45 69.8 L50 79.3 L55 88.5 L60 97.4 L65 106.1 L70 114.4 L75 122.4 L80 130.2 L85 137.8 L90 145.0 L95 152.1 L100 158.9 L105 165.5 L110 171.9 L115 178.0 L120 184.0 L125 189.8 L130 195.4 L135 200.8 L140 206.0 L145 211.0 L150 215.9 L155 220.6 L160 225.2 L165 229.6 L170 233.9 L175 238.0 L180 242.0 L185 245.9 L190 249.6 L195 253.3 L200 256.8 L205 260.1 L210 263.4 L215 266.6 L220 269.6 L225 272.6 L230 275.5 L235 278.2 L240 280.9 L245 283.5 L250 286.0 L255 288.4 L260 290.8 L265 293.1 L270 295.3 L275 297.4 L280 299.4 L285 301.4 L290 303.3 L295 305.2 L300 307.0 L305 308.7 L310 310.4 L315 312.0 L320 313.6 L325 315.1 L330 316.6 L335 318.0 L340 319.4 L345 320.7 L350 322.0 L355 323.3 L360 324.5 L365 325.6 L370 326.8 L375 327.8 L380 328.9 L385 329.9 L390 330.9 L395 331.9 L400 332.8 L405 333.7 L410 334.5 L415 335.4 L420 336.2 L425 337.0 L430 337.7 L435 338.4 L440 339.2 L445 339.8 L450 340.5 L455 341.1 L460 341.8 L465 342.4 L470 342.9 L475 343.5 L480 344.0 L485 344.6 L490 345.1 L495 345.6 L500 346.0 L505 346.5 L510 346.9 L515 347.4 L520 347.8 L525 348.2 L530 348.6 L535 348.9 L540 349.3 L545 349.6 L550 350.0 L555 350.3 L560 350.6 L565 350.9 L570 351.2 L575 351.5 L580 351.8 L585 352.1 L590 352.3 L595 352.6 L600 352.8 L600 380 L40 380 Z" fill="#fef3c7" stroke="none"/>
+<path d="M40 60.0 L45 69.8 L50 79.3 L55 88.5 L60 97.4 L65 106.1 L70 114.4 L75 122.4 L80 130.2 L85 137.8 L90 145.0 L95 152.1 L100 158.9 L105 165.5 L110 171.9 L115 178.0 L120 184.0 L125 189.8 L130 195.4 L135 200.8 L140 206.0 L145 211.0 L150 215.9 L155 220.6 L160 225.2 L165 229.6 L170 233.9 L175 238.0 L180 242.0 L185 245.9 L190 249.6 L195 253.3 L200 256.8 L205 260.1 L210 263.4 L215 266.6 L220 269.6 L225 272.6 L230 275.5 L235 278.2 L240 280.9 L245 283.5 L250 286.0 L255 288.4 L260 290.8 L265 293.1 L270 295.3 L275 297.4 L280 299.4 L285 301.4 L290 303.3 L295 305.2 L300 307.0 L305 308.7 L310 310.4 L315 312.0 L320 313.6 L325 315.1 L330 316.6 L335 318.0 L340 319.4 L345 320.7 L350 322.0 L355 323.3 L360 324.5 L365 325.6 L370 326.8 L375 327.8 L380 328.9 L385 329.9 L390 330.9 L395 331.9 L400 332.8 L405 333.7 L410 334.5 L415 335.4 L420 336.2 L425 337.0 L430 337.7 L435 338.4 L440 339.2 L445 339.8 L450 340.5 L455 341.1 L460 341.8 L465 342.4 L470 342.9 L475 343.5 L480 344.0 L485 344.6 L490 345.1 L495 345.6 L500 346.0 L505 346.5 L510 346.9 L515 347.4 L520 347.8 L525 348.2 L530 348.6 L535 348.9 L540 349.3 L545 349.6 L550 350.0 L555 350.3 L560 350.6 L565 350.9 L570 351.2 L575 351.5 L580 351.8 L585 352.1 L590 352.3 L595 352.6 L600 352.8" stroke="#2563eb" stroke-width="4" fill="none"/>
+<path d="M40 380 H600" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M210 40 V380" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+<path d="M400 40 V380" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+<g font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle"><text x="125" y="34">Upper course</text><text x="305" y="34">Middle course</text><text x="500" y="34">Lower course</text></g>
+<text x="125" y="230" font-size="15" fill="#1f2937" text-anchor="middle">steep gradient</text>
+<text x="125" y="250" font-size="15" fill="#1f2937" text-anchor="middle">fast, vertical</text>
+<text x="125" y="270" font-size="15" fill="#1f2937" text-anchor="middle">erosion</text>
+<text x="125" y="290" font-size="15" fill="#1f2937" text-anchor="middle">V-shaped valley</text>
+<text x="125" y="310" font-size="15" fill="#1f2937" text-anchor="middle">waterfalls, rapids</text>
+<text x="305" y="150" font-size="15" fill="#1f2937" text-anchor="middle">gentler gradient</text>
+<text x="305" y="170" font-size="15" fill="#1f2937" text-anchor="middle">lateral erosion</text>
+<text x="305" y="190" font-size="15" fill="#1f2937" text-anchor="middle">meanders</text>
+<text x="305" y="210" font-size="15" fill="#1f2937" text-anchor="middle">wider valley</text>
+<text x="500" y="150" font-size="15" fill="#1f2937" text-anchor="middle">very gentle</text>
+<text x="500" y="170" font-size="15" fill="#1f2937" text-anchor="middle">mainly deposition</text>
+<text x="500" y="190" font-size="15" fill="#1f2937" text-anchor="middle">flood plain, levees</text>
+<text x="500" y="210" font-size="15" fill="#1f2937" text-anchor="middle">ox-bow lakes</text>
+<text x="500" y="230" font-size="15" fill="#1f2937" text-anchor="middle">delta at mouth</text>
+<text x="50" y="58" font-size="15" fill="#2563eb">Source</text><text x="590" y="372" font-size="15" fill="#2563eb" text-anchor="end">Mouth (sea level)</text>
+</svg>

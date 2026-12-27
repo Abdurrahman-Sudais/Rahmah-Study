@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#ffffff"/>
+<circle cx="195" cy="210" r="185" fill="#e6f4ec" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="195" cy="210" r="145" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="195" cy="210" r="105" fill="#fef3c7" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="195" cy="210" r="68" fill="#fde2e2" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="195" cy="210" r="32" fill="#c0392b" stroke="#1f2937" stroke-width="1.5"/>
+<text x="360" y="216" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">5</text>
+<text x="320" y="216" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">4</text>
+<text x="282" y="216" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">3</text>
+<text x="245" y="216" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">2</text>
+<text x="195" y="216" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="398" y="70" font-size="15" font-weight="bold" fill="#1f2937">1.</text><text x="418" y="70" font-size="14" fill="#1f2937">Central Business District</text>
+<text x="418" y="88" font-size="14" fill="#1f2937">(CBD): banks, offices, shops</text>
+<text x="398" y="130" font-size="15" font-weight="bold" fill="#1f2937">2.</text><text x="418" y="130" font-size="14" fill="#1f2937">Zone in transition: old houses,</text>
+<text x="418" y="148" font-size="14" fill="#1f2937">small industries, some slums</text>
+<text x="398" y="190" font-size="15" font-weight="bold" fill="#1f2937">3.</text><text x="418" y="190" font-size="14" fill="#1f2937">High-density residential:</text>
+<text x="418" y="208" font-size="14" fill="#1f2937">cheap, crowded housing</text>
+<text x="398" y="250" font-size="15" font-weight="bold" fill="#1f2937">4.</text><text x="418" y="250" font-size="14" fill="#1f2937">Medium-density residential</text>
+<text x="398" y="310" font-size="15" font-weight="bold" fill="#1f2937">5.</text><text x="418" y="310" font-size="14" fill="#1f2937">Low-density residential and</text>
+<text x="418" y="328" font-size="14" fill="#1f2937">rural-urban fringe</text>
+<text x="320" y="412" font-size="14" fill="#6b7280" text-anchor="middle">A simple concentric model; real towns are less regular</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#ffffff"/>
+<path d="M80 40 V320" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="80" y="344" font-size="17" fill="#2563eb" text-anchor="middle">33</text>
+<path d="M220 40 V320" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="220" y="344" font-size="17" fill="#2563eb" text-anchor="middle">34</text>
+<path d="M360 40 V320" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="360" y="344" font-size="17" fill="#2563eb" text-anchor="middle">35</text>
+<path d="M500 40 V320" stroke="#2563eb" stroke-width="2" fill="none"/>
+<text x="500" y="344" font-size="17" fill="#2563eb" text-anchor="middle">36</text>
+<path d="M80 40 H500" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="68" y="46" font-size="17" fill="#c0392b" text-anchor="end">74</text>
+<path d="M80 180 H500" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="68" y="186" font-size="17" fill="#c0392b" text-anchor="end">73</text>
+<path d="M80 320 H500" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="68" y="326" font-size="17" fill="#c0392b" text-anchor="end">72</text>
+<path d="M234 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 306 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M248 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 292 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M262 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 278 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M276 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 264 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M290 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 250 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M304 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 236 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M318 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 222 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M332 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 208 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M346 320 V312" stroke="#2563eb" stroke-width="1.5" fill="none"/>
+<path d="M220 194 H228" stroke="#c0392b" stroke-width="1.5" fill="none"/>
+<path d="M304 278 V320" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<path d="M220 278 H304" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<rect x="297" y="271" width="14" height="14" fill="#1f2937"/><path d="M304 271 V258 M298 263 H310" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="318" y="270" font-size="16" fill="#1f2937">Church</text>
+<circle cx="290" cy="110" r="20" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/><text x="290" y="154" font-size="16" fill="#1f2937" text-anchor="middle">Village</text>
+<text x="290.0" y="370" font-size="16" fill="#2563eb" text-anchor="middle">Eastings (read first, left to right)</text>
+<text x="520" y="70" font-size="16" fill="#1f2937">Village:</text>
+<text x="520" y="96" font-size="16" fill="#1f2937">square 3473</text>
+<text x="520" y="148" font-size="16" fill="#1f2937">Church:</text>
+<text x="520" y="174" font-size="16" fill="#2563eb">easting 34.6</text>
+<text x="520" y="200" font-size="16" fill="#c0392b">northing 72.3</text>
+<text x="520" y="226" font-size="16" fill="#1f2937">reference</text>
+<text x="520" y="252" font-size="16" fill="#1f2937" font-weight="bold">346723</text>
+<text x="30" y="410" font-size="16" fill="#c0392b">Northings (read second, bottom to top)</text>
+</svg>

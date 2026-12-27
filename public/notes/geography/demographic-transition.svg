@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="430" fill="#ffffff"/>
+<path d="M70 50 V330 H600" stroke="#1f2937" stroke-width="2" fill="none"/>
+<text x="24" y="190.0" font-size="15" fill="#1f2937" text-anchor="middle" transform="rotate(-90 24 190.0)">Rate per 1,000 people</text>
+<path d="M202.5 50 V330" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4" fill="none"/>
+<path d="M335.0 50 V330" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4" fill="none"/>
+<path d="M467.5 50 V330" stroke="#9ca3af" stroke-width="1" stroke-dasharray="5 4" fill="none"/>
+<path d="M70 80 L202 82 L256 85 L335 140 L428 230 L468 260 L600 262" stroke="#2563eb" stroke-width="3.5" fill="none" />
+<path d="M70 90 L110 70 L163 110 L202 95 L282 210 L335 250 L468 265 L600 258" stroke="#c0392b" stroke-width="3.5" fill="none" />
+<text x="308" y="190" font-size="14" fill="#0f7a4a" text-anchor="middle">rapid</text><text x="308" y="206" font-size="14" fill="#0f7a4a" text-anchor="middle">growth</text>
+<text x="136" y="354" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">Stage 1</text>
+<text x="269" y="354" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">Stage 2</text>
+<text x="401" y="354" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">Stage 3</text>
+<text x="534" y="354" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">Stage 4</text>
+<text x="136" y="374" font-size="14" fill="#6b7280" text-anchor="middle">high births,</text>
+<text x="136" y="392" font-size="14" fill="#6b7280" text-anchor="middle">high deaths</text>
+<text x="269" y="374" font-size="14" fill="#6b7280" text-anchor="middle">deaths fall</text>
+<text x="269" y="392" font-size="14" fill="#6b7280" text-anchor="middle">fast</text>
+<text x="401" y="374" font-size="14" fill="#6b7280" text-anchor="middle">births</text>
+<text x="401" y="392" font-size="14" fill="#6b7280" text-anchor="middle">fall too</text>
+<text x="534" y="374" font-size="14" fill="#6b7280" text-anchor="middle">both low</text>
+<path d="M450 30 H480" stroke="#2563eb" stroke-width="3.5" fill="none"/><text x="486" y="35" font-size="15" fill="#2563eb">Birth rate</text>
+<path d="M450 52 H480" stroke="#c0392b" stroke-width="3.5" fill="none"/><text x="486" y="57" font-size="15" fill="#c0392b">Death rate</text>
+<text x="320" y="424" font-size="14" fill="#6b7280" text-anchor="middle">The gap between the lines is the natural increase</text>
+</svg>

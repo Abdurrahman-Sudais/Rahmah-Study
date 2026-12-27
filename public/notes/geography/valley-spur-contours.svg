@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="390" fill="#ffffff"/>
+<text x="150" y="30" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Valley: V points uphill</text>
+<path d="M30 140 L150 80 L260 140" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="268" y="145" font-size="15" fill="#b7791f">400</text>
+<path d="M30 200 L150 140 L260 200" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="268" y="205" font-size="15" fill="#b7791f">300</text>
+<path d="M30 260 L150 200 L260 260" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="268" y="265" font-size="15" fill="#b7791f">200</text>
+<path d="M30 320 L150 260 L260 320" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="268" y="325" font-size="15" fill="#b7791f">100</text>
+<path d="M150 70 V330" stroke="#2563eb" stroke-width="3" fill="none"/>
+<path d="M142 316 L150 332 L158 316" stroke="#2563eb" stroke-width="3" fill="none"/>
+<text x="150" y="360" font-size="15" fill="#2563eb" text-anchor="middle">river flows away from the point of the V</text>
+<text x="150" y="380" font-size="15" fill="#1f2937" text-anchor="middle">V points to higher ground</text>
+<text x="470" y="30" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Spur: V points downhill</text>
+<path d="M350 70 L470 130 L580 70" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="588" y="75" font-size="15" fill="#b7791f">400</text>
+<path d="M350 130 L470 190 L580 130" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="588" y="135" font-size="15" fill="#b7791f">300</text>
+<path d="M350 190 L470 250 L580 190" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="588" y="195" font-size="15" fill="#b7791f">200</text>
+<path d="M350 250 L470 310 L580 250" stroke="#b7791f" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="588" y="255" font-size="15" fill="#b7791f">100</text>
+<text x="470" y="380" font-size="15" fill="#1f2937" text-anchor="middle">V points to lower ground</text>
+</svg>

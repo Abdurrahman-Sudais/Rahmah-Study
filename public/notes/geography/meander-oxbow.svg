@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="470" fill="#ffffff"/>
+<text x="110" y="28" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">1. Meander</text>
+<text x="320" y="28" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">2. Neck narrows</text>
+<text x="530" y="28" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">3. Ox-bow lake</text>
+<g transform="translate(10 0)"><path d="M10 60 C70 60 50 170 100 170 C150 170 130 60 190 60" stroke="#2563eb" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M68 166 Q100 200 132 166" stroke="#c0392b" stroke-width="3" stroke-dasharray="5 4" fill="none"/><path d="M85 140 Q100 150 115 140" stroke="#b7791f" stroke-width="5" fill="none"/></g>
+<g transform="translate(220 0)"><path d="M10 60 C70 60 90 80 70 110 C20 185 180 185 130 110 C110 80 130 60 190 60" stroke="#2563eb" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M86 92 L114 92" stroke="#c0392b" stroke-width="3" stroke-dasharray="4 3" fill="none"/></g>
+<text x="320" y="44" font-size="14" fill="#c0392b" text-anchor="middle">narrow neck</text><path d="M320 48 V88" stroke="#c0392b" stroke-width="1.2" fill="none"/>
+<g transform="translate(430 0)"><path d="M10 60 H190" stroke="#2563eb" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M74 82 C10 190 190 190 126 82" stroke="#2563eb" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+<text x="530" y="210" font-size="14" fill="#1f2937" text-anchor="middle">cut-off loop becomes</text><text x="530" y="228" font-size="14" fill="#1f2937" text-anchor="middle">an ox-bow lake</text>
+<text x="120" y="215" font-size="14" fill="#c0392b" text-anchor="middle">erosion on outer bank</text><text x="120" y="233" font-size="14" fill="#b7791f" text-anchor="middle">deposition on inner bank</text>
+<text x="320" y="228" font-size="14" fill="#1f2937" text-anchor="middle">flood breaks through</text><text x="320" y="246" font-size="14" fill="#1f2937" text-anchor="middle">the neck</text>
+<text x="320" y="290" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Cross-section of a meander bend</text>
+<path d="M40 320 L200 320 L216 405 Q240 420 290 405 L460 340 L600 330 L600 450 L40 450 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<path d="M204 340 L460 340 L290 405 Q240 420 216 405 Z" fill="#dbeafe" stroke="none"/>
+<path d="M204 340 H460" stroke="#2563eb" stroke-width="2" fill="none"/>
+<path d="M216 405 Q240 420 290 405 L460 340" stroke="#1f2937" stroke-width="2" fill="none"/>
+<text x="190" y="370" font-size="15" fill="#c0392b" text-anchor="end">River cliff (outer bank,</text><text x="190" y="388" font-size="15" fill="#c0392b" text-anchor="end">fast water erodes)</text>
+<text x="470" y="390" font-size="15" fill="#b7791f">Slip-off slope</text><text x="470" y="408" font-size="15" fill="#b7791f">(inner bank, slow</text><text x="470" y="426" font-size="15" fill="#b7791f">water deposits)</text>
+<text x="250" y="398" font-size="13" fill="#2563eb" text-anchor="middle">deepest part</text>
+</svg>

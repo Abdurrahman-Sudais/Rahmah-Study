@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="470" fill="#ffffff"/>
+<ellipse cx="300" cy="120" rx="210" ry="88.2" fill="none" stroke="#b7791f" stroke-width="2.5"/>
+<text x="300" y="49.8" font-size="15" fill="#b7791f" text-anchor="middle">100</text>
+<ellipse cx="330" cy="120" rx="150" ry="63.0" fill="none" stroke="#b7791f" stroke-width="2.5"/>
+<text x="330" y="75.0" font-size="15" fill="#b7791f" text-anchor="middle">200</text>
+<ellipse cx="355" cy="120" rx="95" ry="39.9" fill="none" stroke="#b7791f" stroke-width="2.5"/>
+<text x="355" y="98.1" font-size="15" fill="#b7791f" text-anchor="middle">300</text>
+<ellipse cx="372" cy="120" rx="45" ry="18.9" fill="none" stroke="#b7791f" stroke-width="2.5"/>
+<text x="372" y="119.1" font-size="15" fill="#b7791f" text-anchor="middle">400</text>
+<circle cx="380" cy="128" r="4" fill="#1f2937"/><text x="388" y="146" font-size="15" fill="#1f2937">440</text>
+<path d="M60 128 H590" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="48" y="134" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="end">A</text><text x="600" y="134" font-size="18" font-weight="bold" fill="#c0392b">B</text>
+<text x="20" y="28" font-size="16" fill="#1f2937">Plan: contours at a vertical interval of 100 m</text>
+<path d="M60 230 V420 H590" stroke="#1f2937" stroke-width="2" fill="none"/>
+<text x="52" y="425.0" font-size="15" fill="#1f2937" text-anchor="end">0</text>
+<text x="52" y="389.0" font-size="15" fill="#1f2937" text-anchor="end">100</text>
+<path d="M60 384.0 H590" stroke="#e5e7eb" stroke-width="1" fill="none"/>
+<text x="52" y="353.0" font-size="15" fill="#1f2937" text-anchor="end">200</text>
+<path d="M60 348.0 H590" stroke="#e5e7eb" stroke-width="1" fill="none"/>
+<text x="52" y="317.0" font-size="15" fill="#1f2937" text-anchor="end">300</text>
+<path d="M60 312.0 H590" stroke="#e5e7eb" stroke-width="1" fill="none"/>
+<text x="52" y="281.0" font-size="15" fill="#1f2937" text-anchor="end">400</text>
+<path d="M60 276.0 H590" stroke="#e5e7eb" stroke-width="1" fill="none"/>
+<text x="52" y="245.0" font-size="15" fill="#1f2937" text-anchor="end">500</text>
+<path d="M60 240.0 H590" stroke="#e5e7eb" stroke-width="1" fill="none"/>
+<path d="M90 128 V384.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="90" cy="384.0" r="4" fill="#1f2937"/>
+<path d="M180 128 V348.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="180" cy="348.0" r="4" fill="#1f2937"/>
+<path d="M260 128 V312.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="260" cy="312.0" r="4" fill="#1f2937"/>
+<path d="M327 128 V276.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="327" cy="276.0" r="4" fill="#1f2937"/>
+<path d="M417 128 V276.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="417" cy="276.0" r="4" fill="#1f2937"/>
+<path d="M450 128 V312.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="450" cy="312.0" r="4" fill="#1f2937"/>
+<path d="M480 128 V348.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="480" cy="348.0" r="4" fill="#1f2937"/>
+<path d="M510 128 V384.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="510" cy="384.0" r="4" fill="#1f2937"/>
+<path d="M60 398.4 L90 384.0 L180 348.0 L260 312.0 L327 276.0 L380 261.6 L417 276.0 L450 312.0 L480 348.0 L510 384.0 L590 398.4" stroke="#0f7a4a" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<text x="70" y="450" font-size="15" fill="#1f2937">A</text><text x="574" y="450" font-size="15" fill="#1f2937">B</text>
+<text x="325" y="450" font-size="15" fill="#1f2937" text-anchor="middle">Cross-section from A to B (height in metres)</text>
+<text x="90" y="301.2" font-size="15" fill="#0f7a4a">gentle west slope</text>
+<text x="470" y="301.2" font-size="15" fill="#0f7a4a">steep east slope</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <text x="320" y="36" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Linear scale for a 1:50,000 map (2 cm represents 1 km)</text>
+  <!-- bar: 1 km = 120 px; extension 80-200, main 200-560 -->
+  <g stroke="#1f2937" stroke-width="2">
+    <rect x="80" y="150" width="480" height="16" fill="#ffffff"/>
+    <rect x="200" y="150" width="120" height="8" fill="#1f2937"/>
+    <rect x="320" y="158" width="120" height="8" fill="#1f2937"/>
+    <rect x="440" y="150" width="120" height="8" fill="#1f2937"/>
+  </g>
+  <g stroke="#1f2937" stroke-width="1.5" fill="none">
+    <path d="M92 158 V166 M104 158 V166 M116 158 V166 M128 158 V166 M140 150 V166 M152 158 V166 M164 158 V166 M176 158 V166 M188 158 V166"/>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="80" y="190">1000</text>
+    <text x="140" y="190">500</text>
+    <text x="200" y="190">0</text>
+    <text x="320" y="190">1</text>
+    <text x="440" y="190">2</text>
+    <text x="560" y="190">3 km</text>
+  </g>
+  <text x="140" y="214" font-size="15" fill="#6b7280" text-anchor="middle">metres (small divisions = 100 m)</text>
+  <text x="380" y="214" font-size="15" fill="#6b7280" text-anchor="middle">kilometres</text>
+  <!-- measured distance -->
+  <g stroke="#c0392b" stroke-width="2.5" fill="none">
+    <path d="M152 132 V112 M440 132 V112 M152 122 H440"/>
+  </g>
+  <text x="296" y="104" font-size="17" fill="#c0392b" text-anchor="middle">Distance set off on the scale = 2 km + 400 m = 2.4 km</text>
+  <text x="320" y="258" font-size="16" fill="#1f2937" text-anchor="middle">Put one end on a whole kilometre and read the extra part</text>
+  <text x="320" y="280" font-size="16" fill="#1f2937" text-anchor="middle">from the divided section to the left of 0.</text>
+</svg>

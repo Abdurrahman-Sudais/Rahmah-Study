@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="560" fill="#ffffff"/>
+<defs><clipPath id="ng"><path d="M38.0 325.2 L38.8 304.0 L39.2 268.0 L38.0 240.0 L42.0 216.0 L54.0 204.0 L64.0 184.0 L74.0 168.0 L73.2 148.0 L80.0 132.0 L74.0 112.0 L76.0 80.0 L88.0 44.0 L106.0 34.0 L142.0 30.0 L170.0 32.8 L188.0 36.8 L210.0 56.0 L242.0 46.8 L274.0 58.0 L290.0 66.8 L314.0 68.0 L330.0 52.0 L358.0 44.8 L390.0 46.0 L422.0 56.8 L454.0 38.0 L475.2 31.6 L493.2 56.8 L498.0 84.0 L514.0 116.0 L494.0 132.0 L482.0 148.0 L474.0 172.0 L460.0 182.0 L450.0 204.0 L442.0 230.0 L420.0 242.0 L406.0 272.0 L392.0 300.0 L374.0 322.0 L354.0 302.0 L336.0 304.0 L322.0 316.0 L310.0 332.0 L286.0 356.0 L282.0 376.0 L270.0 396.0 L250.0 400.0 L230.0 402.0 L210.0 404.0 L190.0 408.0 L172.0 409.2 L154.0 396.0 L142.0 372.0 L130.0 356.0 L122.0 346.0 L102.0 330.0 L82.0 324.0 L66.0 322.8 Z"/></clipPath></defs>
+<path d="M38.0 325.2 L38.8 304.0 L39.2 268.0 L38.0 240.0 L42.0 216.0 L54.0 204.0 L64.0 184.0 L74.0 168.0 L73.2 148.0 L80.0 132.0 L74.0 112.0 L76.0 80.0 L88.0 44.0 L106.0 34.0 L142.0 30.0 L170.0 32.8 L188.0 36.8 L210.0 56.0 L242.0 46.8 L274.0 58.0 L290.0 66.8 L314.0 68.0 L330.0 52.0 L358.0 44.8 L390.0 46.0 L422.0 56.8 L454.0 38.0 L475.2 31.6 L493.2 56.8 L498.0 84.0 L514.0 116.0 L494.0 132.0 L482.0 148.0 L474.0 172.0 L460.0 182.0 L450.0 204.0 L442.0 230.0 L420.0 242.0 L406.0 272.0 L392.0 300.0 L374.0 322.0 L354.0 302.0 L336.0 304.0 L322.0 316.0 L310.0 332.0 L286.0 356.0 L282.0 376.0 L270.0 396.0 L250.0 400.0 L230.0 402.0 L210.0 404.0 L190.0 408.0 L172.0 409.2 L154.0 396.0 L142.0 372.0 L130.0 356.0 L122.0 346.0 L102.0 330.0 L82.0 324.0 L66.0 322.8 Z" fill="#f9fafb" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M74.0 112.0 L90.0 140.0 L108.0 172.0 L114.0 184.0 L122.0 216.0 L150.0 228.0 L174.0 236.0 L200.0 268.0 L200.0 292.0 L201.2 334.0 L194.0 364.0 L178.0 400.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M450.0 206.0 L428.8 212.0 L394.0 220.0 L354.0 240.0 L310.0 252.0 L271.2 270.8 L234.0 268.0 L200.0 268.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M242.0 172.0 L226.0 160.0 L206.0 184.0 L186.0 212.0 L170.0 230.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M182.0 76.0 L139.2 58.0 L114.0 76.0 L94.0 124.0 L90.0 140.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M330.0 100.0 L382.0 68.0 L434.0 50.0 L475.2 36.0" stroke="#2563eb" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<ellipse cx="500.0" cy="52.0" rx="16" ry="12" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M66.0 322.0 L86.0 284.0 L112.4 269.2 L112.0 240.0 L123.2 214.8 L192.0 196.0 L226.0 160.0 L238.0 137.2 L270.0 100.0" stroke="#c0392b" stroke-width="3" fill="none" stroke-dasharray="10 4" stroke-linejoin="round"/>
+<path d="M210.0 388.0 L224.8 376.0 L230.0 322.0 L271.2 270.8 L270.0 240.0 L262.0 196.8 L323.6 167.6 L376.8 168.4 L456.0 106.0" stroke="#c0392b" stroke-width="3" fill="none" stroke-dasharray="10 4" stroke-linejoin="round"/>
+<path d="M262.0 196.8 L226.0 160.0" stroke="#c0392b" stroke-width="3" fill="none" stroke-dasharray="10 4" stroke-linejoin="round"/>
+<circle cx="66.0" cy="322.0" r="4" fill="#1f2937"/>
+<text x="52.0" y="356.0" font-size="14" fill="#1f2937" text-anchor="start">Lagos</text>
+<circle cx="86.0" cy="284.0" r="4" fill="#1f2937"/>
+<text x="96.0" y="294.0" font-size="14" fill="#1f2937" text-anchor="start">Ibadan</text>
+<circle cx="226.0" cy="160.0" r="4" fill="#1f2937"/>
+<text x="218.0" y="164.0" font-size="14" fill="#1f2937" text-anchor="end">Kaduna</text>
+<circle cx="270.0" cy="100.0" r="4" fill="#1f2937"/>
+<text x="278.0" y="94.0" font-size="14" fill="#1f2937" text-anchor="start">Kano</text>
+<circle cx="230.0" cy="217.6" r="4" fill="#1f2937"/>
+<text x="238.0" y="233.6" font-size="14" fill="#1f2937" text-anchor="start">Abuja</text>
+<circle cx="210.0" cy="388.0" r="4" fill="#1f2937"/>
+<text x="202.0" y="402.0" font-size="14" fill="#1f2937" text-anchor="end">Port Harcourt</text>
+<circle cx="230.0" cy="322.0" r="4" fill="#1f2937"/>
+<text x="238.0" y="326.0" font-size="14" fill="#1f2937" text-anchor="start">Enugu</text>
+<circle cx="271.2" cy="270.8" r="4" fill="#1f2937"/>
+<text x="279.2" y="284.8" font-size="14" fill="#1f2937" text-anchor="start">Makurdi</text>
+<circle cx="456.0" cy="106.0" r="4" fill="#1f2937"/>
+<text x="450.0" y="96.0" font-size="14" fill="#1f2937" text-anchor="end">Maiduguri</text>
+<circle cx="263.2" cy="382.0" r="4" fill="#1f2937"/>
+<text x="271.2" y="388.0" font-size="14" fill="#1f2937" text-anchor="start">Calabar</text>
+<circle cx="286.0" cy="184.0" r="4" fill="#1f2937"/>
+<text x="294.0" y="180.0" font-size="14" fill="#1f2937" text-anchor="start">Jos</text>
+<rect x="55.0" y="319.0" width="14" height="14" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="207.0" y="388.2" width="14" height="14" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="153.0" y="352.2" width="14" height="14" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="256.2" y="375.0" width="14" height="14" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="150.0" y="364.2" font-size="14" fill="#1f2937" text-anchor="end">Warri</text>
+<path d="M62.8 307.8 L70.8 322.8 L54.8 322.8 Z" fill="#b7791f" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M220.8 211.0 L228.8 226.0 L212.8 226.0 Z" fill="#b7791f" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M270.8 79.0 L278.8 94.0 L262.8 94.0 Z" fill="#b7791f" stroke="#ffffff" stroke-width="1.5"/>
+<path d="M208.0 371.0 L216.0 386.0 L200.0 386.0 Z" fill="#b7791f" stroke="#ffffff" stroke-width="1.5"/>
+<text x="122.0" y="180.0" font-size="14" fill="#c0392b" text-anchor="middle">Western line</text>
+<text x="122.0" y="194.0" font-size="14" fill="#c0392b" text-anchor="middle">Lagos to Kano</text>
+<text x="326.0" y="194.0" font-size="14" fill="#c0392b" text-anchor="start">Eastern line</text>
+<text x="326.0" y="208.0" font-size="14" fill="#c0392b" text-anchor="start">Port Harcourt</text>
+<text x="326.0" y="222.0" font-size="14" fill="#c0392b" text-anchor="start">to Maiduguri</text>
+<line x1="30" y1="452" x2="62" y2="452" stroke="#c0392b" stroke-width="3" stroke-dasharray="10 4"/><text x="72" y="457" font-size="15" fill="#1f2937">Old narrow-gauge railway</text>
+<rect x="39" y="474" width="14" height="14" fill="#2563eb"/><text x="72" y="486" font-size="15" fill="#1f2937">Main seaport</text>
+<path d="M46 501 L54 516 L38 516 Z" fill="#b7791f"/><text x="72" y="515" font-size="15" fill="#1f2937">Major international airport</text>
+<line x1="330" y1="452" x2="362" y2="452" stroke="#2563eb" stroke-width="1.5"/><text x="372" y="457" font-size="15" fill="#1f2937">Rivers Niger and Benue</text>
+<text x="630" y="40" font-size="14" fill="#6b7280" text-anchor="end">Simplified: main</text><text x="630" y="58" font-size="14" fill="#6b7280" text-anchor="end">transport links</text>
+</svg>

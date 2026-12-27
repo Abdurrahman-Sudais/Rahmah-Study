@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <path d="M30 200 H610" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <path d="M80 200 V150" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <circle cx="80" cy="200" r="8" fill="#0f7a4a"/>
+  <text x="80" y="82" font-size="19" font-weight="bold" fill="#0f7a4a" text-anchor="middle">1922</text>
+  <text x="80" y="106" font-size="16" fill="#1f2937" text-anchor="middle">Clifford</text>
+  <text x="80" y="130" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Elective principle</text>
+  <path d="M149 200 V250" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <circle cx="149" cy="200" r="8" fill="#0f7a4a"/>
+  <text x="149" y="276" font-size="19" font-weight="bold" fill="#0f7a4a" text-anchor="middle">1946</text>
+  <text x="149" y="300" font-size="16" fill="#1f2937" text-anchor="middle">Richards</text>
+  <text x="149" y="324" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Regionalism</text>
+  <path d="M217 200 V150" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <circle cx="217" cy="200" r="8" fill="#0f7a4a"/>
+  <text x="217" y="82" font-size="19" font-weight="bold" fill="#0f7a4a" text-anchor="middle">1951</text>
+  <text x="217" y="106" font-size="16" fill="#1f2937" text-anchor="middle">Macpherson</text>
+  <text x="217" y="130" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Consultation</text>
+  <path d="M286 200 V250" stroke="#0f7a4a" stroke-width="2" fill="none"/>
+  <circle cx="286" cy="200" r="8" fill="#0f7a4a"/>
+  <text x="286" y="276" font-size="19" font-weight="bold" fill="#0f7a4a" text-anchor="middle">1954</text>
+  <text x="286" y="300" font-size="16" fill="#1f2937" text-anchor="middle">Lyttelton</text>
+  <text x="286" y="324" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Federalism</text>
+  <path d="M354 200 V150" stroke="#b7791f" stroke-width="2" fill="none"/>
+  <circle cx="354" cy="200" r="8" fill="#b7791f"/>
+  <text x="354" y="82" font-size="19" font-weight="bold" fill="#b7791f" text-anchor="middle">1960</text>
+  <text x="354" y="106" font-size="16" fill="#1f2937" text-anchor="middle">Independence</text>
+  <text x="354" y="130" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Parliamentary</text>
+  <path d="M423 200 V250" stroke="#b7791f" stroke-width="2" fill="none"/>
+  <circle cx="423" cy="200" r="8" fill="#b7791f"/>
+  <text x="423" y="276" font-size="19" font-weight="bold" fill="#b7791f" text-anchor="middle">1963</text>
+  <text x="423" y="300" font-size="16" fill="#1f2937" text-anchor="middle">Republican</text>
+  <text x="423" y="324" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Republic</text>
+  <path d="M491 200 V150" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <circle cx="491" cy="200" r="8" fill="#2563eb"/>
+  <text x="491" y="82" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="middle">1979</text>
+  <text x="491" y="106" font-size="16" fill="#1f2937" text-anchor="middle">Second Republic</text>
+  <text x="491" y="130" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Presidential</text>
+  <path d="M560 200 V250" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <circle cx="560" cy="200" r="8" fill="#2563eb"/>
+  <text x="560" y="276" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="middle">1999</text>
+  <text x="560" y="300" font-size="16" fill="#1f2937" text-anchor="middle">Fourth Republic</text>
+  <text x="560" y="324" font-size="15" font-style="italic" fill="#6b7280" text-anchor="middle">Presidential</text>
+  <text x="320" y="36" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Nigeria's constitutions (not to scale)</text>
+  <rect x="40" y="364" width="18" height="18" rx="3" fill="#0f7a4a"/>
+  <text x="66" y="379" font-size="15" fill="#1f2937">Colonial</text>
+  <rect x="200" y="364" width="18" height="18" rx="3" fill="#b7791f"/>
+  <text x="226" y="379" font-size="15" fill="#1f2937">Parliamentary, independent</text>
+  <rect x="470" y="364" width="18" height="18" rx="3" fill="#2563eb"/>
+  <text x="496" y="379" font-size="15" fill="#1f2937">Presidential</text>
+</svg>

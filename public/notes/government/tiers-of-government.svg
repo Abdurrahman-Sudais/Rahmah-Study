@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 468" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="468" fill="#ffffff"/>
+  <text x="232" y="30" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Executive</text>
+  <text x="392" y="30" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Legislature</text>
+  <text x="552" y="30" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Judiciary</text>
+  <rect x="10" y="48" width="620" height="110" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="85" y="98" font-size="20" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Federal</text>
+  <text x="85" y="122" font-size="15" fill="#1f2937" text-anchor="middle">Abuja</text>
+  <rect x="160" y="66" width="144" height="74" rx="8" fill="#ffffff" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="232" y="98" font-size="15" fill="#1f2937" text-anchor="middle">President</text>
+  <text x="232" y="118" font-size="15" fill="#1f2937" text-anchor="middle">and ministers</text>
+  <rect x="320" y="66" width="144" height="74" rx="8" fill="#ffffff" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="392" y="98" font-size="15" fill="#1f2937" text-anchor="middle">National Assembly</text>
+  <text x="392" y="118" font-size="15" fill="#1f2937" text-anchor="middle">Senate + House</text>
+  <rect x="480" y="66" width="144" height="74" rx="8" fill="#ffffff" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="552" y="98" font-size="15" fill="#1f2937" text-anchor="middle">Supreme Court,</text>
+  <text x="552" y="118" font-size="15" fill="#1f2937" text-anchor="middle">Federal courts</text>
+  <rect x="10" y="174" width="620" height="110" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="85" y="224" font-size="20" font-weight="bold" fill="#2563eb" text-anchor="middle">State</text>
+  <text x="85" y="248" font-size="15" fill="#1f2937" text-anchor="middle">36 states</text>
+  <rect x="160" y="192" width="144" height="74" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="232" y="224" font-size="15" fill="#1f2937" text-anchor="middle">Governor and</text>
+  <text x="232" y="244" font-size="15" fill="#1f2937" text-anchor="middle">commissioners</text>
+  <rect x="320" y="192" width="144" height="74" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="392" y="224" font-size="15" fill="#1f2937" text-anchor="middle">House of</text>
+  <text x="392" y="244" font-size="15" fill="#1f2937" text-anchor="middle">Assembly</text>
+  <rect x="480" y="192" width="144" height="74" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="552" y="224" font-size="15" fill="#1f2937" text-anchor="middle">State High</text>
+  <text x="552" y="244" font-size="15" fill="#1f2937" text-anchor="middle">Court and others</text>
+  <rect x="10" y="300" width="620" height="110" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="85" y="350" font-size="20" font-weight="bold" fill="#b7791f" text-anchor="middle">Local</text>
+  <text x="85" y="374" font-size="15" fill="#1f2937" text-anchor="middle">774 councils</text>
+  <rect x="160" y="318" width="144" height="74" rx="8" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+  <text x="232" y="350" font-size="15" fill="#1f2937" text-anchor="middle">Chairman and</text>
+  <text x="232" y="370" font-size="15" fill="#1f2937" text-anchor="middle">supervisors</text>
+  <rect x="320" y="318" width="144" height="74" rx="8" fill="#ffffff" stroke="#b7791f" stroke-width="2"/>
+  <text x="392" y="350" font-size="15" fill="#1f2937" text-anchor="middle">Council of</text>
+  <text x="392" y="370" font-size="15" fill="#1f2937" text-anchor="middle">councillors</text>
+  <rect x="480" y="318" width="144" height="74" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="552" y="350" font-size="15" fill="#6b7280" text-anchor="middle">No courts of</text>
+  <text x="552" y="370" font-size="15" fill="#6b7280" text-anchor="middle">its own</text>
+  <text x="320" y="436" font-size="15" fill="#6b7280" text-anchor="middle">The constitution shares power among the tiers.</text>
+  <text x="320" y="456" font-size="15" fill="#6b7280" text-anchor="middle">Appeals from all courts end at the Supreme Court.</text>
+</svg>

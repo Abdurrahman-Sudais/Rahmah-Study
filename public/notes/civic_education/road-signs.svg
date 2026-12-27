@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#ffffff"/></marker></defs>
+  <text x="320" y="30" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Road signs: the shape tells you the type</text>
+  <!-- category bands -->
+  <rect x="10" y="48" width="370" height="30" rx="6" fill="#dbeafe"/>
+  <text x="195" y="69" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Regulatory signs: give orders</text>
+  <rect x="390" y="48" width="115" height="30" rx="6" fill="#fef3c7"/>
+  <text x="447" y="69" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Warning</text>
+  <rect x="515" y="48" width="115" height="30" rx="6" fill="#e6f4ec"/>
+  <text x="572" y="69" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Information</text>
+  <!-- stop octagon centered 70,160 r50 -->
+  <polygon points="49,112 91,112 120,141 120,183 91,212 49,212 20,183 20,141" fill="#c0392b" stroke="#ffffff" stroke-width="3"/>
+  <polygon points="49,112 91,112 120,141 120,183 91,212 49,212 20,183 20,141" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="70" y="171" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">STOP</text>
+  <!-- speed limit -->
+  <circle cx="195" cy="162" r="50" fill="#ffffff" stroke="#c0392b" stroke-width="10"/>
+  <text x="195" y="175" font-size="36" font-weight="bold" fill="#1f2937" text-anchor="middle">50</text>
+  <!-- ahead only (blue) -->
+  <circle cx="320" cy="162" r="50" fill="#2563eb"/>
+  <path d="M320 198 V136" stroke="#ffffff" stroke-width="10" fill="none" marker-end="url(#a)"/>
+  <!-- warning triangle -->
+  <polygon points="447,110 503,208 391,208" fill="#ffffff" stroke="#c0392b" stroke-width="9" stroke-linejoin="round"/>
+  <rect x="442" y="144" width="10" height="36" rx="3" fill="#1f2937"/>
+  <circle cx="447" cy="192" r="6" fill="#1f2937"/>
+  <!-- information -->
+  <rect x="524" y="117" width="96" height="90" rx="8" fill="#2563eb"/>
+  <text x="572" y="182" font-size="52" font-weight="bold" fill="#ffffff" text-anchor="middle">H</text>
+  <!-- captions -->
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="70" y="244" font-weight="bold">Stop</text>
+    <text x="70" y="264">octagon:</text>
+    <text x="70" y="283">stop fully</text>
+    <text x="195" y="244" font-weight="bold">Speed limit</text>
+    <text x="195" y="264">red ring:</text>
+    <text x="195" y="283">tells you</text>
+    <text x="195" y="302">what not to do</text>
+    <text x="320" y="244" font-weight="bold">Ahead only</text>
+    <text x="320" y="264">blue circle:</text>
+    <text x="320" y="283">tells you</text>
+    <text x="320" y="302">what you must do</text>
+    <text x="447" y="244" font-weight="bold">Danger ahead</text>
+    <text x="447" y="264">red triangle:</text>
+    <text x="447" y="283">hazard</text>
+    <text x="447" y="302">ahead</text>
+    <text x="572" y="244" font-weight="bold">Hospital</text>
+    <text x="572" y="264">rectangle:</text>
+    <text x="572" y="283">gives</text>
+    <text x="572" y="302">information</text>
+  </g>
+  <text x="320" y="340" font-size="15" fill="#6b7280" text-anchor="middle">Circles give orders, triangles warn, rectangles inform.</text>
+</svg>

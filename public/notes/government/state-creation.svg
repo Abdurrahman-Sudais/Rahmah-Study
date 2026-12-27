@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <path d="M70 330.0 H620" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <text x="60" y="335.0" font-size="15" fill="#6b7280" text-anchor="end">0</text>
+  <path d="M70 260.0 H620" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+  <text x="60" y="265.0" font-size="15" fill="#6b7280" text-anchor="end">10</text>
+  <path d="M70 190.0 H620" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+  <text x="60" y="195.0" font-size="15" fill="#6b7280" text-anchor="end">20</text>
+  <path d="M70 120.0 H620" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+  <text x="60" y="125.0" font-size="15" fill="#6b7280" text-anchor="end">30</text>
+  <path d="M70 50.0 H620" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+  <text x="60" y="55.0" font-size="15" fill="#6b7280" text-anchor="end">40</text>
+  <rect x="88.3" y="309.0" width="52" height="21.0" fill="#0f7a4a"/>
+  <text x="114.3" y="301.0" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">3</text>
+  <text x="114.3" y="352" font-size="16" fill="#1f2937" text-anchor="middle">1954</text>
+  <text x="114.3" y="372" font-size="15" fill="#6b7280" text-anchor="middle">Regions</text>
+  <rect x="166.9" y="302.0" width="52" height="28.0" fill="#0f7a4a"/>
+  <text x="192.9" y="294.0" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">4</text>
+  <text x="192.9" y="352" font-size="16" fill="#1f2937" text-anchor="middle">1963</text>
+  <text x="192.9" y="372" font-size="15" fill="#6b7280" text-anchor="middle">Regions</text>
+  <rect x="245.4" y="246.0" width="52" height="84.0" fill="#c0392b"/>
+  <text x="271.4" y="238.0" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">12</text>
+  <text x="271.4" y="352" font-size="16" fill="#1f2937" text-anchor="middle">1967</text>
+  <text x="271.4" y="372" font-size="15" fill="#6b7280" text-anchor="middle">Gowon</text>
+  <rect x="324.0" y="197.0" width="52" height="133.0" fill="#c0392b"/>
+  <text x="350.0" y="189.0" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">19</text>
+  <text x="350.0" y="352" font-size="16" fill="#1f2937" text-anchor="middle">1976</text>
+  <text x="350.0" y="372" font-size="15" fill="#6b7280" text-anchor="middle">Murtala</text>
+  <rect x="402.6" y="183.0" width="52" height="147.0" fill="#c0392b"/>
+  <text x="428.6" y="175.0" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">21</text>
+  <text x="428.6" y="352" font-size="16" fill="#1f2937" text-anchor="middle">1987</text>
+  <text x="428.6" y="372" font-size="15" fill="#6b7280" text-anchor="middle">Babangida</text>
+  <rect x="481.1" y="120.0" width="52" height="210.0" fill="#c0392b"/>
+  <text x="507.1" y="112.0" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">30</text>
+  <text x="507.1" y="352" font-size="16" fill="#1f2937" text-anchor="middle">1991</text>
+  <text x="507.1" y="372" font-size="15" fill="#6b7280" text-anchor="middle">Babangida</text>
+  <rect x="559.7" y="78.0" width="52" height="252.0" fill="#c0392b"/>
+  <text x="585.7" y="70.0" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">36</text>
+  <text x="585.7" y="352" font-size="16" fill="#1f2937" text-anchor="middle">1996</text>
+  <text x="585.7" y="372" font-size="15" fill="#6b7280" text-anchor="middle">Abacha</text>
+  <text x="22" y="190" font-size="16" fill="#1f2937" text-anchor="middle" transform="rotate(-90 22 190)">Number of units</text>
+  <rect x="110" y="394" width="18" height="18" rx="3" fill="#0f7a4a"/>
+  <text x="136" y="409" font-size="15" fill="#1f2937">Regions (civilian era)</text>
+  <rect x="360" y="394" width="18" height="18" rx="3" fill="#c0392b"/>
+  <text x="386" y="409" font-size="15" fill="#1f2937">States (military era)</text>
+</svg>

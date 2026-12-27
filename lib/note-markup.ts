@@ -72,7 +72,9 @@ export function parseNotes(source: string): Block[] {
       out.push({ type: 'list', ordered, start: ordered ? parseInt(l, 10) : 1, items })
     } else {
       const first = lines[i++]
-      out.push({ type: 'p', text: [first, ...take((x) => Boolean(x.trim()) && !starts(x))].join('\n') })
+      // An answer key ("**Answer:** 1. C ... / 2. B ...") keeps its numbered lines inside the one box.
+      const answers = first.startsWith('**Answer')
+      out.push({ type: 'p', text: [first, ...take((x) => Boolean(x.trim()) && (!starts(x) || (answers && /^\d+\. /.test(x))))].join('\n') })
     }
   }
   return out

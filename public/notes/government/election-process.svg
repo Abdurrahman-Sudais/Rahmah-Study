@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <text x="320" y="28" font-size="17" font-weight="bold" fill="#6b7280" text-anchor="middle">Before election day</text>
+  <g stroke="#2563eb" stroke-width="2" fill="#dbeafe">
+    <rect x="14" y="44" width="136" height="96" rx="8"/>
+    <rect x="170" y="44" width="136" height="96" rx="8"/>
+    <rect x="326" y="44" width="136" height="96" rx="8"/>
+    <rect x="482" y="44" width="136" height="96" rx="8"/>
+  </g>
+  <g stroke="#0f7a4a" stroke-width="2" fill="#e6f4ec">
+    <rect x="482" y="214" width="136" height="96" rx="8"/>
+    <rect x="326" y="214" width="136" height="96" rx="8"/>
+    <rect x="170" y="214" width="136" height="96" rx="8"/>
+  </g>
+  <rect x="14" y="214" width="136" height="96" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <g font-size="16" font-weight="bold" fill="#1f2937">
+    <text x="26" y="72">1. Delimitation</text>
+    <text x="182" y="72">2. Registration</text>
+    <text x="338" y="72">3. Nomination</text>
+    <text x="494" y="72">4. Campaigns</text>
+    <text x="494" y="242">5. Voting</text>
+    <text x="338" y="242">6. Counting</text>
+    <text x="182" y="242">7. Declaration</text>
+    <text x="26" y="242">8. Petitions</text>
+  </g>
+  <g font-size="15" fill="#1f2937">
+    <text x="26" y="98">Constituencies</text>
+    <text x="26" y="118">drawn by INEC</text>
+    <text x="182" y="98">Voters register</text>
+    <text x="182" y="118">and get PVCs</text>
+    <text x="338" y="98">Primaries pick</text>
+    <text x="338" y="118">candidates</text>
+    <text x="494" y="98">End 24 hours</text>
+    <text x="494" y="118">before voting</text>
+    <text x="494" y="268">Accreditation,</text>
+    <text x="494" y="288">secret ballot</text>
+    <text x="338" y="268">Counted at the</text>
+    <text x="338" y="288">polling unit</text>
+    <text x="182" y="268">Returning officer</text>
+    <text x="182" y="288">names winner</text>
+    <text x="26" y="268">Tribunals hear</text>
+    <text x="26" y="288">disputes</text>
+  </g>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+    <path d="M150 92 H168"/>
+    <path d="M306 92 H324"/>
+    <path d="M462 92 H480"/>
+    <path d="M550 140 V212"/>
+    <path d="M482 262 H464"/>
+    <path d="M326 262 H308"/>
+    <path d="M170 262 H152"/>
+  </g>
+  <text x="440" y="182" font-size="17" font-weight="bold" fill="#0f7a4a" text-anchor="end">Election day</text>
+  <text x="320" y="345" font-size="15" fill="#6b7280" text-anchor="middle">Results are collated at ward, local government, state and national levels.</text>
+</svg>

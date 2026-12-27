@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 490" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="490" fill="#ffffff"/>
+  <text x="320" y="34" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Structure of a federal ministry</text>
+  <!-- connectors -->
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M320 112 V140"/>
+    <path d="M320 196 V218 M120 218 H520 M120 218 V240 M320 218 V240 M520 218 V240"/>
+    <path d="M120 292 V318 M320 292 V318 M520 292 V318"/>
+    <path d="M120 370 V392 M320 370 V392 M520 370 V392"/>
+  </g>
+  <!-- minister -->
+  <rect x="190" y="56" width="260" height="56" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <text x="320" y="80" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Minister</text>
+  <text x="320" y="101" font-size="15" fill="#1f2937" text-anchor="middle">political head, sets policy</text>
+  <!-- perm sec -->
+  <rect x="170" y="140" width="300" height="56" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="320" y="164" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Permanent Secretary</text>
+  <text x="320" y="185" font-size="15" fill="#1f2937" text-anchor="middle">administrative head, accounting officer</text>
+  <!-- directors -->
+  <g fill="#dbeafe" stroke="#2563eb" stroke-width="2.5">
+    <rect x="40" y="240" width="160" height="52" rx="10"/>
+    <rect x="240" y="240" width="160" height="52" rx="10"/>
+    <rect x="440" y="240" width="160" height="52" rx="10"/>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="120" y="262">Director</text><text x="120" y="282">Department A</text>
+    <text x="320" y="262">Director</text><text x="320" y="282">Department B</text>
+    <text x="520" y="262">Director</text><text x="520" y="282">Department C</text>
+  </g>
+  <g fill="#dbeafe" stroke="#2563eb" stroke-width="2.5">
+    <rect x="40" y="318" width="160" height="52" rx="10"/>
+    <rect x="240" y="318" width="160" height="52" rx="10"/>
+    <rect x="440" y="318" width="160" height="52" rx="10"/>
+    <rect x="40" y="392" width="160" height="52" rx="10"/>
+    <rect x="240" y="392" width="160" height="52" rx="10"/>
+    <rect x="440" y="392" width="160" height="52" rx="10"/>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="120" y="340">Deputy and</text><text x="120" y="359">Assistant Directors</text>
+    <text x="320" y="340">Deputy and</text><text x="320" y="359">Assistant Directors</text>
+    <text x="520" y="340">Deputy and</text><text x="520" y="359">Assistant Directors</text>
+    <text x="120" y="414">Senior and</text><text x="120" y="433">junior staff</text>
+    <text x="320" y="414">Senior and</text><text x="320" y="433">junior staff</text>
+    <text x="520" y="414">Senior and</text><text x="520" y="433">junior staff</text>
+  </g>
+  <!-- legend -->
+  <rect x="60" y="464" width="14" height="14" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="82" y="476" font-size="15" fill="#1f2937">Political appointee (leaves with government)</text>
+  <rect x="440" y="464" width="14" height="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="462" y="476" font-size="15" fill="#1f2937">Career civil servants</text>
+</svg>

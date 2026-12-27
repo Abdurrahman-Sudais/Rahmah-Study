@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <!-- connecting lines -->
+  <g stroke="#6b7280" stroke-width="2" fill="none">
+    <path d="M320 78 V100 H170 V122"/>
+    <path d="M320 100 H470 V122"/>
+    <path d="M170 196 V218 H90 V240"/>
+    <path d="M170 218 H250 V240"/>
+    <path d="M470 196 V218 H395 V240"/>
+    <path d="M470 218 H555 V240"/>
+  </g>
+  <!-- level 1 -->
+  <rect x="60" y="20" width="520" height="58" rx="8" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+  <text x="320" y="44" font-size="15" fill="#6b7280" text-anchor="middle">COMPLEX SENTENCE</text>
+  <text x="320" y="66" font-size="17" fill="#1f2937" text-anchor="middle">The boy who won the race is my brother.</text>
+  <!-- level 2 -->
+  <rect x="40" y="122" width="260" height="74" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="170" y="148" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">SUBJECT (noun phrase)</text>
+  <text x="170" y="176" font-size="17" fill="#1f2937" text-anchor="middle">The boy who won the race</text>
+  <rect x="340" y="122" width="260" height="74" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="470" y="148" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">PREDICATE</text>
+  <text x="470" y="176" font-size="17" fill="#1f2937" text-anchor="middle">is my brother</text>
+  <!-- level 3 -->
+  <rect x="20" y="240" width="140" height="80" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="90" y="266" font-size="15" fill="#2563eb" text-anchor="middle">Head noun</text>
+  <text x="90" y="296" font-size="17" fill="#1f2937" text-anchor="middle">the boy</text>
+  <rect x="172" y="240" width="156" height="80" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="250" y="262" font-size="15" fill="#b7791f" text-anchor="middle">Adjectival clause</text>
+  <text x="250" y="286" font-size="16" fill="#1f2937" text-anchor="middle">who won the race</text>
+  <text x="250" y="308" font-size="15" fill="#6b7280" text-anchor="middle">qualifies "boy"</text>
+  <rect x="340" y="240" width="110" height="80" rx="8" fill="#ffffff" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="395" y="266" font-size="15" fill="#0f7a4a" text-anchor="middle">Verb</text>
+  <text x="395" y="296" font-size="17" fill="#1f2937" text-anchor="middle">is</text>
+  <rect x="470" y="240" width="150" height="80" rx="8" fill="#ffffff" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="545" y="266" font-size="15" fill="#0f7a4a" text-anchor="middle">Complement</text>
+  <text x="545" y="296" font-size="17" fill="#1f2937" text-anchor="middle">my brother</text>
+  <!-- note -->
+  <text x="320" y="362" font-size="16" fill="#1f2937" text-anchor="middle">Main clause: The boy ... is my brother.</text>
+  <text x="320" y="390" font-size="16" fill="#1f2937" text-anchor="middle">Subordinate clause: who won the race (cannot stand alone)</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="320" y="32" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">The Nigerian flag and what it stands for</text>
+  <!-- flag 2:1 ratio, 360 x 180 -->
+  <rect x="140" y="60" width="120" height="180" fill="#008751"/>
+  <rect x="260" y="60" width="120" height="180" fill="#ffffff"/>
+  <rect x="380" y="60" width="120" height="180" fill="#008751"/>
+  <rect x="140" y="60" width="360" height="180" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <!-- labels -->
+  <g stroke="#1f2937" stroke-width="2" fill="none">
+    <path d="M200 240 V272"/>
+    <path d="M320 240 V272"/>
+    <path d="M440 240 V272"/>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="200" y="294" font-weight="bold" fill="#0f7a4a">Green</text>
+    <text x="200" y="314">agriculture and</text>
+    <text x="200" y="334">natural wealth</text>
+    <text x="320" y="294" font-weight="bold">White</text>
+    <text x="320" y="314">peace and</text>
+    <text x="320" y="334">unity</text>
+    <text x="440" y="294" font-weight="bold" fill="#0f7a4a">Green</text>
+    <text x="440" y="314">agriculture and</text>
+    <text x="440" y="334">natural wealth</text>
+  </g>
+  <text x="520" y="140" font-size="15" fill="#6b7280">Designed by</text>
+  <text x="520" y="160" font-size="15" fill="#6b7280">Taiwo</text>
+  <text x="520" y="180" font-size="15" fill="#6b7280">Akinkunmi</text>
+</svg>

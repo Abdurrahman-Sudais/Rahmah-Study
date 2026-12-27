@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="470" fill="#ffffff"/>
+  <text x="320" y="32" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Hierarchy of courts in Nigeria</text>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M320 104 V128"/>
+    <path d="M320 180 V202 M80 202 H560 M80 202 V222 M200 202 V222 M320 202 V222 M440 202 V222 M560 202 V222"/>
+  </g>
+  <rect x="180" y="50" width="280" height="54" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <text x="320" y="74" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Supreme Court</text>
+  <text x="320" y="95" font-size="15" fill="#1f2937" text-anchor="middle">highest court, final appeals</text>
+  <rect x="180" y="128" width="280" height="52" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="320" y="152" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Court of Appeal</text>
+  <text x="320" y="172" font-size="15" fill="#1f2937" text-anchor="middle">hears appeals from courts below</text>
+  <g fill="#fef3c7" stroke="#b7791f" stroke-width="2.5">
+    <rect x="25" y="222" width="110" height="96" rx="10"/>
+    <rect x="145" y="222" width="110" height="96" rx="10"/>
+    <rect x="265" y="222" width="110" height="96" rx="10"/>
+    <rect x="385" y="222" width="110" height="96" rx="10"/>
+    <rect x="505" y="222" width="110" height="96" rx="10"/>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="80" y="252">Federal</text><text x="80" y="272">High</text><text x="80" y="292">Court</text>
+    <text x="200" y="252">National</text><text x="200" y="272">Industrial</text><text x="200" y="292">Court</text>
+    <text x="320" y="252">High Court</text><text x="320" y="272">of a State</text><text x="320" y="292">or the FCT</text>
+    <text x="440" y="252">Sharia</text><text x="440" y="272">Court of</text><text x="440" y="292">Appeal</text>
+    <text x="560" y="252">Customary</text><text x="560" y="272">Court of</text><text x="560" y="292">Appeal</text>
+  </g>
+  <text x="320" y="345" font-size="15" fill="#6b7280" text-anchor="middle">Superior courts of record above; courts set up by state laws below</text>
+  <path d="M30 360 H610" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+  <g fill="#f3f4f6" stroke="#6b7280" stroke-width="2">
+    <rect x="25" y="378" width="140" height="70" rx="10"/>
+    <rect x="175" y="378" width="140" height="70" rx="10"/>
+    <rect x="325" y="378" width="140" height="70" rx="10"/>
+    <rect x="475" y="378" width="140" height="70" rx="10"/>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="95" y="408">Magistrate</text><text x="95" y="428">Courts</text>
+    <text x="245" y="408">District</text><text x="245" y="428">Courts</text>
+    <text x="395" y="408">Area and</text><text x="395" y="428">Sharia Courts</text>
+    <text x="545" y="408">Customary</text><text x="545" y="428">Courts</text>
+  </g>
+</svg>

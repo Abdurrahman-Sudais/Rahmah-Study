@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="470" fill="#ffffff"/>
+  <path d="M220 20 V386" stroke="#d1d5db" stroke-width="1.5" fill="none"/>
+  <text x="220" y="406" font-size="15" fill="#1f2937" text-anchor="middle">1960</text>
+  <path d="M320 20 V386" stroke="#d1d5db" stroke-width="1.5" fill="none"/>
+  <text x="320" y="406" font-size="15" fill="#1f2937" text-anchor="middle">1970</text>
+  <path d="M420 20 V386" stroke="#d1d5db" stroke-width="1.5" fill="none"/>
+  <text x="420" y="406" font-size="15" fill="#1f2937" text-anchor="middle">1980</text>
+  <path d="M520 20 V386" stroke="#d1d5db" stroke-width="1.5" fill="none"/>
+  <text x="520" y="406" font-size="15" fill="#1f2937" text-anchor="middle">1990</text>
+  <path d="M620 20 V386" stroke="#d1d5db" stroke-width="1.5" fill="none"/>
+  <text x="620" y="406" font-size="15" fill="#1f2937" text-anchor="middle">2000</text>
+  <text x="208" y="41" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">First Republic</text>
+  <rect x="227.5" y="26" width="52.9" height="20" rx="3" fill="#0f7a4a"/>
+  <text x="208" y="71" font-size="15" fill="#1f2937" text-anchor="end">Aguiyi-Ironsi</text>
+  <rect x="280.4" y="56" width="5.4" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="101" font-size="15" fill="#1f2937" text-anchor="end">Gowon</text>
+  <rect x="285.8" y="86" width="90.0" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="131" font-size="15" fill="#1f2937" text-anchor="end">Murtala Mohammed</text>
+  <rect x="375.8" y="116" width="5.4" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="161" font-size="15" fill="#1f2937" text-anchor="end">Obasanjo</text>
+  <rect x="381.2" y="146" width="36.3" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="191" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">Second Republic</text>
+  <rect x="417.5" y="176" width="42.5" height="20" rx="3" fill="#0f7a4a"/>
+  <text x="208" y="221" font-size="15" fill="#1f2937" text-anchor="end">Buhari</text>
+  <rect x="460.0" y="206" width="16.5" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="251" font-size="15" fill="#1f2937" text-anchor="end">Babangida</text>
+  <rect x="476.5" y="236" width="80.0" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="281" font-size="15" fill="#1f2937" text-anchor="end">Shonekan (ING)</text>
+  <rect x="556.5" y="266" width="4.0" height="20" rx="3" fill="#6b7280"/>
+  <text x="208" y="311" font-size="15" fill="#1f2937" text-anchor="end">Abacha</text>
+  <rect x="558.8" y="296" width="45.6" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="341" font-size="15" fill="#1f2937" text-anchor="end">Abubakar</text>
+  <rect x="604.4" y="326" width="9.7" height="20" rx="3" fill="#c0392b"/>
+  <text x="208" y="371" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">Fourth Republic</text>
+  <rect x="614.1" y="356" width="11.9" height="20" rx="3" fill="#0f7a4a"/>
+  <path d="M626 356 l8 10 l-8 10 z" fill="#0f7a4a"/>
+  <rect x="40" y="424" width="18" height="18" rx="3" fill="#0f7a4a"/>
+  <text x="66" y="438" font-size="15" fill="#1f2937">Civilian rule</text>
+  <rect x="210" y="424" width="18" height="18" rx="3" fill="#c0392b"/>
+  <text x="236" y="438" font-size="15" fill="#1f2937">Military rule</text>
+  <rect x="380" y="424" width="18" height="18" rx="3" fill="#6b7280"/>
+  <text x="406" y="438" font-size="15" fill="#1f2937">Interim civilian</text>
+</svg>

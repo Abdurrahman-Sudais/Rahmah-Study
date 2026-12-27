@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <circle cx="210" cy="210" r="190" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="210" cy="210" r="140" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <circle cx="210" cy="210" r="90" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <circle cx="210" cy="210" r="45" fill="#0f7a4a"/>
+  <text x="210" y="216" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">Nigeria</text>
+  <g stroke="#1f2937" stroke-width="2" fill="none">
+    <path d="M316 84 L424 66"/>
+    <path d="M318 171 L424 156"/>
+    <path d="M274 233 L424 246"/>
+    <path d="M236 228 L424 336"/>
+  </g>
+  <g fill="#1f2937">
+    <circle cx="316" cy="84" r="4"/>
+    <circle cx="318" cy="171" r="4"/>
+    <circle cx="274" cy="233" r="4"/>
+    <circle cx="236" cy="228" r="4"/>
+  </g>
+  <text x="432" y="72" font-size="17" font-weight="bold" fill="#2563eb">4. Rest of the world</text>
+  <text x="432" y="162" font-size="17" font-weight="bold" fill="#b7791f">3. Africa</text>
+  <text x="432" y="246" font-size="17" font-weight="bold" fill="#0f7a4a">2. Neighbours and</text>
+  <text x="432" y="266" font-size="17" font-weight="bold" fill="#0f7a4a">West Africa</text>
+  <text x="432" y="336" font-size="17" font-weight="bold" fill="#1f2937">1. Nigeria's own</text>
+  <text x="432" y="356" font-size="17" font-weight="bold" fill="#1f2937">security and</text>
+  <text x="432" y="376" font-size="17" font-weight="bold" fill="#1f2937">interests</text>
+</svg>

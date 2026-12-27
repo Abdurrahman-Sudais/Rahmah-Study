@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0f7a4a"/>
+    </marker>
+  </defs>
+  <!-- sea labels and Cyprus island -->
+  <text x="250" y="400" font-size="16" fill="#6b7280" font-style="italic">Mediterranean Sea</text>
+  <ellipse cx="495" cy="352" rx="62" ry="18" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="480" y="332" font-size="15" fill="#b7791f" text-anchor="middle">CYPRUS</text>
+  <text x="70" y="60" font-size="15" fill="#6b7280">MACEDONIA</text>
+  <text x="40" y="220" font-size="15" fill="#6b7280">GREECE</text>
+  <text x="400" y="130" font-size="15" fill="#6b7280">ASIA MINOR</text>
+  <!-- first journey (blue) -->
+  <g stroke="#2563eb" stroke-width="3" fill="none">
+    <path d="M592 300 L548 345" marker-end="url(#ab)"/>
+    <path d="M540 350 L452 360" marker-end="url(#ab)"/>
+    <path d="M445 355 L413 290" marker-end="url(#ab)"/>
+    <path d="M410 275 L417 212" marker-end="url(#ab)"/>
+    <path d="M425 200 L482 188" marker-end="url(#ab)"/>
+    <path d="M490 192 L483 232" marker-end="url(#ab)"/>
+    <path d="M488 242 L532 250" marker-end="url(#ab)"/>
+    <path d="M416 284 Q520 300 588 304" stroke-dasharray="7 6" marker-end="url(#ab)"/>
+  </g>
+  <!-- second journey (green) -->
+  <g stroke="#0f7a4a" stroke-width="3" fill="none">
+    <path d="M594 295 L550 256" marker-end="url(#ag)"/>
+    <path d="M478 236 Q430 120 306 150" marker-end="url(#ag)"/>
+    <path d="M296 146 L238 100" marker-end="url(#ag)"/>
+    <path d="M226 98 L184 116" marker-end="url(#ag)"/>
+    <path d="M170 124 L146 154" marker-end="url(#ag)"/>
+    <path d="M144 166 L184 238" marker-end="url(#ag)"/>
+    <path d="M182 248 L138 258" marker-end="url(#ag)"/>
+    <path d="M138 266 Q230 285 312 244" marker-end="url(#ag)"/>
+    <path d="M326 246 Q450 400 540 420" marker-end="url(#ag)"/>
+    <path d="M552 420 Q630 400 606 314" marker-end="url(#ag)"/>
+  </g>
+  <!-- places -->
+  <g fill="#1f2937">
+    <circle cx="600" cy="300" r="7"/>
+    <circle cx="544" cy="348" r="5"/><circle cx="448" cy="361" r="5"/>
+    <circle cx="410" cy="282" r="5"/><circle cx="420" cy="205" r="5"/>
+    <circle cx="488" cy="186" r="5"/><circle cx="483" cy="238" r="5"/>
+    <circle cx="540" cy="250" r="5"/>
+    <circle cx="300" cy="150" r="5"/><circle cx="232" cy="95" r="5"/>
+    <circle cx="178" cy="119" r="5"/><circle cx="141" cy="160" r="5"/>
+    <circle cx="188" cy="244" r="5"/><circle cx="132" cy="262" r="5"/>
+    <circle cx="318" cy="240" r="5"/><circle cx="546" cy="423" r="6"/>
+  </g>
+  <g font-size="15" fill="#1f2937">
+    <text x="636" y="280" text-anchor="end" font-weight="bold">Antioch</text>
+    <text x="530" y="392" text-anchor="middle">Salamis</text>
+    <text x="440" y="378" text-anchor="end">Paphos</text>
+    <text x="398" y="300" text-anchor="end">Perga</text>
+    <text x="412" y="198" text-anchor="end">Pisidian Antioch</text>
+    <text x="496" y="180">Iconium</text>
+    <text x="474" y="262" text-anchor="end">Lystra</text>
+    <text x="550" y="246">Derbe</text>
+    <text x="300" y="138" text-anchor="middle">Troas</text>
+    <text x="242" y="90">Philippi</text>
+    <text x="166" y="110" text-anchor="end">Thessalonica</text>
+    <text x="130" y="158" text-anchor="end">Beroea</text>
+    <text x="198" y="238">Athens</text>
+    <text x="122" y="280" text-anchor="end">Corinth</text>
+    <text x="330" y="232">Ephesus</text>
+    <text x="534" y="448" text-anchor="end" font-weight="bold">Jerusalem</text>
+  </g>
+  <!-- key -->
+  <g font-size="15" fill="#1f2937">
+    <path d="M24 420 H64" stroke="#2563eb" stroke-width="3" fill="none"/>
+    <text x="72" y="425">First journey (Acts 13 to 14)</text>
+    <path d="M24 446 H64" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+    <text x="72" y="451">Second journey (Acts 15 to 18)</text>
+    <text x="24" y="472" fill="#6b7280">Simplified sketch, not to scale</text>
+  </g>
+</svg>

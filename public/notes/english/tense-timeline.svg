@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <!-- time line -->
+  <g stroke="#1f2937" stroke-width="3" fill="none">
+    <path d="M30 190 H605"/>
+    <path d="M593 182 L607 190 L593 198"/>
+  </g>
+  <text x="40" y="225" font-size="16" fill="#6b7280">PAST</text>
+  <text x="560" y="225" font-size="16" fill="#6b7280">FUTURE</text>
+  <!-- now -->
+  <path d="M440 60 V272" stroke="#1f2937" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <text x="440" y="48" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">NOW</text>
+  <!-- past perfect and simple past -->
+  <circle cx="120" cy="190" r="9" fill="#c0392b"/>
+  <circle cx="280" cy="190" r="9" fill="#2563eb"/>
+  <text x="120" y="120" font-size="16" fill="#c0392b" text-anchor="middle">1. earlier past</text>
+  <text x="120" y="142" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="bold">had escaped</text>
+  <text x="280" y="120" font-size="16" fill="#2563eb" text-anchor="middle">2. later past</text>
+  <text x="280" y="142" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">arrived</text>
+  <path d="M120 165 V178" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <path d="M280 165 V178" stroke="#2563eb" stroke-width="2" fill="none"/>
+  <!-- present perfect span -->
+  <path d="M300 260 H440" stroke="#0f7a4a" stroke-width="8" fill="none"/>
+  <path d="M300 248 V272" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <text x="300" y="295" font-size="16" fill="#0f7a4a" text-anchor="middle">2019</text>
+  <text x="370" y="320" font-size="16" fill="#0f7a4a" text-anchor="middle" font-weight="bold">has lived (since 2019)</text>
+  <!-- future -->
+  <circle cx="530" cy="190" r="9" fill="#b7791f"/>
+  <text x="530" y="120" font-size="16" fill="#b7791f" text-anchor="middle">later</text>
+  <text x="530" y="142" font-size="16" fill="#b7791f" text-anchor="middle" font-weight="bold">will travel</text>
+  <path d="M530 165 V178" stroke="#b7791f" stroke-width="2" fill="none"/>
+  <!-- example sentences -->
+  <text x="30" y="355" font-size="15" fill="#1f2937">By the time the police arrived, the robbers had escaped.</text>
+  <text x="30" y="374" font-size="15" fill="#1f2937">She has lived in Kaduna since 2019. She will travel next week.</text>
+</svg>

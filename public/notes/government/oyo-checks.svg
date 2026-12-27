@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <rect x="20" y="30" width="200" height="80" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <text x="120" y="62" font-size="19" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Oyomesi</text>
+  <text x="120" y="86" font-size="15" fill="#1f2937" text-anchor="middle">7 kingmakers,</text>
+  <text x="120" y="104" font-size="15" fill="#1f2937" text-anchor="middle">led by the Bashorun</text>
+  <rect x="420" y="30" width="200" height="80" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="520" y="62" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="middle">Ogboni</text>
+  <text x="520" y="86" font-size="15" fill="#1f2937" text-anchor="middle">Secret society of</text>
+  <text x="520" y="104" font-size="15" fill="#1f2937" text-anchor="middle">elders and priests</text>
+  <rect x="220" y="180" width="200" height="72" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <text x="320" y="212" font-size="20" font-weight="bold" fill="#b7791f" text-anchor="middle">Alaafin</text>
+  <text x="320" y="236" font-size="15" fill="#1f2937" text-anchor="middle">The king</text>
+  <rect x="200" y="320" width="240" height="76" rx="10" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+  <text x="320" y="350" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">Are-Ona-Kakanfo</text>
+  <text x="320" y="374" font-size="15" fill="#1f2937" text-anchor="middle">Army head; must die</text>
+  <text x="320" y="391" font-size="15" fill="#1f2937" text-anchor="middle">if defeated in war</text>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)">
+    <path d="M418 64 H224"/>
+    <path d="M150 112 L246 176"/>
+    <path d="M320 254 V316"/>
+  </g>
+  <path d="M490 112 L398 176" stroke="#1f2937" stroke-width="2.5" stroke-dasharray="7 5" fill="none" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <g font-size="15" fill="#1f2937">
+    <text x="320" y="54" text-anchor="middle">Checks</text>
+    <text x="20" y="150">Chooses, advises,</text>
+    <text x="20" y="170">can reject him with</text>
+    <text x="20" y="190">an empty calabash</text>
+    <text x="470" y="160">Mediates between</text>
+    <text x="470" y="180">king and council</text>
+    <text x="332" y="292">Commands</text>
+  </g>
+</svg>

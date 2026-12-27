@@ -54,6 +54,10 @@ describe('study notes', () => {
     expect(parseNotes('> plain note')[0]).toMatchObject({ kind: 'key', label: null, text: 'plain note' })
   })
 
+  it('keep every line of a numbered answer key in its box', () => {
+    expect(parseNotes('**Answer:** 1. C, because x.\n2. B, because y.\n3. A')).toEqual([{ type: 'p', text: '**Answer:** 1. C, because x.\n2. B, because y.\n3. A' }])
+  })
+
   it('keep list numbers that carry on after a table, and nested points', () => {
     expect(parseNotes('3. c\n4. d')).toEqual([{ type: 'list', ordered: true, start: 3, items: [{ text: 'c', children: [] }, { text: 'd', children: [] }] }])
     expect(parseNotes('- a\n  - b')).toEqual([{ type: 'list', ordered: false, start: 1, items: [{ text: 'a', children: ['b'] }] }])

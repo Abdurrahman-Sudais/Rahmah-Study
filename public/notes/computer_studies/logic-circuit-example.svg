@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker></defs>
+<rect width="640" height="260" fill="#ffffff"/>
+<path d="M70 63 H170" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M70 87 H170" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="45" y="69" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text x="45" y="93" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<path d="M170 50 H205 A25 25 0 0 1 205 100 H170 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M230 75 H320 V138 H388" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="275" y="66" font-size="16" fill="#0f7a4a" text-anchor="middle" font-weight="bold">P = A · B</text>
+<path d="M70 162 H388" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="45" y="168" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<path d="M380 125 Q425 125 450 150 Q425 175 380 175 Q396 150 380 125 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M450 150 H560" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="575" y="156" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">X</text>
+<text x="520" y="138" font-size="16" fill="#0f7a4a" text-anchor="middle" font-weight="bold">X = P + C</text>
+<text x="320" y="225" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">X = A · B + C</text>
+</svg>

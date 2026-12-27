@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="300" fill="#ffffff"/>
+<text x="20" y="30" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">A URL</text>
+<rect x="20" y="44" width="96" height="44" rx="6" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+<text x="68.0" y="71.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">https://</text>
+<text x="68.0" y="112" font-size="15" fill="#c0392b" text-anchor="middle">protocol</text>
+<rect x="122" y="44" width="62" height="44" rx="6" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="153.0" y="71.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">www.</text>
+<text x="153.0" y="112" font-size="15" fill="#b7791f" text-anchor="middle">sub-domain</text>
+<rect x="190" y="44" width="170" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="275.0" y="71.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">unilorin.edu.ng</text>
+<text x="275.0" y="112" font-size="15" fill="#2563eb" text-anchor="middle">domain name</text>
+<rect x="366" y="44" width="176" height="44" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="454.0" y="71.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">/admissions.html</text>
+<text x="454.0" y="112" font-size="15" fill="#0f7a4a" text-anchor="middle">path (file)</text>
+<text x="20" y="170" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">An email address</text>
+<rect x="20" y="184" width="150" height="44" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="95.0" y="211.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">rahmah.bello</text>
+<text x="95.0" y="252" font-size="15" fill="#0f7a4a" text-anchor="middle">username</text>
+<rect x="176" y="184" width="44" height="44" rx="6" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="198.0" y="211.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">@</text>
+<text x="198.0" y="252" font-size="15" fill="#b7791f" text-anchor="middle">at</text>
+<rect x="226" y="184" width="140" height="44" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="296.0" y="211.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">gmail.com</text>
+<text x="296.0" y="252" font-size="15" fill="#2563eb" text-anchor="middle">domain (mail provider)</text>
+<text x="20" y="290" font-size="15" fill="#6b7280" text-anchor="start">.edu = education, .ng = Nigeria</text>
+</svg>

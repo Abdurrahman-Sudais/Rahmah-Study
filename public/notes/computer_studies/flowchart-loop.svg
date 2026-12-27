@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="440" fill="#ffffff"/>
+<rect x="225.0" y="14.0" width="130" height="44" rx="22.0" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="290" y="41.6" font-size="16" fill="#1f2937" text-anchor="middle">Start</text>
+<path d="M290 58 L290 86" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="190.0" y="87.0" width="200" height="46" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="290" y="115.6" font-size="16" fill="#1f2937" text-anchor="middle">Sum = 0, Count = 1</text>
+<path d="M290 133 L290 168" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<path d="M290 170.0 L385.0 210 L290 250.0 L195.0 210 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+<text x="290" y="215.6" font-size="16" fill="#1f2937" text-anchor="middle">Count ≤ 10?</text>
+<path d="M290 250 L290 286" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<text x="304" y="274" font-size="16" fill="#0f7a4a" text-anchor="start" font-weight="bold">Yes</text>
+<rect x="190.0" y="287.0" width="200" height="46" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="290" y="315.6" font-size="16" fill="#1f2937" text-anchor="middle">Sum = Sum + Count</text>
+<path d="M290 333 L290 366" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="190.0" y="367.0" width="200" height="46" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="290" y="395.6" font-size="16" fill="#1f2937" text-anchor="middle">Count = Count + 1</text>
+<path d="M290 413 V428 H90 V210 H193" stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#ab)"/>
+<text x="80" y="320" font-size="16" fill="#2563eb" text-anchor="end" font-weight="bold" transform="rotate(-90 80 320)">loop back</text>
+<path d="M385 210 H520 V286" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<text x="410" y="200" font-size="16" fill="#c0392b" text-anchor="start" font-weight="bold">No</text>
+<path d="M457.0 287.0 H607.0 L583.0 333.0 H433.0 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="520" y="315.6" font-size="16" fill="#1f2937" text-anchor="middle">Output Sum</text>
+<path d="M520 333 L520 368" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="465.0" y="368.0" width="110" height="44" rx="22.0" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="520" y="395.6" font-size="16" fill="#1f2937" text-anchor="middle">Stop</text>
+</svg>

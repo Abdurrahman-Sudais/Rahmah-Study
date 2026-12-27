@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker></defs>
+<rect width="640" height="370" fill="#ffffff"/>
+<path d="M195.0 30 L285.0 30 L323.0 94 L157.0 94 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+<text x="240" y="68.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Registers</text>
+<path d="M157.0 94 L323.0 94 L361.0 158 L119.0 158 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="240" y="132.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Cache</text>
+<path d="M119.0 158 L361.0 158 L399.0 222 L81.0 222 Z" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="240" y="196.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Main memory (RAM)</text>
+<path d="M81.0 222 L399.0 222 L437.0 286 L43.0 286 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="240" y="260.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Hard disk, SSD</text>
+<path d="M43.0 286 L437.0 286 L475.0 350 L5.0 350 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="240" y="324.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Tape, optical discs</text>
+<path d="M520 350 V34" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="535" y="60" font-size="16" fill="#c0392b" text-anchor="start">Faster</text>
+<text x="535" y="82" font-size="16" fill="#c0392b" text-anchor="start">Smaller</text>
+<text x="535" y="104" font-size="16" fill="#c0392b" text-anchor="start">Dearer</text>
+<text x="535" y="290" font-size="16" fill="#2563eb" text-anchor="start">Slower</text>
+<text x="535" y="312" font-size="16" fill="#2563eb" text-anchor="start">Bigger</text>
+<text x="535" y="334" font-size="16" fill="#2563eb" text-anchor="start">Cheaper</text>
+</svg>

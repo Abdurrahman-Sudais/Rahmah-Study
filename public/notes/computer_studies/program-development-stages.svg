@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="420" fill="#ffffff"/>
+<rect x="20" y="20" width="200" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="120.0" y="47.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Problem definition</text>
+<path d="M222 42.0 H250 V74" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="88" y="76" width="200" height="44" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="188.0" y="103.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Design</text>
+<path d="M290 98.0 H318 V130" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="156" y="132" width="200" height="44" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="256.0" y="159.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Coding</text>
+<path d="M358 154.0 H386 V186" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="224" y="188" width="200" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="324.0" y="215.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4. Testing, debugging</text>
+<path d="M426 210.0 H454 V242" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="292" y="244" width="200" height="44" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="392.0" y="271.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">5. Documentation</text>
+<path d="M494 266.0 H522 V298" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="360" y="300" width="200" height="44" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="460.0" y="327.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">6. Implementation</text>
+<path d="M562 322.0 H590 V354" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="428" y="356" width="200" height="44" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="528.0" y="383.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">7. Maintenance</text>
+</svg>

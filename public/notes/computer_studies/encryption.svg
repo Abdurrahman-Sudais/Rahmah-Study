@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="230" fill="#ffffff"/>
+<rect x="10" y="70" width="130" height="60" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="75.0" y="95.875" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Plaintext</text>
+<text x="75.0" y="114.625" font-size="15" fill="#1f2937" text-anchor="middle">PIN: 4821</text>
+<rect x="185" y="70" width="110" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="240.0" y="105.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Encrypt</text>
+<rect x="340" y="70" width="130" height="60" rx="8" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+<text x="405.0" y="95.875" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Ciphertext</text>
+<text x="405.0" y="114.625" font-size="15" fill="#1f2937" text-anchor="middle">x9#Qk2!</text>
+<rect x="510" y="70" width="120" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="570.0" y="105.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Decrypt</text>
+<path d="M142 100 L183 100" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<path d="M297 100 L338 100" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<path d="M472 100 L508 100" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="205" y="170" width="70" height="34" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="240.0" y="192.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">key</text>
+<path d="M240 168 L240 134" stroke="#b7791f" stroke-width="2.5" fill="none" marker-end="url(#aa)"/>
+<rect x="535" y="170" width="70" height="34" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="570.0" y="192.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">key</text>
+<path d="M570 168 L570 134" stroke="#b7791f" stroke-width="2.5" fill="none" marker-end="url(#aa)"/>
+<text x="405" y="160" font-size="15" fill="#c0392b" text-anchor="middle">unreadable</text>
+<text x="405" y="180" font-size="15" fill="#c0392b" text-anchor="middle">without the key</text>
+<text x="570" y="40" font-size="15" fill="#0f7a4a" text-anchor="middle">gives back the</text>
+<text x="570" y="60" font-size="15" fill="#0f7a4a" text-anchor="middle">plaintext</text>
+</svg>

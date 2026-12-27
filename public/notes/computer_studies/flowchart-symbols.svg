@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="380" fill="#ffffff"/>
+<rect x="30.0" y="40.0" width="120" height="40" rx="20.0" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="90" y="65.6" font-size="16" fill="#1f2937" text-anchor="middle">Start</text>
+<text x="90" y="110" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Terminal</text>
+<text x="90" y="130" font-size="15" fill="#6b7280" text-anchor="middle">start or stop</text>
+<path d="M202.0 40.0 H322.0 L298.0 80.0 H178.0 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="250" y="65.6" font-size="16" fill="#1f2937" text-anchor="middle"></text>
+<text x="250" y="110" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Input/Output</text>
+<text x="250" y="130" font-size="15" fill="#6b7280" text-anchor="middle">read or print</text>
+<rect x="350.0" y="40.0" width="120" height="40" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="410" y="65.6" font-size="16" fill="#1f2937" text-anchor="middle"></text>
+<text x="410" y="110" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Process</text>
+<text x="410" y="130" font-size="15" fill="#6b7280" text-anchor="middle">calculate</text>
+<path d="M560 28.0 L615.0 60 L560 92.0 L505.0 60 Z" fill="#fde2e2" stroke="#c0392b" stroke-width="2.5"/>
+<text x="560" y="65.6" font-size="16" fill="#1f2937" text-anchor="middle"></text>
+<text x="560" y="110" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Decision</text>
+<text x="560" y="130" font-size="15" fill="#6b7280" text-anchor="middle">yes or no</text>
+<circle cx="90" cy="230" r="20" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="90" y="280" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Connector</text>
+<text x="90" y="300" font-size="15" fill="#6b7280" text-anchor="middle">same page</text>
+<path d="M225 210 H275 V238 L250 256 L225 238 Z" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="250" y="280" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Off-page</text>
+<text x="250" y="300" font-size="15" fill="#6b7280" text-anchor="middle">connector</text>
+<rect x="350" y="210" width="120" height="40" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M364 210 V250" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M456 210 V250" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="410" y="280" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Predefined</text>
+<text x="410" y="300" font-size="15" fill="#6b7280" text-anchor="middle">process</text>
+<path d="M500 210 H620 V246 Q590 232 560 246 Q530 260 500 246 Z" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="560" y="280" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Document</text>
+<text x="560" y="300" font-size="15" fill="#6b7280" text-anchor="middle">printed report</text>
+<path d="M200 350 H300" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<text x="320" y="356" font-size="16" fill="#1f2937" text-anchor="start">Flow line: direction of flow</text>
+</svg>

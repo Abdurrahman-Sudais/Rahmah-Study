@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="330" fill="#ffffff"/>
+<text x="20" y="46" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">Simplex</text>
+<text x="20" y="68" font-size="15" fill="#6b7280" text-anchor="start">one way only</text>
+<text x="20" y="90" font-size="15" fill="#6b7280" text-anchor="start">e.g. radio, TV</text>
+<rect x="250" y="30" width="90" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="295.0" y="61.3" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<rect x="530" y="30" width="90" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="575.0" y="61.3" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<path d="M342 55 H526" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ag)"/>
+<text x="20" y="150" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">Half-duplex</text>
+<text x="20" y="172" font-size="15" fill="#6b7280" text-anchor="start">both ways, one at a time</text>
+<text x="20" y="194" font-size="15" fill="#6b7280" text-anchor="start">e.g. walkie-talkie</text>
+<rect x="250" y="134" width="90" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="295.0" y="165.3" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<rect x="530" y="134" width="90" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="575.0" y="165.3" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<path d="M342 152 H526" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ag)"/>
+<path d="M526 168 H342" stroke="#6b7280" stroke-width="3" fill="none" marker-end="url(#ay)" stroke-dasharray="6 5"/>
+<text x="435" y="204" font-size="15" fill="#6b7280" text-anchor="middle">wait your turn</text>
+<text x="20" y="254" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">Full-duplex</text>
+<text x="20" y="276" font-size="15" fill="#6b7280" text-anchor="start">both ways at once</text>
+<text x="20" y="298" font-size="15" fill="#6b7280" text-anchor="start">e.g. phone call</text>
+<rect x="250" y="238" width="90" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="295.0" y="269.3" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<rect x="530" y="238" width="90" height="50" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="575.0" y="269.3" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<path d="M342 256 H526" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ag)"/>
+<path d="M526 272 H342" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ag)"/>
+</svg>

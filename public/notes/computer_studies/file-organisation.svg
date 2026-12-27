@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="560" fill="#ffffff"/>
+<text x="20" y="38" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">Serial</text>
+<text x="20" y="60" font-size="15" fill="#6b7280" text-anchor="start">order of arrival</text>
+<rect x="170" y="18" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="205.0" y="43.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">27</text>
+<path d="M241 38 L253 38" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="254" y="18" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="289.0" y="43.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">05</text>
+<path d="M325 38 L337 38" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="338" y="18" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="373.0" y="43.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">41</text>
+<path d="M409 38 L421 38" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="422" y="18" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="457.0" y="43.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">12</text>
+<path d="M493 38 L505 38" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="506" y="18" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="541.0" y="43.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">33</text>
+<text x="20" y="138" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">Sequential</text>
+<text x="20" y="160" font-size="15" fill="#6b7280" text-anchor="start">sorted by key</text>
+<rect x="170" y="118" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="205.0" y="143.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">05</text>
+<path d="M241 138 L253 138" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="254" y="118" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="289.0" y="143.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">12</text>
+<path d="M325 138 L337 138" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="338" y="118" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="373.0" y="143.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">27</text>
+<path d="M409 138 L421 138" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="422" y="118" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="457.0" y="143.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">33</text>
+<path d="M493 138 L505 138" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="506" y="118" width="70" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="541.0" y="143.95" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">41</text>
+<text x="20" y="238" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">Indexed</text>
+<text x="20" y="260" font-size="15" fill="#6b7280" text-anchor="start">index + sorted</text>
+<text x="20" y="260" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold"></text>
+<text x="20" y="282" font-size="15" fill="#6b7280" text-anchor="start"></text>
+<text x="20" y="284" font-size="15" fill="#6b7280" text-anchor="start">sequential</text>
+<rect x="170" y="206" width="90" height="30" rx="4" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="215.0" y="226.25" font-size="15" fill="#1f2937" text-anchor="middle">01-20</text>
+<path d="M262 221 L326 221" stroke="#b7791f" stroke-width="2" fill="none" marker-end="url(#aa)"/>
+<rect x="330" y="206" width="62" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="361.0" y="226.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">05</text>
+<rect x="406" y="206" width="62" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="437.0" y="226.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">12</text>
+<rect x="170" y="244" width="90" height="30" rx="4" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="215.0" y="264.25" font-size="15" fill="#1f2937" text-anchor="middle">21-40</text>
+<path d="M262 259 L326 259" stroke="#b7791f" stroke-width="2" fill="none" marker-end="url(#aa)"/>
+<rect x="330" y="244" width="62" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="361.0" y="264.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">27</text>
+<rect x="406" y="244" width="62" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="437.0" y="264.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">33</text>
+<rect x="170" y="282" width="90" height="30" rx="4" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="215.0" y="302.25" font-size="15" fill="#1f2937" text-anchor="middle">41-60</text>
+<path d="M262 297 L326 297" stroke="#b7791f" stroke-width="2" fill="none" marker-end="url(#aa)"/>
+<rect x="330" y="282" width="62" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="361.0" y="302.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">41</text>
+<rect x="406" y="282" width="62" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="437.0" y="302.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">52</text>
+<text x="215" y="196" font-size="15" fill="#b7791f" text-anchor="middle" font-weight="bold">Index</text>
+<text x="20" y="378" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">Random</text>
+<text x="20" y="400" font-size="15" fill="#6b7280" text-anchor="start">direct by hash</text>
+<rect x="170" y="370" width="90" height="44" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="215.0" y="397.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">key 27</text>
+<path d="M262 392 L300 392" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="302" y="366" width="110" height="52" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="357.0" y="387.875" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">hashing</text>
+<text x="357.0" y="406.625" font-size="15" fill="#1f2937" text-anchor="middle">formula</text>
+<path d="M414 396 L452 424" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="456" y="342" width="70" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="491.0" y="361.25" font-size="15" fill="#1f2937" text-anchor="middle">slot 1</text>
+<text x="540" y="362" font-size="15" fill="#1f2937" text-anchor="start">key 41</text>
+<rect x="456" y="376" width="70" height="28" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="491.0" y="395.25" font-size="15" fill="#1f2937" text-anchor="middle">slot 2</text>
+<rect x="456" y="410" width="70" height="28" rx="4" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="491.0" y="429.25" font-size="15" fill="#1f2937" text-anchor="middle">slot 3</text>
+<text x="540" y="430" font-size="15" fill="#1f2937" text-anchor="start">key 27</text>
+<rect x="456" y="444" width="70" height="28" rx="4" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="491.0" y="463.25" font-size="15" fill="#1f2937" text-anchor="middle">slot 4</text>
+<rect x="456" y="478" width="70" height="28" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="491.0" y="497.25" font-size="15" fill="#1f2937" text-anchor="middle">slot 5</text>
+<text x="540" y="498" font-size="15" fill="#1f2937" text-anchor="start">key 05</text>
+<text x="320" y="548" font-size="15" fill="#6b7280" text-anchor="middle">Serial and sequential: read from the start. Random: go straight there.</text>
+</svg>

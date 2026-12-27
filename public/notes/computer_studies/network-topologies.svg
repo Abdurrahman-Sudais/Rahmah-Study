@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="480" fill="#ffffff"/>
+<path d="M40 120 H280" stroke="#1f2937" stroke-width="4" fill="none"/>
+<rect x="30" y="110" width="10" height="20" fill="#c0392b"/>
+<rect x="280" y="110" width="10" height="20" fill="#c0392b"/>
+<path d="M75 120 V70" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="59" y="58" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M135 120 V170" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="119" y="158" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M195 120 V70" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="179" y="58" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M255 120 V170" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="239" y="158" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="160" y="212" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Bus</text>
+<text x="160" y="232" font-size="15" fill="#6b7280" text-anchor="middle">red ends: terminators</text>
+<path d="M480 110 L480 180" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="464" y="168" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M480 110 L390 145" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="374" y="133" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M480 110 L390 75" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="374" y="63" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M480 110 L480 40" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="464" y="28" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M480 110 L570 75" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="554" y="63" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M480 110 L570 145" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<rect x="554" y="133" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="450" y="94" width="60" height="32" rx="5" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="480.0" y="115.25" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Switch</text>
+<text x="480" y="212" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Star</text>
+<text x="480" y="232" font-size="15" fill="#6b7280" text-anchor="middle">central hub or switch</text>
+<ellipse cx="160" cy="340" rx="95" ry="62" fill="none" stroke="#1f2937" stroke-width="3"/>
+<rect x="239" y="328" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="192" y="382" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="97" y="382" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="49" y="328" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="96" y="274" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="192" y="274" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M140 278 L180 278" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ag)"/>
+<text x="160" y="432" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Ring</text>
+<text x="160" y="452" font-size="15" fill="#6b7280" text-anchor="middle">data goes round one way</text>
+<path d="M480 280 L566 321" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M480 280 L533 389" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M480 280 L427 389" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M480 280 L394 321" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M566 321 L533 389" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M566 321 L427 389" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M566 321 L394 321" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M533 389 L427 389" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M533 389 L394 321" stroke="#1f2937" stroke-width="2" fill="none"/>
+<path d="M427 389 L394 321" stroke="#1f2937" stroke-width="2" fill="none"/>
+<rect x="464" y="268" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="550" y="309" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="517" y="377" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="411" y="377" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="378" y="309" width="32" height="24" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="480" y="432" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Mesh (full)</text>
+<text x="480" y="452" font-size="15" fill="#6b7280" text-anchor="middle">5 nodes, 10 links</text>
+<path d="M320 20 V460" stroke="#6b7280" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+<path d="M20 252 H620" stroke="#6b7280" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+</svg>

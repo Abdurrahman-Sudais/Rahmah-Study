@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker></defs>
+<rect width="640" height="450" fill="#ffffff"/>
+<path d="M28 48 H50" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M28 72 H50" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="12" y="54" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text x="12" y="78" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<path d="M50 35 H85 A25 25 0 0 1 85 85 H50 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M110 60 H160" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="170" y="55" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">AND</text>
+<text x="170" y="79" font-size="16" fill="#1f2937" text-anchor="start">X = A · B</text>
+<path d="M348 48 H370" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M348 72 H370" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="332" y="54" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text x="332" y="78" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<path d="M370 35 H405 A25 25 0 0 1 405 85 H370 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="436" cy="60" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M442 60 H480" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="490" y="55" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">NAND</text>
+<text x="490" y="79" font-size="16" fill="#1f2937" text-anchor="start">X = NOT(A · B)</text>
+<path d="M28 156 H58" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M28 180 H58" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="12" y="162" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text x="12" y="186" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<path d="M50 143 Q95 143 120 168 Q95 193 50 193 Q66 168 50 143 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M120 168 H160" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="170" y="163" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">OR</text>
+<text x="170" y="187" font-size="16" fill="#1f2937" text-anchor="start">X = A + B</text>
+<path d="M348 156 H378" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M348 180 H378" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="332" y="162" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text x="332" y="186" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<path d="M370 143 Q415 143 440 168 Q415 193 370 193 Q386 168 370 143 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="446" cy="168" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M452 168 H480" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="490" y="163" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">NOR</text>
+<text x="490" y="187" font-size="16" fill="#1f2937" text-anchor="start">X = NOT(A + B)</text>
+<path d="M28 264 H46" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M28 288 H46" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="12" y="270" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text x="12" y="294" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<path d="M40 251 Q56 276 40 301" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M50 251 Q95 251 120 276 Q95 301 50 301 Q66 276 50 251 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M120 276 H160" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="170" y="271" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">XOR</text>
+<text x="170" y="295" font-size="16" fill="#1f2937" text-anchor="start">X = A ⊕ B</text>
+<path d="M348 264 H366" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<path d="M348 288 H366" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="332" y="270" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text x="332" y="294" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<path d="M360 251 Q376 276 360 301" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M370 251 Q415 251 440 276 Q415 301 370 301 Q386 276 370 251 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="446" cy="276" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M452 276 H480" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="490" y="271" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">XNOR</text>
+<text x="490" y="295" font-size="16" fill="#1f2937" text-anchor="start">X = NOT(A ⊕ B)</text>
+<path d="M28 384 H50" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="12" y="390" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<path d="M50 359 L100 384 L50 409 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="106" cy="384" r="6" fill="#ffffff" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M112 384 H160" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="170" y="379" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">NOT</text>
+<text x="170" y="403" font-size="16" fill="#1f2937" text-anchor="start">X = NOT A</text>
+<text x="470" y="370" font-size="16" fill="#6b7280" text-anchor="middle">A bubble at the output</text>
+<text x="470" y="392" font-size="16" fill="#6b7280" text-anchor="middle">means NOT</text>
+</svg>

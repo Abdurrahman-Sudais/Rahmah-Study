@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="340" fill="#ffffff"/>
+<rect x="20" y="70" width="100" height="38" fill="#fef3c7" stroke="#6b7280" stroke-width="1.5"/>
+<text x="70.0" y="95" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">AdmNo</text>
+<rect x="120" y="70" width="115" height="38" fill="#dbeafe" stroke="#6b7280" stroke-width="1.5"/>
+<text x="177.5" y="95" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Surname</text>
+<rect x="235" y="70" width="120" height="38" fill="#dbeafe" stroke="#6b7280" stroke-width="1.5"/>
+<text x="295.0" y="95" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">First name</text>
+<rect x="355" y="70" width="85" height="38" fill="#dbeafe" stroke="#6b7280" stroke-width="1.5"/>
+<text x="397.5" y="95" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Class</text>
+<rect x="440" y="70" width="80" height="38" fill="#dbeafe" stroke="#6b7280" stroke-width="1.5"/>
+<text x="480.0" y="95" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Score</text>
+<rect x="20" y="108" width="100" height="38" fill="#fffbeb" stroke="#6b7280" stroke-width="1"/>
+<text x="70.0" y="133" font-size="16" fill="#1f2937" text-anchor="middle">2041</text>
+<rect x="120" y="108" width="115" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="177.5" y="133" font-size="16" fill="#1f2937" text-anchor="middle">Bello</text>
+<rect x="235" y="108" width="120" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="295.0" y="133" font-size="16" fill="#1f2937" text-anchor="middle">Musa</text>
+<rect x="355" y="108" width="85" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="397.5" y="133" font-size="16" fill="#1f2937" text-anchor="middle">SS3A</text>
+<rect x="440" y="108" width="80" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="480.0" y="133" font-size="16" fill="#1f2937" text-anchor="middle">72</text>
+<rect x="20" y="146" width="100" height="38" fill="#fffbeb" stroke="#6b7280" stroke-width="1"/>
+<text x="70.0" y="171" font-size="16" fill="#1f2937" text-anchor="middle">2042</text>
+<rect x="120" y="146" width="115" height="38" fill="#e6f4ec" stroke="#6b7280" stroke-width="1"/>
+<text x="177.5" y="171" font-size="16" fill="#1f2937" text-anchor="middle">Okafor</text>
+<rect x="235" y="146" width="120" height="38" fill="#e6f4ec" stroke="#6b7280" stroke-width="1"/>
+<text x="295.0" y="171" font-size="16" fill="#1f2937" text-anchor="middle">Chiamaka</text>
+<rect x="355" y="146" width="85" height="38" fill="#e6f4ec" stroke="#6b7280" stroke-width="1"/>
+<text x="397.5" y="171" font-size="16" fill="#1f2937" text-anchor="middle">SS3B</text>
+<rect x="440" y="146" width="80" height="38" fill="#e6f4ec" stroke="#6b7280" stroke-width="1"/>
+<text x="480.0" y="171" font-size="16" fill="#1f2937" text-anchor="middle">85</text>
+<rect x="20" y="184" width="100" height="38" fill="#fffbeb" stroke="#6b7280" stroke-width="1"/>
+<text x="70.0" y="209" font-size="16" fill="#1f2937" text-anchor="middle">2043</text>
+<rect x="120" y="184" width="115" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="177.5" y="209" font-size="16" fill="#1f2937" text-anchor="middle">Adeyemi</text>
+<rect x="235" y="184" width="120" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="295.0" y="209" font-size="16" fill="#1f2937" text-anchor="middle">Tolu</text>
+<rect x="355" y="184" width="85" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="397.5" y="209" font-size="16" fill="#1f2937" text-anchor="middle">SS3A</text>
+<rect x="440" y="184" width="80" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="480.0" y="209" font-size="16" fill="#1f2937" text-anchor="middle">64</text>
+<rect x="20" y="222" width="100" height="38" fill="#fffbeb" stroke="#6b7280" stroke-width="1"/>
+<text x="70.0" y="247" font-size="16" fill="#1f2937" text-anchor="middle">2044</text>
+<rect x="120" y="222" width="115" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="177.5" y="247" font-size="16" fill="#1f2937" text-anchor="middle">Bello</text>
+<rect x="235" y="222" width="120" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="295.0" y="247" font-size="16" fill="#1f2937" text-anchor="middle">Aisha</text>
+<rect x="355" y="222" width="85" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="397.5" y="247" font-size="16" fill="#1f2937" text-anchor="middle">SS3C</text>
+<rect x="440" y="222" width="80" height="38" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text x="480.0" y="247" font-size="16" fill="#1f2937" text-anchor="middle">90</text>
+<rect x="120" y="70" width="115" height="190" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text x="177.5" y="30" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">Field (a column)</text>
+<path d="M177.5 38 L177.5 66" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="20" y="146" width="500" height="38" fill="none" stroke="#0f7a4a" stroke-width="3"/>
+<path d="M522 165 H548" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#ag)"/>
+<text x="554" y="160" font-size="16" fill="#0f7a4a" text-anchor="start" font-weight="bold">Record</text>
+<text x="554" y="180" font-size="16" fill="#0f7a4a" text-anchor="start" font-weight="bold">(a row)</text>
+<path d="M70.0 294 L70.0 264" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<text x="20" y="316" font-size="16" fill="#b7791f" text-anchor="start" font-weight="bold">Primary key: unique for every student</text>
+<text x="350" y="316" font-size="15" fill="#6b7280" text-anchor="start">(two Bellos, but different AdmNo)</text>
+</svg>

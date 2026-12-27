@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="360" fill="#ffffff"/>
+<text x="20" y="30" font-size="18" fill="#0f7a4a" text-anchor="start" font-weight="bold">Compiler</text>
+<rect x="20" y="46" width="130" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="85.0" y="73.875" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Source code</text>
+<text x="85.0" y="92.625" font-size="15" fill="#1f2937" text-anchor="middle">whole program</text>
+<rect x="186" y="46" width="110" height="64" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="241.0" y="83.6" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Compiler</text>
+<rect x="332" y="46" width="130" height="64" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<text x="397.0" y="73.875" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Object code</text>
+<text x="397.0" y="92.625" font-size="15" fill="#1f2937" text-anchor="middle">(.exe)</text>
+<rect x="498" y="46" width="122" height="64" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="559.0" y="73.875" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Runs, fast,</text>
+<text x="559.0" y="92.625" font-size="15" fill="#1f2937" text-anchor="middle">many times</text>
+<path d="M152 78 L184 78" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<path d="M298 78 L330 78" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<path d="M464 78 L496 78" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<text x="20" y="136" font-size="15" fill="#6b7280" text-anchor="start">Translate once, all errors listed at the end</text>
+<text x="20" y="190" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">Interpreter</text>
+<rect x="20" y="206" width="130" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="85.0" y="229.25" font-size="15" fill="#1f2937" text-anchor="middle">Line 1</text>
+<path d="M152 224 L184 224" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="186" y="206" width="110" height="36" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="241.0" y="229.25" font-size="15" fill="#1f2937" text-anchor="middle">translate</text>
+<path d="M298 224 L330 224" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="332" y="206" width="130" height="36" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="397.0" y="229.25" font-size="15" fill="#1f2937" text-anchor="middle">run it</text>
+<rect x="20" y="252" width="130" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="85.0" y="275.25" font-size="15" fill="#1f2937" text-anchor="middle">Line 2</text>
+<path d="M152 270 L184 270" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="186" y="252" width="110" height="36" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="241.0" y="275.25" font-size="15" fill="#1f2937" text-anchor="middle">translate</text>
+<path d="M298 270 L330 270" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="332" y="252" width="130" height="36" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="397.0" y="275.25" font-size="15" fill="#1f2937" text-anchor="middle">run it</text>
+<rect x="20" y="298" width="130" height="36" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text x="85.0" y="321.25" font-size="15" fill="#1f2937" text-anchor="middle">Line 3</text>
+<path d="M152 316 L184 316" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="186" y="298" width="110" height="36" rx="6" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+<text x="241.0" y="321.25" font-size="15" fill="#1f2937" text-anchor="middle">translate</text>
+<path d="M298 316 L330 316" stroke="#6b7280" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+<rect x="332" y="298" width="130" height="36" rx="6" fill="#ffffff" stroke="#6b7280" stroke-width="2.5"/>
+<text x="397.0" y="321.25" font-size="15" fill="#1f2937" text-anchor="middle">run it</text>
+<text x="498" y="240" font-size="15" fill="#6b7280" text-anchor="start">No object file.</text>
+<text x="498" y="262" font-size="15" fill="#6b7280" text-anchor="start">Stops at the</text>
+<text x="498" y="284" font-size="15" fill="#6b7280" text-anchor="start">first error.</text>
+</svg>

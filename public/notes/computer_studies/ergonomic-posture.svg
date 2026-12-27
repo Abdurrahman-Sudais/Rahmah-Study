@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2937"/></marker><marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b7791f"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0392b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0f7a4a"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2563eb"/></marker><marker id="ay" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="640" height="420" fill="#ffffff"/>
+<path d="M20 392 H620" stroke="#6b7280" stroke-width="2" fill="none"/>
+<rect x="122" y="125" width="12" height="130" rx="4" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<rect x="100" y="250" width="135" height="14" rx="4" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+<path d="M167 264 V390" stroke="#b7791f" stroke-width="3" fill="none"/>
+<path d="M135 390 H200" stroke="#b7791f" stroke-width="3" fill="none"/>
+<rect x="290" y="222" width="290" height="12" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M560 234 V390" stroke="#2563eb" stroke-width="3" fill="none"/>
+<rect x="470" y="85" width="16" height="110" rx="3" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+<path d="M478 195 V222" stroke="#1f2937" stroke-width="4" fill="none"/>
+<path d="M455 221 H505" stroke="#1f2937" stroke-width="4" fill="none"/>
+<rect x="300" y="214" width="70" height="8" fill="#6b7280"/>
+<circle cx="160" cy="95" r="26" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="3"/>
+<path d="M150 122 L140 242" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+<path d="M140 242 H262" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+<path d="M262 242 V382" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+<path d="M262 382 H304" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+<path d="M148 140 L172 212" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+<path d="M172 212 H305" stroke="#0f7a4a" stroke-width="5" fill="none"/>
+<path d="M180 90 H466" stroke="#c0392b" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<path d="M186 50 H468" stroke="#1f2937" stroke-width="2" fill="none" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="327" y="40" font-size="15" fill="#1f2937" text-anchor="middle">50 to 70 cm (about an arm's length)</text>
+<text x="500" y="96" font-size="16" fill="#1f2937" text-anchor="start">Top of screen</text>
+<text x="500" y="117" font-size="16" fill="#1f2937" text-anchor="start">at eye level</text>
+<text x="20" y="170" font-size="16" fill="#1f2937" text-anchor="start">Back</text>
+<text x="20" y="190" font-size="16" fill="#1f2937" text-anchor="start">supported</text>
+<text x="300" y="198" font-size="16" fill="#1f2937" text-anchor="start">Wrists straight</text>
+<text x="275" y="300" font-size="16" fill="#1f2937" text-anchor="start">Knees bent</text>
+<text x="275" y="320" font-size="16" fill="#1f2937" text-anchor="start">about 90°</text>
+<text x="312" y="382" font-size="16" fill="#1f2937" text-anchor="start">Feet flat on the floor</text>
+</svg>

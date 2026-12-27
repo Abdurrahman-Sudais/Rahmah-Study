@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <!-- liquid in funnel and residue -->
+  <path d="M252 140 H388 L359 180 H281 Z" fill="#dbeafe"/>
+  <path d="M281 180 H359 L336 204 H304 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <!-- funnel -->
+  <path d="M230 110 L310 220 V300 M410 110 L330 220 V300" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- filter paper -->
+  <path d="M244 112 L320 212 L396 112" stroke="#6b7280" stroke-width="2" stroke-dasharray="7 4" fill="none"/>
+  <!-- drops -->
+  <circle cx="320" cy="318" r="4" fill="#2563eb"/>
+  <circle cx="320" cy="338" r="4" fill="#2563eb"/>
+  <!-- filtrate in flask -->
+  <path d="M245 360 H395 L420 400 H220 Z" fill="#dbeafe"/>
+  <!-- conical flask -->
+  <path d="M290 250 V290 L220 400 H420 L350 290 V250" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- labels -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M178 125 H238"/>
+    <path d="M462 128 H392"/>
+    <path d="M462 192 H340"/>
+    <path d="M462 380 H404"/>
+    <path d="M178 330 H262"/>
+    <path d="M178 160 H262"/>
+  </g>
+  <text x="172" y="130" font-size="17" fill="#1f2937" text-anchor="end">Filter funnel</text>
+  <text x="172" y="165" font-size="17" fill="#1f2937" text-anchor="end">Muddy salt water</text>
+  <text x="468" y="133" font-size="17" fill="#1f2937">Filter paper</text>
+  <text x="468" y="197" font-size="17" fill="#b7791f" font-weight="bold">Residue (sand)</text>
+  <text x="468" y="376" font-size="17" fill="#2563eb" font-weight="bold">Filtrate</text>
+  <text x="468" y="396" font-size="15" fill="#1f2937">(clear salt water)</text>
+  <text x="172" y="335" font-size="17" fill="#1f2937" text-anchor="end">Conical flask</text>
+  <text x="320" y="40" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Filtration</text>
+  <text x="320" y="64" font-size="15" fill="#6b7280" text-anchor="middle">The solid stays on the paper; the liquid passes through</text>
+</svg>

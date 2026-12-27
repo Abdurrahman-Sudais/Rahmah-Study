@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="300" fill="#ffffff"/>
+<line x1="107.0" y1="130.0" x2="131.0" y2="130.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="153.0" y1="130.0" x2="177.0" y2="130.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="199.0" y1="130.0" x2="223.0" y2="130.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="61.0" y1="130.0" x2="85.0" y2="130.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="245.0" y1="130.0" x2="269.0" y2="130.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="96.0" y1="95.0" x2="96.0" y2="119.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="96.0" y1="141.0" x2="96.0" y2="165.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="142.0" y1="95.0" x2="142.0" y2="119.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="142.0" y1="141.0" x2="142.0" y2="165.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="188.0" y1="95.0" x2="188.0" y2="119.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="188.0" y1="141.0" x2="188.0" y2="165.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="234.0" y1="95.0" x2="234.0" y2="119.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="234.0" y1="141.0" x2="234.0" y2="165.0" stroke="#1f2937" stroke-width="2"/>
+<text x="96" y="136" font-size="18" fill="#1f2937" text-anchor="middle">C</text>
+<text x="142" y="136" font-size="18" fill="#1f2937" text-anchor="middle">C</text>
+<text x="188" y="136" font-size="18" fill="#1f2937" text-anchor="middle">C</text>
+<text x="234" y="136" font-size="18" fill="#1f2937" text-anchor="middle">C</text>
+<text x="50" y="136" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="280" y="136" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="96" y="90" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="96" y="182" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="142" y="90" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="142" y="182" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="188" y="90" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="188" y="182" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="234" y="90" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="234" y="182" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="165" y="250" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">butane</text>
+<text x="165" y="272" font-size="15" fill="#6b7280" text-anchor="middle">CH₃CH₂CH₂CH₃, b.p. about 0 °C</text>
+<line x1="437.0" y1="150.0" x2="461.0" y2="150.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="483.0" y1="150.0" x2="507.0" y2="150.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="391.0" y1="150.0" x2="415.0" y2="150.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="529.0" y1="150.0" x2="553.0" y2="150.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="426.0" y1="115.0" x2="426.0" y2="139.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="426.0" y1="161.0" x2="426.0" y2="185.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="518.0" y1="115.0" x2="518.0" y2="139.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="518.0" y1="161.0" x2="518.0" y2="185.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="472.0" y1="161.0" x2="472.0" y2="185.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="472.0" y1="108.0" x2="472.0" y2="139.0" stroke="#1f2937" stroke-width="2"/>
+<text x="426" y="156" font-size="18" fill="#1f2937" text-anchor="middle">C</text>
+<text x="472" y="156" font-size="18" fill="#1f2937" text-anchor="middle">C</text>
+<text x="518" y="156" font-size="18" fill="#1f2937" text-anchor="middle">C</text>
+<text x="380" y="156" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="564" y="156" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="426" y="110" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="426" y="202" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="518" y="110" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="518" y="202" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="472" y="202" font-size="18" fill="#1f2937" text-anchor="middle">H</text>
+<text x="472" y="94" font-size="18" fill="#0f7a4a" text-anchor="middle">CH₃</text>
+<text x="472" y="250" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2-methylpropane</text>
+<text x="472" y="272" font-size="15" fill="#6b7280" text-anchor="middle">CH₃CH(CH₃)CH₃, b.p. about -12 °C</text>
+<text x="320" y="40" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Both are C₄H₁₀</text>
+<line x1="320" y1="60" x2="320" y2="230" stroke="#6b7280" stroke-width="1" stroke-dasharray="5 5"/>
+</svg>

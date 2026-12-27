@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="310" fill="#ffffff"/>
+<rect x="20" y="120" width="40" height="50" fill="#c0392b"/>
+<text x="40.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">0</text>
+<rect x="60" y="120" width="40" height="50" fill="#d9482b"/>
+<text x="80.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<rect x="100" y="120" width="40" height="50" fill="#e8642c"/>
+<text x="120.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<rect x="140" y="120" width="40" height="50" fill="#ee8a2e"/>
+<text x="160.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<rect x="180" y="120" width="40" height="50" fill="#f0ad32"/>
+<text x="200.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<rect x="220" y="120" width="40" height="50" fill="#e6c63a"/>
+<text x="240.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<rect x="260" y="120" width="40" height="50" fill="#b9c93f"/>
+<text x="280.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">6</text>
+<rect x="300" y="120" width="40" height="50" fill="#0f7a4a"/>
+<text x="320.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">7</text>
+<rect x="340" y="120" width="40" height="50" fill="#2a9d8f"/>
+<text x="360.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">8</text>
+<rect x="380" y="120" width="40" height="50" fill="#2b8cbe"/>
+<text x="400.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">9</text>
+<rect x="420" y="120" width="40" height="50" fill="#2563eb"/>
+<text x="440.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">10</text>
+<rect x="460" y="120" width="40" height="50" fill="#3f4fc9"/>
+<text x="480.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">11</text>
+<rect x="500" y="120" width="40" height="50" fill="#5b3fb5"/>
+<text x="520.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">12</text>
+<rect x="540" y="120" width="40" height="50" fill="#6b2fa0"/>
+<text x="560.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">13</text>
+<rect x="580" y="120" width="40" height="50" fill="#5b2186"/>
+<text x="600.0" y="152" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">14</text>
+<text x="20" y="200" font-size="17" fill="#c0392b" font-weight="bold">More acidic</text>
+<text x="620" y="200" font-size="17" fill="#2563eb" font-weight="bold" text-anchor="end">More alkaline</text>
+<path d="M100 118 V96" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="100" y="90" font-size="15" fill="#1f2937" text-anchor="middle">stomach acid (1.5)</text>
+<path d="M160 118 V56" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="160" y="50" font-size="15" fill="#1f2937" text-anchor="middle">vinegar (3)</text>
+<path d="M264 118 V96" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="264" y="90" font-size="15" fill="#1f2937" text-anchor="middle">rain (5.6)</text>
+<path d="M320 118 V56" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="320" y="50" font-size="15" fill="#1f2937" text-anchor="middle">pure water (7)</text>
+<path d="M380 118 V96" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="380" y="90" font-size="15" fill="#1f2937" text-anchor="middle">baking soda (8.5)</text>
+<path d="M120 172 V234" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="120" y="250" font-size="15" fill="#1f2937" text-anchor="middle">lime juice (2)</text>
+<path d="M336 172 V274" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="336" y="290" font-size="15" fill="#1f2937" text-anchor="middle">blood (7.4)</text>
+<path d="M440 172 V234" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="446" y="250" font-size="15" fill="#1f2937" text-anchor="end">soap (10)</text>
+<path d="M480 172 V274" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="480" y="290" font-size="15" fill="#1f2937" text-anchor="middle">ammonia (11)</text>
+<path d="M600 118 V96" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+<text x="620" y="90" font-size="15" fill="#1f2937" text-anchor="end">NaOH (14)</text>
+<text x="320" y="24" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">The pH scale with everyday examples (approximate values)</text>
+</svg>

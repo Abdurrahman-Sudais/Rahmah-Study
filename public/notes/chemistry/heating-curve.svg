@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V370 H610"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M598 364 L610 370 L598 376"/>
+  </g>
+  <text x="26" y="200" font-size="17" fill="#1f2937" transform="rotate(-90 26 200)" text-anchor="middle">Temperature (°C)</text>
+  <text x="350" y="405" font-size="17" fill="#1f2937" text-anchor="middle">Time of heating</text>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M90 290 H170 M90 110 H330"/>
+  </g>
+  <text x="80" y="295" font-size="16" fill="#1f2937" text-anchor="end">0</text>
+  <text x="80" y="115" font-size="16" fill="#1f2937" text-anchor="end">100</text>
+  <text x="80" y="345" font-size="16" fill="#1f2937" text-anchor="end">−20</text>
+  <path d="M90 340 L130 290 H220 L330 110 H500 L560 50" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="140" y="335" font-size="15" fill="#1f2937">ice warms</text>
+  <text x="175" y="280" font-size="15" fill="#c0392b" text-anchor="middle">melting (ice + water)</text>
+    <text x="286" y="220" font-size="15" fill="#1f2937">water warms</text>
+  <text x="415" y="100" font-size="15" fill="#c0392b" text-anchor="middle">boiling (water + steam)</text>
+  <text x="445" y="140" font-size="15" fill="#6b7280" text-anchor="middle">temperature stays at 100 °C</text>
+  <text x="560" y="80" font-size="15" fill="#1f2937">steam</text>
+  <text x="560" y="98" font-size="15" fill="#1f2937">warms</text>
+  <text x="350" y="300" font-size="15" fill="#6b7280">Flat parts: heat (latent heat) breaks</text>
+  <text x="350" y="320" font-size="15" fill="#6b7280">the forces between particles, so the</text>
+  <text x="350" y="340" font-size="15" fill="#6b7280">temperature does not rise</text>
+</svg>

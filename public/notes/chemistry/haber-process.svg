@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="380" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="20" y="40" width="150" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95.0" y="65.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">nitrogen</text>
+<text x="95.0" y="85.0" font-size="15" fill="#1f2937" text-anchor="middle">from the air</text>
+<rect x="20" y="140" width="150" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="95.0" y="165.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">hydrogen</text>
+<text x="95.0" y="185.0" font-size="15" fill="#1f2937" text-anchor="middle">from natural gas</text>
+<line x1="170" y1="70" x2="225" y2="110" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="170" y1="170" x2="225" y2="130" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="110" y="230" font-size="15" fill="#6b7280" text-anchor="middle">mixed 1 : 3 by volume</text>
+<rect x="230" y="85" width="130" height="70" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+<text x="295.0" y="115.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">compressor</text>
+<text x="295.0" y="135.0" font-size="15" fill="#1f2937" text-anchor="middle">200 atm</text>
+<line x1="360" y1="120" x2="400" y2="120" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="405" y="70" width="150" height="100" rx="8" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+<text x="480.0" y="105.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">converter</text>
+<text x="480.0" y="125.0" font-size="15" fill="#1f2937" text-anchor="middle">iron catalyst</text>
+<text x="480.0" y="145.0" font-size="15" fill="#1f2937" text-anchor="middle">450 °C</text>
+<line x1="480" y1="170" x2="480" y2="215" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="405" y="220" width="150" height="70" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+<text x="480.0" y="250.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">cooler</text>
+<text x="480.0" y="270.0" font-size="15" fill="#1f2937" text-anchor="middle">NH₃ liquefies</text>
+<line x1="480" y1="290" x2="480" y2="335" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="480" y="355" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">liquid ammonia out</text>
+<path d="M405,255 L295,255 L295,165" fill="none" stroke="#b7791f" stroke-width="2" marker-end="url(#ar)"/>
+<text x="290" y="282" font-size="15" fill="#b7791f" text-anchor="middle">unreacted N₂ and H₂</text>
+<text x="290" y="300" font-size="15" fill="#b7791f" text-anchor="middle">are recycled</text>
+<text x="320" y="24" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">N₂(g) + 3H₂(g) ⇌ 2NH₃(g),  ΔH = -92 kJ mol⁻¹</text>
+</svg>

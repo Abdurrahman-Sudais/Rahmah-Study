@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#ffffff"/>
+<g stroke="#e5e7eb" stroke-width="1" fill="none"><path d="M90 300 H590"/><path d="M90 240 H590"/><path d="M90 180 H590"/><path d="M90 120 H590"/><path d="M90 60 H590"/></g>
+<g stroke="#1f2937" stroke-width="2.5" fill="none"><path d="M90 50 V360 H600"/></g>
+<text x="80" y="365" font-size="15" fill="#1f2937" text-anchor="end">0</text>
+<text x="80" y="305" font-size="15" fill="#1f2937" text-anchor="end">50</text>
+<text x="80" y="245" font-size="15" fill="#1f2937" text-anchor="end">100</text>
+<text x="80" y="185" font-size="15" fill="#1f2937" text-anchor="end">150</text>
+<text x="80" y="125" font-size="15" fill="#1f2937" text-anchor="end">200</text>
+<text x="80" y="65" font-size="15" fill="#1f2937" text-anchor="end">250</text>
+<text x="90" y="382" font-size="15" fill="#1f2937" text-anchor="middle">0</text>
+<text x="190" y="382" font-size="15" fill="#1f2937" text-anchor="middle">20</text>
+<text x="290" y="382" font-size="15" fill="#1f2937" text-anchor="middle">40</text>
+<text x="390" y="382" font-size="15" fill="#1f2937" text-anchor="middle">60</text>
+<text x="490" y="382" font-size="15" fill="#1f2937" text-anchor="middle">80</text>
+<text x="590" y="382" font-size="15" fill="#1f2937" text-anchor="middle">100</text>
+<text x="24" y="205" font-size="16" fill="#1f2937" transform="rotate(-90 24 205)" text-anchor="middle">Solubility (g per 100 g water)</text>
+<text x="340" y="408" font-size="16" fill="#1f2937" text-anchor="middle">Temperature (°C)</text>
+<polyline points="90,344.4 190,321.6 290,283.2 390,228.0 490,157.2 590,64.8" stroke="#c0392b" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<polyline points="90,317.2 190,316.8 290,316.1 390,315.2 490,313.9 590,312.2" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="480" y="132" font-size="17" fill="#c0392b" font-weight="bold" text-anchor="end">KNO₃</text>
+<text x="590" y="300" font-size="17" fill="#2563eb" font-weight="bold" text-anchor="end">NaCl</text>
+<g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4" fill="none"><path d="M90 228 H390 V360 M90 321.6 H190 V360"/></g>
+<circle cx="390" cy="228" r="6" fill="#1f2937"/><circle cx="190" cy="321.6" r="6" fill="#1f2937"/>
+<text x="380" y="214" font-size="15" fill="#1f2937" text-anchor="end">110 g at 60 °C</text>
+<text x="220" y="350" font-size="15" fill="#1f2937">32 g at 20 °C</text>
+<text x="110" y="80" font-size="15" fill="#6b7280">Cooling from 60 °C to 20 °C:</text>
+<text x="110" y="100" font-size="15" fill="#6b7280">110 − 32 = 78 g of KNO₃ crystallises</text>
+</svg>

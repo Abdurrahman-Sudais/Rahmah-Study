@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <defs><marker id="k" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker>
+  <marker id="r" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker></defs>
+  <!-- furnace body -->
+  <path d="M260 70 L220 300 L240 400 H400 L420 300 L380 70 Z" fill="#fef3c7" stroke="#1f2937" stroke-width="3"/>
+  <!-- molten layers -->
+  <path d="M236 380 H404 L400 400 H240 Z" fill="#c0392b" fill-opacity="0.8"/>
+  <path d="M232 360 H408 L404 380 H236 Z" fill="#6b7280" fill-opacity="0.7"/>
+  <!-- charge in -->
+  <path d="M320 20 V66" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#k)"/>
+  <text x="330" y="22" font-size="15" fill="#1f2937">iron ore, coke, limestone in</text>
+  <!-- waste gases -->
+  <path d="M380 90 H450" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#k)"/>
+  <text x="458" y="88" font-size="15" fill="#1f2937">waste gases</text>
+  <text x="458" y="106" font-size="15" fill="#1f2937">(CO₂, CO, N₂)</text>
+  <!-- hot air in -->
+  <path d="M150 320 H222" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#r)"/>
+  <path d="M490 320 H418" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#r)"/>
+  <text x="145" y="315" font-size="15" fill="#c0392b" text-anchor="end">hot air</text>
+  <text x="145" y="333" font-size="15" fill="#c0392b" text-anchor="end">blown in</text>
+  <text x="495" y="325" font-size="15" fill="#c0392b">hot air</text>
+  <!-- taps -->
+  <path d="M404 370 H470" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#k)"/>
+  <text x="476" y="375" font-size="15" fill="#1f2937">slag out</text>
+  <path d="M240 392 H170" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#k)"/>
+  <text x="164" y="390" font-size="15" fill="#1f2937" text-anchor="end">molten iron</text>
+  <text x="164" y="408" font-size="15" fill="#1f2937" text-anchor="end">tapped off</text>
+  <!-- zone reactions -->
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="320" y="130">Fe₂O₃ + 3CO →</text><text x="320" y="148">2Fe + 3CO₂</text>
+    <text x="320" y="200">CaCO₃ → CaO + CO₂</text>
+    <text x="320" y="225">CO₂ + C → 2CO</text>
+    <text x="320" y="268">CaO + SiO₂ → CaSiO₃</text>
+    <text x="320" y="320">C + O₂ → CO₂</text>
+    <text x="320" y="338">(very hot)</text>
+  </g>
+  <text x="320" y="376" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">slag</text>
+  <text x="320" y="396" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">iron</text>
+  <text x="320" y="440" font-size="15" fill="#6b7280" text-anchor="middle">Slag floats on the denser molten iron, so each is tapped off separately</text>
+  <text x="320" y="466" font-size="15" fill="#6b7280" text-anchor="middle">The bottom is hottest; the top is about 250 °C</text>
+</svg>

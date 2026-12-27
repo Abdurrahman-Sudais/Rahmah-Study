@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <!-- flask -->
+  <path d="M41 270 A50 50 0 0 0 139 270 Z" fill="#fef3c7"/>
+  <path d="M80 160 V211 A50 50 0 1 0 100 211 V160" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="74" y="152" width="32" height="10" fill="#6b7280"/>
+  <!-- thistle funnel -->
+  <path d="M84 280 V110 M70 80 Q84 115 84 110 M98 80 Q84 115 84 110" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M68 78 H100" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <!-- delivery tube to bottle 1 -->
+  <path d="M96 156 V130 H200 V300" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <!-- gauze, flame -->
+  <path d="M30 322 H150" stroke="#6b7280" stroke-width="4" fill="none"/>
+  <path d="M78 368 Q82 340 90 332 Q98 340 102 368 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <!-- wash bottle 1 (water) -->
+  <rect x="172" y="250" width="76" height="80" fill="#dbeafe"/>
+  <path d="M170 170 V330 H250 V170" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <path d="M230 170 V200 M230 130 V170" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <path d="M230 200 V130 H330 V300" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <!-- wash bottle 2 (acid) -->
+  <rect x="302" y="250" width="76" height="80" fill="#fde2e2"/>
+  <path d="M300 170 V330 H380 V170" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <path d="M360 200 V130 H500 V330" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <!-- gas jar -->
+  <rect x="472" y="250" width="56" height="88" fill="#e6f4ec"/>
+  <path d="M470 170 V340 H530 V170" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="462" y="160" width="76" height="8" fill="#6b7280"/>
+  <!-- labels -->
+  <text x="20" y="66" font-size="15" fill="#1f2937">conc. HCl</text>
+  <text x="70" y="350" font-size="15" fill="#1f2937" text-anchor="end">MnO₂</text><text x="70" y="368" font-size="15" fill="#1f2937" text-anchor="end">and HCl</text>
+  <text x="90" y="392" font-size="15" fill="#1f2937" text-anchor="middle">heat</text>
+  <text x="210" y="356" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">water</text>
+  <text x="210" y="374" font-size="15" fill="#1f2937" text-anchor="middle">removes HCl</text>
+  <text x="340" y="356" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">conc. H₂SO₄</text>
+  <text x="340" y="374" font-size="15" fill="#1f2937" text-anchor="middle">dries the gas</text>
+  <text x="500" y="364" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">dry chlorine</text>
+  <text x="500" y="382" font-size="15" fill="#1f2937" text-anchor="middle">collected by</text>
+  <text x="500" y="400" font-size="15" fill="#1f2937" text-anchor="middle">downward delivery</text>
+  <text x="320" y="30" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Laboratory preparation of chlorine</text>
+  <text x="320" y="110" font-size="15" fill="#6b7280" text-anchor="middle">MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂</text>
+</svg>

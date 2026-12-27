@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <rect x="30" y="170" width="70" height="60" fill="#e5e7eb" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="65" y="255" font-size="15" fill="#1f2937" text-anchor="middle">lead box</text>
+  <text x="65" y="273" font-size="15" fill="#1f2937" text-anchor="middle">with source</text>
+  <rect x="200" y="80" width="260" height="16" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <rect x="200" y="304" width="260" height="16" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="330" y="70" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="bold">+ + + positive plate + + +</text>
+  <text x="330" y="344" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">− − − negative plate − − −</text>
+  <path d="M100 200 H200 C300 200 420 220 590 262" stroke="#c0392b" stroke-width="3.5" fill="none"/>
+  <path d="M100 200 H200 C260 200 330 170 470 108" stroke="#2563eb" stroke-width="3.5" fill="none"/>
+  <path d="M100 200 H590" stroke="#0f7a4a" stroke-width="3.5" fill="none"/>
+  <text x="596" y="268" font-size="17" fill="#c0392b" font-weight="bold">α</text>
+  <text x="476" y="112" font-size="17" fill="#2563eb" font-weight="bold">β</text>
+  <text x="596" y="206" font-size="17" fill="#0f7a4a" font-weight="bold">γ</text>
+  <text x="500" y="150" font-size="15" fill="#2563eb">β bends a lot</text>
+  <text x="500" y="168" font-size="15" fill="#2563eb">towards +</text>
+  <text x="420" y="292" font-size="15" fill="#c0392b">α bends a little towards −</text>
+  <text x="250" y="230" font-size="15" fill="#0f7a4a">γ is not deflected</text>
+  <text x="320" y="385" font-size="15" fill="#6b7280" text-anchor="middle">Alpha is heavy and positive, beta is light and negative, gamma has no charge</text>
+</svg>

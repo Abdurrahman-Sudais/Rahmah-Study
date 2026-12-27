@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="290" fill="#ffffff"/>
+<defs><marker id="g" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#0f7a4a"/></marker><marker id="r" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#c0392b"/></marker></defs>
+<path d="M35 150 H585" stroke="#1f2937" stroke-width="3" fill="none"/>
+<path d="M90 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="90" y="182" font-size="16" fill="#1f2937" text-anchor="middle">−2</text>
+<path d="M145 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="145" y="182" font-size="16" fill="#1f2937" text-anchor="middle">−1</text>
+<path d="M200 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="200" y="182" font-size="16" fill="#1f2937" text-anchor="middle">0</text>
+<path d="M255 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="255" y="182" font-size="16" fill="#1f2937" text-anchor="middle">+1</text>
+<path d="M310 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="310" y="182" font-size="16" fill="#1f2937" text-anchor="middle">+2</text>
+<path d="M365 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="365" y="182" font-size="16" fill="#1f2937" text-anchor="middle">+3</text>
+<path d="M420 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="420" y="182" font-size="16" fill="#1f2937" text-anchor="middle">+4</text>
+<path d="M475 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="475" y="182" font-size="16" fill="#1f2937" text-anchor="middle">+5</text>
+<path d="M530 142 V158" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+<text x="530" y="182" font-size="16" fill="#1f2937" text-anchor="middle">+6</text>
+<circle cx="90" cy="150" r="7" fill="#2563eb"/>
+<text x="90" y="128" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">H₂S</text>
+<circle cx="200" cy="150" r="7" fill="#2563eb"/>
+<text x="200" y="128" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="420" cy="150" r="7" fill="#2563eb"/>
+<text x="420" y="128" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">SO₂</text>
+<circle cx="530" cy="150" r="7" fill="#2563eb"/>
+<text x="530" y="128" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">H₂SO₄</text>
+<path d="M90 80 H530" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="310" y="66" font-size="17" fill="#0f7a4a" text-anchor="middle" font-weight="bold">Oxidation: oxidation number goes up (electrons lost)</text>
+<path d="M530 215 H90" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#r)"/>
+<text x="310" y="245" font-size="17" fill="#c0392b" text-anchor="middle" font-weight="bold">Reduction: oxidation number goes down (electrons gained)</text>
+<text x="310" y="275" font-size="15" fill="#6b7280" text-anchor="middle">Oxidation numbers of sulphur in the element and three compounds</text>
+</svg>

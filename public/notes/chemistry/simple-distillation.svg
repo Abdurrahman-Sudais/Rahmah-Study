@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="430" fill="#ffffff"/>
+  <!-- liquid in flask -->
+  <path d="M71 290 A60 60 0 0 0 189 290 Z" fill="#dbeafe"/>
+  <!-- flask with neck -->
+  <path d="M120 165 V220.8 A60 60 0 1 0 140 220.8 V165" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- thermometer -->
+  <path d="M130 95 V188" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <circle cx="130" cy="191" r="5" fill="#c0392b"/>
+  <path d="M120 165 H140" stroke="#6b7280" stroke-width="4" fill="none"/>
+  <!-- condenser (rotated 20 degrees) -->
+  <g transform="translate(200 200) rotate(20)">
+    <rect x="0" y="-22" width="240" height="44" rx="6" fill="#e6f4ec" stroke="#1f2937" stroke-width="3"/>
+    <path d="M-62 -6 H300 M-62 6 H300" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+    <path d="M210 22 V52 M224 22 V52" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+    <path d="M24 -22 V-52 M38 -22 V-52" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  </g>
+  <!-- drops of distillate -->
+  <circle cx="486" cy="322" r="4" fill="#2563eb"/>
+  <!-- receiver -->
+  <path d="M440 380 H532 L544 404 H428 Z" fill="#dbeafe"/>
+  <path d="M472 300 V330 L428 404 H544 L500 330 V300" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- gauze and flame -->
+  <path d="M60 346 H200" stroke="#6b7280" stroke-width="4" fill="none"/>
+  <path d="M112 392 Q118 360 130 352 Q142 360 148 392 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <!-- labels -->
+  <text x="130" y="322" font-size="16" fill="#1f2937" text-anchor="middle">Salt water</text>
+  <text x="130" y="418" font-size="17" fill="#1f2937" text-anchor="middle">Heat</text>
+  <text x="146" y="100" font-size="17" fill="#c0392b">Thermometer</text>
+  <text x="146" y="120" font-size="15" fill="#6b7280">(bulb level with side arm)</text>
+  <text x="246" y="150" font-size="16" fill="#1f2937">Water out</text>
+  <text x="380" y="215" font-size="17" fill="#0f7a4a" font-weight="bold">Liebig condenser</text>
+  <text x="300" y="348" font-size="16" fill="#1f2937">Cold water in</text>
+  <path d="M590 358 L536 388" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <text x="590" y="338" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">Distillate</text>
+  <text x="590" y="356" font-size="15" fill="#1f2937" text-anchor="middle">(pure water)</text>
+  <text x="320" y="34" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Simple distillation</text>
+</svg>

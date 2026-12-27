@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <defs><marker id="k" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker>
+  <marker id="g" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0f7a4a"/></marker></defs>
+  <rect x="30" y="50" width="180" height="50" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="120" y="82" font-size="17" fill="#1f2937" text-anchor="middle">C(s) + O₂(g)</text>
+  <rect x="430" y="50" width="180" height="50" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="520" y="82" font-size="17" fill="#1f2937" text-anchor="middle">CO(g) + ½O₂(g)</text>
+  <rect x="230" y="240" width="180" height="50" rx="8" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <text x="320" y="272" font-size="17" fill="#1f2937" text-anchor="middle">CO₂(g)</text>
+  <path d="M210 75 H426" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#g)"/>
+  <text x="318" y="62" font-size="16" fill="#0f7a4a" text-anchor="middle" font-weight="bold">ΔH₁ = ?</text>
+  <path d="M120 100 L250 236" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#k)"/>
+  <text x="100" y="180" font-size="16" fill="#1f2937">−394 kJ</text>
+  <path d="M520 100 L390 236" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#k)"/>
+  <text x="470" y="180" font-size="16" fill="#1f2937">−283 kJ</text>
+  <text x="320" y="140" font-size="15" fill="#6b7280" text-anchor="middle">Both routes start and end at the same place:</text>
+  <text x="320" y="160" font-size="15" fill="#6b7280" text-anchor="middle">ΔH₁ + (−283) = −394</text>
+  <text x="320" y="180" font-size="15" fill="#6b7280" text-anchor="middle">so ΔH₁ = −111 kJ mol⁻¹</text>
+  <text x="320" y="318" font-size="15" fill="#6b7280" text-anchor="middle">Hess's law: the total enthalpy change does not depend on the route</text>
+</svg>

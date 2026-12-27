@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="480" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="220" y="40" width="100" height="400" rx="8" fill="#fef3c7" stroke="#1f2937" stroke-width="2"/>
+<line x1="320" y1="60" x2="370" y2="60" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="380" y="58" font-size="16" fill="#1f2937" font-weight="bold">refinery gas</text>
+<text x="380" y="77" font-size="15" fill="#6b7280">C₁ to C₄, below 40 °C</text>
+<line x1="220" y1="150" x2="320" y2="150" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="320" y1="120" x2="370" y2="120" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="380" y="118" font-size="16" fill="#1f2937" font-weight="bold">petrol</text>
+<text x="380" y="137" font-size="15" fill="#6b7280">C₅ to C₁₀, 40 to 175 °C</text>
+<line x1="220" y1="210" x2="320" y2="210" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="320" y1="180" x2="370" y2="180" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="380" y="178" font-size="16" fill="#1f2937" font-weight="bold">kerosene</text>
+<text x="380" y="197" font-size="15" fill="#6b7280">C₁₀ to C₁₆, 175 to 250 °C</text>
+<line x1="220" y1="270" x2="320" y2="270" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="320" y1="240" x2="370" y2="240" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="380" y="238" font-size="16" fill="#1f2937" font-weight="bold">diesel</text>
+<text x="380" y="257" font-size="15" fill="#6b7280">C₁₅ to C₂₀, 250 to 350 °C</text>
+<line x1="220" y1="330" x2="320" y2="330" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="320" y1="300" x2="370" y2="300" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="380" y="298" font-size="16" fill="#1f2937" font-weight="bold">lubricating oil and wax</text>
+<text x="380" y="317" font-size="15" fill="#6b7280">C₂₀ to C₃₅, 350 to 500 °C</text>
+<line x1="320" y1="420" x2="370" y2="420" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="380" y="418" font-size="16" fill="#1f2937" font-weight="bold">bitumen (residue)</text>
+<text x="380" y="437" font-size="15" fill="#6b7280">above C₃₅, above 500 °C</text>
+<line x1="220" y1="90" x2="320" y2="90" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="40" y="345" width="110" height="60" rx="6" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+<text x="95" y="370" font-size="15" fill="#c0392b" text-anchor="middle" font-weight="bold">furnace</text>
+<text x="95" y="390" font-size="15" fill="#c0392b" text-anchor="middle">about 400 °C</text>
+<line x1="150" y1="375" x2="220" y2="375" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<text x="95" y="466" font-size="15" fill="#1f2937" text-anchor="middle">crude oil in</text>
+<line x1="95" y1="450" x2="95" y2="407" stroke="#1f2937" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="190" y1="320" x2="190" y2="70" stroke="#2563eb" stroke-width="2" marker-end="url(#ar)"/>
+<text x="180" y="60" font-size="15" fill="#2563eb" text-anchor="end">cooler at</text>
+<text x="180" y="78" font-size="15" fill="#2563eb" text-anchor="end">the top</text>
+<text x="180" y="300" font-size="15" fill="#c0392b" text-anchor="end">hotter at</text>
+<text x="180" y="318" font-size="15" fill="#c0392b" text-anchor="end">the bottom</text>
+<text x="320" y="24" font-size="15" fill="#6b7280" text-anchor="middle">vapour rises and each fraction condenses at its own level</text>
+</svg>

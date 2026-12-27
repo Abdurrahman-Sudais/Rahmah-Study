@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M60 40 V290 H290"/>
+    <path d="M54 52 L60 40 L66 52 M278 284 L290 290 L278 296"/>
+    <path d="M380 40 V290 H610"/>
+    <path d="M374 52 L380 40 L386 52 M598 284 L610 290 L598 296"/>
+  </g>
+  <path d="M85 60 C100 200 150 250 280 268" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M380 290 L580 70" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="40" y="170" font-size="17" fill="#1f2937" text-anchor="middle">P</text>
+  <text x="175" y="318" font-size="17" fill="#1f2937" text-anchor="middle">V</text>
+  <text x="360" y="170" font-size="17" fill="#1f2937" text-anchor="middle">P</text>
+  <text x="495" y="318" font-size="17" fill="#1f2937" text-anchor="middle">1/V</text>
+  <text x="175" y="24" font-size="17" fill="#0f7a4a" text-anchor="middle" font-weight="bold">P against V: a curve</text>
+  <text x="495" y="24" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">P against 1/V: a straight line</text>
+  <text x="320" y="348" font-size="15" fill="#6b7280" text-anchor="middle">Boyle's law at constant temperature: PV = constant</text>
+</svg>

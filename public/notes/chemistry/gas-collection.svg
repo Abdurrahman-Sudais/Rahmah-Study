@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">
+    <text x="110" y="28">Over water</text>
+    <text x="320" y="28">Upward delivery</text>
+    <text x="530" y="28">Downward delivery</text>
+  </g>
+  <!-- panel 1: trough -->
+  <rect x="22" y="200" width="176" height="90" fill="#dbeafe"/>
+  <path d="M20 170 V292 H200 V170" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- gas jar inverted, top part gas -->
+  <rect x="82" y="150" width="56" height="70" fill="#dbeafe"/>
+  <path d="M82 230 V80 H138 V230" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="70" y="232" width="80" height="8" fill="#6b7280"/>
+  <path d="M10 120 H40 V262 H110 V232" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <g fill="none" stroke="#1f2937" stroke-width="1.5"><circle cx="110" cy="212" r="4"/><circle cx="106" cy="190" r="4"/><circle cx="112" cy="168" r="4"/></g>
+  <text x="110" y="120" font-size="15" fill="#6b7280" text-anchor="middle">gas</text>
+  <text x="110" y="318" font-size="15" fill="#1f2937" text-anchor="middle">gas pushes water out</text>
+  <text x="110" y="340" font-size="15" fill="#1f2937" text-anchor="middle">For gases that do not</text>
+  <text x="110" y="358" font-size="15" fill="#1f2937" text-anchor="middle">dissolve much:</text>
+  <text x="110" y="380" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">H₂, O₂, N₂</text>
+  <!-- panel 2: inverted jar, tube up -->
+  <rect x="290" y="90" width="60" height="160" fill="#e6f4ec" stroke="none"/><path d="M290 250 V90 H350 V250" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <path d="M320 290 V105" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <path d="M320 290 H250" stroke="#1f2937" stroke-width="3" fill="none"/>
+  
+  <text x="380" y="130" font-size="15" fill="#6b7280">light gas</text>
+  <text x="380" y="148" font-size="15" fill="#6b7280">fills from top</text>
+  <text x="380" y="240" font-size="15" fill="#6b7280">air pushed</text>
+  <text x="380" y="258" font-size="15" fill="#6b7280">out below</text>
+  <text x="320" y="340" font-size="15" fill="#1f2937" text-anchor="middle">For gases lighter</text>
+  <text x="320" y="358" font-size="15" fill="#1f2937" text-anchor="middle">than air:</text>
+  <text x="320" y="380" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">NH₃, H₂</text>
+  <!-- panel 3: upright jar, tube down -->
+  <path d="M502 110 V270 H558 V110" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="494" y="100" width="72" height="8" fill="#6b7280"/>
+  <path d="M440 70 H530 V260" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <rect x="504" y="200" width="52" height="68" fill="#fef3c7"/>
+  <path d="M530 70 V260" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="588" y="236" font-size="15" fill="#6b7280" text-anchor="middle">dense</text>
+  <text x="588" y="254" font-size="15" fill="#6b7280" text-anchor="middle">gas sinks</text>
+  <text x="590" y="96" font-size="15" fill="#6b7280" text-anchor="middle">cover</text>
+  <text x="530" y="340" font-size="15" fill="#1f2937" text-anchor="middle">For gases denser</text>
+  <text x="530" y="358" font-size="15" fill="#1f2937" text-anchor="middle">than air:</text>
+  <text x="530" y="380" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">Cl₂, CO₂, SO₂, HCl</text>
+</svg>

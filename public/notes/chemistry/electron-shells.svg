@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="400" fill="#ffffff"/>
+<text x="170" y="34" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Sodium, ²³₁₁Na</text>
+<circle cx="170" cy="200" r="58" fill="none" stroke="#6b7280" stroke-width="2"/>
+<circle cx="170" cy="200" r="88" fill="none" stroke="#6b7280" stroke-width="2"/>
+<circle cx="170" cy="200" r="118" fill="none" stroke="#6b7280" stroke-width="2"/>
+<circle cx="170" cy="200" r="32" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+<text x="170" y="196" font-size="15" fill="#c0392b" text-anchor="middle">11p</text>
+<text x="170" y="214" font-size="15" fill="#c0392b" text-anchor="middle">12n</text>
+<circle cx="170.0" cy="142.0" r="7" fill="#2563eb"/>
+<circle cx="170.0" cy="258.0" r="7" fill="#2563eb"/>
+<circle cx="170.0" cy="112.0" r="7" fill="#2563eb"/>
+<circle cx="232.2" cy="137.8" r="7" fill="#2563eb"/>
+<circle cx="258.0" cy="200.0" r="7" fill="#2563eb"/>
+<circle cx="232.2" cy="262.2" r="7" fill="#2563eb"/>
+<circle cx="170.0" cy="288.0" r="7" fill="#2563eb"/>
+<circle cx="107.8" cy="262.2" r="7" fill="#2563eb"/>
+<circle cx="82.0" cy="200.0" r="7" fill="#2563eb"/>
+<circle cx="107.8" cy="137.8" r="7" fill="#2563eb"/>
+<circle cx="170.0" cy="82.0" r="7" fill="#2563eb"/>
+<text x="170" y="350" font-size="17" fill="#1f2937" text-anchor="middle">2, 8, 1</text>
+<text x="470" y="34" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Chlorine, ³⁵₁₇Cl</text>
+<circle cx="470" cy="200" r="58" fill="none" stroke="#6b7280" stroke-width="2"/>
+<circle cx="470" cy="200" r="88" fill="none" stroke="#6b7280" stroke-width="2"/>
+<circle cx="470" cy="200" r="118" fill="none" stroke="#6b7280" stroke-width="2"/>
+<circle cx="470" cy="200" r="32" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+<text x="470" y="196" font-size="15" fill="#c0392b" text-anchor="middle">17p</text>
+<text x="470" y="214" font-size="15" fill="#c0392b" text-anchor="middle">18n</text>
+<circle cx="470.0" cy="142.0" r="7" fill="#2563eb"/>
+<circle cx="470.0" cy="258.0" r="7" fill="#2563eb"/>
+<circle cx="470.0" cy="112.0" r="7" fill="#2563eb"/>
+<circle cx="532.2" cy="137.8" r="7" fill="#2563eb"/>
+<circle cx="558.0" cy="200.0" r="7" fill="#2563eb"/>
+<circle cx="532.2" cy="262.2" r="7" fill="#2563eb"/>
+<circle cx="470.0" cy="288.0" r="7" fill="#2563eb"/>
+<circle cx="407.8" cy="262.2" r="7" fill="#2563eb"/>
+<circle cx="382.0" cy="200.0" r="7" fill="#2563eb"/>
+<circle cx="407.8" cy="137.8" r="7" fill="#2563eb"/>
+<circle cx="470.0" cy="82.0" r="7" fill="#2563eb"/>
+<circle cx="553.4" cy="116.6" r="7" fill="#2563eb"/>
+<circle cx="588.0" cy="200.0" r="7" fill="#2563eb"/>
+<circle cx="553.4" cy="283.4" r="7" fill="#2563eb"/>
+<circle cx="470.0" cy="318.0" r="7" fill="#2563eb"/>
+<circle cx="386.6" cy="283.4" r="7" fill="#2563eb"/>
+<circle cx="352.0" cy="200.0" r="7" fill="#2563eb"/>
+<text x="470" y="350" font-size="17" fill="#1f2937" text-anchor="middle">2, 8, 7</text>
+<circle cx="250" cy="382" r="7" fill="#2563eb"/><text x="264" y="388" font-size="15" fill="#1f2937">electron</text>
+<circle cx="360" cy="382" r="9" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/><text x="376" y="388" font-size="15" fill="#1f2937">nucleus</text>
+</svg>

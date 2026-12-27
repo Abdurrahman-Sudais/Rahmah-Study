@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <!-- steel tank with carbon lining -->
+  <rect x="120" y="150" width="400" height="180" fill="#1f2937"/>
+  <rect x="134" y="150" width="372" height="166" fill="#fde2e2"/>
+  <rect x="134" y="290" width="372" height="26" fill="#9ca3af"/>
+  <!-- anodes -->
+  <rect x="190" y="90" width="50" height="150" fill="#4b5563" stroke="#1f2937" stroke-width="2"/>
+  <rect x="295" y="90" width="50" height="150" fill="#4b5563" stroke="#1f2937" stroke-width="2"/>
+  <rect x="400" y="90" width="50" height="150" fill="#4b5563" stroke="#1f2937" stroke-width="2"/>
+  <path d="M215 90 V60 H425 V90 M320 60 V90" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <text x="320" y="48" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">+ carbon anodes</text>
+  <!-- bubbles -->
+  <g fill="none" stroke="#1f2937" stroke-width="1.5"><circle cx="250" cy="200" r="4"/><circle cx="254" cy="176" r="4"/><circle cx="355" cy="205" r="4"/><circle cx="358" cy="180" r="4"/><circle cx="460" cy="200" r="4"/></g>
+  <!-- labels -->
+  <text x="320" y="272" font-size="15" fill="#1f2937" text-anchor="middle">alumina dissolved in molten cryolite (about 950 °C)</text>
+  <text x="320" y="309" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">molten aluminium</text>
+  <text x="530" y="300" font-size="15" fill="#1f2937">− carbon lining</text>
+  <text x="530" y="318" font-size="15" fill="#1f2937">is the cathode</text>
+  <path d="M528 304 H512" stroke="#6b7280" stroke-width="1.5" fill="none"/>
+  <text x="583" y="170" font-size="15" fill="#1f2937" text-anchor="middle">oxygen forms</text>
+  <text x="583" y="188" font-size="15" fill="#1f2937" text-anchor="middle">and burns the</text>
+  <text x="583" y="206" font-size="15" fill="#1f2937" text-anchor="middle">anodes away</text>
+  <text x="320" y="360" font-size="16" fill="#1f2937" text-anchor="middle">Cathode: Al³⁺ + 3e⁻ → Al</text>
+  <text x="320" y="384" font-size="16" fill="#1f2937" text-anchor="middle">Anode: 2O²⁻ → O₂ + 4e⁻</text>
+</svg>

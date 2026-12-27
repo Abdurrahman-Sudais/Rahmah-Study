@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <!-- sloping test tube, mouth slightly lower (rotate) -->
+  <g transform="translate(70 250) rotate(10)">
+    <path d="M0 -16 H150 M0 16 H150" stroke="#1f2937" stroke-width="3" fill="none"/>
+    <path d="M0 -16 A16 16 0 0 0 0 16" stroke="#1f2937" stroke-width="3" fill="none"/>
+    <rect x="-6" y="-2" width="70" height="16" fill="#fef3c7"/>
+    <rect x="150" y="-18" width="14" height="36" fill="#6b7280"/>
+  </g>
+  <path d="M98 320 Q102 293 110 286 Q118 293 122 320 Z" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <!-- tube to drying tower -->
+  <path d="M232 279 H290 V200" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <!-- drying tower -->
+  <rect x="262" y="100" width="56" height="100" fill="#e5e7eb" stroke="#1f2937" stroke-width="3"/>
+  <g fill="#ffffff" stroke="#6b7280" stroke-width="1.5">
+    <circle cx="276" cy="120" r="6"/><circle cx="296" cy="116" r="6"/><circle cx="306" cy="136" r="6"/><circle cx="282" cy="142" r="6"/><circle cx="300" cy="160" r="6"/><circle cx="276" cy="168" r="6"/><circle cx="298" cy="184" r="6"/><circle cx="280" cy="188" r="6"/>
+  </g>
+  <path d="M290 100 V70 H470 V140" stroke="#1f2937" stroke-width="2.5" fill="none"/>
+  <!-- inverted gas jar -->
+  <rect x="442" y="60" width="56" height="190" fill="#e6f4ec"/>
+  <path d="M440 250 V58 H500 V250" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- labels -->
+  <text x="50" y="222" font-size="15" fill="#1f2937" text-anchor="start">NH₄Cl + Ca(OH)₂</text>
+  <text x="110" y="340" font-size="15" fill="#1f2937" text-anchor="middle">heat</text>
+  <text x="328" y="130" font-size="15" fill="#1f2937">drying tower</text>
+  <text x="328" y="150" font-size="15" fill="#1f2937">of quicklime</text><text x="328" y="170" font-size="15" fill="#1f2937">(CaO)</text>
+  <text x="470" y="276" font-size="15" fill="#0f7a4a" text-anchor="middle" font-weight="bold">ammonia collected</text>
+  <text x="470" y="294" font-size="15" fill="#1f2937" text-anchor="middle">by upward delivery</text>
+  <text x="470" y="312" font-size="15" fill="#1f2937" text-anchor="middle">(it is lighter than air)</text>
+  <text x="320" y="360" font-size="15" fill="#6b7280" text-anchor="middle">2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2H₂O + 2NH₃</text>
+  <text x="320" y="384" font-size="15" fill="#6b7280" text-anchor="middle">The tube slopes down at the mouth so water formed cannot run back and crack it</text>
+  <text x="320" y="28" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">Laboratory preparation of ammonia</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="430" fill="#ffffff"/>
+  <!-- solvent -->
+  <rect x="222" y="372" width="196" height="30" fill="#dbeafe"/>
+  <!-- beaker -->
+  <path d="M220 50 V402 H420 V50" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <!-- paper -->
+  <rect x="255" y="36" width="130" height="360" fill="#fef3c7" fill-opacity="0.5" stroke="#b7791f" stroke-width="2"/>
+  <!-- solvent front and baseline -->
+  <path d="M255 90 H385" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="8 5" fill="none"/>
+  <path d="M255 360 H385" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <!-- spots -->
+  <circle cx="320" cy="306" r="10" fill="#c0392b"/>
+  <circle cx="320" cy="252" r="10" fill="#2563eb"/>
+  <circle cx="320" cy="158" r="10" fill="#0f7a4a"/>
+  <circle cx="320" cy="360" r="6" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <!-- measurements -->
+  <g stroke="#1f2937" stroke-width="2" fill="none">
+    <path d="M450 360 V90 M444 100 L450 90 L456 100 M444 350 L450 360 L456 350"/>
+    <path d="M520 360 V252 M514 262 L520 252 L526 262 M514 350 L520 360 L526 350"/>
+  </g>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+    <path d="M385 90 H450 M385 360 H520 M330 252 H520"/>
+  </g>
+  <text x="462" y="200" font-size="16" fill="#2563eb">12.0 cm</text>
+  <text x="530" y="300" font-size="16" fill="#1f2937">4.8 cm</text>
+  <!-- left labels -->
+  <g stroke="#6b7280" stroke-width="1.5" fill="none">
+    <path d="M206 90 H252 M206 360 H252 M206 388 H230 M206 230 L308 252"/>
+  </g>
+  <text x="200" y="95" font-size="16" fill="#2563eb" text-anchor="end">Solvent front</text>
+  <text x="200" y="225" font-size="16" fill="#1f2937" text-anchor="end">Separated dyes</text>
+  <text x="200" y="356" font-size="16" fill="#1f2937" text-anchor="end">Baseline drawn</text>
+  <text x="200" y="374" font-size="16" fill="#1f2937" text-anchor="end">in pencil</text>
+  <text x="200" y="400" font-size="16" fill="#1f2937" text-anchor="end">Solvent</text>
+  <text x="320" y="425" font-size="15" fill="#6b7280" text-anchor="middle">Rf of blue dye = 4.8 ÷ 12.0 = 0.40</text>
+  <text x="320" y="26" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">Paper chromatography of ink</text>
+</svg>

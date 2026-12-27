@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <!-- the pyramid line -->
+  <path d="M30 300 H130 L320 90 L500 260 H610" stroke="#0f7a4a" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <circle cx="130" cy="300" r="7" fill="#b7791f"/>
+  <circle cx="320" cy="90" r="8" fill="#c0392b"/>
+  <!-- labels -->
+  <text x="80" y="330" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">1. Exposition</text>
+  <text x="100" y="352" font-size="15" fill="#6b7280" text-anchor="middle">people, place, situation</text>
+  <text x="148" y="308" font-size="15" fill="#b7791f" text-anchor="start">inciting incident</text>
+  <text x="178" y="186" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="end">2. Rising action</text>
+  <text x="174" y="208" font-size="15" fill="#6b7280" text-anchor="end">(complication)</text>
+  <text x="174" y="228" font-size="15" fill="#6b7280" text-anchor="end">conflict grows</text>
+  <text x="320" y="50" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">3. Climax</text>
+  <text x="320" y="72" font-size="15" fill="#6b7280" text-anchor="middle">turning point, highest tension</text>
+  <text x="430" y="160" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="start">4. Falling action</text>
+  <text x="434" y="182" font-size="15" fill="#6b7280" text-anchor="start">results unfold</text>
+  <text x="555" y="290" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">5. Resolution</text>
+  <text x="555" y="312" font-size="15" fill="#6b7280" text-anchor="middle">(denouement)</text>
+  <!-- time arrow -->
+  <g stroke="#6b7280" stroke-width="2" fill="none">
+    <path d="M30 378 H600"/>
+    <path d="M590 372 L602 378 L590 384"/>
+  </g>
+  <text x="320" y="372" font-size="15" fill="#6b7280" text-anchor="middle">time: beginning to end of the play</text>
+  <text x="22" y="200" font-size="15" fill="#6b7280" transform="rotate(-90 22 200)" text-anchor="middle">tension</text>
+</svg>

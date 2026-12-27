@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="440" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+  <text x="14" y="30" font-size="16" font-weight="bold" fill="#1f2937">1. Traditional channel: soap, sugar, beverages</text>
+  <rect x="14" y="44" width="108" height="40" rx="7" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="68.0" y="70" font-size="15" fill="#1f2937" text-anchor="middle">Manufacturer</text>
+  <path d="M123 64.0 H264" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="266" y="44" width="108" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="320.0" y="70" font-size="15" fill="#1f2937" text-anchor="middle">Wholesaler</text>
+  <path d="M375 64.0 H390" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="392" y="44" width="108" height="40" rx="7" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="446.0" y="70" font-size="15" fill="#1f2937" text-anchor="middle">Retailer</text>
+  <path d="M501 64.0 H516" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="518" y="44" width="108" height="40" rx="7" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <text x="572.0" y="70" font-size="15" fill="#1f2937" text-anchor="middle">Consumer</text>
+  <text x="14" y="134" font-size="16" font-weight="bold" fill="#1f2937">2. Wholesaler cut out: bread, cars, supermarkets</text>
+  <rect x="14" y="148" width="108" height="40" rx="7" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="68.0" y="174" font-size="15" fill="#1f2937" text-anchor="middle">Manufacturer</text>
+  <path d="M123 168.0 H390" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="392" y="148" width="108" height="40" rx="7" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="446.0" y="174" font-size="15" fill="#1f2937" text-anchor="middle">Retailer</text>
+  <path d="M501 168.0 H516" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="518" y="148" width="108" height="40" rx="7" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <text x="572.0" y="174" font-size="15" fill="#1f2937" text-anchor="middle">Consumer</text>
+  <text x="14" y="238" font-size="16" font-weight="bold" fill="#1f2937">3. Direct selling: farm gate, made-to-order, machines</text>
+  <rect x="14" y="252" width="108" height="40" rx="7" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="68.0" y="278" font-size="15" fill="#1f2937" text-anchor="middle">Manufacturer</text>
+  <path d="M123 272.0 H516" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="518" y="252" width="108" height="40" rx="7" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <text x="572.0" y="278" font-size="15" fill="#1f2937" text-anchor="middle">Consumer</text>
+  <text x="14" y="342" font-size="16" font-weight="bold" fill="#1f2937">4. Foreign trade: imported phones, rice, spare parts</text>
+  <rect x="14" y="356" width="108" height="40" rx="7" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="68.0" y="382" font-size="15" fill="#1f2937" text-anchor="middle">Manufacturer</text>
+  <path d="M123 376.0 H138" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="140" y="356" width="108" height="40" rx="7" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <text x="194.0" y="382" font-size="15" fill="#1f2937" text-anchor="middle">Agent</text>
+  <path d="M249 376.0 H264" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="266" y="356" width="108" height="40" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="320.0" y="382" font-size="15" fill="#1f2937" text-anchor="middle">Wholesaler</text>
+  <path d="M375 376.0 H390" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="392" y="356" width="108" height="40" rx="7" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="446.0" y="382" font-size="15" fill="#1f2937" text-anchor="middle">Retailer</text>
+  <path d="M501 376.0 H516" stroke="#1f2937" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="518" y="356" width="108" height="40" rx="7" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <text x="572.0" y="382" font-size="15" fill="#1f2937" text-anchor="middle">Consumer</text>
+</svg>

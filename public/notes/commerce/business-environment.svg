@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <circle cx="320" cy="255" r="200" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="320" cy="255" r="95" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="3"/>
+  <text x="14" y="24" font-size="17" font-weight="bold" fill="#2563eb">External environment</text>
+  <text x="14" y="46" font-size="15" fill="#1f2937">cannot be controlled,</text>
+  <text x="14" y="66" font-size="15" fill="#1f2937">the firm must adapt</text>
+  <g text-anchor="middle">
+    <text x="320" y="226" font-size="17" font-weight="bold" fill="#0f7a4a">Internal</text>
+    <text x="320" y="246" font-size="17" font-weight="bold" fill="#0f7a4a">environment</text>
+    <text x="320" y="274" font-size="15" fill="#1f2937">owners, managers,</text>
+    <text x="320" y="294" font-size="15" fill="#1f2937">workers, resources</text>
+    <text x="320" y="318" font-size="15" fill="#0f7a4a">can be controlled</text>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">
+    <text x="320" y="98">Political</text>
+    <text x="450" y="168">Economic</text>
+    <text x="450" y="348">Social</text>
+    <text x="320" y="402">Technological</text>
+    <text x="190" y="348">Legal</text>
+    <text x="190" y="168">Physical</text>
+  </g>
+  <g font-size="15" fill="#6b7280" text-anchor="middle">
+    <text x="320" y="118">policies, security</text>
+    <text x="450" y="188">inflation,</text>
+    <text x="450" y="206">exchange rate</text>
+    <text x="450" y="368">tastes,</text>
+    <text x="450" y="386">population</text>
+    <text x="320" y="422">internet, machines</text>
+    <text x="190" y="368">tax and</text>
+    <text x="190" y="386">labour laws</text>
+    <text x="190" y="188">climate,</text>
+    <text x="190" y="206">resources</text>
+  </g>
+</svg>

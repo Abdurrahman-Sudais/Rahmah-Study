@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+  <rect x="14" y="30" width="184" height="100" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="106" y="64" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">1. Barter</text>
+  <text x="106" y="92" font-size="15" fill="#1f2937" text-anchor="middle">yams for fish</text>
+  <text x="106" y="112" font-size="15" fill="#1f2937" text-anchor="middle">goods for goods</text>
+  <rect x="228" y="30" width="184" height="100" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="320" y="64" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">2. Commodity money</text>
+  <text x="320" y="92" font-size="15" fill="#1f2937" text-anchor="middle">cowries, manillas,</text>
+  <text x="320" y="112" font-size="15" fill="#1f2937" text-anchor="middle">salt, cattle</text>
+  <rect x="442" y="30" width="184" height="100" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="534" y="64" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">3. Metallic money</text>
+  <text x="534" y="92" font-size="15" fill="#1f2937" text-anchor="middle">gold, silver and</text>
+  <text x="534" y="112" font-size="15" fill="#1f2937" text-anchor="middle">copper coins</text>
+  <rect x="442" y="190" width="184" height="100" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="534" y="224" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">4. Paper money</text>
+  <text x="534" y="252" font-size="15" fill="#1f2937" text-anchor="middle">notes, the naira</text>
+  <text x="534" y="272" font-size="15" fill="#1f2937" text-anchor="middle">from 1973</text>
+  <rect x="228" y="190" width="184" height="100" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="320" y="224" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">5. Bank money</text>
+  <text x="320" y="252" font-size="15" fill="#1f2937" text-anchor="middle">deposits and</text>
+  <text x="320" y="272" font-size="15" fill="#1f2937" text-anchor="middle">cheques</text>
+  <rect x="14" y="190" width="184" height="100" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="106" y="224" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">6. Electronic money</text>
+  <text x="106" y="252" font-size="15" fill="#1f2937" text-anchor="middle">cards, transfers,</text>
+  <text x="106" y="272" font-size="15" fill="#1f2937" text-anchor="middle">POS, eNaira</text>
+  <path d="M198 80 H224" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M412 80 H438" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M534 130 V186" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M442 240 H416" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M228 240 H202" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="320" y="318" font-size="15" fill="#6b7280" text-anchor="middle">Each stage solved problems of the one before it</text>
+</svg>

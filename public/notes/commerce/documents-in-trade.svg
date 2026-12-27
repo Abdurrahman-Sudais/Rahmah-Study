@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 464" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="464" fill="#ffffff"/>
+  <defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#0f7a4a"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker></defs>
+  <rect x="10" y="14" width="110" height="40" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="65" y="40" font-size="18" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Buyer</text>
+  <rect x="520" y="14" width="110" height="40" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="575" y="40" font-size="18" font-weight="bold" fill="#2563eb" text-anchor="middle">Seller</text>
+  <path d="M65 54 V450" stroke="#0f7a4a" stroke-width="3" fill="none"/>
+  <path d="M575 54 V450" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <text x="320" y="76" font-size="16" fill="#1f2937" text-anchor="middle">1. Letter of inquiry</text>
+  <path d="M68 82 H570" stroke="#0f7a4a" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+  <text x="320" y="110" font-size="16" fill="#1f2937" text-anchor="middle">2. Quotation / price list</text>
+  <path d="M572 116 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="144" font-size="16" fill="#1f2937" text-anchor="middle">3. Order</text>
+  <path d="M68 150 H570" stroke="#0f7a4a" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+  <text x="320" y="178" font-size="16" fill="#1f2937" text-anchor="middle">4. Acknowledgement of order</text>
+  <path d="M572 184 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="212" font-size="16" fill="#1f2937" text-anchor="middle">5. Advice note (goods sent)</text>
+  <path d="M572 218 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="246" font-size="16" fill="#1f2937" text-anchor="middle">6. Delivery note (with goods)</text>
+  <path d="M572 252 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="280" font-size="16" fill="#1f2937" text-anchor="middle">7. Invoice (the bill)</text>
+  <path d="M572 286 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="314" font-size="16" fill="#1f2937" text-anchor="middle">8. Debit or credit note</text>
+  <path d="M572 320 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="348" font-size="16" fill="#1f2937" text-anchor="middle">9. Statement of account</text>
+  <path d="M572 354 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="382" font-size="16" fill="#1f2937" text-anchor="middle">10. Payment</text>
+  <path d="M68 388 H570" stroke="#0f7a4a" stroke-width="2.5" fill="none" marker-end="url(#g)"/>
+  <text x="320" y="416" font-size="16" fill="#1f2937" text-anchor="middle">11. Receipt</text>
+  <path d="M572 422 H70" stroke="#2563eb" stroke-width="2.5" fill="none" marker-end="url(#b)"/>
+</svg>

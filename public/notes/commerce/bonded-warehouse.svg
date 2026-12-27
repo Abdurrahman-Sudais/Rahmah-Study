@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="330" fill="#ffffff"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+  <rect x="10" y="120" width="140" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="80" y="152" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Imported</text>
+  <text x="80" y="174" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">goods arrive</text>
+  <text x="80" y="196" font-size="15" fill="#6b7280" text-anchor="middle">at the port</text>
+  <path d="M152 165 H196" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <rect x="200" y="70" width="210" height="190" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="3"/>
+  <text x="305" y="102" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Bonded warehouse</text>
+  <text x="305" y="124" font-size="15" fill="#b7791f" text-anchor="middle">under customs control</text>
+  <g font-size="15" fill="#1f2937">
+    <text x="218" y="160">No duty paid yet</text>
+    <text x="218" y="186">Goods can be sorted,</text>
+    <text x="218" y="206">blended and repacked</text>
+    <text x="218" y="232">Can be sold in bond</text>
+  </g>
+  <path d="M412 130 L466 92" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <path d="M412 200 L466 238" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <rect x="470" y="40" width="160" height="90" rx="10" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <text x="550" y="72" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Sold in Nigeria</text>
+  <text x="550" y="96" font-size="15" fill="#c0392b" text-anchor="middle">duty paid when</text>
+  <text x="550" y="116" font-size="15" fill="#c0392b" text-anchor="middle">goods are removed</text>
+  <rect x="470" y="200" width="160" height="90" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="550" y="232" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Re-exported</text>
+  <text x="550" y="256" font-size="15" fill="#0f7a4a" text-anchor="middle">no import duty</text>
+  <text x="550" y="276" font-size="15" fill="#0f7a4a" text-anchor="middle">is paid</text>
+  <text x="320" y="315" font-size="15" fill="#6b7280" text-anchor="middle">Duty can be paid bit by bit, as each lot leaves the warehouse</text>
+</svg>

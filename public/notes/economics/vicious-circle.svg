@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="430" fill="#ffffff"/>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker></defs>
+  <path d="M391 75 A202 150 0 0 1 478 121" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <path d="M522 222 A202 150 0 0 1 489 298" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <path d="M356 363 A202 150 0 0 1 284 363" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <path d="M151 298 A202 150 0 0 1 118 222" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <path d="M162 121 A202 150 0 0 1 249 75" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <rect x="243" y="45" width="154" height="40" rx="8" fill="#fde2e2" stroke="#b7791f" stroke-width="2"/>
+  <text x="320" y="71" font-size="16" fill="#1f2937" text-anchor="middle">Low income</text>
+  <rect x="436" y="149" width="154" height="40" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="513" y="175" font-size="16" fill="#1f2937" text-anchor="middle">Low savings</text>
+  <rect x="362" y="316" width="154" height="40" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="439" y="342" font-size="16" fill="#1f2937" text-anchor="middle">Low investment</text>
+  <rect x="124" y="308" width="154" height="56" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="201" y="332" font-size="16" fill="#1f2937" text-anchor="middle">Little capital,</text>
+  <text x="201" y="352" font-size="16" fill="#1f2937" text-anchor="middle">low productivity</text>
+  <rect x="50" y="149" width="154" height="40" rx="8" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <text x="127" y="175" font-size="16" fill="#1f2937" text-anchor="middle">Low output</text>
+  <text x="320" y="209" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">Vicious circle</text>
+  <text x="320" y="231" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">of poverty</text>
+</svg>

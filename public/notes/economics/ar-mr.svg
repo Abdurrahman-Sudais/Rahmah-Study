@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <text x="180" y="26" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Perfect competition</text>
+  <text x="490" y="26" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Monopoly</text>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M60 50 V310 H300"/>
+    <path d="M370 50 V310 H615"/>
+  </g>
+  <text x="68" y="64" font-size="16" fill="#1f2937">Revenue (₦)</text>
+  <text x="378" y="64" font-size="16" fill="#1f2937">Revenue (₦)</text>
+  <text x="180" y="334" font-size="16" fill="#1f2937" text-anchor="middle">Output</text>
+  <text x="492" y="334" font-size="16" fill="#1f2937" text-anchor="middle">Output</text>
+  <path d="M60 170 H290" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <text x="175" y="158" font-size="17" font-weight="bold" fill="#0f7a4a" text-anchor="middle">P = AR = MR</text>
+  <text x="54" y="175" font-size="15" fill="#1f2937" text-anchor="end">P</text>
+  <path d="M370 90 L600 290" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M370 90 L485 290" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="560" y="220" font-size="17" font-weight="bold" fill="#0f7a4a">AR = D</text>
+  <text x="494" y="286" font-size="17" font-weight="bold" fill="#2563eb">MR</text>
+  <text x="180" y="365" font-size="15" fill="#6b7280" text-anchor="middle">Price stays the same</text>
+  <text x="490" y="365" font-size="15" fill="#6b7280" text-anchor="middle">MR lies below AR</text>
+</svg>

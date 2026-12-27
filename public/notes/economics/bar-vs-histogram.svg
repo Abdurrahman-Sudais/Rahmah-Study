@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="165" y="30" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Bar chart</text>
+  <text x="480" y="30" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Histogram</text>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M40 50 V290 H300"/>
+    <path d="M350 50 V290 H610"/>
+  </g>
+  <g fill="#0f7a4a">
+    <rect x="60" y="150" width="40" height="140"/>
+    <rect x="125" y="100" width="40" height="190"/>
+    <rect x="190" y="200" width="40" height="90"/>
+    <rect x="250" y="170" width="40" height="120"/>
+  </g>
+  <g fill="#2563eb" stroke="#ffffff" stroke-width="2">
+    <rect x="360" y="210" width="60" height="80"/>
+    <rect x="420" y="120" width="60" height="170"/>
+    <rect x="480" y="90" width="60" height="200"/>
+    <rect x="540" y="180" width="60" height="110"/>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="80" y="310">Rice</text>
+    <text x="145" y="310">Yam</text>
+    <text x="210" y="310">Beans</text>
+    <text x="270" y="310">Garri</text>
+    <text x="360" y="310">0</text>
+    <text x="420" y="310">10</text>
+    <text x="480" y="310">20</text>
+    <text x="540" y="310">30</text>
+    <text x="600" y="310">40</text>
+  </g>
+  <text x="170" y="342" font-size="16" fill="#6b7280" text-anchor="middle">Separate items, gaps between bars</text>
+  <text x="480" y="342" font-size="16" fill="#6b7280" text-anchor="middle">Marks in classes, no gaps</text>
+</svg>

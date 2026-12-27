@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 40 V350 H600"/>
+    <path d="M84 52 L90 40 L96 52"/>
+    <path d="M588 344 L600 350 L588 356"/>
+  </g>
+  <text x="22" y="200" font-size="18" fill="#1f2937" transform="rotate(-90 22 200)" text-anchor="middle">Price per basket (₦)</text>
+  <text x="345" y="402" font-size="18" fill="#1f2937" text-anchor="middle">Quantity supplied (baskets)</text>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M90 256 H200 V350"/>
+    <path d="M90 200 H310 V350"/>
+    <path d="M90 144 H420 V350"/>
+    <path d="M90 88 H530 V350"/>
+  </g>
+  <path d="M150 281 L565 70" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="572" y="72" font-size="20" font-weight="bold" fill="#2563eb">S</text>
+  <g fill="#1f2937">
+    <circle cx="200" cy="256" r="6"/>
+    <circle cx="310" cy="200" r="6"/>
+    <circle cx="420" cy="144" r="6"/>
+    <circle cx="530" cy="88" r="6"/>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="end">
+    <text x="82" y="262">5,000</text>
+    <text x="82" y="206">8,000</text>
+    <text x="82" y="150">11,000</text>
+    <text x="82" y="94">14,000</text>
+  </g>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="200" y="372">20</text>
+    <text x="310" y="372">40</text>
+    <text x="420" y="372">60</text>
+    <text x="530" y="372">80</text>
+  </g>
+  <text x="110" y="60" font-size="16" fill="#1f2937">Higher price, more is offered for sale</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V350 H600"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M588 344 L600 350 L588 356"/>
+  </g>
+  <text x="345" y="402" font-size="18" fill="#1f2937" text-anchor="middle">Quantity</text>
+  <text x="100" y="40" font-size="17" fill="#1f2937">Price</text>
+  <rect x="90" y="160" width="163" height="40" fill="#fde2e2"/>
+  <rect x="90" y="200" width="163" height="40" fill="#fef3c7"/>
+  <text x="145" y="186" font-size="15" fill="#c0392b" text-anchor="middle">Buyers' share</text>
+  <text x="145" y="226" font-size="15" fill="#b7791f" text-anchor="middle">Sellers' share</text>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M253 160 V350"/>
+    <path d="M253 240 V350"/>
+    <path d="M253 200 H320 V350"/>
+  </g>
+  <path d="M120 80 L520 320" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M200 272 L520 80" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <path d="M200 192 L440 48" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <text x="528" y="328" font-size="19" font-weight="bold" fill="#0f7a4a">D</text>
+  <text x="528" y="84" font-size="19" font-weight="bold" fill="#2563eb">S</text>
+  <text x="448" y="52" font-size="19" font-weight="bold" fill="#c0392b">S + tax</text>
+  <circle cx="320" cy="200" r="6" fill="#1f2937"/>
+  <circle cx="253" cy="160" r="6" fill="#1f2937"/>
+  <circle cx="253" cy="240" r="5" fill="#6b7280"/>
+  <text x="332" y="206" font-size="16" font-weight="bold" fill="#1f2937">E₁</text>
+  <text x="236" y="150" font-size="16" font-weight="bold" fill="#1f2937">E₂</text>
+  <g font-size="15" fill="#1f2937" text-anchor="end">
+    <text x="82" y="165">P₂</text>
+    <text x="82" y="205">P₁</text>
+    <text x="82" y="245">Ps</text>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="253" y="370">Q₂</text>
+    <text x="320" y="370">Q₁</text>
+  </g>
+  <text x="340" y="304" font-size="15" fill="#6b7280">Tax per unit:</text><text x="340" y="324" font-size="15" fill="#6b7280">P₂ minus Ps</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 20 V190 H580"/>
+    <path d="M90 225 V420"/>
+    <path d="M90 380 H580"/>
+  </g>
+  <text x="40" y="105" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 40 105)">Total product</text>
+  <text x="40" y="320" font-size="17" fill="#1f2937" text-anchor="middle" transform="rotate(-90 40 320)">AP and MP</text>
+  <g stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M285 82 V380"/>
+    <path d="M480 46 V380"/>
+  </g>
+  <path d="M90 190 C100.8 185.0 133.3 172.0 155 160 C176.7 148.0 198.3 131.0 220 118 C241.7 105.0 263.3 92.0 285 82 C306.7 72.0 328.3 64.0 350 58 C371.7 52.0 393.3 48.0 415 46 C436.7 44.0 458.3 44.5 480 46 C501.7 47.5 534.2 53.5 545 55" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <text x="552" y="62" font-size="18" font-weight="bold" fill="#0f7a4a">TP</text>
+  <path d="M155 280 C165.8 276.7 198.3 263.3 220 260 C241.7 256.7 263.3 258.3 285 260 C306.7 261.7 328.3 266.0 350 270 C371.7 274.0 393.3 279.0 415 284 C436.7 289.0 458.3 294.7 480 300 C501.7 305.3 534.2 313.3 545 316" stroke="#b7791f" stroke-width="4" fill="none"/>
+  <text x="552" y="322" font-size="18" font-weight="bold" fill="#b7791f">AP</text>
+  <path d="M155 280 C165.8 273.3 198.3 243.3 220 240 C241.7 236.7 263.3 250.0 285 260 C306.7 270.0 328.3 286.7 350 300 C371.7 313.3 393.3 326.7 415 340 C436.7 353.3 458.3 368.3 480 380 C501.7 391.7 534.2 405.0 545 410" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="552" y="414" font-size="18" font-weight="bold" fill="#2563eb">MP</text>
+  <circle cx="285" cy="260" r="6" fill="#c0392b"/>
+  <circle cx="480" cy="380" r="6" fill="#c0392b"/>
+  <circle cx="480" cy="46" r="6" fill="#c0392b"/>
+  <text x="296" y="244" font-size="15" fill="#c0392b">MP cuts AP at its peak</text>
+  <text x="488" y="370" font-size="15" fill="#c0392b">MP = 0</text>
+  <text x="470" y="34" font-size="15" fill="#c0392b" text-anchor="end">TP at maximum</text>
+  <g font-size="15" fill="#6b7280" text-anchor="end">
+    <text x="82" y="195">0</text>
+    <text x="82" y="385">0</text>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="155" y="210">1</text><text x="220" y="210">2</text><text x="285" y="210">3</text><text x="350" y="210">4</text><text x="415" y="210">5</text><text x="480" y="210">6</text><text x="545" y="210">7</text>
+  </g>
+  <text x="335" y="462" font-size="17" fill="#1f2937" text-anchor="middle">Number of workers (land fixed)</text>
+</svg>

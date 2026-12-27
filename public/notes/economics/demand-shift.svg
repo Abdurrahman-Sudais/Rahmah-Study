@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <text x="170" y="26" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Movement along the curve</text>
+  <text x="490" y="26" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Shift of the curve</text>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M60 50 V320 H300"/>
+    <path d="M370 50 V320 H615"/>
+  </g>
+  <text x="40" y="185" font-size="16" fill="#1f2937" text-anchor="middle" transform="rotate(-90 40 185)">Price</text>
+  <text x="180" y="362" font-size="16" fill="#1f2937" text-anchor="middle">Quantity</text>
+  <text x="350" y="185" font-size="16" fill="#1f2937" text-anchor="middle" transform="rotate(-90 350 185)">Price</text>
+  <text x="492" y="362" font-size="16" fill="#1f2937" text-anchor="middle">Quantity</text>
+  <!-- left panel -->
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M60 120 H130 V320"/>
+    <path d="M60 230 H230 V320"/>
+  </g>
+  <path d="M85 70 L280 290" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <text x="270" y="275" font-size="18" font-weight="bold" fill="#0f7a4a">D</text>
+  <path d="M142 136 L216 216" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+  <circle cx="130" cy="122" r="6" fill="#1f2937"/>
+  <circle cx="228" cy="232" r="6" fill="#1f2937"/>
+  <text x="140" y="112" font-size="16" font-weight="bold" fill="#1f2937">A</text>
+  <text x="236" y="226" font-size="16" font-weight="bold" fill="#1f2937">B</text>
+  <g font-size="15" fill="#1f2937">
+    <text x="54" y="125" text-anchor="end">P₁</text>
+    <text x="54" y="235" text-anchor="end">P₂</text>
+    <text x="130" y="338" text-anchor="middle">Q₁</text>
+    <text x="230" y="338" text-anchor="middle">Q₂</text>
+  </g>
+  <text x="180" y="390" font-size="15" fill="#6b7280" text-anchor="middle">Own price falls: extension</text>
+  <!-- right panel -->
+  <path d="M390 70 L540 290" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M450 70 L600 290" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="508" y="300" font-size="18" font-weight="bold" fill="#0f7a4a">D₁</text>
+  <text x="588" y="270" font-size="18" font-weight="bold" fill="#2563eb">D₂</text>
+  <path d="M472 180 L518 180" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+  <text x="492" y="390" font-size="15" fill="#6b7280" text-anchor="middle">Income rises: increase in demand</text>
+</svg>

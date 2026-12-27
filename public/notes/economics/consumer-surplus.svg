@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V330 H600"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M588 324 L600 330 L588 336"/>
+  </g>
+  <text x="100" y="40" font-size="17" fill="#1f2937">Price (₦)</text>
+  <text x="345" y="380" font-size="18" fill="#1f2937" text-anchor="middle">Quantity</text>
+  <path d="M90 60 L330 200 L90 200 Z" fill="#e6f4ec"/>
+  <path d="M90 200 H330 V330 H90 Z" fill="#dbeafe"/>
+  <path d="M90 60 L540 322" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <text x="548" y="320" font-size="19" font-weight="bold" fill="#0f7a4a">D</text>
+  <path d="M90 200 H560" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M330 200 V330" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+  <circle cx="330" cy="200" r="6" fill="#1f2937"/>
+  <text x="82" y="205" font-size="16" fill="#c0392b" text-anchor="end">P</text>
+  <text x="330" y="350" font-size="16" fill="#1f2937" text-anchor="middle">Q</text>
+  <text x="566" y="195" font-size="16" fill="#c0392b" text-anchor="end">Market price</text>
+  <text x="100" y="188" font-size="16" font-weight="bold" fill="#0f7a4a">Consumer surplus</text>
+  <text x="210" y="272" font-size="16" fill="#2563eb" text-anchor="middle">Amount actually paid</text>
+  <text x="210" y="294" font-size="16" fill="#2563eb" text-anchor="middle">(P × Q)</text>
+</svg>

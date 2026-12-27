@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V320 H600"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M588 314 L600 320 L588 326"/>
+  </g>
+  <text x="34" y="175" font-size="18" fill="#1f2937" transform="rotate(-90 34 175)" text-anchor="middle">Wage rate (₦ per hour)</text>
+  <text x="345" y="364" font-size="18" fill="#1f2937" text-anchor="middle">Hours of work offered</text>
+  <path d="M150 300 C380 230 470 140 330 50" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="300" y="52" font-size="20" font-weight="bold" fill="#2563eb">S</text>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M90 137 H397"/>
+  </g>
+  <circle cx="397" cy="137" r="6" fill="#1f2937"/>
+  <text x="82" y="142" font-size="16" fill="#1f2937" text-anchor="end">W*</text>
+  
+  <text x="250" y="280" font-size="16" fill="#1f2937">Below W*: higher wage, more hours</text>
+  <text x="420" y="80" font-size="16" fill="#1f2937">Above W*: more</text>
+  <text x="420" y="100" font-size="16" fill="#1f2937">leisure, fewer hours</text>
+</svg>

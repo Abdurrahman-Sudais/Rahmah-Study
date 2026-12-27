@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="380" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V320 H600"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M588 314 L600 320 L588 326"/>
+  </g>
+  <text x="34" y="175" font-size="18" fill="#1f2937" transform="rotate(-90 34 175)" text-anchor="middle">Price</text>
+  <text x="345" y="364" font-size="18" fill="#1f2937" text-anchor="middle">Quantity demanded</text>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M90 235 H230 V320"/>
+    <path d="M90 137 H390 V320"/>
+  </g>
+  <path d="M140 290 L500 70" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <text x="508" y="70" font-size="20" font-weight="bold" fill="#c0392b">D</text>
+  <circle cx="230" cy="235" r="6" fill="#1f2937"/>
+  <circle cx="390" cy="137" r="6" fill="#1f2937"/>
+  <g font-size="16" fill="#1f2937">
+    <text x="82" y="240" text-anchor="end">P₁</text>
+    <text x="82" y="142" text-anchor="end">P₂</text>
+    <text x="230" y="340" text-anchor="middle">Q₁</text>
+    <text x="390" y="340" text-anchor="middle">Q₂</text>
+  </g>
+  <text x="110" y="80" font-size="16" fill="#1f2937">Higher price, more is bought</text>
+</svg>

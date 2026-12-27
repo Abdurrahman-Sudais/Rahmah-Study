@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g stroke="#ffffff" stroke-width="3">
+    <path d="M200 210 L200 60 A150 150 0 0 1 200 360 Z" fill="#0f7a4a"/>
+    <path d="M200 210 L200 360 A150 150 0 0 1 50 210 Z" fill="#2563eb"/>
+    <path d="M200 210 L50 210 A150 150 0 0 1 125 80.1 Z" fill="#b7791f"/>
+    <path d="M200 210 L125 80.1 A150 150 0 0 1 200 60 Z" fill="#c0392b"/>
+  </g>
+  <g font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <text x="275" y="216">180°</text>
+    <text x="148" y="285">90°</text>
+    <text x="112" y="172">60°</text>
+    <text x="172" y="112" font-size="15">30°</text>
+  </g>
+  <g font-size="17" fill="#1f2937">
+    <rect x="400" y="110" width="22" height="22" fill="#0f7a4a"/>
+    <text x="432" y="127">Food ₦30,000</text>
+    <rect x="400" y="160" width="22" height="22" fill="#2563eb"/>
+    <text x="432" y="177">Rent ₦15,000</text>
+    <rect x="400" y="210" width="22" height="22" fill="#b7791f"/>
+    <text x="432" y="227">Transport ₦10,000</text>
+    <rect x="400" y="260" width="22" height="22" fill="#c0392b"/>
+    <text x="432" y="277">Others ₦5,000</text>
+    <text x="400" y="330" fill="#6b7280" font-size="16">Total ₦60,000 = 360°</text>
+  </g>
+  <text x="320" y="32" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">A family's monthly spending</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 40 V350 H600"/>
+    <path d="M84 52 L90 40 L96 52"/>
+    <path d="M588 344 L600 350 L588 356"/>
+  </g>
+  <text x="26" y="200" font-size="18" fill="#1f2937" transform="rotate(-90 26 200)" text-anchor="middle">Price (₦)</text>
+  <text x="345" y="402" font-size="18" fill="#1f2937" text-anchor="middle">Quantity</text>
+  <rect x="282" y="138" width="166" height="24" fill="#fef3c7"/>
+  <text x="365" y="156" font-size="15" fill="#b7791f" text-anchor="middle">Surplus of 30</text>
+  <rect x="282" y="238" width="166" height="24" fill="#dbeafe"/>
+  <text x="365" y="256" font-size="15" fill="#2563eb" text-anchor="middle">Shortage of 30</text>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M90 200 H365 V350"/>
+    <path d="M90 150 H282"/>
+    <path d="M90 250 H282"/>
+  </g>
+  <path d="M180 88 L550 312" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M180 312 L550 88" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="558" y="320" font-size="20" font-weight="bold" fill="#0f7a4a">D</text>
+  <text x="558" y="90" font-size="20" font-weight="bold" fill="#2563eb">S</text>
+  <circle cx="365" cy="200" r="7" fill="#c0392b"/>
+  <text x="340" y="207" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="end">E</text>
+  <g font-size="16" fill="#1f2937" text-anchor="end">
+    <text x="82" y="155">400</text>
+    <text x="82" y="205">300</text>
+    <text x="82" y="255">200</text>
+  </g>
+  <text x="365" y="372" font-size="16" fill="#1f2937" text-anchor="middle">50</text>
+</svg>

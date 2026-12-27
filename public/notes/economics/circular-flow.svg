@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#0f7a4a"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2563eb"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#b7791f"/></marker>
+  </defs>
+  <rect x="30" y="160" width="170" height="90" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <text x="115" y="212" font-size="19" font-weight="bold" fill="#1f2937" text-anchor="middle">Households</text>
+  <rect x="440" y="160" width="170" height="90" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="525" y="212" font-size="19" font-weight="bold" fill="#1f2937" text-anchor="middle">Firms</text>
+  <!-- goods: firms to households (outer top, real flow) -->
+  <path d="M525 158 V55 H115 V150" stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="45" font-size="16" fill="#2563eb" text-anchor="middle">Goods and services</text>
+  <!-- spending: households to firms (inner top, money) -->
+  <path d="M160 158 V105 H480 V150" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#g)"/>
+  <text x="320" y="95" font-size="16" fill="#0f7a4a" text-anchor="middle">Spending on goods (₦)</text>
+  <!-- factor services: households to firms (inner bottom, real) -->
+  <path d="M160 252 V305 H480 V260" stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#b)"/>
+  <text x="320" y="296" font-size="16" fill="#2563eb" text-anchor="middle">Factor services (land, labour, capital)</text>
+  <!-- factor incomes: firms to households (outer bottom, money) -->
+  <path d="M525 252 V355 H115 V260" stroke="#0f7a4a" stroke-width="3" fill="none" marker-end="url(#g)"/>
+  <text x="320" y="378" font-size="16" fill="#0f7a4a" text-anchor="middle">Factor incomes: wages, rent, interest, profit (₦)</text>
+  <!-- leakages and injections -->
+  <rect x="245" y="160" width="150" height="38" rx="6" fill="#fde2e2"/>
+  <text x="320" y="185" font-size="15" fill="#c0392b" text-anchor="middle">Withdrawals: S, T, M</text>
+  <path d="M202 179 H238" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#r)"/>
+  <rect x="245" y="212" width="150" height="38" rx="6" fill="#fef3c7"/>
+  <text x="320" y="237" font-size="15" fill="#b7791f" text-anchor="middle">Injections: I, G, X</text>
+  <path d="M397 231 H433" stroke="#b7791f" stroke-width="3" fill="none" marker-end="url(#a)"/>
+  <text x="320" y="408" font-size="15" fill="#6b7280" text-anchor="middle">Green = money flows, blue = real flows</text>
+</svg>

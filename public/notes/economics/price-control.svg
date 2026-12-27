@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <text x="180" y="28" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Maximum price</text>
+  <text x="490" y="28" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Minimum price</text>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M60 50 V310 H300"/>
+    <path d="M370 50 V310 H615"/>
+  </g>
+  <text x="68" y="64" font-size="16" fill="#1f2937">Price</text>
+  <text x="378" y="64" font-size="16" fill="#1f2937">Price</text>
+  <text x="180" y="334" font-size="16" fill="#1f2937" text-anchor="middle">Quantity</text>
+  <text x="492" y="334" font-size="16" fill="#1f2937" text-anchor="middle">Quantity</text>
+  <!-- left -->
+  <rect x="128" y="240" width="104" height="26" fill="#dbeafe"/>
+  <text x="180" y="259" font-size="15" fill="#2563eb" text-anchor="middle">Shortage</text>
+  <path d="M80 80 L280 290" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M80 290 L280 80" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="270" y="306" font-size="18" font-weight="bold" fill="#0f7a4a">D</text>
+  <text x="284" y="84" font-size="18" font-weight="bold" fill="#2563eb">S</text>
+  <path d="M60 240 H300" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M60 185 H180" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+  <circle cx="180" cy="185" r="6" fill="#1f2937"/>
+  <text x="54" y="190" font-size="15" fill="#1f2937" text-anchor="end">Pe</text>
+  <text x="54" y="245" font-size="15" fill="#c0392b" text-anchor="end">Pmax</text>
+  <text x="180" y="365" font-size="15" fill="#6b7280" text-anchor="middle">Set below equilibrium</text>
+  <!-- right -->
+  <rect x="438" y="104" width="104" height="26" fill="#fef3c7"/>
+  <text x="490" y="123" font-size="15" fill="#b7791f" text-anchor="middle">Surplus</text>
+  <path d="M390 80 L590 290" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M390 290 L590 80" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="580" y="306" font-size="18" font-weight="bold" fill="#0f7a4a">D</text>
+  <text x="594" y="84" font-size="18" font-weight="bold" fill="#2563eb">S</text>
+  <path d="M370 130 H610" stroke="#c0392b" stroke-width="3" fill="none"/>
+  <path d="M370 185 H490" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none"/>
+  <circle cx="490" cy="185" r="6" fill="#1f2937"/>
+  <text x="364" y="190" font-size="15" fill="#1f2937" text-anchor="end">Pe</text>
+  <text x="364" y="135" font-size="15" fill="#c0392b" text-anchor="end">Pmin</text>
+  <text x="490" y="365" font-size="15" fill="#6b7280" text-anchor="middle">Set above equilibrium</text>
+</svg>

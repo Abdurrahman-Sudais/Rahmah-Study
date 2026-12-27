@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V330 H600"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M588 324 L600 330 L588 336"/>
+  </g>
+  <text x="100" y="40" font-size="17" fill="#1f2937">Amount</text>
+  <text x="345" y="385" font-size="18" fill="#1f2937" text-anchor="middle">Time (every 25 years)</text>
+  <polyline points="90,313 200,296 310,262 420,194 530,58" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <polyline points="90,313 200,296 310,279 420,262 530,245" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <circle cx="90" cy="313" r="5" fill="#c0392b"/><circle cx="90" cy="313" r="5" fill="#0f7a4a"/>
+  <text x="90" y="352" font-size="15" fill="#1f2937" text-anchor="middle">0</text>
+  <circle cx="200" cy="296" r="5" fill="#c0392b"/><circle cx="200" cy="296" r="5" fill="#0f7a4a"/>
+  <text x="200" y="352" font-size="15" fill="#1f2937" text-anchor="middle">25</text>
+  <circle cx="310" cy="262" r="5" fill="#c0392b"/><circle cx="310" cy="279" r="5" fill="#0f7a4a"/>
+  <text x="310" y="352" font-size="15" fill="#1f2937" text-anchor="middle">50</text>
+  <circle cx="420" cy="194" r="5" fill="#c0392b"/><circle cx="420" cy="262" r="5" fill="#0f7a4a"/>
+  <text x="420" y="352" font-size="15" fill="#1f2937" text-anchor="middle">75</text>
+  <circle cx="530" cy="58" r="5" fill="#c0392b"/><circle cx="530" cy="245" r="5" fill="#0f7a4a"/>
+  <text x="530" y="352" font-size="15" fill="#1f2937" text-anchor="middle">100</text>
+  <text x="518" y="64" font-size="16" font-weight="bold" fill="#c0392b" text-anchor="end">Population 1, 2, 4, 8, 16</text>
+  <text x="600" y="302" font-size="16" font-weight="bold" fill="#0f7a4a" text-anchor="end">Food 1, 2, 3, 4, 5</text>
+</svg>

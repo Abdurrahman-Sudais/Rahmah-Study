@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="480" fill="#ffffff"/>
+<g stroke="#1f2937" stroke-width="2.5" fill="none"><path d="M30 44 V194 H205"/></g>
+<text x="118" y="24" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Perfectly inelastic</text>
+<text x="118" y="219" font-size="15" fill="#6b7280" text-anchor="middle">PED = 0</text>
+<text x="24" y="58" font-size="15" fill="#1f2937" text-anchor="end">P</text>
+<text x="200" y="210" font-size="15" fill="#1f2937" text-anchor="end">Q</text>
+<path d="M118 54 V194" stroke="#c0392b" stroke-width="4" fill="none"/>
+<g stroke="#1f2937" stroke-width="2.5" fill="none"><path d="M240 44 V194 H415"/></g>
+<text x="328" y="24" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Perfectly elastic</text>
+<text x="328" y="219" font-size="15" fill="#6b7280" text-anchor="middle">PED = infinity</text>
+<text x="234" y="58" font-size="15" fill="#1f2937" text-anchor="end">P</text>
+<text x="410" y="210" font-size="15" fill="#1f2937" text-anchor="end">Q</text>
+<path d="M240 119 H405" stroke="#2563eb" stroke-width="4" fill="none"/>
+<g stroke="#1f2937" stroke-width="2.5" fill="none"><path d="M445 44 V194 H620"/></g>
+<text x="533" y="24" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Unitary</text>
+<text x="533" y="219" font-size="15" fill="#6b7280" text-anchor="middle">PED = 1</text>
+<text x="439" y="58" font-size="15" fill="#1f2937" text-anchor="end">P</text>
+<text x="615" y="210" font-size="15" fill="#1f2937" text-anchor="end">Q</text>
+<path d="M463 61 C463.7 65.0 465.3 77.2 467 85 C468.7 92.8 470.8 101.3 473 108 C475.2 114.7 477.2 119.5 480 125 C482.8 130.5 485.8 136.2 490 141 C494.2 145.8 499.2 150.2 505 154 C510.8 157.8 517.5 161.2 525 164 C532.5 166.8 540.8 169.0 550 171 C559.2 173.0 570.0 174.7 580 176 C590.0 177.3 605.0 178.5 610 179" stroke="#b7791f" stroke-width="4" fill="none"/>
+<g stroke="#1f2937" stroke-width="2.5" fill="none"><path d="M120 282 V432 H295"/></g>
+<text x="208" y="262" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Elastic</text>
+<text x="208" y="457" font-size="15" fill="#6b7280" text-anchor="middle">PED greater than 1</text>
+<text x="114" y="296" font-size="15" fill="#1f2937" text-anchor="end">P</text>
+<text x="290" y="448" font-size="15" fill="#1f2937" text-anchor="end">Q</text>
+<path d="M130 327 L285 387" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+<g stroke="#1f2937" stroke-width="2.5" fill="none"><path d="M350 282 V432 H525"/></g>
+<text x="438" y="262" font-size="16" font-weight="bold" fill="#1f2937" text-anchor="middle">Inelastic</text>
+<text x="438" y="457" font-size="15" fill="#6b7280" text-anchor="middle">PED less than 1</text>
+<text x="344" y="296" font-size="15" fill="#1f2937" text-anchor="end">P</text>
+<text x="520" y="448" font-size="15" fill="#1f2937" text-anchor="end">Q</text>
+<path d="M412 292 L458 427" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+</svg>

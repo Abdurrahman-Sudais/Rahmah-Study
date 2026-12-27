@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker></defs>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V350 H600"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M588 344 L600 350 L588 356"/>
+  </g>
+  <text x="100" y="40" font-size="17" fill="#1f2937">Naira per US dollar</text>
+  <text x="345" y="406" font-size="18" fill="#1f2937" text-anchor="middle">Quantity of US dollars</text>
+  <path d="M130 80 L450 320" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M230 80 L550 320" stroke="#0f7a4a" stroke-width="4" fill="none" stroke-dasharray="10 6"/>
+  <path d="M130 320 L530 70" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <text x="400" y="320" font-size="17" font-weight="bold" fill="#0f7a4a">D₁</text>
+  <text x="556" y="322" font-size="17" font-weight="bold" fill="#0f7a4a">D₂</text>
+  <text x="536" y="72" font-size="18" font-weight="bold" fill="#2563eb">S</text>
+  <g stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 5" fill="none">
+    <path d="M90 211 H304.5 V350"/>
+    <path d="M90 177 H359 V350"/>
+  </g>
+  <circle cx="304.5" cy="211" r="6" fill="#1f2937"/>
+  <circle cx="359" cy="177" r="6" fill="#1f2937"/>
+  <path d="M250 150 L300 150" stroke="#c0392b" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <text x="140" y="64" font-size="15" fill="#c0392b">More demand for dollars</text>
+  <text x="82" y="216" font-size="16" fill="#1f2937" text-anchor="end">e₁</text>
+  <text x="82" y="176" font-size="16" fill="#1f2937" text-anchor="end">e₂</text>
+  <text x="345" y="374" font-size="15" fill="#6b7280" text-anchor="middle">Higher naira price of the dollar: the naira has depreciated</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 40 V350 H600"/>
+    <path d="M84 52 L90 40 L96 52"/>
+    <path d="M588 344 L600 350 L588 356"/>
+  </g>
+  <text x="24" y="200" font-size="18" fill="#1f2937" transform="rotate(-90 24 200)" text-anchor="middle">Maize (tonnes)</text>
+  <text x="345" y="400" font-size="18" fill="#1f2937" text-anchor="middle">Cars</text>
+  <path d="M90 60 C109.6 64.8 168.3 74.5 208 89 C246.7 103.5 285.8 122.8 325 147 C364.2 171.2 403.3 200.2 442 234 C481.7 267.8 540.4 330.7 560 350" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <text x="470" y="190" font-size="20" font-weight="bold" fill="#0f7a4a">PPC</text>
+  <g fill="#1f2937">
+    <circle cx="90" cy="60" r="6"/>
+    <circle cx="208" cy="89" r="6"/>
+    <circle cx="325" cy="147" r="6"/>
+    <circle cx="442" cy="234" r="6"/>
+    <circle cx="560" cy="350" r="6"/>
+  </g>
+  <g font-size="17" font-weight="bold" fill="#1f2937">
+    <text x="100" y="50">A</text>
+    <text x="214" y="78">B</text>
+    <text x="332" y="136">C</text>
+    <text x="450" y="226">D</text>
+    <text x="566" y="338">E</text>
+  </g>
+  <circle cx="230" cy="250" r="7" fill="#c0392b"/>
+  <text x="244" y="256" font-size="16" fill="#c0392b">U: inside (idle resources)</text>
+  <circle cx="470" cy="100" r="7" fill="#2563eb"/>
+  <text x="400" y="80" font-size="16" fill="#2563eb">Z: outside (unattainable)</text>
+  <g font-size="15" fill="#6b7280" text-anchor="end">
+    <text x="82" y="65">100</text>
+    <text x="82" y="355">0</text>
+  </g>
+  <g font-size="15" fill="#6b7280" text-anchor="middle">
+    <text x="560" y="372">40</text>
+  </g>
+</svg>

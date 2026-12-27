@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g stroke="#1f2937" stroke-width="2.5" fill="none">
+    <path d="M90 30 V330 H600"/>
+    <path d="M84 42 L90 30 L96 42"/>
+    <path d="M588 324 L600 330 L588 336"/>
+  </g>
+  <text x="100" y="40" font-size="17" fill="#1f2937">Tax rate (% of income)</text>
+  <text x="345" y="372" font-size="18" fill="#1f2937" text-anchor="middle">Income</text>
+  <path d="M110 260 C250 230 400 150 560 70" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <path d="M110 190 H560" stroke="#2563eb" stroke-width="4" fill="none"/>
+  <path d="M110 110 C250 160 400 230 560 270" stroke="#c0392b" stroke-width="4" fill="none"/>
+  <text x="555" y="62" font-size="17" font-weight="bold" fill="#0f7a4a" text-anchor="end">Progressive</text>
+  <text x="560" y="180" font-size="17" font-weight="bold" fill="#2563eb" text-anchor="end">Proportional</text>
+  <text x="560" y="295" font-size="17" font-weight="bold" fill="#c0392b" text-anchor="end">Regressive</text>
+</svg>

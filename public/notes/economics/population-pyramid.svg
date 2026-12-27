@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <text x="200" y="32" font-size="18" font-weight="bold" fill="#2563eb" text-anchor="middle">Males</text>
+  <text x="440" y="32" font-size="18" font-weight="bold" fill="#c0392b" text-anchor="middle">Females</text>
+  <rect x="278" y="50" width="12" height="32" fill="#2563eb"/>
+  <rect x="350" y="50" width="10" height="32" fill="#c0392b"/>
+  <text x="320" y="72" font-size="15" fill="#1f2937" text-anchor="middle">70+</text>
+  <rect x="268" y="86" width="22" height="32" fill="#2563eb"/>
+  <rect x="350" y="86" width="20" height="32" fill="#c0392b"/>
+  <text x="320" y="108" font-size="15" fill="#1f2937" text-anchor="middle">60-69</text>
+  <rect x="254" y="122" width="36" height="32" fill="#2563eb"/>
+  <rect x="350" y="122" width="34" height="32" fill="#c0392b"/>
+  <text x="320" y="144" font-size="15" fill="#1f2937" text-anchor="middle">50-59</text>
+  <rect x="235" y="158" width="55" height="32" fill="#2563eb"/>
+  <rect x="350" y="158" width="53" height="32" fill="#c0392b"/>
+  <text x="320" y="180" font-size="15" fill="#1f2937" text-anchor="middle">40-49</text>
+  <rect x="210" y="194" width="80" height="32" fill="#2563eb"/>
+  <rect x="350" y="194" width="78" height="32" fill="#c0392b"/>
+  <text x="320" y="216" font-size="15" fill="#1f2937" text-anchor="middle">30-39</text>
+  <rect x="180" y="230" width="110" height="32" fill="#2563eb"/>
+  <rect x="350" y="230" width="108" height="32" fill="#c0392b"/>
+  <text x="320" y="252" font-size="15" fill="#1f2937" text-anchor="middle">20-29</text>
+  <rect x="150" y="266" width="140" height="32" fill="#2563eb"/>
+  <rect x="350" y="266" width="138" height="32" fill="#c0392b"/>
+  <text x="320" y="288" font-size="15" fill="#1f2937" text-anchor="middle">10-19</text>
+  <rect x="125" y="302" width="165" height="32" fill="#2563eb"/>
+  <rect x="350" y="302" width="163" height="32" fill="#c0392b"/>
+  <text x="320" y="324" font-size="15" fill="#1f2937" text-anchor="middle">0-9</text>
+  <text x="320" y="362" font-size="15" fill="#6b7280" text-anchor="middle">Age groups in years. Broad base: many children, high birth rate.</text>
+  <text x="320" y="384" font-size="15" fill="#6b7280" text-anchor="middle">Narrow top: few old people, short life expectancy.</text>
+</svg>

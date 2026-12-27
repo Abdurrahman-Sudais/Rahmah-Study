@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f2937"/></marker></defs>
+  <text x="320" y="30" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">From oil well to filling station</text>
+  <rect x="20" y="60" width="180" height="230" rx="10" fill="#fef3c7" stroke="#b7791f" stroke-width="2.5"/>
+  <rect x="230" y="60" width="180" height="230" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <rect x="440" y="60" width="180" height="230" rx="10" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <text x="110" y="92" font-size="19" font-weight="bold" fill="#b7791f" text-anchor="middle">Upstream</text>
+  <text x="320" y="92" font-size="19" font-weight="bold" fill="#2563eb" text-anchor="middle">Midstream</text>
+  <text x="530" y="92" font-size="19" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Downstream</text>
+  <g font-size="16" fill="#1f2937" text-anchor="middle">
+    <text x="110" y="135">Exploration</text>
+    <text x="110" y="165">(searching for oil)</text>
+    <text x="110" y="205">Drilling</text>
+    <text x="110" y="245">Production of</text>
+    <text x="110" y="268">crude oil and gas</text>
+    <text x="320" y="135">Pipelines</text>
+    <text x="320" y="175">Tankers and</text>
+    <text x="320" y="198">barges</text>
+    <text x="320" y="238">Storage depots</text>
+    <text x="320" y="268">and terminals</text>
+    <text x="530" y="135">Refining into</text>
+    <text x="530" y="158">petrol, diesel,</text>
+    <text x="530" y="181">kerosene, gas</text>
+    <text x="530" y="221">Distribution and</text>
+    <text x="530" y="244">marketing to</text>
+    <text x="530" y="267">filling stations</text>
+  </g>
+  <path d="M202 175 H224" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <path d="M412 175 H434" stroke="#1f2937" stroke-width="3" fill="none" marker-end="url(#m)"/>
+  <text x="320" y="330" font-size="15" fill="#6b7280" text-anchor="middle">Crude oil flows from left to right until it reaches the consumer</text>
+</svg>

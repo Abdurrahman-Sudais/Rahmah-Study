@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <g stroke="#6b7280" stroke-width="2.5" fill="none">
+    <path d="M320 74 V96 H170 V118"/>
+    <path d="M320 96 H470 V118"/>
+    <path d="M170 172 V194 H95 V216"/>
+    <path d="M170 194 H290 V216"/>
+    <path d="M95 270 V292 H60 V314"/>
+    <path d="M95 292 H178 V314"/>
+  </g>
+  <rect x="200" y="22" width="240" height="52" rx="8" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+  <text x="320" y="54" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">Total population</text>
+  <rect x="70" y="118" width="200" height="54" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="170" y="142" font-size="16" fill="#1f2937" text-anchor="middle">Working age</text>
+  <text x="170" y="162" font-size="16" fill="#1f2937" text-anchor="middle">(about 15 to 64)</text>
+  <rect x="360" y="118" width="220" height="54" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="470" y="142" font-size="16" fill="#1f2937" text-anchor="middle">Children and</text>
+  <text x="470" y="162" font-size="16" fill="#1f2937" text-anchor="middle">the aged</text>
+  <rect x="10" y="216" width="170" height="54" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2.5"/>
+  <text x="95" y="240" font-size="16" font-weight="bold" fill="#0f7a4a" text-anchor="middle">Labour force</text>
+  <text x="95" y="260" font-size="15" fill="#1f2937" text-anchor="middle">in work or seeking it</text>
+  <rect x="190" y="216" width="200" height="54" rx="8" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="290" y="240" font-size="15" fill="#1f2937" text-anchor="middle">Not in labour force:</text>
+  <text x="290" y="260" font-size="15" fill="#1f2937" text-anchor="middle">students, homemakers</text>
+  <rect x="10" y="314" width="100" height="44" rx="8" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <text x="60" y="342" font-size="16" fill="#1f2937" text-anchor="middle">Employed</text>
+
+  <rect x="118" y="314" width="120" height="44" rx="8" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <text x="178" y="342" font-size="16" fill="#c0392b" text-anchor="middle">Unemployed</text>
+  <text x="420" y="320" font-size="16" fill="#1f2937" text-anchor="middle">Unemployment rate =</text>
+  <text x="420" y="344" font-size="16" fill="#1f2937" text-anchor="middle">unemployed ÷ labour force × 100</text>
+</svg>

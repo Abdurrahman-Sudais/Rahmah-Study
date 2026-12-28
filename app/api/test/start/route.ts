@@ -47,7 +47,7 @@ export async function POST(req: Request) {
   const inTopic = topic && new Set(questionsInTopic(topic.subject, topic.order))
   const pool = inTopic ? (bank as BankItem[]).filter((q) => inTopic.has(q.id)) : (bank as BankItem[])
   if (!pool.length) return NextResponse.json({ error: 'There are no questions for that topic yet.' }, { status: 404 })
-  const ids = selectQuestions(pool, { subjects, count, shuffle: body.shuffle !== false, perSubject: mock ? mockCounts(subjects) : undefined })
+  const ids = selectQuestions(pool, { subjects, count, shuffle: body.shuffle !== false, perSubject: mock ? mockCounts(subjects) : undefined, sections: mock })
   // Note: `answer` is deliberately not selected.
   const { data: rows, error: qErr } = await admin.from('questions').select('id, subject, source, question, options').in('id', ids)
   if (qErr || !rows) return NextResponse.json({ error: 'Could not load questions.' }, { status: 500 })

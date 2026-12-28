@@ -41,6 +41,8 @@ export interface SelectOptions {
   shuffle: boolean
   /** Exact number per subject (the JAMB mock); overrides the even split. */
   perSubject?: Partial<Record<Subject, number>>
+  /** JAMB style: one block per subject, English first, shuffled inside each block. */
+  sections?: boolean
   rng?: Rng
 }
 
@@ -89,6 +91,10 @@ export function selectQuestions(bank: readonly BankItem[], opts: SelectOptions):
     if (!progressed) break
   }
 
+  if (opts.sections) {
+    const order = [...subjects.filter((s) => s === 'english'), ...subjects.filter((s) => s !== 'english')]
+    return order.flatMap((s) => (opts.shuffle ? shuffle(picked.get(s)!, rng) : picked.get(s)!)).map((q) => q.id)
+  }
   if (opts.shuffle) return shuffle(subjects.flatMap((s) => picked.get(s)!), rng).map((q) => q.id)
   return subjects.flatMap((s) => picked.get(s)!.sort((a, b) => bankIndex.get(a.id)! - bankIndex.get(b.id)!)).map((q) => q.id)
 }

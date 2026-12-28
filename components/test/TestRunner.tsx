@@ -15,6 +15,10 @@ import { CHOICES, orderSubjects, SUBJECT_LABEL, type Choice } from '@/lib/types'
 import { loadBank, markOffline, newLocalId, saveResult, syncResults } from '@/lib/offline'
 import { useSwipe } from '@/lib/use-swipe'
 import { QuestionImage } from '@/components/test/QuestionImage'
+import { Calculator, type CalculatorHandle } from './Calculator'
+import { cx } from '@/lib/cx'
+import { MOCK_TOTAL } from '@/lib/mock'
+import type { Subject } from '@/lib/types'
 
 type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
 
@@ -33,6 +37,9 @@ export function TestRunner({ name }: { name: string }) {
   const [reachable, setReachable] = useState(false) // online, but the server didn't answer
   const testRef = useRef<StoredTest | null>(null)
   testRef.current = test
+  const calcRef = useRef<CalculatorHandle>(null)
+  // Where she was in each subject, so a tab takes her back there (as on the JAMB CBT).
+  const lastInSection = useRef(new Map<Subject, number>())
 
   const update = useCallback((fn: (t: StoredTest) => StoredTest) => {
     setTest((prev) => (prev ? fn(prev) : prev))
@@ -141,8 +148,8 @@ export function TestRunner({ name }: { name: string }) {
     const onPop = () => {
       if (leavingRef.current || submittingRef.current) return
       window.history.pushState({ testGuard: true }, '')
-      // Back while a diagram is open full screen just closes the diagram.
-      const zoom = document.querySelector<HTMLDialogElement>('dialog[data-zoom][open]')
+      // Back while a diagram is open full screen, or the calculator is open, just closes it.
+      const zoom = document.querySelector<HTMLDialogElement>('dialog[data-zoom][open], dialog[data-calc][open]')
       if (zoom) return zoom.close()
       dialogRef.current?.close()
       if (!leaveRef.current?.open) leaveRef.current?.showModal()
@@ -184,7 +191,7 @@ export function TestRunner({ name }: { name: string }) {
   // Keyboard shortcuts: A–D choose, N/P next/previous, S submit.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (phase !== 'running' || e.metaKey || e.ctrlKey || e.altKey || dialogRef.current?.open) return
+      if (phase !== 'running' || e.metaKey || e.ctrlKey || e.altKey || dialogRef.current?.open || document.querySelector('dialog[data-calc][open]')) return
       const el = e.target as HTMLElement
       if (el.closest('input, textarea, select, [contenteditable="true"]')) return
       const k = e.key.toUpperCase()
@@ -206,6 +213,12 @@ export function TestRunner({ name }: { name: string }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [phase, choose, goTo, openSubmit])
 
+  // A mock comes as one block per subject (English first): shown as subject tabs, each numbered from 1.
+  const sections = useMemo(() => (test ? sectionsOf(test.questions.map((q) => q.subject)) : null), [test?.questions])
+  useEffect(() => {
+    if (test && sections) lastInSection.current.set(test.questions[test.current].subject, test.current)
+  }, [test, sections])
+
   const states = useMemo<CellState[]>(
     () => test?.questions.map((q, i) => (i === test.current ? 'current' : test.answers[q.id] ? 'answered' : 'unanswered')) ?? [],
     [test],
@@ -225,6 +238,8 @@ export function TestRunner({ name }: { name: string }) {
   const blank = total - answered
   const chosen = test.answers[q.id]
   const isLast = test.current === total - 1
+  const section = sections?.find((x) => test.current >= x.start && test.current < x.end) ?? null
+  const done = (from: number, to: number) => test.questions.slice(from, to).filter((x) => test.answers[x.id]).length
 
   return (
     <div className="min-h-dvh">
@@ -235,9 +250,18 @@ export function TestRunner({ name }: { name: string }) {
           </div>
           <div className="flex min-w-0 flex-col lg:items-center">
             <span className="truncate text-body font-semibold">{storedTestLabel(test)}</span>
-            <span className="truncate text-caption text-muted">{test.subject === 'mix' ? `${SUBJECT_LABEL[q.subject]} section` : 'Timed practice'}</span>
+            <span className="truncate text-caption text-muted">{sections && total === MOCK_TOTAL ? 'JAMB mock' : test.subject === 'mix' ? `${SUBJECT_LABEL[q.subject]} section` : 'Timed practice'}</span>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              onClick={() => calcRef.current?.toggle()}
+              aria-label="Calculator"
+              title="Calculator"
+              className="grid size-11 shrink-0 place-items-center rounded-md border border-border text-ink hover:bg-subtle"
+            >
+              <Icon name="calculator" size={20} />
+            </button>
             <Clock clientStartedAt={test.clientStartedAt} limitS={test.limitS} running={phase === 'running'} onTimeUp={timeUp} onAnnounce={setAnnounce} />
             <Button variant="primary" onClick={openSubmit} aria-keyshortcuts="S">
               Submit
@@ -254,6 +278,33 @@ export function TestRunner({ name }: { name: string }) {
         >
           <div className="h-full bg-primary transition-[width]" style={{ width: `${(answered / total) * 100}%` }} />
         </div>
+        {sections && (
+          <nav aria-label="Subjects" className="mx-auto max-w-[1440px] overflow-x-auto px-4 lg:px-10">
+            <ul className="flex gap-1">
+              {sections.map((x) => {
+                const on = x === section
+                return (
+                  <li key={x.subject} className="shrink-0">
+                    <button
+                      type="button"
+                      aria-current={on ? 'true' : undefined}
+                      onClick={() => goTo(lastInSection.current.get(x.subject) ?? x.start)}
+                      className={cx(
+                        'flex min-h-11 flex-col items-start justify-center border-b-[3px] px-3 py-1 text-left',
+                        on ? 'border-primary text-primary' : 'border-transparent text-muted hover:text-ink',
+                      )}
+                    >
+                      <span className="text-label font-semibold">{SUBJECT_LABEL[x.subject]}</span>
+                      <span className="text-caption tabular">
+                        {done(x.start, x.end)}/{x.end - x.start}
+                      </span>
+                    </button>
+                  </li>
+                )
+              })}
+            </ul>
+          </nav>
+        )}
       </header>
 
       <p className="sr-only" aria-live="polite">
@@ -305,7 +356,7 @@ export function TestRunner({ name }: { name: string }) {
             <div className="flex items-center justify-between gap-2">
               <SourceTag source={q.source} />
               <h2 id="q-heading" ref={headingRef} tabIndex={-1} className="text-label text-muted outline-none">
-                Question {test.current + 1} of {total}
+                {section ? `${SUBJECT_LABEL[section.subject]}: question ${test.current - section.start + 1} of ${section.end - section.start}` : `Question ${test.current + 1} of ${total}`}
               </h2>
             </div>
             <p className="whitespace-pre-line text-body-lg text-ink lg:text-h3 lg:font-normal">{q.question}</p>
@@ -340,11 +391,11 @@ export function TestRunner({ name }: { name: string }) {
 
         <aside className="flex flex-col gap-4 lg:sticky lg:top-24 lg:self-start">
           <QuestionGrid
-            states={states}
-            current={test.current}
-            onJump={goTo}
-            title="All questions"
-            summary={`${answered} answered · ${blank} left`}
+            states={section ? states.slice(section.start, section.end) : states}
+            current={section ? test.current - section.start : test.current}
+            onJump={section ? (i) => goTo(section.start + i) : goTo}
+            title={section ? `${SUBJECT_LABEL[section.subject]} questions` : 'All questions'}
+            summary={section ? `${done(section.start, section.end)} answered · ${section.end - section.start - done(section.start, section.end)} left` : `${answered} answered · ${blank} left`}
             legend={[
               { state: 'answered', label: 'Answered' },
               { state: 'unanswered', label: 'Not answered' },
@@ -410,6 +461,8 @@ export function TestRunner({ name }: { name: string }) {
         </div>
       </dialog>
 
+      <Calculator ref={calcRef} />
+
       {phase === 'submitting' && (
         <div className="fixed inset-0 z-30 grid place-items-center bg-bg/80 p-6" role="status" aria-live="assertive">
           <p className="rounded-md border border-border bg-surface px-6 py-4 text-body">{timeUpRef.current ? 'Time’s up. Marking your answers…' : 'Marking your answers…'}</p>
@@ -457,4 +510,14 @@ const Clock = memo(function Clock({
 
 function Kbd({ children }: { children: React.ReactNode }) {
   return <kbd className="rounded-[4px] border border-border bg-subtle px-1.5 py-0.5 font-sans text-caption text-ink">{children}</kbd>
+}
+
+/** Subject blocks, if every subject's questions sit together and there are two or more subjects; otherwise null. */
+function sectionsOf(subjects: Subject[]): { subject: Subject; start: number; end: number }[] | null {
+  const out: { subject: Subject; start: number; end: number }[] = []
+  subjects.forEach((s, i) => {
+    if (out.at(-1)?.subject === s) out.at(-1)!.end = i + 1
+    else out.push({ subject: s, start: i, end: i + 1 })
+  })
+  return out.length > 1 && new Set(subjects).size === out.length ? out : null
 }

@@ -20,6 +20,14 @@ describe('JAMB mock', () => {
     expect(ids.filter((id) => id.startsWith('english')).length).toBe(60)
     expect(ids.filter((id) => id.startsWith('physics')).length).toBe(40)
   })
+  it('puts a mock in JAMB sections: English first, one block per subject', () => {
+    const bank: BankItem[] = subjects.flatMap((s) => Array.from({ length: 100 }, (_, i) => ({ id: `${s}-${i}`, subject: s })))
+    const ids = selectQuestions(bank, { subjects, count: MOCK_TOTAL, shuffle: true, perSubject: mockCounts(subjects), sections: true, rng: mulberry32(2) })
+    const blocks = ids.map((id) => id.split('-')[0]).filter((s, i, a) => s !== a[i - 1])
+    expect(blocks).toEqual(['english', 'biology', 'physics', 'chemistry'])
+    expect(ids.slice(0, 60).map((id) => Number(id.split('-')[1]))).not.toEqual([...ids.slice(0, 60).map((id) => Number(id.split('-')[1]))].sort((a, b) => a - b))
+  })
+
   it('scores out of 400 and recognises a saved mock', () => {
     const by = { english: { total: 60, correct: 45 }, biology: { total: 40, correct: 30 }, physics: { total: 40, correct: 20 }, chemistry: { total: 40, correct: 40 } }
     expect(utmeScore(by).total).toBe(75 + 75 + 50 + 100)

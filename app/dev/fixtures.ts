@@ -36,6 +36,26 @@ export function testFixture() {
   }
 }
 
+/** A JAMB mock in sections: English first, then three subjects, some answered. */
+export function mockTestFixture() {
+  const subjects: Subject[] = ['english', 'biology', 'physics', 'chemistry']
+  const qs = subjects.flatMap((s) => bank[s].slice(0, s === 'english' ? 20 : 12).map((q) => ({ ...q, subject: s })))
+  const answers: Record<string, Choice> = {}
+  qs.forEach((q, i) => {
+    if (i < 14 || (i >= 20 && i < 25)) answers[q.id] = q.answer
+  })
+  return {
+    token: 'preview',
+    subject: 'mix' as const,
+    subjects,
+    questions: qs.map(({ answer: _a, ...q }) => q as PublicQuestion),
+    limitS: 7200,
+    clientStartedAt: Date.now() - 41 * 60 * 1000,
+    answers,
+    current: 22,
+  }
+}
+
 export async function reviewFixture(): Promise<ReviewItem[]> {
   const wrong = new Set([3, 7, 12, 18, 25, 29, 33])
   const skipped = new Set([36, 39])

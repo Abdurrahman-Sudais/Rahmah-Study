@@ -12,7 +12,7 @@ import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
 import { NOVEL, StudyHome, SubjectNotes, TopicNotes, subjectShelf } from '@/components/study/StudyViews'
 import { getNotes, getNovelNotes } from '@/lib/notes'
-import { diagramReviewFixture, diagramTestFixture, PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, TODAY } from '../fixtures'
+import { diagramReviewFixture, diagramTestFixture, PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, mockTestFixture, TODAY } from '../fixtures'
 import { lastSevenDays } from '@/lib/streak'
 import { AdminShell } from '@/components/admin/AdminShell'
 import { AdminOverview, AttemptDetail, StudentDetail } from '@/components/admin/AdminViews'
@@ -95,6 +95,10 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
       )
     case 'test':
       return <PreviewTest fixture={testFixture()} />
+    case 'test-mock':
+      return <PreviewTest fixture={mockTestFixture()} />
+    case 'test-calc':
+      return <PreviewTest fixture={mockTestFixture()} calculator />
     case 'results':
       return (
         <Shell>

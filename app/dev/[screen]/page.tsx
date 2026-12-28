@@ -12,7 +12,7 @@ import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
 import { NOVEL, StudyHome, SubjectNotes, TopicNotes, subjectShelf } from '@/components/study/StudyViews'
 import { getNotes, getNovelNotes } from '@/lib/notes'
-import { diagramReviewFixture, diagramTestFixture, PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, mockTestFixture, passageTestFixture, TODAY } from '../fixtures'
+import { diagramReviewFixture, diagramTestFixture, PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, mockTestFixture, passageTestFixture, mathTestFixture, mathReviewFixture, TODAY } from '../fixtures'
 import { SharePreview } from './SharePreview'
 import { lastSevenDays } from '@/lib/streak'
 import { AdminShell } from '@/components/admin/AdminShell'
@@ -108,6 +108,10 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
       )
     case 'test-passage':
       return <PreviewTest fixture={passageTestFixture()} />
+    case 'review-math':
+      return <ReviewRunner attemptId="r1" label="Maths and physics" items={await mathReviewFixture()} correct={0} when="8 Dec" />
+    case 'test-math':
+      return <PreviewTest fixture={mathTestFixture()} />
     case 'test-cloze':
       return <PreviewTest fixture={passageTestFixture(true)} />
     case 'share-card':

@@ -149,3 +149,28 @@ export function passageTestFixture(cloze = false) {
     : { ...q, subject: 'english', source: 'Practice', question: 'The neighbours laughed at first because they', options: { A: 'thought solar power was not useful', B: 'disliked the shop owners', C: 'preferred colder drinks', D: 'could not afford fuel' }, passage }
   return t
 }
+
+/** A maths question written in LaTeX, on the test screen. */
+export function mathTestFixture() {
+  const t = testFixture()
+  const q = t.questions[t.current]
+  t.questions[t.current] = {
+    ...q,
+    subject: 'mathematics',
+    source: 'JAMB 2019',
+    question: 'Simplify \\(\\dfrac{\\sqrt{2}+\\sqrt{3}}{\\sqrt{2}-\\sqrt{3}}\\) and find \\(x\\) if \\(27^{x+2} \\div 9^{x+1} = 3^{2x}\\).',
+    options: { A: '\\(-5-2\\sqrt{6}\\)', B: '\\(-5+3\\sqrt{2}\\)', C: '\\(5-2\\sqrt{3}\\)', D: '\\(\\dfrac{5}{2}+2\\sqrt{6}\\)' },
+  }
+  return t
+}
+
+/** Review of a few maths and physics questions, each answered wrongly, so the worked explanations show. */
+export async function mathReviewFixture(): Promise<ReviewItem[]> {
+  const all = questions as unknown as Record<string, (Raw & { id: string; source: string })[]>
+  const pick = ['math-011', 'math-021', 'phy-168'].map((id) => [...all.mathematics, ...all.physics].find((q) => q.id === id)!)
+  const explained = await explanationsFor(pick.map((q) => q.id))
+  return pick.map((q) => {
+    const chosen = (['A', 'B', 'C', 'D'] as Choice[]).find((c) => c !== q.answer)!
+    return { id: q.id, subject: (q.id.startsWith('phy') ? 'physics' : 'mathematics') as Subject, source: q.source, question: q.question, options: q.options, answer: q.answer as Choice, chosen, explanation: explained[q.id] }
+  })
+}

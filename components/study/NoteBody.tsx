@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from 'react'
 import { parseInline, type Block, type CalloutKind, type Inline } from '@/lib/note-markup'
+import { MathText } from '@/components/MathText'
 import { ZoomImage } from '@/components/ui/ZoomImage'
 
 const inline = (nodes: Inline[]): ReactNode =>
@@ -11,7 +12,8 @@ const inline = (nodes: Inline[]): ReactNode =>
     if (n.type === 'u') return <u key={i} className="font-semibold decoration-2 underline-offset-4">{kids}</u>
     return <em key={i}>{kids}</em>
   })
-const Text = ({ children }: { children: string }) => <>{inline(parseInline(children))}</>
+// Maths between \( \) or \[ \] is rendered by KaTeX; the words around it keep their bold and italic markup.
+const Text = ({ children }: { children: string }) => <MathText text={children} renderText={(s) => inline(parseInline(s))} />
 
 export const sectionId = (n: number) => `section-${n}`
 

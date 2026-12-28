@@ -11,6 +11,7 @@ import { CHOICES, isSubject, SUBJECT_LABEL, type Choice, type Subject } from '@/
 import { PassageBox } from '@/components/test/PassageBox'
 import { gapNumber } from '@/lib/passage-order'
 import { passageOf } from '@/lib/passages'
+import { MathText } from '@/components/MathText'
 import { QuestionImage } from '@/components/test/QuestionImage'
 
 export const metadata: Metadata = { title: 'Saved' }
@@ -87,18 +88,18 @@ export default async function SavedPage() {
                 <BookmarkStar item={`q:${q.id}`} />
               </div>
               {passageOf(q.id) && <PassageBox passage={passageOf(q.id)!} gap={gapNumber(q.question)} defaultOpen={false} />}
-              <p className="whitespace-pre-line text-body">{q.question}</p>
+              <p className="whitespace-pre-line text-body"><MathText text={q.question} /></p>
               <QuestionImage id={q.id} />
               <ul className="flex flex-col gap-1">
                 {CHOICES.map((c) => (
                   <li key={c} className={c === q.answer ? 'flex gap-2 rounded-sm bg-mint px-2 py-1 font-semibold text-ink' : 'flex gap-2 px-2 py-1 text-muted'}>
                     <span className="w-5 shrink-0">{c}.</span>
-                    <span className="min-w-0">{q.options[c]}</span>
+                    <span className="min-w-0"><MathText text={q.options[c]} /></span>
                     {c === q.answer && <Icon name="check" size={18} className="ml-auto shrink-0 text-primary" />}
                   </li>
                 ))}
               </ul>
-              {explained[q.id] && <p className="whitespace-pre-line text-small text-ink">{explained[q.id].why}</p>}
+              {explained[q.id] && <p className="whitespace-pre-line text-small text-ink"><MathText text={explained[q.id].why} /></p>}
             </article>
           ))}
         </section>

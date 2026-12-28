@@ -238,3 +238,11 @@ label,
 dd {
   overflow-wrap: anywhere;
 }
+
+/* KaTeX maths (questions, explanations, notes): a touch larger than the text around it. */
+.katex {
+  font-size: 1.08em;
+}
+.katex-display {
+  margin: 0.25em 0;
+}

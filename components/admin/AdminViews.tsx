@@ -11,6 +11,7 @@ import { formatDuration } from '@/lib/messages'
 import { percent } from '@/lib/scoring'
 import { CHOICES } from '@/lib/types'
 import { cx } from '@/lib/cx'
+import { MathText } from '@/components/MathText'
 import { QuestionImage } from '@/components/test/QuestionImage'
 
 const TZ = 'Africa/Lagos'
@@ -371,7 +372,7 @@ export function AttemptDetail({ a, who, questions }: { a: AdminAttempt; who: { i
                     {q.isCorrect ? 'Right' : q.chosen ? 'Wrong' : 'Skipped'}
                   </span>
                 </div>
-                <p className="text-body">{q.question}</p>
+                <p className="text-body"><MathText text={q.question} /></p>
                 <QuestionImage id={q.id} />
                 <ul className="grid gap-1 sm:grid-cols-2">
                   {CHOICES.map((c) => {
@@ -386,7 +387,7 @@ export function AttemptDetail({ a, who, questions }: { a: AdminAttempt; who: { i
                         )}
                       >
                         <span className="font-semibold">{c}.</span>
-                        <span className="flex-1">{q.options[c]}</span>
+                        <span className="flex-1"><MathText text={q.options[c]} /></span>
                         {isAnswer && <span className="text-caption text-primary">{c === q.chosen ? 'Their answer ✓' : 'Correct'}</span>}
                         {isWrongPick && <span className="text-caption text-wrong">Their answer</span>}
                       </li>

@@ -14,6 +14,8 @@ import { useSwipe } from '@/lib/use-swipe'
 import { CHOICES, SUBJECT_LABEL, type Choice, type Explanation, type Subject, type TestSubject } from '@/lib/types'
 import { PassageBox } from '@/components/test/PassageBox'
 import { gapNumber, type Passage } from '@/lib/passage-order'
+import { MathText } from '@/components/MathText'
+import { whySteps } from '@/lib/why-steps'
 import { QuestionImage } from '@/components/test/QuestionImage'
 
 export interface ReviewItem {
@@ -130,7 +132,7 @@ export function ReviewRunner({ attemptId, label, items, correct, when, backHref 
                     <BookmarkStar item={questionItem(item.id)} />
                   </div>
                 </div>
-                <p className="whitespace-pre-line text-body-lg lg:text-h3 lg:font-normal">{item.question}</p>
+                <p className="whitespace-pre-line text-body-lg lg:text-h3 lg:font-normal"><MathText text={item.question} /></p>
                 <QuestionImage id={item.id} />
               </article>
               <div key={`o-${item.id}`} className="flex flex-col gap-3 animate-slide-in [animation-delay:50ms]" aria-label="Options">
@@ -197,7 +199,7 @@ function Feedback({ item }: { item: ReviewItem }) {
           {item.chosen && !right && ex[item.chosen] && (
             <div className="flex flex-col gap-1.5 rounded-md bg-wrong-tint p-4">
               <h3 className="text-label text-wrong">Why {item.chosen} is wrong</h3>
-              <p className="text-body leading-relaxed">{ex[item.chosen]}</p>
+              <p className="text-body leading-relaxed"><MathText text={ex[item.chosen]!} /></p>
             </div>
           )}
           {others.length > 0 && (
@@ -207,7 +209,7 @@ function Feedback({ item }: { item: ReviewItem }) {
                 {others.map((c) => (
                   <li key={c} className="flex gap-3 text-body">
                     <span className="grid size-6 shrink-0 place-items-center rounded-full bg-subtle text-caption font-semibold">{c}</span>
-                    <span className="leading-relaxed text-muted">{ex[c]}</span>
+                    <span className="leading-relaxed text-muted"><MathText text={ex[c]!} /></span>
                   </li>
                 ))}
               </ul>
@@ -219,17 +221,9 @@ function Feedback({ item }: { item: ReviewItem }) {
   )
 }
 /** Maths and physics working shows as numbered steps (one per line, or one per sentence); everything else as a paragraph. */
-export function whySteps(text: string, worked: boolean): string[] {
-  const lines = text.split('\n').map((l) => l.trim()).filter(Boolean)
-  if (lines.length > 1) return lines
-  if (!worked) return [text]
-  // Split after a full stop followed by a capital, a digit or a bracket; keeps decimals like 0.5 together.
-  return text.split(/(?<=[.!?])\s+(?=[A-Z0-9(√∴])/).map((l) => l.trim()).filter(Boolean)
-}
-
 function Why({ text, worked }: { text: string; worked: boolean }) {
   const steps = whySteps(text, worked)
-  if (steps.length < 2) return <p className="text-body leading-relaxed">{text}</p>
+  if (steps.length < 2) return <p className="text-body leading-relaxed"><MathText text={text} /></p>
   return (
     <ol className="flex flex-col gap-2">
       {steps.map((s, i) => (
@@ -237,7 +231,7 @@ function Why({ text, worked }: { text: string; worked: boolean }) {
           <span className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-mint text-caption font-semibold text-primary" aria-hidden="true">
             {i + 1}
           </span>
-          <span className="min-w-0">{s}</span>
+          <span className="min-w-0"><MathText text={s} /></span>
         </li>
       ))}
     </ol>

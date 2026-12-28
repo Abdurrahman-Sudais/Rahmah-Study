@@ -2,6 +2,7 @@
 // This is an alternative to `npm run seed`: it needs no secret key on your machine. Safe to re-run (upserts by id).
 // Usage: npm run seed:sql            (every subject → supabase/seed.sql)
 //        npm run seed:sql -- more    (only the subjects added in migration 0011 → supabase/seed-more-subjects.sql)
+//        npm run seed:sql -- only=mathematics,physics   (just those subjects → supabase/seed-mathematics-physics.sql)
 //        npm run seed:sql -- passages (only the English comprehension and cloze questions, ids eng-p… → supabase/seed-passages.sql)
 //        npm run seed:sql -- irs     (only the IRS practice questions → supabase/seed-irs.sql, after migration 0013)
 //        npm run seed:sql -- images  (questions with a picture, plus the picture-import batch, ids 701 up → supabase/seed-image-questions.sql)
@@ -17,8 +18,9 @@ const onlyMore = process.argv.includes('more')
 const onlyImages = process.argv.includes('images')
 const onlyIrs = process.argv.includes('irs')
 const onlyPassages = process.argv.includes('passages')
-const SUBJECTS = onlyPassages ? ['english'] : onlyIrs ? LATER : onlyMore ? MORE : [...FIRST, ...MORE, ...LATER]
-const OUT = onlyPassages ? 'supabase/seed-passages.sql' : onlyIrs ? 'supabase/seed-irs.sql' : onlyImages ? 'supabase/seed-image-questions.sql' : onlyMore ? 'supabase/seed-more-subjects.sql' : 'supabase/seed.sql'
+const only = process.argv.find((a) => a.startsWith('only='))?.slice(5).split(',').filter(Boolean)
+const SUBJECTS = only ? only : onlyPassages ? ['english'] : onlyIrs ? LATER : onlyMore ? MORE : [...FIRST, ...MORE, ...LATER]
+const OUT = only ? `supabase/seed-${only.join('-')}.sql` : onlyPassages ? 'supabase/seed-passages.sql' : onlyIrs ? 'supabase/seed-irs.sql' : onlyImages ? 'supabase/seed-image-questions.sql' : onlyMore ? 'supabase/seed-more-subjects.sql' : 'supabase/seed.sql'
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
 const pictured = new Set(Object.keys(JSON.parse(readFileSync('data/question-images.json', 'utf8')) as Record<string, unknown>))
 

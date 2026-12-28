@@ -20,6 +20,7 @@ import { cx } from '@/lib/cx'
 import { MOCK_TOTAL } from '@/lib/mock'
 import { PassageBox } from '@/components/test/PassageBox'
 import { gapNumber } from '@/lib/passage-order'
+import { MathText } from '@/components/MathText'
 import type { Subject } from '@/lib/types'
 
 type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
@@ -362,7 +363,7 @@ export function TestRunner({ name }: { name: string }) {
                 {section ? `${SUBJECT_LABEL[section.subject]}: question ${test.current - section.start + 1} of ${section.end - section.start}` : `Question ${test.current + 1} of ${total}`}
               </h2>
             </div>
-            <p className="whitespace-pre-line text-body-lg text-ink lg:text-h3 lg:font-normal">{q.question}</p>
+            <p className="whitespace-pre-line text-body-lg text-ink lg:text-h3 lg:font-normal"><MathText text={q.question} /></p>
             <QuestionImage id={q.id} />
           </article>
 

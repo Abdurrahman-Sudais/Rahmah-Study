@@ -12,19 +12,19 @@
   "D": "Heavier objects do not fall faster when air resistance is ignored."
  },
  "phy-003": {
-  "why": "Acceleration = change in velocity ÷ time.\nChange in velocity = 45 − 25 = 20 m/s.\na = 20 ÷ 10 = 2 m/s².",
+  "why": "Acceleration = change in velocity ÷ time.\nChange in velocity = \\(45 - 25 = 20\\) m/s.\n\\(a = \\dfrac{20}{10} = 2\\,\\text{m/s}^2\\).",
   "B": "5 m/s² comes from dividing the final speed 45 by 10 and rounding, which ignores the starting speed.",
   "C": "20 is the change in velocity. You must still divide by the time.",
   "D": "25 is the starting speed."
  },
  "phy-004": {
-  "why": "Mechanical advantage = load ÷ effort = 800 ÷ 400 = 2. Efficiency = MA ÷ VR × 100% = 2 ÷ 6 × 100% = 33.3%.",
+  "why": "Mechanical advantage \\(= \\dfrac{\\text{load}}{\\text{effort}} = \\dfrac{800}{400} = 2\\). Efficiency \\(= \\dfrac{\\text{MA}}{\\text{VR}} \\times 100\\% = \\dfrac{2}{6} \\times 100\\% = 33.3\\%\\).",
   "A": "55.6% does not come from MA ÷ VR.",
   "B": "50% would need a velocity ratio of 4.",
   "D": "22.2% would need a mechanical advantage of about 1.33."
  },
  "phy-005": {
-  "why": "Extension e = 30.5 − 30 = 0.5 cm = 0.005 m. Energy stored = ½ × F × e = ½ × 300 × 0.005 = 0.75 J. Always change cm to m first.",
+  "why": "Extension \\(e = 30.5 - 30 = 0.5\\) cm = 0.005 m. Energy stored \\(= \\dfrac{1}{2} \\times F \\times e = \\dfrac{1}{2} \\times 300 \\times 0.005 = 0.75\\,\\text{J}\\). Always change cm to m first.",
   "B": "7.5 J comes from using 0.05 m, a units mistake.",
   "C": "75 J comes from using 0.5 m.",
   "D": "750 J comes from leaving the extension in cm and not halving."
@@ -48,13 +48,13 @@
   "D": "A low boiling point (78 °C) is a disadvantage, as it cannot measure high temperatures."
  },
  "phy-009": {
-  "why": "Angular velocity ω = linear speed ÷ radius.\nω = 1 ÷ 0.5.\n= 2 rad/s.",
-  "A": "8 rad/s does not follow from v ÷ r.",
+  "why": "Angular velocity \\(\\omega = \\dfrac{\\text{linear speed}}{\\text{radius}}\\).\n\\(\\omega = \\dfrac{1}{0.5}\\)\n\\(= 2\\,\\text{rad/s}\\).",
+  "A": "8 rad/s does not follow from \\(\\dfrac{v}{r}\\).",
   "B": "4 rad/s would need a radius of 0.25 m.",
   "D": "1 rad/s would need a radius of 1 m."
  },
  "phy-010": {
-  "why": "Force = mg = 1 × 10 = 10 N. Extension = 1.2 cm = 0.012 m. Force constant k = F ÷ e = 10 ÷ 0.012 = 833 N/m.",
+  "why": "Force \\(= mg = 1 \\times 10 = 10\\) N. Extension = 1.2 cm = 0.012 m. Force constant \\(k = \\dfrac{F}{e} = \\dfrac{10}{0.012} = 833\\,\\text{N/m}\\).",
   "A": "866 N/m is a miscalculation.",
   "C": "769 N/m would need an extension of 1.3 cm.",
   "D": "667 N/m would need an extension of 1.5 cm."
@@ -90,13 +90,13 @@
   "C": "Oscillatory motion is back-and-forth movement, like a pendulum."
  },
  "phy-016": {
-  "why": "Use v² = u² + 2as. Starting from rest, u = 0.\nv² = 0 + 2 × 3 × 24 = 144.\nv = √144 = 12 m/s.",
-  "B": "144 is v². You must take the square root.",
+  "why": "Use \\(v^2 = u^2 + 2as\\). Starting from rest, \\(u = 0\\).\n\\(v^2 = 0 + 2 \\times 3 \\times 24 = 144\\).\n\\(v = \\sqrt{144} = 12\\,\\text{m/s}\\).",
+  "B": "144 is \\(v^2\\). You must take the square root.",
   "C": "72 is 3 × 24, missing the factor of 2 and the square root.",
   "D": "36 has no basis in the formula."
  },
  "phy-017": {
-  "why": "Escape velocity v = √(2gR).\n2gR = 2 × 10 × 6.4 × 10⁶ = 1.28 × 10⁸.\nv = √(1.28 × 10⁸) ≈ 11 300 m/s.\n= 11.3 km/s.",
+  "why": "Escape velocity \\(v = \\sqrt{2gR}\\).\n\\(2gR = 2 \\times 10 \\times 6.4 \\times 10^6 = 1.28 \\times 10^8\\).\n\\(v = \\sqrt{1.28 \\times 10^8} \\approx 11\\,300\\,\\text{m/s}\\).\n= 11.3 km/s.",
   "A": "25.3 km/s is too large.",
   "B": "4.2 km/s is too small.",
   "C": "4.0 km/s is too small."
@@ -108,8 +108,8 @@
   "C": "Direction alone is not enough. Magnitudes matter too."
  },
  "phy-019": {
-  "why": "Potential energy at the top changes fully into kinetic energy at the bottom. KE = mgh = 20 × 10 × 10 = 2000 J.",
-  "A": "200 J is mg × 1, missing a factor of 10.",
+  "why": "Potential energy at the top changes fully into kinetic energy at the bottom. \\(\\text{KE} = mgh = 20 \\times 10 \\times 10 = 2000\\,\\text{J}\\).",
+  "A": "200 J is \\(mg \\times 1\\), missing a factor of 10.",
   "B": "4000 J doubles the right answer.",
   "D": "500 J has no basis."
  },
@@ -120,7 +120,7 @@
   "D": "A convex lens corrects long sight (hypermetropia)."
  },
  "phy-021": {
-  "why": "The magnetic force on a moving charge is F = qvB sin θ. When moving parallel to the field, θ = 0, so sin θ = 0 and the force is zero. The particle keeps going in a straight line.",
+  "why": "The magnetic force on a moving charge is \\(F = qvB\\sin\\theta\\). When moving parallel to the field, \\(\\theta = 0\\), so \\(\\sin\\theta = 0\\) and the force is zero. The particle keeps going in a straight line.",
   "B": "A curve needs a force, but there is none.",
   "C": "A parabola happens in an electric field, not here.",
   "D": "There is no force to curve it outwards."
@@ -132,10 +132,10 @@
   "C": "Evaporation cools water. It does not heat it."
  },
  "phy-023": {
-  "why": "Gravity weakens with the square of distance from the earth's centre. At 4R, the acceleration is g ÷ 4² = g ÷ 16.",
-  "B": "g/4 forgets to square the distance.",
-  "C": "4/g has the wrong form.",
-  "D": "16/g has the wrong form."
+  "why": "Gravity weakens with the square of distance from the earth's centre. At \\(4R\\), the acceleration is \\(\\dfrac{g}{4^2} = \\dfrac{g}{16}\\).",
+  "B": "\\(\\dfrac{g}{4}\\) forgets to square the distance.",
+  "C": "\\(\\dfrac{4}{g}\\) has the wrong form.",
+  "D": "\\(\\dfrac{16}{g}\\) has the wrong form."
  },
  "phy-024": {
   "why": "Chemical energy changes directly to light in burning, glow sticks and fireflies. Electrical energy changes directly to light in bulbs and LEDs. Sound cannot be changed directly into light.",
@@ -162,9 +162,9 @@
   "D": "90 is 30 × 3, which multiplies instead of divides."
  },
  "phy-028": {
-  "why": "The two walks form a right-angled triangle. Displacement = √(1² + 1²) = √2 km. Since both sides are equal, the angle is 45°, so the direction is N 45° E.",
-  "B": "The size should be √2 km, and the angle 45°.",
-  "C": "The size should be √2 km, and the angle 45°.",
+  "why": "The two walks form a right-angled triangle. Displacement \\(= \\sqrt{1^2 + 1^2} = \\sqrt{2}\\) km. Since both sides are equal, the angle is 45°, so the direction is N 45° E.",
+  "B": "The size should be \\(\\sqrt{2}\\) km, and the angle 45°.",
+  "C": "The size should be \\(\\sqrt{2}\\) km, and the angle 45°.",
   "D": "The angle should be 45°, not 60°."
  },
  "phy-029": {
@@ -174,10 +174,10 @@
   "D": "8000 cm³ has no basis."
  },
  "phy-030": {
-  "why": "Natural radioactive substances give out three kinds of radiation: alpha (α) particles, beta (β) particles and gamma (γ) rays.",
+  "why": "Natural radioactive substances give out three kinds of radiation: alpha (\\(\\alpha\\)) particles, beta (\\(\\beta\\)) particles and gamma (\\(\\gamma\\)) rays.",
   "A": "This misses gamma rays.",
   "B": "X-rays are not produced by natural radioactive decay.",
-  "D": "X-rays are not produced by natural radioactive decay, and α and β are missing."
+  "D": "X-rays are not produced by natural radioactive decay, and \\(\\alpha\\) and \\(\\beta\\) are missing."
  },
  "phy-031": {
   "why": "A plane mirror image is the same size as the object. It is not magnified.",
@@ -222,22 +222,22 @@
   "D": "Rectilinear motion is in a straight line, with no change of direction."
  },
  "phy-038": {
-  "why": "Centripetal force F = mv² ÷ r. It is needed to keep an object moving in a circle.",
+  "why": "Centripetal force \\(F = \\dfrac{mv^2}{r}\\). It is needed to keep an object moving in a circle.",
   "B": "This has the wrong form.",
   "C": "This has the wrong form.",
   "D": "This has the wrong form."
  },
  "phy-039": {
-  "why": "Momentum is conserved. The gun and bullet start at rest, so the gun's backward momentum equals the bullet's forward momentum. 0.05 × 100 = 5 × v, so v = 1 m/s.",
+  "why": "Momentum is conserved. The gun and bullet start at rest, so the gun's backward momentum equals the bullet's forward momentum. \\(0.05 \\times 100 = 5 \\times v\\), so \\(v = 1\\) m/s.",
   "A": "0.5 m/s would need half the bullet momentum.",
   "B": "1.5 m/s has no basis.",
   "D": "2 m/s would need double the bullet momentum."
  },
  "phy-040": {
-  "why": "The period T = 2π√(L/g), so T depends on √L. If L becomes 4 times longer, T becomes √4 = 2 times longer.",
+  "why": "The period \\(T = 2\\pi\\sqrt{\\dfrac{L}{g}}\\), so \\(T\\) depends on \\(\\sqrt{L}\\). If \\(L\\) becomes 4 times longer, \\(T\\) becomes \\(\\sqrt{4} = 2\\) times longer.",
   "A": "4 forgets the square root.",
-  "B": "π/2 has no basis.",
-  "C": "1/4 is the wrong direction and forgets the square root."
+  "B": "\\(\\dfrac{\\pi}{2}\\) has no basis.",
+  "C": "\\(\\dfrac{1}{4}\\) is the wrong direction and forgets the square root."
  },
  "phy-041": {
   "why": "Most liquids expand when heated, but water between 0 °C and 4 °C contracts when heated. This is anomalous expansion. Water is densest at 4 °C.",
@@ -264,7 +264,7 @@
   "D": "X-rays are used to find hidden cracks in metal."
  },
  "phy-045": {
-  "why": "A derived unit is made from base units. The newton is kg m s⁻².",
+  "why": "A derived unit is made from base units. The newton is \\(\\text{kg m s}^{-2}\\).",
   "A": "The kilogram is a base unit.",
   "B": "The metre is a base unit.",
   "D": "The second is a base unit."
@@ -276,13 +276,13 @@
   "D": "The pieces stay magnetised."
  },
  "phy-047": {
-  "why": "A wave written as y = A sin(kx − ωt) has wave number k in front of x. Here k = 1, so the wave number is 1.0 cm⁻¹.",
-  "A": "0.1 cm⁻¹ is a misreading.",
-  "B": "10 cm⁻¹ is a misreading.",
-  "D": "2 cm⁻¹ is a misreading."
+  "why": "A wave written as \\(y = A\\sin(kx - \\omega t)\\) has wave number \\(k\\) in front of \\(x\\). Here \\(k = 1\\), so the wave number is \\(1.0\\,\\text{cm}^{-1}\\).",
+  "A": "\\(0.1\\,\\text{cm}^{-1}\\) is a misreading.",
+  "B": "\\(10\\,\\text{cm}^{-1}\\) is a misreading.",
+  "D": "\\(2\\,\\text{cm}^{-1}\\) is a misreading."
  },
  "phy-048": {
-  "why": "In a pinhole camera: image height ÷ object height = image distance ÷ object distance.\n20 ÷ 40 = v ÷ 30.\nv = 30 × 0.5.\n= 15 cm.",
+  "why": "In a pinhole camera: \\(\\dfrac{\\text{image height}}{\\text{object height}} = \\dfrac{\\text{image distance}}{\\text{object distance}}\\).\n\\(\\dfrac{20}{40} = \\dfrac{v}{30}\\).\n\\(v = 30 \\times 0.5\\).\n= 15 cm.",
   "B": "70 cm is 30 + 40, which has no meaning.",
   "C": "40 cm is the object height.",
   "D": "50 cm has no basis."
@@ -294,28 +294,28 @@
   "D": "Moving the coil away changes the flux."
  },
  "phy-050": {
-  "why": "Starting from rest, s = ½at².\n40 = ½ × a × 10² = 50a.\na = 40 ÷ 50 = 0.8 m/s².",
+  "why": "Starting from rest, \\(s = \\dfrac{1}{2}at^2\\).\n\\(40 = \\dfrac{1}{2} \\times a \\times 10^2 = 50a\\).\n\\(a = \\dfrac{40}{50} = 0.8\\,\\text{m/s}^2\\).",
   "A": "3.20 m/s² has no basis.",
   "B": "0.25 m/s² inverts the calculation.",
   "D": "4.00 m/s² is 40 ÷ 10, which is the average speed, not acceleration."
  },
  "phy-051": {
-  "why": "Volume depends on three dimensions, each expanding by α. So the cubic expansivity is about three times the linear expansivity: γ = 3α.",
+  "why": "Volume depends on three dimensions, each expanding by \\(\\alpha\\). So the cubic expansivity is about three times the linear expansivity: \\(\\gamma = 3\\alpha\\).",
   "A": "This has the wrong form.",
   "B": "This ignores the three dimensions.",
   "D": "The expansivities add, they do not multiply."
  },
  "phy-052": {
-  "why": "Lost voltage is the voltage used up inside the cell: V = Ir.\nV = 4 × 0.55.\n= 2.2 V.",
+  "why": "Lost voltage is the voltage used up inside the cell: \\(V = Ir\\).\n\\(V = 4 \\times 0.55\\).\n= 2.2 V.",
   "A": "4 V is just the current value.",
   "C": "0.15 V has no basis.",
   "D": "8 V has no basis."
  },
  "phy-053": {
-  "why": "Work done = change in kinetic energy = ½m(v² − u²).\nv² − u² = 15² − 10² = 225 − 100 = 125.\n½ × 1200 × 125 = 600 × 125.\n= 75 000 J = 7.5 × 10⁴ J.",
-  "A": "1.95 × 10⁵ J adds the energies instead of subtracting.",
-  "B": "1.35 × 10⁴ J has no basis.",
-  "D": "6.0 × 10⁴ J is the starting kinetic energy only."
+  "why": "Work done = change in kinetic energy \\(= \\dfrac{1}{2}m(v^2 - u^2)\\).\n\\(v^2 - u^2 = 15^2 - 10^2 = 225 - 100 = 125\\).\n\\(\\dfrac{1}{2} \\times 1200 \\times 125 = 600 \\times 125\\).\n\\(= 75\\,000\\,\\text{J} = 7.5 \\times 10^4\\,\\text{J}\\).",
+  "A": "\\(1.95 \\times 10^5\\) J adds the energies instead of subtracting.",
+  "B": "\\(1.35 \\times 10^4\\) J has no basis.",
+  "D": "\\(6.0 \\times 10^4\\) J is the starting kinetic energy only."
  },
  "phy-054": {
   "why": "An a.c. generator uses slip rings, which keep the current alternating. A d.c. generator uses a split-ring commutator, which reverses the connections every half turn so current flows one way.",
@@ -324,7 +324,7 @@
   "C": "Fewer turns gives less voltage, but it is still a.c."
  },
  "phy-055": {
-  "why": "Decay constant λ = 0.693 ÷ half-life.\nλ = 0.693 ÷ 12.\n= 0.05775 day⁻¹.",
+  "why": "Decay constant \\(\\lambda = \\dfrac{0.693}{\\text{half-life}}\\).\n\\(\\lambda = \\dfrac{0.693}{12}\\)\n\\(= 0.05775\\,\\text{day}^{-1}\\).",
   "A": "0.8663 has no basis.",
   "B": "0.04331 has no basis.",
   "C": "0.17325 has no basis."
@@ -342,26 +342,26 @@
   "D": "Fewer holes than electrons happens in an n-type semiconductor."
  },
  "phy-058": {
-  "why": "First find the starting speed. s = ut + ½at² gives 250 = 10u + ½ × 4 × 100, so u = 5 m/s. Over 20 s: s = 5 × 20 + ½ × 4 × 400 = 900 m. The next 10 s = 900 − 250 = 650 m.",
+  "why": "First find the starting speed. \\(s = ut + \\dfrac{1}{2}at^2\\) gives \\(250 = 10u + \\dfrac{1}{2} \\times 4 \\times 100\\), so \\(u = 5\\) m/s. Over 20 s: \\(s = 5 \\times 20 + \\dfrac{1}{2} \\times 4 \\times 400 = 900\\) m. The next 10 s = \\(900 - 250 = 650\\) m.",
   "B": "900 m is the total over 20 s, not the next 10 s.",
   "C": "800 m has no basis.",
   "D": "250 m assumes no acceleration."
  },
  "phy-059": {
-  "why": "Current I = E ÷ (R + r) = 24 ÷ (5 + 1) = 4 A. Terminal p.d. = IR = 4 × 5 = 20 V.",
+  "why": "Current \\(I = \\dfrac{E}{R + r} = \\dfrac{24}{5 + 1} = 4\\) A. Terminal p.d. \\(= IR = 4 \\times 5 = 20\\) V.",
   "A": "18 V has no basis.",
   "B": "12 V has no basis.",
   "C": "16 V has no basis."
  },
  "phy-060": {
-  "why": "Sound speed changes with the square root of absolute temperature. v = 331 × √(263 ÷ 273) ≈ 325 m/s. Time = 312 ÷ 325 ≈ 0.96 s.",
+  "why": "Sound speed changes with the square root of absolute temperature. \\(v = 331 \\times \\sqrt{\\dfrac{263}{273}} \\approx 325\\) m/s. Time \\(= \\dfrac{312}{325} \\approx 0.96\\) s.",
   "A": "0.94 s comes from using 331 m/s without the temperature correction.",
   "C": "0.93 s is too short.",
   "D": "0.95 s is not precise enough."
  },
  "phy-061": {
-  "why": "Pressure = force ÷ area = (kg m s⁻²) ÷ m² = kg m⁻¹ s⁻².",
-  "A": "kg m s⁻² is the unit of force.",
+  "why": "Pressure \\(= \\dfrac{\\text{force}}{\\text{area}} = \\dfrac{\\text{kg m s}^{-2}}{\\text{m}^2} = \\text{kg m}^{-1}\\,\\text{s}^{-2}\\).",
+  "A": "\\(\\text{kg m s}^{-2}\\) is the unit of force.",
   "C": "This has the wrong power of m.",
   "D": "This has the wrong power of s."
  },
@@ -378,13 +378,13 @@
   "D": "51.7 m/s has no basis."
  },
  "phy-064": {
-  "why": "Dropped from rest, so h = ½gt².\nh = ½ × 10 × 4².\n= 5 × 16 = 80 m.",
+  "why": "Dropped from rest, so \\(h = \\dfrac{1}{2}gt^2\\).\n\\(h = \\dfrac{1}{2} \\times 10 \\times 4^2\\)\n\\(= 5 \\times 16 = 80\\) m.",
   "A": "20 m forgets to square the time.",
-  "B": "40 m is gt, not ½gt².",
+  "B": "40 m is \\(gt\\), not \\(\\dfrac{1}{2}gt^2\\).",
   "D": "160 m forgets the half."
  },
  "phy-065": {
-  "why": "The newton (N) is a derived unit, equal to kg m s⁻².",
+  "why": "The newton (N) is a derived unit, equal to \\(\\text{kg m s}^{-2}\\).",
   "A": "The kilogram is a base unit.",
   "B": "The metre is a base unit.",
   "C": "The kelvin is a base unit."
@@ -414,8 +414,8 @@
   "C": "A ball on top of a dome is in unstable equilibrium."
  },
  "phy-070": {
-  "why": "Momentum = mass × velocity. Mass is M and velocity is LT⁻¹, so momentum is MLT⁻¹.",
-  "A": "MLT has the wrong power of T.",
+  "why": "Momentum = mass × velocity. Mass is \\(\\text{M}\\) and velocity is \\(\\text{LT}^{-1}\\), so momentum is \\(\\text{MLT}^{-1}\\).",
+  "A": "\\(\\text{MLT}\\) has the wrong power of T.",
   "B": "This has the wrong power of L.",
   "D": "This has the wrong powers."
  },
@@ -432,7 +432,7 @@
   "D": "400 g subtracts too much."
  },
  "phy-073": {
-  "why": "Take moments about the pivot at 35 cm. Clockwise: rule's weight at 50 cm, 15 cm away. Anticlockwise: 120 g at 10 cm, 25 cm away. M × 15 = 120 × 25, so M = 200 g.",
+  "why": "Take moments about the pivot at 35 cm. Clockwise: rule's weight at 50 cm, 15 cm away. Anticlockwise: 120 g at 10 cm, 25 cm away. \\(M \\times 15 = 120 \\times 25\\), so \\(M = 200\\) g.",
   "A": "60 g has no basis.",
   "B": "80 g has no basis.",
   "C": "120 g assumes equal distances."
@@ -444,7 +444,7 @@
   "C": "Decibel measures sound level, not energy."
  },
  "phy-075": {
-  "why": "Modulus of elasticity = stress ÷ strain. Young's modulus is an example.",
+  "why": "Modulus of elasticity \\(= \\dfrac{\\text{stress}}{\\text{strain}}\\). Young's modulus is an example.",
   "B": "This is upside down.",
   "C": "Stress and strain are not multiplied.",
   "D": "There is no square root."
@@ -456,25 +456,25 @@
   "D": "Energy is the ability to do work."
  },
  "phy-077": {
-  "why": "Water pressure increases with depth (P = hρg). The bottom of the dam faces the greatest pressure, so it is made thickest there.",
+  "why": "Water pressure increases with depth (\\(P = h\\rho g\\)). The bottom of the dam faces the greatest pressure, so it is made thickest there.",
   "A": "Pressure is least at the top.",
   "B": "Pressure is greatest at the bottom, not the middle.",
   "D": "Equal thickness would be weak at the bottom."
  },
  "phy-078": {
-  "why": "The centripetal force points to the centre, while motion is along the circle. The force is always at 90° to the motion, so no work is done (W = Fd cos 90° = 0).",
-  "A": "Fv is power, and it is still zero here.",
+  "why": "The centripetal force points to the centre, while motion is along the circle. The force is always at 90° to the motion, so no work is done (\\(W = Fd\\cos 90^\\circ = 0\\)).",
+  "A": "\\(Fv\\) is power, and it is still zero here.",
   "C": "This has no physical meaning.",
   "D": "This has no physical meaning."
  },
  "phy-079": {
-  "why": "Maximum range R_max = u² ÷ g, which happens at 45°. Rearranging gives u² ÷ R_max = g, the acceleration due to gravity.",
+  "why": "Maximum range \\(R_{\\max} = \\dfrac{u^2}{g}\\), which happens at 45°. Rearranging gives \\(\\dfrac{u^2}{R_{\\max}} = g\\), the acceleration due to gravity.",
   "A": "This does not give a vertical distance.",
   "C": "This does not give a horizontal distance.",
-  "D": "It is g, not the body's own acceleration in general."
+  "D": "It is \\(g\\), not the body's own acceleration in general."
  },
  "phy-080": {
-  "why": "Horizontal velocity stays constant in projectile motion. u_x = u cos 45° = 15 × 0.707 = 10.6 m/s. At the top, only the vertical speed is zero.",
+  "why": "Horizontal velocity stays constant in projectile motion. \\(u_x = u\\cos 45^\\circ = 15 \\times 0.707 = 10.6\\) m/s. At the top, only the vertical speed is zero.",
   "A": "0 m/s is the vertical velocity at the top.",
   "B": "5.6 m/s has no basis.",
   "D": "15 m/s is the total starting speed."
@@ -486,7 +486,7 @@
   "D": "Wind carries vapour away, speeding up evaporation."
  },
  "phy-082": {
-  "why": "Frequency = number of oscillations ÷ time taken.\nf = 10 ÷ 8.0.\n= 1.25 Hz.",
+  "why": "Frequency \\(= \\dfrac{\\text{number of oscillations}}{\\text{time taken}}\\).\n\\(f = \\dfrac{10}{8.0}\\)\n= 1.25 Hz.",
   "A": "0.125 Hz is a decimal slip.",
   "C": "7.50 Hz has no basis.",
   "D": "8.00 Hz is the time, not frequency."
@@ -516,7 +516,7 @@
   "C": "All three are SI units."
  },
  "phy-087": {
-  "why": "In ³₂He, the bottom number is the proton number (2), and the top number is the mass number (3). Neutrons = 3 − 2 = 1.",
+  "why": "In \\({}^{3}_{2}\\text{He}\\), the bottom number is the proton number (2), and the top number is the mass number (3). Neutrons \\(= 3 - 2 = 1\\).",
   "A": "It has two protons, not three.",
   "C": "It has one neutron, not three.",
   "D": "It has two protons, not one."
@@ -564,7 +564,7 @@
   "D": "Nucleon number differs between isotopes."
  },
  "phy-095": {
-  "why": "Using 1/f = 1/u + 1/v: 1/20 = 1/30 + 1/v, so 1/v = 1/60 and v = 60 cm. The distance between object and image is 60 − 30 = 30 cm.",
+  "why": "Using \\(\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v}\\): \\(\\dfrac{1}{20} = \\dfrac{1}{30} + \\dfrac{1}{v}\\), so \\(\\dfrac{1}{v} = \\dfrac{1}{60}\\) and \\(v = 60\\) cm. The distance between object and image is \\(60 - 30 = 30\\) cm.",
   "A": "90 cm adds the distances.",
   "B": "40 cm has no basis.",
   "D": "20 cm is the focal length."
@@ -582,19 +582,19 @@
   "C": "Cohesion is attraction between like molecules. It causes surface tension, but surface tension is the direct cause."
  },
  "phy-098": {
-  "why": "The equation has ωt with ω = 200π. Since ω = 2πf, f = 200π ÷ 2π = 100 Hz.",
+  "why": "The equation has \\(\\omega t\\) with \\(\\omega = 200\\pi\\). Since \\(\\omega = 2\\pi f\\), \\(f = \\dfrac{200\\pi}{2\\pi} = 100\\) Hz.",
   "A": "4 Hz has no basis.",
   "B": "10 Hz has no basis.",
   "D": "200 Hz forgets to divide by 2."
  },
  "phy-099": {
-  "why": "Efficiency = output power ÷ input power. Ideal primary current = 9 × 45 ÷ 128 ≈ 3.16 A. Because 7.5% is lost, the real primary current is 3.16 ÷ 0.925 ≈ 3.42 A.",
+  "why": "Efficiency \\(= \\dfrac{\\text{output power}}{\\text{input power}}\\). Ideal primary current \\(= \\dfrac{9 \\times 45}{128} \\approx 3.16\\) A. Because 7.5% is lost, the real primary current is \\(\\dfrac{3.16}{0.925} \\approx 3.42\\) A.",
   "A": "2.93 A multiplies by 0.925 instead of dividing.",
   "B": "3.16 A ignores efficiency.",
   "D": "25.6 A uses the turns ratio the wrong way round."
  },
  "phy-100": {
-  "why": "Heat needed = mcΔθ = 1 × 4200 × 30 = 126 000 J. Time = energy ÷ power = 126 000 ÷ 1500 = 84 s.",
+  "why": "Heat needed \\(= mc\\Delta\\theta = 1 \\times 4200 \\times 30 = 126\\,000\\) J. Time \\(= \\dfrac{\\text{energy}}{\\text{power}} = \\dfrac{126\\,000}{1500} = 84\\) s.",
   "B": "112 s has no basis.",
   "C": "130 s has no basis.",
   "D": "168 s doubles the right answer."
@@ -624,10 +624,10 @@
   "D": "Vapour pressure equals atmospheric pressure at the boiling point, not at saturation in general."
  },
  "phy-105": {
-  "why": "Use PV = nRT with T = 27 + 273 = 300 K. P = nRT ÷ V = (1 × 8.3 × 300) ÷ 0.01 = 249 000 = 2.49 × 10⁵ N/m².",
-  "A": "2.49 × 10⁴ is ten times too small; check that V = 10⁻² m³.",
-  "B": "2.24 × 10⁴ uses the wrong numbers and the wrong power of ten.",
-  "D": "2.24 × 10⁵ uses 273 K or 22.4 instead of 300 K."
+  "why": "Use \\(PV = nRT\\) with \\(T = 27 + 273 = 300\\) K. \\(P = \\dfrac{nRT}{V} = \\dfrac{1 \\times 8.3 \\times 300}{0.01} = 249\\,000 = 2.49 \\times 10^5\\) N/m².",
+  "A": "\\(2.49 \\times 10^4\\) is ten times too small; check that \\(V = 10^{-2}\\,\\text{m}^3\\).",
+  "B": "\\(2.24 \\times 10^4\\) uses the wrong numbers and the wrong power of ten.",
+  "D": "\\(2.24 \\times 10^5\\) uses 273 K or 22.4 instead of 300 K."
  },
  "phy-106": {
   "why": "How much an object radiates depends on its surface (dull black radiates most), its surface area and its temperature. Density does not affect it.",
@@ -636,8 +636,8 @@
   "D": "Hotter objects radiate much more."
  },
  "phy-107": {
-  "why": "Frequency f = v ÷ λ = 420 ÷ 42 = 10 Hz. Period T = 1 ÷ f = 1 ÷ 10 = 0.1 s.",
-  "A": "1.2 s is not consistent with v = fλ here.",
+  "why": "Frequency \\(f = \\dfrac{v}{\\lambda} = \\dfrac{420}{42} = 10\\) Hz. Period \\(T = \\dfrac{1}{f} = \\dfrac{1}{10} = 0.1\\) s.",
+  "A": "1.2 s is not consistent with \\(v = f\\lambda\\) here.",
   "B": "1.0 s would be a frequency of 1 Hz, but the frequency is 10 Hz.",
   "C": "0.5 s would be a frequency of 2 Hz."
  },
@@ -660,13 +660,13 @@
   "D": "Small vibrations always happen; resonance makes them dangerously large."
  },
  "phy-111": {
-  "why": "Power P = 1 ÷ f, with f in metres.\nf = 1 ÷ 4.0.\n= 0.25 m.",
+  "why": "Power \\(P = \\dfrac{1}{f}\\), with \\(f\\) in metres.\n\\(f = \\dfrac{1}{4.0}\\)\n= 0.25 m.",
   "A": "2.50 m is 10 times too large.",
-  "B": "0.03 m does not come from 1 ÷ 4.",
+  "B": "0.03 m does not come from \\(\\dfrac{1}{4}\\).",
   "C": "5.00 m has no basis in the formula."
  },
  "phy-112": {
-  "why": "Magnification m = v ÷ u = 3, with v = 24 cm, so u = 8 cm. Then 1/f = 1/u + 1/v = 1/8 + 1/24 = 4/24, so f = 6 cm.",
+  "why": "Magnification \\(m = \\dfrac{v}{u} = 3\\), with \\(v = 24\\) cm, so \\(u = 8\\) cm. Then \\(\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v} = \\dfrac{1}{8} + \\dfrac{1}{24} = \\dfrac{4}{24}\\), so \\(f = 6\\) cm.",
   "A": "16 cm comes from subtracting distances, not from the mirror formula.",
   "C": "8 cm is the object distance, not the focal length.",
   "D": "12 cm is half of 24, which would be the focal length only for a same-size image at C."
@@ -678,9 +678,9 @@
   "D": "Speed is a scalar."
  },
  "phy-114": {
-  "why": "For an ideal (frictionless) machine, MA = VR. For a wheel and axle, VR = R ÷ r, so MA = R ÷ r.",
+  "why": "For an ideal (frictionless) machine, MA = VR. For a wheel and axle, \\(\\text{VR} = \\dfrac{R}{r}\\), so \\(\\text{MA} = \\dfrac{R}{r}\\).",
   "A": "The ratio is not squared.",
-  "B": "r ÷ R is upside down and would be less than 1.",
+  "B": "\\(\\dfrac{r}{R}\\) is upside down and would be less than 1.",
   "C": "This is upside down and squared."
  },
  "phy-115": {
@@ -690,16 +690,16 @@
   "D": "30° is not the phase difference for a pure capacitor."
  },
  "phy-116": {
-  "why": "1/32 = (½)⁵, so 5 half-lives are needed.\nTime = 5 × 50 days.\n= 250 days.",
-  "B": "150 days is 3 half-lives, leaving 1/8.",
-  "C": "300 days is 6 half-lives, leaving 1/64.",
-  "D": "200 days is 4 half-lives, leaving 1/16."
+  "why": "\\(\\dfrac{1}{32} = \\left(\\dfrac{1}{2}\\right)^5\\), so 5 half-lives are needed.\nTime = 5 × 50 days.\n= 250 days.",
+  "B": "150 days is 3 half-lives, leaving \\(\\dfrac{1}{8}\\).",
+  "C": "300 days is 6 half-lives, leaving \\(\\dfrac{1}{64}\\).",
+  "D": "200 days is 4 half-lives, leaving \\(\\dfrac{1}{16}\\)."
  },
  "phy-117": {
-  "why": "Force on a moving charge: F = qvB sin θ.\nsin θ = F ÷ (qvB) = 8.0 × 10⁻¹⁴ ÷ (1.6 × 10⁻¹⁹ × 1.0 × 10⁶ × 1.0).\nThe bottom is 1.6 × 10⁻¹³, so sin θ = 0.5.\nθ = 30°.",
-  "A": "sin 60° is about 0.87, not 0.5.",
-  "B": "At 90° the force would be the maximum, 1.6 × 10⁻¹³ N.",
-  "D": "sin 45° is about 0.71, not 0.5."
+  "why": "Force on a moving charge: \\(F = qvB\\sin\\theta\\).\n\\(\\sin\\theta = \\dfrac{F}{qvB} = \\dfrac{8.0 \\times 10^{-14}}{1.6 \\times 10^{-19} \\times 1.0 \\times 10^6 \\times 1.0}\\).\nThe bottom is \\(1.6 \\times 10^{-13}\\), so \\(\\sin\\theta = 0.5\\).\n\\(\\theta = 30^\\circ\\).",
+  "A": "\\(\\sin 60^\\circ\\) is about 0.87, not 0.5.",
+  "B": "At 90° the force would be the maximum, \\(1.6 \\times 10^{-13}\\) N.",
+  "D": "\\(\\sin 45^\\circ\\) is about 0.71, not 0.5."
  },
  "phy-118": {
   "why": "Weight is the pull of gravity on a body, and mass is the amount of matter in it. Both (i) and (ii) are correct.",
@@ -714,13 +714,13 @@
   "D": "Thermoplastics soften when heated; this is about heat, not stretching."
  },
  "phy-120": {
-  "why": "Atmospheric pressure = hρg = 0.735 × 13600 × 10 ≈ 1.0 × 10⁵ Pa. Water pressure = 30 × 1000 × 10 = 3.0 × 10⁵ Pa. Total = 4.0 × 10⁵ N/m².",
-  "B": "3.0 × 10⁵ is only the water's pressure; atmospheric pressure must be added.",
-  "C": "2.0 × 10⁵ does not match either part.",
-  "D": "1.0 × 10⁵ is only the atmospheric pressure."
+  "why": "Atmospheric pressure \\(= h\\rho g = 0.735 \\times 13\\,600 \\times 10 \\approx 1.0 \\times 10^5\\) Pa. Water pressure \\(= 30 \\times 1000 \\times 10 = 3.0 \\times 10^5\\) Pa. Total \\(= 4.0 \\times 10^5\\) N/m².",
+  "B": "\\(3.0 \\times 10^5\\) is only the water's pressure; atmospheric pressure must be added.",
+  "C": "\\(2.0 \\times 10^5\\) does not match either part.",
+  "D": "\\(1.0 \\times 10^5\\) is only the atmospheric pressure."
  },
  "phy-121": {
-  "why": "East and north are at right angles, so use Pythagoras.\nDisplacement² = 40² + 30² = 1600 + 900 = 2500.\nDisplacement = √2500 = 50 m.",
+  "why": "East and north are at right angles, so use Pythagoras.\n\\(\\text{Displacement}^2 = 40^2 + 30^2 = 1600 + 900 = 2500\\).\nDisplacement \\(= \\sqrt{2500} = 50\\) m.",
   "A": "10 m is the difference 40 − 30, which ignores the right angle.",
   "B": "35 m is the average, not the resultant.",
   "D": "70 m is the total distance walked, not the displacement."
@@ -738,31 +738,31 @@
   "C": "Neutrons are uncharged; cathode rays are bent by fields."
  },
  "phy-124": {
-  "why": "Pressure falls uniformly from 760 mmHg at 0 km to 0 at 80 km. At 20 km, a quarter of the way up, it has lost a quarter: 760 × 3/4 = 570 mmHg.",
+  "why": "Pressure falls uniformly from 760 mmHg at 0 km to 0 at 80 km. At 20 km, a quarter of the way up, it has lost a quarter: \\(760 \\times \\dfrac{3}{4} = 570\\) mmHg.",
   "A": "380 mmHg is the pressure halfway up, at 40 km.",
   "C": "190 mmHg is the pressure three quarters of the way up, at 60 km.",
   "D": "480 mmHg does not follow a uniform decrease."
  },
  "phy-125": {
-  "why": "At 5 m the stone has fallen half its height. Half its potential energy has become kinetic energy, so KE = ½ × initial PE.",
+  "why": "At 5 m the stone has fallen half its height. Half its potential energy has become kinetic energy, so \\(\\text{KE} = \\dfrac{1}{2} \\times \\text{initial PE}\\).",
   "A": "On the ground all the PE has become KE, so the KE there is twice as much.",
   "B": "Energy is conserved; KE can never exceed the initial PE.",
   "C": "KE equals the full initial PE only at ground level."
  },
  "phy-126": {
-  "why": "Volume of bob = (4/3)π(3)³ = 36π cm³. This equals the volume of water raised: πr² × 1 = 36π. So r² = 36 and r = 6 cm.",
-  "A": "12 cm gives r² = 144, which is too much volume.",
+  "why": "Volume of bob \\(= \\dfrac{4}{3}\\pi(3)^3 = 36\\pi\\,\\text{cm}^3\\). This equals the volume of water raised: \\(\\pi r^2 \\times 1 = 36\\pi\\). So \\(r^2 = 36\\) and \\(r = 6\\) cm.",
+  "A": "12 cm gives \\(r^2 = 144\\), which is too much volume.",
   "B": "1 cm would raise the water far more.",
   "C": "3 cm is the bob's radius, not the cylinder's."
  },
  "phy-127": {
   "why": "When two forces act in the same direction (angle 0°), they add fully, giving the largest resultant.",
   "A": "At 45° the resultant is less than the full sum.",
-  "C": "At 90° the resultant is √(F₁² + F₂²), less than the sum.",
+  "C": "At 90° the resultant is \\(\\sqrt{F_1^2 + F_2^2}\\), less than the sum.",
   "D": "At 180° they act in opposite directions and the resultant is smallest."
  },
  "phy-128": {
-  "why": "Efficiency = MA ÷ VR × 100%. Friction and moving parts make MA smaller than VR, so efficiency is always under 100%.",
+  "why": "Efficiency \\(= \\dfrac{\\text{MA}}{\\text{VR}} \\times 100\\%\\). Friction and moving parts make MA smaller than VR, so efficiency is always under 100%.",
   "A": "Work output is always less than work input.",
   "B": "The load can be smaller than the effort in some machines, and this does not explain efficiency.",
   "C": "Effort can be smaller than the load in a machine; that is the point of using one."
@@ -774,7 +774,7 @@
   "D": "Radiation plays very little part here."
  },
  "phy-130": {
-  "why": "When a mirror turns through an angle θ, the reflected ray turns through 2θ.\nThe angle of incidence does not matter here.\n2 × 10° = 20°.",
+  "why": "When a mirror turns through an angle \\(\\theta\\), the reflected ray turns through \\(2\\theta\\).\nThe angle of incidence does not matter here.\n\\(2 \\times 10^\\circ = 20^\\circ\\).",
   "A": "70° is twice the angle of incidence, not twice the rotation.",
   "B": "45° is 35° + 10°, which is not the rule.",
   "C": "25° is 35° − 10°, which is not the rule."
@@ -792,37 +792,37 @@
   "D": "13 : 10 is greater than 1, but oil gives less upthrust than water."
  },
  "phy-133": {
-  "why": "MA = load ÷ effort = 500 ÷ 250 = 2. VR = R ÷ r = 0.4 ÷ 0.1 = 4. Efficiency = MA ÷ VR × 100% = 2 ÷ 4 × 100% = 50%.",
+  "why": "\\(\\text{MA} = \\dfrac{\\text{load}}{\\text{effort}} = \\dfrac{500}{250} = 2\\). \\(\\text{VR} = \\dfrac{R}{r} = \\dfrac{0.4}{0.1} = 4\\). Efficiency \\(= \\dfrac{\\text{MA}}{\\text{VR}} \\times 100\\% = \\dfrac{2}{4} \\times 100\\% = 50\\%\\).",
   "A": "20% does not follow from these values.",
   "B": "40% does not follow from these values.",
   "D": "60% does not follow from these values."
  },
  "phy-134": {
-  "why": "Pressure difference = hρg.\nh = P ÷ (ρg) = 1.65 × 10⁴ ÷ (1.1 × 10³ × 10).\n= 16 500 ÷ 11 000.\n= 1.5 m.",
+  "why": "Pressure difference \\(= h\\rho g\\).\n\\(h = \\dfrac{P}{\\rho g} = \\dfrac{1.65 \\times 10^4}{1.1 \\times 10^3 \\times 10}\\)\n\\(= \\dfrac{16\\,500}{11\\,000}\\)\n= 1.5 m.",
   "A": "0.5 m is a third of the correct value.",
   "B": "0.6 m does not come from the formula.",
   "D": "2.0 m does not come from the formula."
  },
  "phy-135": {
-  "why": "Gravitational force follows an inverse square law: F ∝ 1/d². Tripling the distance makes the force 1/3² = 1/9.",
+  "why": "Gravitational force follows an inverse square law: \\(F \\propto \\dfrac{1}{d^2}\\). Tripling the distance makes the force \\(\\dfrac{1}{3^2} = \\dfrac{1}{9}\\).",
   "A": "One half would mean doubling the distance with an inverse (not square) law.",
   "B": "One third treats the force as inversely proportional to distance, not distance squared.",
   "C": "One quarter is what doubling the distance gives."
  },
  "phy-136": {
-  "why": "Two 10 N forces at right angles give a resultant √(10² + 10²) = 10√2 N. Since they are equal, it points midway between north and east: N 45° E.",
+  "why": "Two 10 N forces at right angles give a resultant \\(\\sqrt{10^2 + 10^2} = 10\\sqrt{2}\\) N. Since they are equal, it points midway between north and east: N 45° E.",
   "A": "20 N is the simple sum, which applies only when the forces point the same way.",
   "B": "20 N is wrong, and west is the wrong direction.",
   "C": "The size is right, but the direction should be east of north."
  },
  "phy-137": {
-  "why": "30 revolutions in 6 s is 5 revolutions per second. Each revolution is 2π rad, so ω = 5 × 2π = 10π rad/s.",
+  "why": "30 revolutions in 6 s is 5 revolutions per second. Each revolution is \\(2\\pi\\) rad, so \\(\\omega = 5 \\times 2\\pi = 10\\pi\\) rad/s.",
   "A": "5 is the revolutions per second, not radians.",
   "B": "6 has no basis here.",
-  "C": "5π leaves out the factor of 2 in 2π."
+  "C": "\\(5\\pi\\) leaves out the factor of 2 in \\(2\\pi\\)."
  },
  "phy-138": {
-  "why": "Apparent depth = real depth ÷ refractive index = 9 ÷ 1.5 = 6 cm. The coin appears raised by 9 − 6 = 3 cm.",
+  "why": "Apparent depth \\(= \\dfrac{\\text{real depth}}{\\text{refractive index}} = \\dfrac{9}{1.5} = 6\\) cm. The coin appears raised by \\(9 - 6 = 3\\) cm.",
   "B": "5 cm does not come from the calculation.",
   "C": "6 cm is the apparent depth, not the displacement.",
   "D": "8 cm has no basis here."
@@ -834,13 +834,13 @@
   "D": "Radiation and conduction alone are not the main process."
  },
  "phy-140": {
-  "why": "Energy stored = ½kx² = ½ × 500 × 0.02² = 0.1 J. This becomes PE: mgh = 0.1, so h = 0.1 ÷ (0.005 × 10) = 2 m.",
+  "why": "Energy stored \\(= \\dfrac{1}{2}kx^2 = \\dfrac{1}{2} \\times 500 \\times 0.02^2 = 0.1\\) J. This becomes PE: \\(mgh = 0.1\\), so \\(h = \\dfrac{0.1}{0.005 \\times 10} = 2\\) m.",
   "A": "8 m does not come from the energy calculation.",
-  "B": "4 m forgets the ½ in ½kx².",
+  "B": "4 m forgets the \\(\\dfrac{1}{2}\\) in \\(\\dfrac{1}{2}kx^2\\).",
   "D": "1 m does not follow from the energy calculation."
  },
  "phy-141": {
-  "why": "A floating object displaces its own mass of water: 8.8 g, so 8.8 cm³. Volume = πr²h, so 8.8 = (22/7) × 1² × h, giving h = 8.8 × 7 ÷ 22 = 2.8 cm.",
+  "why": "A floating object displaces its own mass of water: 8.8 g, so 8.8 cm³. Volume \\(= \\pi r^2 h\\), so \\(8.8 = \\dfrac{22}{7} \\times 1^2 \\times h\\), giving \\(h = \\dfrac{8.8 \\times 7}{22} = 2.8\\) cm.",
   "B": "5.2 cm does not follow from the calculation.",
   "C": "25.5 cm is far too deep.",
   "D": "28.0 cm is ten times too large."
@@ -852,10 +852,10 @@
   "D": "6000 m³ is ten times too large."
  },
  "phy-143": {
-  "why": "An object just starts to slide when μ = tan θ.\nμ = tan 30°.\n= 1/√3.",
-  "A": "√3 is tan 60°.",
-  "B": "√3/2 is sin 60° (or cos 30°).",
-  "C": "1/√2 is sin 45°."
+  "why": "An object just starts to slide when \\(\\mu = \\tan\\theta\\).\n\\(\\mu = \\tan 30^\\circ\\)\n\\(= \\dfrac{1}{\\sqrt{3}}\\).",
+  "A": "\\(\\sqrt{3}\\) is \\(\\tan 60^\\circ\\).",
+  "B": "\\(\\dfrac{\\sqrt{3}}{2}\\) is \\(\\sin 60^\\circ\\) (or \\(\\cos 30^\\circ\\)).",
+  "C": "\\(\\dfrac{1}{\\sqrt{2}}\\) is \\(\\sin 45^\\circ\\)."
  },
  "phy-144": {
   "why": "Surface tension forms a skin of water across the small gaps in the fabric. Touching it breaks the skin and the water drips through.",
@@ -864,10 +864,10 @@
   "C": "Viscosity is resistance to flow."
  },
  "phy-145": {
-  "why": "Area = πr² = (22/7) × (10⁻⁵)² ≈ 3.14 × 10⁻¹⁰ m². Pressure = F ÷ A = 7.7 × 10⁻² ÷ 3.14 × 10⁻¹⁰ ≈ 2.45 × 10⁸ N/m².",
-  "B": "3.45 × 10⁸ comes from an arithmetic slip.",
-  "C": "4.90 × 10⁸ is double the correct value.",
-  "D": "2.42 × 10⁸ comes from rounding π differently than told."
+  "why": "Area \\(= \\pi r^2 = \\dfrac{22}{7} \\times (10^{-5})^2 \\approx 3.14 \\times 10^{-10}\\,\\text{m}^2\\). Pressure \\(= \\dfrac{F}{A} = \\dfrac{7.7 \\times 10^{-2}}{3.14 \\times 10^{-10}} \\approx 2.45 \\times 10^8\\) N/m².",
+  "B": "\\(3.45 \\times 10^8\\) comes from an arithmetic slip.",
+  "C": "\\(4.90 \\times 10^8\\) is double the correct value.",
+  "D": "\\(2.42 \\times 10^8\\) comes from rounding \\(\\pi\\) differently than told."
  },
  "phy-146": {
   "why": "With no string, there is no centripetal force, so the stone moves in a straight line along the tangent to the circle at the moment of release (Newton's first law).",
@@ -876,7 +876,7 @@
   "D": "Without the string's pull, nothing pulls it toward the centre."
  },
  "phy-147": {
-  "why": "The pivot is at 45 cm. The load hangs 15 cm from one end, so 30 cm from the pivot. The other end is 45 cm from the pivot. Moments: 30 × 30 = F × 45, so F = 20 N.",
+  "why": "The pivot is at 45 cm. The load hangs 15 cm from one end, so 30 cm from the pivot. The other end is 45 cm from the pivot. Moments: \\(30 \\times 30 = F \\times 45\\), so \\(F = 20\\) N.",
   "A": "15 N would not balance the moments.",
   "C": "30 N would need equal distances.",
   "D": "60 N would give too much moment."
@@ -888,10 +888,10 @@
   "D": "The square of the period has no meaning here."
  },
  "phy-149": {
-  "why": "Current is charge per second: 16 mA = 0.016 C each second.\nNumber of electrons = 0.016 ÷ 1.6 × 10⁻¹⁹.\n= 1.0 × 10¹⁷ each second.",
-  "A": "10²⁰ is 1000 times too many; check that 16 mA = 0.016 A.",
-  "B": "This multiplies instead of dividing.",
-  "C": "This multiplies instead of dividing."
+  "why": "Current is charge per second: 16 mA = 0.016 C each second.\nNumber of electrons \\(= \\dfrac{0.016}{1.6 \\times 10^{-19}}\\)\n\\(= 1.0 \\times 10^{17}\\) each second.",
+  "A": "\\(10^{20}\\) is 1000 times too many; check that 16 mA = 0.016 A.",
+  "B": "\\(2.56 \\times 10^{-18}\\) multiplies 16 by \\(1.6 \\times 10^{-19}\\) instead of dividing the current by the charge on one electron.",
+  "C": "\\(2.56 \\times 10^{-17}\\) multiplies instead of dividing. The number of electrons each second is the current divided by \\(e\\)."
  },
  "phy-150": {
   "why": "Earthing connects the metal case to the ground. If a fault makes the case live, current flows to earth (and blows the fuse) instead of through a person.",
@@ -900,7 +900,7 @@
   "D": "Earthing keeps the case at earth potential, not higher."
  },
  "phy-151": {
-  "why": "The smallest total capacitance comes from connecting them in series.\n1/C = 1/0.3 + 1/0.5 + 1/0.2 = 3.33 + 2 + 5 = 10.33.\nC = 1 ÷ 10.33 ≈ 0.097 μF.\n≈ 0.1 μF.",
+  "why": "The smallest total capacitance comes from connecting them in series.\n\\(\\dfrac{1}{C} = \\dfrac{1}{0.3} + \\dfrac{1}{0.5} + \\dfrac{1}{0.2} = 3.33 + 2 + 5 = 10.33\\).\n\\(C = \\dfrac{1}{10.33} \\approx 0.097\\,\\mu\\text{F}\\).\n\\(\\approx 0.1\\,\\mu\\text{F}\\).",
   "B": "0.3 μF is just one of the capacitors; in series the total is less than the smallest one.",
   "C": "1.0 μF is the parallel total, which is the maximum, not the minimum.",
   "D": "0.5 μF is just the largest capacitor."
@@ -924,28 +924,28 @@
   "D": "Perpendicular means the angle is 90°."
  },
  "phy-155": {
-  "why": "Acceleration a = F ÷ m = 12 ÷ 4 = 3 m/s². After 3 s, v = 3 × 3 = 9 m/s. KE = ½mv² = ½ × 4 × 81 = 162 J.",
-  "A": "144 J uses v² = 72 or a slip in squaring.",
-  "C": "81 J forgets to multiply by the mass and the ½ correctly.",
+  "why": "Acceleration \\(a = \\dfrac{F}{m} = \\dfrac{12}{4} = 3\\,\\text{m/s}^2\\). After 3 s, \\(v = 3 \\times 3 = 9\\) m/s. \\(\\text{KE} = \\dfrac{1}{2}mv^2 = \\dfrac{1}{2} \\times 4 \\times 81 = 162\\) J.",
+  "A": "144 J uses \\(v^2 = 72\\) or a slip in squaring.",
+  "C": "81 J forgets to multiply by the mass and the \\(\\dfrac{1}{2}\\) correctly.",
   "D": "72 J does not follow from these values."
  },
  "phy-156": {
-  "why": "Efficiency = MA ÷ VR, so MA = 0.6 × 5 = 3. Load = MA × effort = 3 × 500 = 1500 N.",
+  "why": "Efficiency \\(= \\dfrac{\\text{MA}}{\\text{VR}}\\), so \\(\\text{MA} = 0.6 \\times 5 = 3\\). Load = MA × effort = 3 × 500 = 1500 N.",
   "B": "500 N is the effort itself.",
   "C": "4166 N comes from dividing by the efficiency instead of multiplying.",
   "D": "750 N does not follow from MA = 3."
  },
  "phy-157": {
-  "why": "Volume = 10 × 10 × 10 = 1000 cm³, so density = 700 g ÷ 1000 cm³ = 0.7 g/cm³. That is less than water's 1 g/cm³, so it floats.",
+  "why": "Volume = 10 × 10 × 10 = 1000 cm³, so density \\(= \\dfrac{700\\,\\text{g}}{1000\\,\\text{cm}^3} = 0.7\\,\\text{g/cm}^3\\). That is less than water's 1 g/cm³, so it floats.",
   "A": "Nothing here suggests it is ice; melting is irrelevant.",
   "C": "It would sink only if denser than water.",
   "D": "It would stay at any depth only if its density equalled water's."
  },
  "phy-158": {
-  "why": "Density of gold = 19.2 × 1000 = 19 200 kg/m³. Volume = mass ÷ density = 2.4 ÷ 19 200 = 1.25 × 10⁻⁴ m³.",
-  "A": "8.00 × 10⁻³ multiplies instead of dividing correctly.",
-  "C": "1.92 × 10⁻⁴ confuses the relative density with the answer.",
-  "D": "4.61 × 10⁻³ does not come from mass ÷ density."
+  "why": "Density of gold = 19.2 × 1000 = 19 200 kg/m³. Volume \\(= \\dfrac{\\text{mass}}{\\text{density}} = \\dfrac{2.4}{19\\,200} = 1.25 \\times 10^{-4}\\,\\text{m}^3\\).",
+  "A": "\\(8.00 \\times 10^{-3}\\) multiplies instead of dividing correctly.",
+  "C": "\\(1.92 \\times 10^{-4}\\) confuses the relative density with the answer.",
+  "D": "\\(4.61 \\times 10^{-3}\\) does not come from mass ÷ density."
  },
  "phy-159": {
   "why": "With the volume kept fixed, the gas pressure rises as temperature rises. The thermometer reads temperature from this change in pressure.",
@@ -954,10 +954,10 @@
   "D": "Change in length is how a liquid-in-glass thermometer works."
  },
  "phy-160": {
-  "why": "Heat needed = mcΔθ = 2.5 × 4200 × 48 = 504 000 J. Power = IV = 2 × 240 = 480 W. Time = 504 000 ÷ 480 = 1050 s = 1.05 × 10³ s.",
-  "B": "10⁵ s is a hundred times too long.",
-  "C": "10² s is ten times too short.",
-  "D": "10⁴ s is ten times too long."
+  "why": "Heat needed \\(= mc\\Delta\\theta = 2.5 \\times 4200 \\times 48 = 504\\,000\\) J. Power \\(= IV = 2 \\times 240 = 480\\) W. Time \\(= \\dfrac{504\\,000}{480} = 1050\\,\\text{s} = 1.05 \\times 10^3\\,\\text{s}\\).",
+  "B": "\\(10^5\\) s is a hundred times too long.",
+  "C": "\\(10^2\\) s is ten times too short.",
+  "D": "\\(10^4\\) s is ten times too long."
  },
  "phy-161": {
   "why": "A vacuum flask keeps hot things hot and cold things cold. The vacuum stops conduction and convection, and the silvered walls cut radiation.",
@@ -978,10 +978,10 @@
   "D": "Surface tension does not cause the cooling."
  },
  "phy-164": {
-  "why": "A source delivers maximum power to an external load when the load resistance equals the internal resistance (R = r).",
-  "A": "If R < r, most power is wasted inside the cell.",
-  "C": "R = 2r gives less than the maximum.",
-  "D": "R > r gives less than the maximum."
+  "why": "A source delivers maximum power to an external load when the load resistance equals the internal resistance (\\(R = r\\)).",
+  "A": "If \\(R < r\\), most power is wasted inside the cell.",
+  "C": "\\(R = 2r\\) gives less than the maximum.",
+  "D": "\\(R > r\\) gives less than the maximum."
  },
  "phy-165": {
   "why": "Charging moves electrons. Losing electrons leaves a body positive; gaining extra electrons makes it negative.",
@@ -990,28 +990,28 @@
   "D": "Neutrons carry no charge."
  },
  "phy-166": {
-  "why": "Angular acceleration = change in angular velocity ÷ time.\nIt starts from rest, so the change is 4π − 0 = 4π rad/s.\nα = 4π ÷ 5 = 0.8π rad/s².",
-  "A": "0.4π is half the correct value.",
-  "C": "1.3π does not come from 4π ÷ 5.",
-  "D": "20π multiplies instead of dividing."
+  "why": "Angular acceleration \\(= \\dfrac{\\text{change in angular velocity}}{\\text{time}}\\).\nIt starts from rest, so the change is \\(4\\pi - 0 = 4\\pi\\) rad/s.\n\\(\\alpha = \\dfrac{4\\pi}{5} = 0.8\\pi\\,\\text{rad/s}^2\\).",
+  "A": "\\(0.4\\pi\\) is half the correct value.",
+  "C": "\\(1.3\\pi\\) does not come from \\(\\dfrac{4\\pi}{5}\\).",
+  "D": "\\(20\\pi\\) multiplies instead of dividing."
  },
  "phy-167": {
-  "why": "Centripetal force F = mv² ÷ r.\nv² = 40² = 1600.\nF = 1500 × 1600 ÷ 50 = 48 000 N.\n= 4.8 × 10⁴ N.",
-  "B": "4.8 × 10³ is ten times too small.",
-  "C": "1.2 × 10³ uses v instead of v².",
-  "D": "1.2 × 10² is far too small."
+  "why": "Centripetal force \\(F = \\dfrac{mv^2}{r}\\).\n\\(v^2 = 40^2 = 1600\\).\n\\(F = \\dfrac{1500 \\times 1600}{50} = 48\\,000\\) N.\n\\(= 4.8 \\times 10^4\\) N.",
+  "B": "\\(4.8 \\times 10^3\\) is ten times too small.",
+  "C": "\\(1.2 \\times 10^3\\) uses \\(v\\) instead of \\(v^2\\).",
+  "D": "\\(1.2 \\times 10^2\\) is far too small."
  },
  "phy-168": {
-  "why": "Newton's law of gravitation: F = Gm₁m₂ ÷ r².\nr² = 0.3² = 0.09.\nF = 6.67 × 10⁻¹¹ × 5 × 10 ÷ 0.09.\n= 3.71 × 10⁻⁸ N.",
-  "A": "3.50 × 10⁻¹⁰ forgets to divide by r².",
-  "C": "3.57 × 10⁻² leaves out G.",
-  "D": "4.00 × 10² has no basis here."
+  "why": "Newton's law of gravitation: \\(F = \\dfrac{Gm_1m_2}{r^2}\\).\n\\(r^2 = 0.3^2 = 0.09\\).\n\\(F = \\dfrac{6.67 \\times 10^{-11} \\times 5 \\times 10}{0.09}\\)\n\\(= 3.71 \\times 10^{-8}\\) N.",
+  "A": "\\(3.50 \\times 10^{-10}\\) does not follow from \\(F = \\dfrac{Gm_1m_2}{r^2}\\). Check that you divide by \\(r^2 = 0.09\\).",
+  "C": "\\(3.57 \\times 10^{-2}\\) is far too large. \\(G\\) is only \\(6.67 \\times 10^{-11}\\), so the pull between such small masses is tiny.",
+  "D": "\\(4.00 \\times 10^2\\) has no basis here."
  },
  "phy-169": {
-  "why": "Fluid pressure = hρg = 500 × 850 × 10 = 4.25 × 10⁶ Pa. Add atmospheric pressure 0.105 × 10⁶: total ≈ 4.36 × 10⁶ N/m².",
-  "A": "4.72 × 10⁶ is too large.",
-  "C": "4.28 × 10⁶ adds the wrong amount.",
-  "D": "4.25 × 10⁶ is only the fluid's pressure, without the atmosphere."
+  "why": "Fluid pressure \\(= h\\rho g = 500 \\times 850 \\times 10 = 4.25 \\times 10^6\\) Pa. Add atmospheric pressure \\(0.105 \\times 10^6\\): total \\(\\approx 4.36 \\times 10^6\\) N/m².",
+  "A": "\\(4.72 \\times 10^6\\) is too large.",
+  "C": "\\(4.28 \\times 10^6\\) adds the wrong amount.",
+  "D": "\\(4.25 \\times 10^6\\) is only the fluid's pressure, without the atmosphere."
  },
  "phy-170": {
   "why": "A clinical thermometer has a narrow kink (constriction) above the bulb. It stops the mercury falling back, so the reading can be taken after removing it from the patient.",
@@ -1026,19 +1026,19 @@
   "D": "A wide capillary makes the thread move less, so it reduces sensitivity."
  },
  "phy-172": {
-  "why": "Heat = IVt = 3.5 × 200 × 120 = 84 000 J. Rise = Q ÷ (mc) = 84 000 ÷ (2 × 4200) = 10 °C.",
+  "why": "Heat \\(= IVt = 3.5 \\times 200 \\times 120 = 84\\,000\\) J. Rise \\(= \\dfrac{Q}{mc} = \\dfrac{84\\,000}{2 \\times 4200} = 10\\) °C.",
   "A": "30 °C is three times too much.",
   "B": "25 °C does not follow.",
   "C": "15 °C does not follow."
  },
  "phy-173": {
   "why": "A moment is force × distance, so its unit is newton metre (N m).",
-  "A": "N m⁻¹ is force per metre, the unit of a spring constant.",
-  "B": "N m⁻² is the unit of pressure.",
-  "D": "N m² is not the unit of a moment."
+  "A": "\\(\\text{N m}^{-1}\\) is force per metre, the unit of a spring constant.",
+  "B": "\\(\\text{N m}^{-2}\\) is the unit of pressure.",
+  "D": "\\(\\text{N m}^2\\) is not the unit of a moment."
  },
  "phy-174": {
-  "why": "MA = load ÷ effort = 1600 ÷ 800 = 2. Efficiency = MA ÷ VR × 100% = 2 ÷ 4 × 100% = 50%.",
+  "why": "\\(\\text{MA} = \\dfrac{\\text{load}}{\\text{effort}} = \\dfrac{1600}{800} = 2\\). Efficiency \\(= \\dfrac{\\text{MA}}{\\text{VR}} \\times 100\\% = \\dfrac{2}{4} \\times 100\\% = 50\\%\\).",
   "A": "60% does not follow from these values.",
   "C": "40% does not follow.",
   "D": "2 is the MA, not a percentage efficiency."
@@ -1056,22 +1056,22 @@
   "D": "Weight is a force acting downward."
  },
  "phy-177": {
-  "why": "In one revolution a rim point travels the circumference: π × d = 3.142 × 1.2 = 3.77 m. At one revolution per second, speed = 3.77 m/s.",
-  "A": "3.6 m/s uses π = 3.",
+  "why": "In one revolution a rim point travels the circumference: \\(\\pi \\times d = 3.142 \\times 1.2 = 3.77\\) m. At one revolution per second, speed = 3.77 m/s.",
+  "A": "3.6 m/s uses \\(\\pi = 3\\).",
   "C": "4.0 m/s rounds too far.",
-  "D": "7.5 m/s uses the diameter as if it were the radius in 2πr."
+  "D": "7.5 m/s uses the diameter as if it were the radius in \\(2\\pi r\\)."
  },
  "phy-178": {
-  "why": "Frequency = revolutions per second.\nf = 90 ÷ 25.\n= 3.6 Hz.",
+  "why": "Frequency = revolutions per second.\n\\(f = \\dfrac{90}{25}\\)\n= 3.6 Hz.",
   "A": "0.01 Hz is far too small.",
   "B": "0.04 Hz is close to 25 ÷ 90 ÷ 10, an upside-down calculation.",
   "C": "2.27 Hz does not come from 90 ÷ 25."
  },
  "phy-179": {
-  "why": "At the start, KE = ½mu². At height h, PE = KE means each is half the total: mgh = ¼mu², so h = u² ÷ 4g.",
-  "A": "u²/g is twice the maximum height.",
-  "C": "4u²/g is far too high.",
-  "D": "u²/2g is the maximum height, where KE is zero."
+  "why": "At the start, \\(\\text{KE} = \\dfrac{1}{2}mu^2\\). At height \\(h\\), PE = KE means each is half the total: \\(mgh = \\dfrac{1}{4}mu^2\\), so \\(h = \\dfrac{u^2}{4g}\\).",
+  "A": "\\(\\dfrac{u^2}{g}\\) is twice the maximum height.",
+  "C": "\\(\\dfrac{4u^2}{g}\\) is far too high.",
+  "D": "\\(\\dfrac{u^2}{2g}\\) is the maximum height, where KE is zero."
  },
  "phy-180": {
   "why": "Moist fingers grip paper because water molecules stick to both the skin and the paper. Attraction between different substances is adhesion.",
@@ -1080,20 +1080,20 @@
   "D": "Viscosity is resistance to flow."
  },
  "phy-181": {
-  "why": "Friction provides the centripetal force: μmg = mv² ÷ r.\nCancel m: μ = v² ÷ (rg).\nμ = 5² ÷ (10 × 10) = 25 ÷ 100.\n= 0.25.",
-  "A": "25 is v² alone, not divided by rg.",
-  "B": "2.50 divides by r only.",
+  "why": "Friction provides the centripetal force: \\(\\mu mg = \\dfrac{mv^2}{r}\\).\nCancel \\(m\\): \\(\\mu = \\dfrac{v^2}{rg}\\).\n\\(\\mu = \\dfrac{5^2}{10 \\times 10} = \\dfrac{25}{100}\\)\n= 0.25.",
+  "A": "25 is \\(v^2\\) alone, not divided by \\(rg\\).",
+  "B": "2.50 divides by \\(r\\) only.",
   "C": "0.50 is double the correct value."
  },
  "phy-182": {
-  "why": "Energy stored = ½kx² = ½ × 500 × (0.05)² = 0.625 J. Convert 5 cm to 0.05 m first.",
+  "why": "Energy stored \\(= \\dfrac{1}{2}kx^2 = \\dfrac{1}{2} \\times 500 \\times (0.05)^2 = 0.625\\) J. Convert 5 cm to 0.05 m first.",
   "B": "6.25 J is ten times too much.",
   "C": "62.5 J uses the wrong unit conversion.",
-  "D": "625 J uses x = 5 instead of 0.05."
+  "D": "625 J uses \\(x = 5\\) instead of 0.05."
  },
  "phy-183": {
-  "why": "In Hare's apparatus, height × density is the same in both limbs. RD = height of water ÷ height of liquid = 26.5 ÷ 20.4 ≈ 1.3.",
-  "A": "0.8 is upside down (20.4 ÷ 26.5).",
+  "why": "In Hare's apparatus, height × density is the same in both limbs. \\(\\text{RD} = \\dfrac{\\text{height of water}}{\\text{height of liquid}} = \\dfrac{26.5}{20.4} \\approx 1.3\\).",
+  "A": "0.8 is upside down (\\(\\dfrac{20.4}{26.5}\\)).",
   "B": "1.1 does not follow from the heights.",
   "C": "1.2 is a rounding slip."
  },
@@ -1110,13 +1110,13 @@
   "D": "Green is a primary colour of light."
  },
  "phy-186": {
-  "why": "Energy = power × time = 60 W × 3600 s = 216 000 J = 2.16 × 10⁵ J. The 240 V is not needed.",
-  "A": "3.86 × 10⁵ J does not come from 60 × 3600.",
-  "B": "3.56 × 10⁵ J does not come from 60 × 3600.",
-  "C": "1.80 × 10⁴ J uses 300 s instead of 3600 s."
+  "why": "Energy = power × time = 60 W × 3600 s = 216 000 J \\(= 2.16 \\times 10^5\\) J. The 240 V is not needed.",
+  "A": "\\(3.86 \\times 10^5\\) J does not come from 60 × 3600.",
+  "B": "\\(3.56 \\times 10^5\\) J does not come from 60 × 3600.",
+  "C": "\\(1.80 \\times 10^4\\) J uses 300 s instead of 3600 s."
  },
  "phy-187": {
-  "why": "Area = 0.2 × 0.2 = 0.04 m². Change in flux per turn = 0.04 × (1.0 − 0.4) = 0.024 Wb. e.m.f. = N × Δφ ÷ t = 500 × 0.024 ÷ 5 = 2.4 V.",
+  "why": "Area = 0.2 × 0.2 = 0.04 m². Change in flux per turn \\(= 0.04 \\times (1.0 - 0.4) = 0.024\\) Wb. e.m.f. \\(= \\dfrac{N\\,\\Delta\\phi}{t} = \\dfrac{500 \\times 0.024}{5} = 2.4\\) V.",
   "A": "5.60 V uses the wrong field change.",
   "B": "24 V forgets to divide by the 5 s, or misplaces a decimal.",
   "C": "0.24 V is ten times too small."
@@ -1128,16 +1128,16 @@
   "D": "Infrared rays only warm the tissue."
  },
  "phy-189": {
-  "why": "Half-life = 0.693 ÷ decay constant.\nT½ = 0.693 ÷ 0.231.\n= 3.00 s.",
-  "B": "0.12 s does not come from 0.693 ÷ 0.231.",
-  "C": "0.33 s is 1 ÷ 3, upside down.",
+  "why": "Half-life \\(= \\dfrac{0.693}{\\text{decay constant}}\\).\n\\(T_{\\frac{1}{2}} = \\dfrac{0.693}{0.231}\\)\n= 3.00 s.",
+  "B": "0.12 s does not come from \\(\\dfrac{0.693}{0.231}\\).",
+  "C": "0.33 s is \\(\\dfrac{1}{3}\\), upside down.",
   "D": "1.50 s is half the correct value."
  },
  "phy-190": {
-  "why": "Decay constant λ = 0.693 ÷ 20 = 0.0347 s⁻¹. Atoms decaying per second = λN = 0.0347 × 10²⁰ = 3.47 × 10¹⁸.",
-  "B": "6.93 × 10²⁰ is larger than the whole sample.",
-  "C": "3.47 × 10²⁰ is more atoms than there are.",
-  "D": "6.93 × 10¹⁸ forgets to divide 0.693 by 20 properly."
+  "why": "Decay constant \\(\\lambda = \\dfrac{0.693}{20} = 0.0347\\,\\text{s}^{-1}\\). Atoms decaying per second \\(= \\lambda N = 0.0347 \\times 10^{20} = 3.47 \\times 10^{18}\\).",
+  "B": "\\(6.93 \\times 10^{20}\\) is larger than the whole sample.",
+  "C": "\\(3.47 \\times 10^{20}\\) is more atoms than there are.",
+  "D": "\\(6.93 \\times 10^{18}\\) forgets to divide 0.693 by 20 properly."
  },
  "phy-191": {
   "why": "Thermionic emission is when a heated metal surface gives off electrons. It is used in cathode ray tubes and old valves.",
@@ -1158,19 +1158,19 @@
   "D": "Gravity still pulls on him; that is why he falls."
  },
  "phy-194": {
-  "why": "Falling from rest: h = ½gt².\nh = ½ × 10 × 3².\n= 5 × 9 = 45 m.",
-  "A": "90 m forgets the ½.",
-  "B": "30 m is v = gt, a speed, not a height.",
+  "why": "Falling from rest: \\(h = \\dfrac{1}{2}gt^2\\).\n\\(h = \\dfrac{1}{2} \\times 10 \\times 3^2\\)\n\\(= 5 \\times 9 = 45\\) m.",
+  "A": "90 m forgets the \\(\\dfrac{1}{2}\\).",
+  "B": "30 m is \\(v = gt\\), a speed, not a height.",
   "D": "60 m does not follow."
  },
  "phy-195": {
-  "why": "Centripetal force F = mv² ÷ r.\nF = 2 × 10² ÷ 4.\n= 200 ÷ 4 = 50 N.",
+  "why": "Centripetal force \\(F = \\dfrac{mv^2}{r}\\).\n\\(F = \\dfrac{2 \\times 10^2}{4}\\)\n\\(= \\dfrac{200}{4} = 50\\) N.",
   "A": "25 N is half the correct value.",
-  "B": "100 N forgets to divide by r.",
+  "B": "100 N forgets to divide by \\(r\\).",
   "D": "40 N does not follow."
  },
  "phy-196": {
-  "why": "Just before landing, all the potential energy has become kinetic energy.\nKE = mgh = 1.5 × 10 × 20.0.\n= 300 J.",
+  "why": "Just before landing, all the potential energy has become kinetic energy.\n\\(\\text{KE} = mgh = 1.5 \\times 10 \\times 20.0\\)\n= 300 J.",
   "A": "600 J is double.",
   "B": "150 J is half.",
   "D": "450 J does not follow."
@@ -1188,10 +1188,10 @@
   "C": "220 N is the apparent weight, not the upthrust."
  },
  "phy-199": {
-  "why": "Strain = stress ÷ Young's modulus.\n= 7.7 × 10⁷ ÷ 1.1 × 10¹¹.\n= 7.0 × 10⁻⁴.",
-  "A": "2.0 × 10⁻⁵ does not follow.",
-  "B": "7.0 × 10⁻³ is ten times too large.",
-  "D": "2.2 × 10⁻⁴ does not follow."
+  "why": "Strain \\(= \\dfrac{\\text{stress}}{\\text{Young's modulus}}\\)\n\\(= \\dfrac{7.7 \\times 10^7}{1.1 \\times 10^{11}}\\)\n\\(= 7.0 \\times 10^{-4}\\).",
+  "A": "\\(2.0 \\times 10^{-5}\\) does not follow.",
+  "B": "\\(7.0 \\times 10^{-3}\\) is ten times too large.",
+  "D": "\\(2.2 \\times 10^{-4}\\) does not follow."
  },
  "phy-200": {
   "why": "A good thermometer is sensitive, easy to read and accurate over a wide range. It should have a low thermal capacity, so it does not change the temperature it measures.",
@@ -1206,10 +1206,10 @@
   "D": "Mass never becomes zero; the matter is still there."
  },
  "phy-202": {
-  "why": "The two perpendicular forces are the components of the resultant. The one at 30° to it is 50 cos 30° = 50 × 0.866 = 43.3 N.",
-  "A": "100 N is 50 ÷ sin 30°; a component cannot exceed the resultant.",
-  "B": "57.7 N is 50 ÷ cos 30°, which is larger than the resultant.",
-  "D": "25 N is 50 sin 30°, the other force, which makes 60° with the resultant."
+  "why": "The two perpendicular forces are the components of the resultant. The one at 30° to it is \\(50\\cos 30^\\circ = 50 \\times 0.866 = 43.3\\) N.",
+  "A": "100 N is \\(\\dfrac{50}{\\sin 30^\\circ}\\); a component cannot exceed the resultant.",
+  "B": "57.7 N is \\(\\dfrac{50}{\\cos 30^\\circ}\\), which is larger than the resultant.",
+  "D": "25 N is \\(50\\sin 30^\\circ\\), the other force, which makes 60° with the resultant."
  },
  "phy-203": {
   "why": "Volume and area have size only, with no direction. Both are scalars.",
@@ -1218,46 +1218,46 @@
   "D": "Impulse is a vector."
  },
  "phy-204": {
-  "why": "T ∝ √L. Doubling the length multiplies the period by √2: 2 × √2 = 2√2 s.",
-  "A": "8 s assumes T ∝ L², far too large.",
-  "B": "4 s assumes T ∝ L.",
-  "D": "√2 s would mean the period got shorter."
+  "why": "\\(T \\propto \\sqrt{L}\\). Doubling the length multiplies the period by \\(\\sqrt{2}\\): \\(2 \\times \\sqrt{2} = 2\\sqrt{2}\\) s.",
+  "A": "8 s assumes \\(T \\propto L^2\\), far too large.",
+  "B": "4 s assumes \\(T \\propto L\\).",
+  "D": "\\(\\sqrt{2}\\) s would mean the period got shorter."
  },
  "phy-205": {
-  "why": "Use v = u + at with v = 0 and a = −2 m/s².\n0 = 20 − 2t.\nt = 20 ÷ 2 = 10 s.",
+  "why": "Use \\(v = u + at\\) with \\(v = 0\\) and \\(a = -2\\,\\text{m/s}^2\\).\n\\(0 = 20 - 2t\\).\n\\(t = \\dfrac{20}{2} = 10\\) s.",
   "A": "5 s would need a deceleration of 4 m/s².",
   "C": "20 s would need 1 m/s².",
   "D": "40 s would need 0.5 m/s²."
  },
  "phy-206": {
-  "why": "Going down with acceleration a, the floor pushes up with m(g − a). The loss compared with his true weight is ma = 70 × 1.5 = 105 N.",
-  "A": "686 N is about his normal weight using g = 9.8.",
+  "why": "Going down with acceleration \\(a\\), the floor pushes up with \\(m(g - a)\\). The loss compared with his true weight is \\(ma = 70 \\times 1.5 = 105\\) N.",
+  "A": "686 N is about his normal weight using \\(g = 9.8\\).",
   "B": "595 N is his apparent weight, not the loss.",
   "C": "581 N does not follow."
  },
  "phy-207": {
-  "why": "For a floating object, fraction immersed = density of object ÷ density of liquid.\n= 0.25 × 10³ ÷ 1.25 × 10³.\n= 0.2.",
+  "why": "For a floating object, fraction immersed \\(= \\dfrac{\\text{density of object}}{\\text{density of liquid}}\\)\n\\(= \\dfrac{0.25 \\times 10^3}{1.25 \\times 10^3}\\)\n= 0.2.",
   "A": "0.8 is the fraction above the surface.",
   "B": "0.5 does not follow from the densities.",
   "D": "0.1 does not follow."
  },
  "phy-208": {
-  "why": "Set mgh = ½mv². The mass cancels: h = v² ÷ 2g = 25 ÷ 20 = 1.25 ≈ 1.3 m.",
-  "A": "25 m forgets to divide by 2g.",
+  "why": "Set \\(mgh = \\dfrac{1}{2}mv^2\\). The mass cancels: \\(h = \\dfrac{v^2}{2g} = \\dfrac{25}{20} = 1.25 \\approx 1.3\\) m.",
+  "A": "25 m forgets to divide by \\(2g\\).",
   "B": "20 m does not follow.",
   "D": "1.0 m is a rounding slip."
  },
  "phy-209": {
-  "why": "Work = mgh = 5000 × 10 × 60 = 3.0 × 10⁶ J. Time = 15 × 60 = 900 s. Power = 3.0 × 10⁶ ÷ 900 ≈ 3.3 × 10³ W.",
-  "A": "2.25 × 10⁵ W does not follow.",
-  "B": "2.5 × 10⁴ W does not follow.",
-  "D": "3.3 × 10² W is ten times too small."
+  "why": "Work \\(= mgh = 5000 \\times 10 \\times 60 = 3.0 \\times 10^6\\) J. Time = 15 × 60 = 900 s. Power \\(= \\dfrac{3.0 \\times 10^6}{900} \\approx 3.3 \\times 10^3\\) W.",
+  "A": "\\(2.25 \\times 10^5\\) W does not follow.",
+  "B": "\\(2.5 \\times 10^4\\) W does not follow.",
+  "D": "\\(3.3 \\times 10^2\\) W is ten times too small."
  },
  "phy-210": {
-  "why": "Friction comes from surface roughness. Perfectly smooth surfaces would give no friction, so μ = 0.",
+  "why": "Friction comes from surface roughness. Perfectly smooth surfaces would give no friction, so \\(\\mu = 0\\).",
   "A": "Infinite friction would mean the surfaces could never slide.",
-  "B": "μ = 1 is a rough surface.",
-  "C": "μ = 0.5 is still a rough surface."
+  "B": "\\(\\mu = 1\\) is a rough surface.",
+  "C": "\\(\\mu = 0.5\\) is still a rough surface."
  },
  "phy-211": {
   "why": "A ray is a line showing the direction in which light travels.",
@@ -1266,7 +1266,7 @@
   "D": "A beam is a bundle of many rays."
  },
  "phy-212": {
-  "why": "Inductive reactance X = 2πfL. So L = X ÷ (2πf) = 1 ÷ (2π × 50/π) = 1 ÷ 100 = 0.01 H.",
+  "why": "Inductive reactance \\(X = 2\\pi fL\\). So \\(L = \\dfrac{X}{2\\pi f} = \\dfrac{1}{2\\pi \\times \\frac{50}{\\pi}} = \\dfrac{1}{100} = 0.01\\) H.",
   "A": "100 H is the reciprocal of the correct value.",
   "C": "10 H does not follow.",
   "D": "1 H forgets the frequency."
@@ -1284,10 +1284,10 @@
   "D": "Gravity still acts; it is balanced by upthrust."
  },
  "phy-215": {
-  "why": "The general gas law combines Boyle's and Charles's laws: PV/T = constant for a fixed mass of gas.",
-  "B": "PV = constant is Boyle's law, at constant temperature.",
-  "C": "V/T = constant is Charles's law, at constant pressure.",
-  "D": "P/T = constant is the pressure law, at constant volume."
+  "why": "The general gas law combines Boyle's and Charles's laws: \\(\\dfrac{PV}{T} = \\text{constant}\\) for a fixed mass of gas.",
+  "B": "\\(PV = \\text{constant}\\) is Boyle's law, at constant temperature.",
+  "C": "\\(\\dfrac{V}{T} = \\text{constant}\\) is Charles's law, at constant pressure.",
+  "D": "\\(\\dfrac{P}{T} = \\text{constant}\\) is the pressure law, at constant volume."
  },
  "phy-216": {
   "why": "The moon gives no light of its own; it reflects sunlight. It is non-luminous.",
@@ -1302,7 +1302,7 @@
   "D": "Moment and momentum are quantities, not parts of a description."
  },
  "phy-218": {
-  "why": "Upthrust = weight of liquid displaced = Vρg.\nV = 50 cm³ = 50 × 10⁻⁶ m³.\nUpthrust = 50 × 10⁻⁶ × 1000 × 10.\n= 0.5 N.",
+  "why": "Upthrust = weight of liquid displaced \\(= V\\rho g\\).\n\\(V = 50\\,\\text{cm}^3 = 50 \\times 10^{-6}\\,\\text{m}^3\\).\nUpthrust \\(= 50 \\times 10^{-6} \\times 1000 \\times 10\\)\n= 0.5 N.",
   "A": "0.8 N does not follow.",
   "B": "2.5 N does not follow.",
   "D": "1.0 N is double the correct value."
@@ -1314,10 +1314,10 @@
   "C": "A low voltage cannot accelerate the electrons enough."
  },
  "phy-220": {
-  "why": "Efficiency = useful power ÷ total power = R ÷ (R + r).\n= 6 ÷ (6 + 2) = 6 ÷ 8.\n= 0.75 = 75%.",
+  "why": "Efficiency \\(= \\dfrac{\\text{useful power}}{\\text{total power}} = \\dfrac{R}{R + r}\\)\n\\(= \\dfrac{6}{6 + 2} = \\dfrac{6}{8}\\)\n= 0.75 = 75%.",
   "A": "12% does not follow.",
   "B": "25% is the power wasted inside the cell.",
-  "C": "33.3% is r ÷ R."
+  "C": "33.3% is \\(\\dfrac{r}{R}\\)."
  },
  "phy-221": {
   "why": "Liquid molecules are always moving about; they are not stationary. So this statement is not correct.",
@@ -1326,10 +1326,10 @@
   "D": "True: particles are always moving."
  },
  "phy-222": {
-  "why": "The correct equation is s = ut + ½at². 's = ½ut + at²' puts the ½ in the wrong place, so it is incorrect.",
-  "A": "Correct: it is v² = u² + 2as rearranged.",
+  "why": "The correct equation is \\(s = ut + \\dfrac{1}{2}at^2\\). \\(s = \\dfrac{1}{2}ut + at^2\\) puts the \\(\\dfrac{1}{2}\\) in the wrong place, so it is incorrect.",
+  "A": "Correct: it is \\(v^2 = u^2 + 2as\\) rearranged.",
   "B": "Correct: this is a standard equation.",
-  "D": "Correct: this is v² = u² + 2as rearranged."
+  "D": "Correct: this is \\(v^2 = u^2 + 2as\\) rearranged."
  },
  "phy-223": {
   "why": "Sound is a mechanical wave that needs a medium. It is not electromagnetic.",
@@ -1338,7 +1338,7 @@
   "C": "Sunlight is electromagnetic."
  },
  "phy-224": {
-  "why": "In a uniform field, E = V ÷ d = 6.5 ÷ 0.35 = 18.57 N/C. Convert 35 cm to 0.35 m first.",
+  "why": "In a uniform field, \\(E = \\dfrac{V}{d} = \\dfrac{6.5}{0.35} = 18.57\\) N/C. Convert 35 cm to 0.35 m first.",
   "B": "53.06 does not follow.",
   "C": "2.28 does not follow.",
   "D": "0.80 does not follow."
@@ -1356,7 +1356,7 @@
   "D": "Yellow is red and green."
  },
  "phy-227": {
-  "why": "The rod shortens by 0.6 cm. Change = L × α × Δθ, so 0.6 = 100 × 2 × 10⁻⁵ × Δθ, giving Δθ = 300 °C of cooling. 200 − 300 = −100 °C.",
+  "why": "The rod shortens by 0.6 cm. Change \\(= L\\alpha\\Delta\\theta\\), so \\(0.6 = 100 \\times 2 \\times 10^{-5} \\times \\Delta\\theta\\), giving \\(\\Delta\\theta = 300\\) °C of cooling. \\(200 - 300 = -100\\) °C.",
   "A": "200 °C is where it is 100 cm.",
   "B": "300 °C would make it longer.",
   "C": "100 °C would make it only 99.8 cm."
@@ -1368,7 +1368,7 @@
   "D": "Closely packed in a regular pattern describes a solid."
  },
  "phy-229": {
-  "why": "Use v = u + at.\nv = 44 + (−4 × 10) = 44 − 40.\n= 4 m/s.",
+  "why": "Use \\(v = u + at\\).\n\\(v = 44 + (-4 \\times 10) = 44 - 40\\)\n= 4 m/s.",
   "A": "10 m/s does not follow.",
   "B": "6 m/s does not follow.",
   "C": "8 m/s does not follow."
@@ -1386,13 +1386,13 @@
   "D": "The substance is taking in heat overall."
  },
  "phy-232": {
-  "why": "At balance, X ÷ R = l₁ ÷ l₂ = 25 ÷ 75. So X = 3.6 × 25 ÷ 75 = 1.2 Ω.",
+  "why": "At balance, \\(\\dfrac{X}{R} = \\dfrac{l_1}{l_2} = \\dfrac{25}{75}\\). So \\(X = \\dfrac{3.6 \\times 25}{75} = 1.2\\,\\Omega\\).",
   "A": "3.2 Ω does not follow.",
   "B": "1.4 Ω does not follow.",
   "C": "3.21 Ω does not follow."
  },
  "phy-233": {
-  "why": "Pressure = force ÷ area. His weight is the same, so the smallest contact area (the toes of one foot) gives the greatest pressure.",
+  "why": "Pressure \\(= \\dfrac{\\text{force}}{\\text{area}}\\). His weight is the same, so the smallest contact area (the toes of one foot) gives the greatest pressure.",
   "A": "Lying down spreads the weight over a large area.",
   "B": "Lying down spreads the weight over a large area.",
   "C": "Two whole feet give more area than the toes of one foot."
@@ -1404,7 +1404,7 @@
   "D": "Mass is fundamental."
  },
  "phy-235": {
-  "why": "Momentum before = momentum after.\nBefore: 0.5 × 10 + 0.5 × 0 = 5 kg m/s.\nAfter: (0.5 + 0.5) × v = 1.0v.\nv = 5.0 m/s.",
+  "why": "Momentum before = momentum after.\nBefore: \\(0.5 \\times 10 + 0.5 \\times 0 = 5\\) kg m/s.\nAfter: \\((0.5 + 0.5) \\times v = 1.0v\\).\n\\(v = 5.0\\) m/s.",
   "A": "0.2 m/s does not follow.",
   "B": "0.5 m/s does not follow.",
   "D": "5.5 m/s does not follow."
@@ -1416,16 +1416,16 @@
   "D": "SHM acceleration is not constant; it changes with distance."
  },
  "phy-237": {
-  "why": "Change temperatures to kelvin: 47 °C = 320 K and 27 °C = 300 K.\nAt constant volume, P ÷ T stays the same: P₂ = P₁ × T₂ ÷ T₁.\nP₂ = 80 × 300 ÷ 320.\n= 75 N/m².",
+  "why": "Change temperatures to kelvin: 47 °C = 320 K and 27 °C = 300 K.\nAt constant volume, \\(\\dfrac{P}{T}\\) stays the same: \\(P_2 = \\dfrac{P_1 \\times T_2}{T_1}\\).\n\\(P_2 = \\dfrac{80 \\times 300}{320}\\)\n= 75 N/m².",
   "A": "46 N/m² uses °C instead of kelvin.",
   "C": "80 N/m² assumes no change.",
   "D": "85.3 N/m² is the inverse ratio."
  },
  "phy-238": {
-  "why": "Cooling water from 10 °C to 0 °C: 0.5 × 4200 × 10 = 21 000 J. The rest, 88 000 − 21 000 = 67 000 J, freezes 0.5 kg. L = 67 000 ÷ 0.5 = 134 000 J/kg.",
+  "why": "Cooling water from 10 °C to 0 °C: \\(0.5 \\times 4200 \\times 10 = 21\\,000\\) J. The rest, \\(88\\,000 - 21\\,000 = 67\\,000\\) J, freezes 0.5 kg. \\(L = \\dfrac{67\\,000}{0.5} = 134\\,000\\) J/kg. (This is what the numbers in the question give; the real value for ice is about 336 kJ/kg.)",
   "A": "9 kJ/kg does not follow.",
   "B": "84 kJ/kg does not follow.",
-  "D": "168 kJ/kg forgets the heat lost in cooling the water first."
+  "D": "168 kJ/kg does not follow. Take away the 21 000 J used to cool the water first, then divide what is left by 0.5 kg."
  },
  "phy-239": {
   "why": "A hygrometer measures relative humidity.",
@@ -1434,7 +1434,7 @@
   "D": "A hypsometer finds the boiling point of water (the steam point)."
  },
  "phy-240": {
-  "why": "Frequency f = v ÷ λ = 330 ÷ 1.65 = 200 Hz.\nPeriod T = 1 ÷ f = 1 ÷ 200.\n= 0.005 s.",
+  "why": "Frequency \\(f = \\dfrac{v}{\\lambda} = \\dfrac{330}{1.65} = 200\\) Hz.\nPeriod \\(T = \\dfrac{1}{f} = \\dfrac{1}{200}\\)\n= 0.005 s.",
   "A": "200 is the frequency in Hz, not the period.",
   "C": "0.5 s does not follow.",
   "D": "0.02 s does not follow."
@@ -1446,14 +1446,14 @@
   "D": "A bus speeding up in a straight line does not change direction."
  },
  "phy-242": {
-  "why": "Refractive index = real depth ÷ apparent depth.\nReal depth = apparent depth × refractive index.\n= 10 × 1.33 = 13.3 cm.",
+  "why": "Refractive index \\(= \\dfrac{\\text{real depth}}{\\text{apparent depth}}\\).\nReal depth = apparent depth × refractive index.\n\\(= 10 \\times 1.33 = 13.3\\) cm.",
   "A": "7.5 cm divides instead of multiplying.",
   "B": "10 cm is the apparent depth.",
   "D": "6.87 cm does not follow."
  },
  "phy-243": {
-  "why": "Power = 1 ÷ f, with f in metres.\nf = 20 cm = 0.2 m.\nP = 1 ÷ 0.2 = 5 D.",
-  "A": "0.05 uses f in cm.",
+  "why": "Power \\(= \\dfrac{1}{f}\\), with \\(f\\) in metres.\n\\(f = 20\\,\\text{cm} = 0.2\\,\\text{m}\\).\n\\(P = \\dfrac{1}{0.2} = 5\\) D.",
+  "A": "0.05 uses \\(f\\) in cm.",
   "B": "0.50 is a decimal slip.",
   "D": "50 does not follow."
  },
@@ -1470,49 +1470,49 @@
   "D": "Parabolic mirrors are used in headlamps."
  },
  "phy-246": {
-  "why": "Heat = mcΔθ = 0.06 × 460 × 40 = 1104 J. Convert 60 g to 0.06 kg.",
+  "why": "Heat \\(= mc\\Delta\\theta = 0.06 \\times 460 \\times 40 = 1104\\) J. Convert 60 g to 0.06 kg.",
   "A": "1000 J does not follow.",
   "B": "1050 J does not follow.",
   "C": "1067 J does not follow."
  },
  "phy-247": {
-  "why": "f = r ÷ 2 = 0.5 m, negative for a convex mirror (virtual). 1/v = 1/f − 1/u = −2 − 0.25 = −2.25, so v = −4/9 m. The image is 4/9 m behind the mirror.",
-  "A": "8/7 m does not follow.",
-  "C": "9/2 m is the reciprocal of 2/9.",
-  "D": "4/7 m does not follow."
+  "why": "\\(f = \\dfrac{r}{2} = 0.5\\) m, negative for a convex mirror (virtual). \\(\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u} = -2 - 0.25 = -2.25\\), so \\(v = -\\dfrac{4}{9}\\) m. The image is \\(\\dfrac{4}{9}\\) m behind the mirror.",
+  "A": "\\(\\dfrac{8}{7}\\) m does not follow.",
+  "C": "\\(\\dfrac{9}{2}\\) m is the reciprocal of \\(\\dfrac{2}{9}\\).",
+  "D": "\\(\\dfrac{4}{7}\\) m does not follow."
  },
  "phy-248": {
-  "why": "λ = v ÷ f = 342 ÷ 85.5 = 4 m. The wall is a displacement node, and the nearest antinode is λ/4 = 1 m from it.",
-  "A": "2 m is λ/2, the next node.",
+  "why": "\\(\\lambda = \\dfrac{v}{f} = \\dfrac{342}{85.5} = 4\\) m. The wall is a displacement node, and the nearest antinode is \\(\\dfrac{\\lambda}{4} = 1\\) m from it.",
+  "A": "2 m is \\(\\dfrac{\\lambda}{2}\\), the next node.",
   "B": "4 m is a whole wavelength.",
-  "D": "3 m is 3λ/4, the second antinode."
+  "D": "3 m is \\(\\dfrac{3\\lambda}{4}\\), the second antinode."
  },
  "phy-249": {
-  "why": "The second overtone is the 3rd harmonic. For a fixed string, λ = 2L ÷ 3 = 2 × 24 ÷ 3 = 16 cm.",
+  "why": "The second overtone is the 3rd harmonic. For a fixed string, \\(\\lambda = \\dfrac{2L}{3} = \\dfrac{2 \\times 24}{3} = 16\\) cm.",
   "A": "24 cm is the 2nd harmonic (first overtone).",
   "C": "12 cm is the 4th harmonic.",
   "D": "8 cm is the 6th harmonic."
  },
  "phy-250": {
-  "why": "Efficiency = R ÷ (R + r).\n0.75 = 6 ÷ (6 + r).\n6 + r = 6 ÷ 0.75 = 8.\nr = 2.0 Ω.",
+  "why": "Efficiency \\(= \\dfrac{R}{R + r}\\).\n\\(0.75 = \\dfrac{6}{6 + r}\\).\n\\(6 + r = \\dfrac{6}{0.75} = 8\\).\n\\(r = 2.0\\,\\Omega\\).",
   "A": "4.5 Ω does not follow.",
   "B": "1.0 Ω does not follow.",
-  "C": "8.0 Ω is R + r, not r."
+  "C": "8.0 Ω is \\(R + r\\), not \\(r\\)."
  },
  "phy-251": {
-  "why": "Terminal p.d. ÷ e.m.f. = R ÷ (R + r) = 3/5. So 5R = 3R + 6, giving 2R = 6 and R = 3 Ω.",
-  "B": "R = 2 Ω gives V = E/2, not 3/5 of E.",
-  "C": "R = 1 Ω gives V = E/3.",
-  "D": "R = 6 Ω gives V = 3/4 of E."
+  "why": "\\(\\dfrac{\\text{terminal p.d.}}{\\text{e.m.f.}} = \\dfrac{R}{R + r} = \\dfrac{3}{5}\\). So \\(5R = 3R + 6\\), giving \\(2R = 6\\) and \\(R = 3\\,\\Omega\\).",
+  "B": "\\(R = 2\\,\\Omega\\) gives \\(V = \\dfrac{E}{2}\\), not \\(\\dfrac{3}{5}\\) of \\(E\\).",
+  "C": "\\(R = 1\\,\\Omega\\) gives \\(V = \\dfrac{E}{3}\\).",
+  "D": "\\(R = 6\\,\\Omega\\) gives \\(V = \\dfrac{3}{4}\\) of \\(E\\)."
  },
  "phy-252": {
-  "why": "In a uniform field, E = V ÷ d.\nE = 10⁷ ÷ 4.\n= 2.5 × 10⁶ N/C.",
-  "A": "2.0 × 10⁶ would need a distance of 5 m.",
-  "C": "1.0 × 10⁷ forgets to divide by the distance.",
-  "D": "4.0 × 10⁷ multiplies by the distance instead of dividing."
+  "why": "In a uniform field, \\(E = \\dfrac{V}{d}\\).\n\\(E = \\dfrac{10^7}{4}\\)\n\\(= 2.5 \\times 10^6\\) N/C.",
+  "A": "\\(2.0 \\times 10^6\\) would need a distance of 5 m.",
+  "C": "\\(1.0 \\times 10^7\\) forgets to divide by the distance.",
+  "D": "\\(4.0 \\times 10^7\\) multiplies by the distance instead of dividing."
  },
  "phy-253": {
-  "why": "Input power = IV = 1.5 × 250 = 375 W. Output = 80% of 375 = 300 W.",
+  "why": "Input power \\(= IV = 1.5 \\times 250 = 375\\) W. Output = 80% of 375 = 300 W.",
   "B": "469 W divides by 0.8 instead of multiplying.",
   "C": "133 W does not follow.",
   "D": "4.8 W does not follow."
@@ -1542,13 +1542,13 @@
   "D": "The body's temperature alone does not set the rate."
  },
  "phy-258": {
-  "why": "For the fundamental, λ = 2L = 1.2 m. Speed v = fλ = 220 × 1.2 = 264 m/s.",
-  "A": "528 m/s uses λ = 4L.",
-  "C": "132 m/s uses λ = L.",
+  "why": "For the fundamental, \\(\\lambda = 2L = 1.2\\) m. Speed \\(v = f\\lambda = 220 \\times 1.2 = 264\\) m/s.",
+  "A": "528 m/s uses \\(\\lambda = 4L\\).",
+  "C": "132 m/s uses \\(\\lambda = L\\).",
   "D": "66 m/s does not follow."
  },
  "phy-259": {
-  "why": "f = r ÷ 2 = 20 cm. For a real image twice the size, v = 2u. Then 1/u + 1/(2u) = 1/20, so 3/(2u) = 1/20 and u = 30 cm.",
+  "why": "\\(f = \\dfrac{r}{2} = 20\\) cm. For a real image twice the size, \\(v = 2u\\). Then \\(\\dfrac{1}{u} + \\dfrac{1}{2u} = \\dfrac{1}{20}\\), so \\(\\dfrac{3}{2u} = \\dfrac{1}{20}\\) and \\(u = 30\\) cm.",
   "A": "At 10 cm (inside F) the image would be virtual.",
   "C": "At 40 cm (at C) the image is the same size.",
   "D": "At 60 cm (beyond C) the image is smaller."
@@ -1560,8 +1560,8 @@
   "D": "Light is slower in glass, not faster, and it is not displaced."
  },
  "phy-261": {
-  "why": "Magnification = image distance ÷ object distance.\nm = 25 ÷ 10.\n= 2.5.",
-  "A": "15 is the difference 25 − 10, not a ratio.",
+  "why": "Magnification \\(= \\dfrac{\\text{image distance}}{\\text{object distance}}\\).\n\\(m = \\dfrac{25}{10}\\)\n= 2.5.",
+  "A": "15 is the difference \\(25 - 10\\), not a ratio.",
   "C": "1.5 does not follow.",
   "D": "0.4 is the inverse ratio."
  },
@@ -1572,10 +1572,10 @@
   "D": "Continuous heat flow means they are not in equilibrium."
  },
  "phy-263": {
-  "why": "A pipe closed at one end has a node at the closed end and an antinode at the open end, so l = λ/4. Then λ = 4l and f = v ÷ 4l.",
-  "A": "2v/l does not fit any harmonic.",
-  "B": "v/5l does not fit.",
-  "D": "v/2l is the fundamental of an open pipe."
+  "why": "A pipe closed at one end has a node at the closed end and an antinode at the open end, so \\(l = \\dfrac{\\lambda}{4}\\). Then \\(\\lambda = 4l\\) and \\(f = \\dfrac{v}{4l}\\).",
+  "A": "\\(\\dfrac{2v}{l}\\) does not fit any harmonic.",
+  "B": "\\(\\dfrac{v}{5l}\\) does not fit.",
+  "D": "\\(\\dfrac{v}{2l}\\) is the fundamental of an open pipe."
  },
  "phy-264": {
   "why": "Each mirror reflects the images formed in the other, again and again, so parallel mirrors form an infinite number of images.",
@@ -1596,19 +1596,19 @@
   "D": "Between F and C the image forms beyond C."
  },
  "phy-267": {
-  "why": "Intensity follows an inverse square law: I ∝ 1/r². Doubling the distance makes the intensity 1/4, so it decreases by a factor of 4.",
-  "B": "A factor of 2 would apply if I ∝ 1/r.",
+  "why": "Intensity follows an inverse square law: \\(I \\propto \\dfrac{1}{r^2}\\). Doubling the distance makes the intensity \\(\\dfrac{1}{4}\\), so it decreases by a factor of 4.",
+  "B": "A factor of 2 would apply if \\(I \\propto \\dfrac{1}{r}\\).",
   "C": "0.5 would be an increase, not a decrease.",
   "D": "0.25 is the new fraction, but the question asks the factor of decrease, which is 4."
  },
  "phy-268": {
-  "why": "Pressure is the same on both pistons: 40 ÷ 0.4 = 100 Pa. Load area = 400 ÷ 100 = 4 m².",
+  "why": "Pressure is the same on both pistons: \\(\\dfrac{40}{0.4} = 100\\,\\text{Pa}\\). Load area \\(= \\dfrac{400}{100} = 4\\,\\text{m}^2\\).",
   "B": "8 m² would give twice the force.",
   "C": "2 m² would give half.",
   "D": "1 m² would give a quarter."
  },
  "phy-269": {
-  "why": "At uniform velocity there is no net force, so the push equals friction.\nFriction = μmg = μ × 100 × 10 = 1000μ.\n1000μ = 500.\nμ = 0.5.",
+  "why": "At uniform velocity there is no net force, so the push equals friction.\nFriction \\(= \\mu mg = \\mu \\times 100 \\times 10 = 1000\\mu\\).\n\\(1000\\mu = 500\\).\n\\(\\mu = 0.5\\).",
   "A": "0.4 does not follow.",
   "B": "1.0 would need a 1000 N push.",
   "C": "0.8 does not follow."
@@ -1620,9 +1620,9 @@
   "D": "It does change with pressure."
  },
  "phy-271": {
-  "why": "g = GM ÷ R², so M = gR² ÷ G. Mmoon ÷ Mearth = (gmoon ÷ gearth) × (Rmoon ÷ Rearth)² = (1/80) × (1/4)² = 1/1280.",
+  "why": "\\(g = \\dfrac{GM}{R^2}\\), so \\(M = \\dfrac{gR^2}{G}\\). \\(\\dfrac{M_\\text{moon}}{M_\\text{earth}} = \\dfrac{g_\\text{moon}}{g_\\text{earth}} \\times \\left(\\dfrac{R_\\text{moon}}{R_\\text{earth}}\\right)^2 = \\dfrac{1}{80} \\times \\left(\\dfrac{1}{4}\\right)^2 = \\dfrac{1}{1280}\\).",
   "A": "1 : 80 ignores the radii.",
-  "B": "1 : 320 uses R instead of R².",
+  "B": "1 : 320 uses \\(R\\) instead of \\(R^2\\).",
   "D": "1 : 4 uses only the radii."
  },
  "phy-272": {
@@ -1638,7 +1638,7 @@
   "D": "A spherical mirror does not give a perfectly parallel beam (spherical aberration)."
  },
  "phy-274": {
-  "why": "Angles of reflection are measured from the normal, not the mirror.\nThe normal is at 90° to the mirror, so 35° from the mirror is 90° − 35° = 55° from the normal.\nAngle of reflection = angle of incidence = 55°.",
+  "why": "Angles of reflection are measured from the normal, not the mirror.\nThe normal is at 90° to the mirror, so 35° from the mirror is \\(90^\\circ - 35^\\circ = 55^\\circ\\) from the normal.\nAngle of reflection = angle of incidence = 55°.",
   "A": "35° is measured from the mirror, not the normal.",
   "C": "70° is double 35°.",
   "D": "65° does not follow."
@@ -1668,7 +1668,7 @@
   "D": "Gamma rays come from nuclei."
  },
  "phy-279": {
-  "why": "Turns ratio: Ns ÷ Np = Vs ÷ Vp.\nNs = Np × Vs ÷ Vp = 4000 × 12 ÷ 240.\n= 200 turns.",
+  "why": "Turns ratio: \\(\\dfrac{N_s}{N_p} = \\dfrac{V_s}{V_p}\\).\n\\(N_s = \\dfrac{N_p \\times V_s}{V_p} = \\dfrac{4000 \\times 12}{240}\\).\n\\(= 200\\) turns.",
   "B": "100 is half the correct value.",
   "C": "250 does not follow.",
   "D": "150 does not follow."
@@ -1692,7 +1692,7 @@
   "C": "Sunshine is not what the hygrometer shows."
  },
  "phy-283": {
-  "why": "Total mass = 3 × 200 + 7 × 150 = 600 + 1050 = 1650 kg. Total volume = 10 m³. Density = 165 kg/m³.",
+  "why": "Total mass \\(= 3 \\times 200 + 7 \\times 150 = 600 + 1050 = 1650\\,\\text{kg}\\). Total volume = 10 m³. Density = 165 kg/m³.",
   "B": "100 kg/m³ is less than either liquid, which is impossible.",
   "C": "265 kg/m³ is more than either liquid.",
   "D": "350 kg/m³ adds the two densities."
@@ -1704,9 +1704,9 @@
   "C": "Converting a.c. to d.c. is done by a rectifier."
  },
  "phy-285": {
-  "why": "Power P = V² ÷ R.\n240² = 57 600.\nP = 57 600 ÷ 960 = 60 W.",
-  "A": "0.25 W is V ÷ R, which is the current in amperes.",
-  "B": "4.00 W is R ÷ V.",
+  "why": "Power \\(P = \\dfrac{V^2}{R}\\).\n\\(240^2 = 57\\,600\\).\n\\(P = \\dfrac{57\\,600}{960} = 60\\,\\text{W}\\).",
+  "A": "0.25 W is \\(\\dfrac{V}{R}\\), which is the current in amperes.",
+  "B": "4.00 W is \\(\\dfrac{R}{V}\\).",
   "C": "38.40 W does not follow."
  },
  "phy-286": {
@@ -1722,7 +1722,7 @@
   "D": "Ammonium chloride is used in the Leclanché cell."
  },
  "phy-288": {
-  "why": "Mass deposited ∝ charge (It). First: 0.5 × 3 = 1.5 A h. Second: 1.5 × 1 = 1.5 A h. The charge is the same, so the mass is the same: 2.0 g.",
+  "why": "Mass deposited \\(\\propto\\) charge \\((It)\\). First: \\(0.5 \\times 3 = 1.5\\,\\text{A h}\\). Second: \\(1.5 \\times 1 = 1.5\\,\\text{A h}\\). The charge is the same, so the mass is the same: 2.0 g.",
   "A": "1.0 g would need half the charge.",
   "B": "0.5 g would need a quarter of the charge.",
   "C": "3.0 g would need 1.5 times the charge."
@@ -1730,11 +1730,11 @@
  "phy-289": {
   "why": "The r.m.s. value of an a.c. supply is the d.c. value that gives the same heating effect. Same brightness as 12 V d.c. means 12 V r.m.s.",
   "B": "3.5 V does not follow.",
-  "C": "17 V is the peak value (12 × √2), not r.m.s.",
-  "D": "8.5 V is 12 ÷ √2."
+  "C": "17 V is the peak value \\((12 \\times \\sqrt{2})\\), not r.m.s.",
+  "D": "8.5 V is \\(\\dfrac{12}{\\sqrt{2}}\\)."
  },
  "phy-290": {
-  "why": "The shunt carries 5 − 0.05 = 4.95 A at the same voltage as the meter: 0.05 × 5 = 0.25 V. Shunt = 0.25 ÷ 4.95 ≈ 0.05 Ω.",
+  "why": "The shunt carries \\(5 - 0.05 = 4.95\\,\\text{A}\\) at the same voltage as the meter: \\(0.05 \\times 5 = 0.25\\,\\text{V}\\). Shunt \\(= \\dfrac{0.25}{4.95} \\approx 0.05\\,\\Omega\\).",
   "A": "0.25 Ω is the voltage across the meter, not the resistance.",
   "B": "5 Ω is the meter's own resistance.",
   "C": "19.8 Ω would be a multiplier for a voltmeter."
@@ -1746,10 +1746,10 @@
   "D": "They do not swing to and fro about a fixed point."
  },
  "phy-292": {
-  "why": "Speed in glass = c ÷ n = 3 × 10⁸ ÷ 1.5 = 2 × 10⁸ m/s. Time = 0.009 ÷ (2 × 10⁸) = 4.5 × 10⁻¹¹ s.",
-  "B": "10⁻¹⁰ is ten times too long.",
-  "C": "10⁻¹² is ten times too short.",
-  "D": "3.0 × 10⁻¹⁰ s does not follow."
+  "why": "Speed in glass \\(= \\dfrac{c}{n} = \\dfrac{3 \\times 10^8}{1.5} = 2 \\times 10^8\\,\\text{m/s}\\). Time \\(= \\dfrac{0.009}{2 \\times 10^8} = 4.5 \\times 10^{-11}\\,\\text{s}\\).",
+  "B": "\\(10^{-10}\\) is ten times too long.",
+  "C": "\\(10^{-12}\\) is ten times too short.",
+  "D": "\\(3.0 \\times 10^{-10}\\,\\text{s}\\) does not follow."
  },
  "phy-293": {
   "why": "Both are at the same temperature, but the metal blade conducts heat away from your hand much faster than wood, so it feels colder.",
@@ -1794,10 +1794,10 @@
   "C": "The steam contracts (condenses), not expands."
  },
  "phy-300": {
-  "why": "Mass of water = 5 − 2 = 3 N. Mass of oil = 4 − 2 = 2 N. RD = oil ÷ water = 2/3.",
-  "A": "1/3 uses (5 − 4) ÷ 3.",
-  "C": "1/5 does not follow.",
-  "D": "2/5 divides by the full weight 5 N instead of the water's 3 N."
+  "why": "Weight of water \\(= 5 - 2 = 3\\,\\text{N}\\). Weight of oil \\(= 4 - 2 = 2\\,\\text{N}\\). RD \\(= \\dfrac{\\text{weight of oil}}{\\text{weight of equal volume of water}} = \\dfrac{2}{3}\\).",
+  "A": "\\(\\dfrac{1}{3}\\) uses \\(\\dfrac{5 - 4}{3}\\).",
+  "C": "\\(\\dfrac{1}{5}\\) does not follow.",
+  "D": "\\(\\dfrac{2}{5}\\) divides by the full weight 5 N instead of the water's 3 N."
  },
  "phy-301": {
   "why": "A thermocouple is two different metals joined together. A temperature difference between the junctions produces a voltage (e.m.f.), and this e.m.f. changes with temperature.",
@@ -1812,25 +1812,25 @@
   "D": "A small expansion slows it but does not stop it."
  },
  "phy-303": {
-  "why": "Change temperatures to kelvin: 27 °C = 300 K and 35 °C = 308 K.\nAt constant pressure, V ÷ T stays the same: V₂ = V₁ × T₂ ÷ T₁.\nV₂ = 600 × 308 ÷ 300.\n= 616 cm³.",
+  "why": "Change temperatures to kelvin: 27 °C = 300 K and 35 °C = 308 K.\nAt constant pressure, \\(\\dfrac{V}{T}\\) stays the same: \\(V_2 = \\dfrac{V_1 \\times T_2}{T_1}\\).\n\\(V_2 = \\dfrac{600 \\times 308}{300}\\).\n\\(= 616\\,\\text{cm}^3\\).",
   "A": "508 cm³ would be a decrease, but heating increases volume.",
   "B": "516 cm³ is too small.",
   "C": "608 cm³ just adds 8, ignoring the kelvin ratio."
  },
  "phy-304": {
-  "why": "Heat supplied = Pt = 25 × 300 = 7500 J. Heat capacity = heat ÷ temperature rise = 7500 ÷ 10 = 750 J/K.",
+  "why": "Heat supplied \\(= Pt = 25 \\times 300 = 7500\\,\\text{J}\\). Heat capacity = heat ÷ temperature rise \\(= \\dfrac{7500}{10} = 750\\) J/K.",
   "A": "850 J/K does not follow.",
   "C": "650 J/K does not follow.",
   "D": "500 J/K does not follow."
  },
  "phy-305": {
-  "why": "Relative humidity = actual vapour pressure ÷ saturated vapour pressure × 100%.\n= 18 ÷ 24 × 100%.\n= 75%.",
-  "A": "25% is the remaining fraction, 6 ÷ 24.",
-  "B": "33% is 6 ÷ 18.",
+  "why": "Relative humidity \\(= \\dfrac{\\text{actual vapour pressure}}{\\text{saturated vapour pressure}} \\times 100\\%\\).\n\\(= \\dfrac{18}{24} \\times 100\\%\\).\n= 75%.",
+  "A": "25% is the remaining fraction, \\(\\dfrac{6}{24}\\).",
+  "B": "33% is \\(\\dfrac{6}{18}\\).",
   "D": "82% does not follow."
  },
  "phy-306": {
-  "why": "Comparing with y = A sin(ωt − kx), k = 0.4. Wavelength λ = 2π ÷ k = 6.28 ÷ 0.4 = 15.7 m.",
+  "why": "Comparing with \\(y = A\\sin(\\omega t - kx)\\), \\(k = 0.4\\). Wavelength \\(\\lambda = \\dfrac{2\\pi}{k} = \\dfrac{6.28}{0.4} = 15.7\\,\\text{m}\\).",
   "A": "12.4 m does not follow.",
   "C": "17.5 m does not follow.",
   "D": "18.6 m does not follow."
@@ -1848,19 +1848,19 @@
   "D": "Intrinsic means pure, undoped."
  },
  "phy-309": {
-  "why": "From F = Gm₁m₂ ÷ r², G = Fr² ÷ m². Force is MLT⁻², so G = MLT⁻² × L² ÷ M² = M⁻¹L³T⁻². So x = −1, y = 3, z = −2.",
+  "why": "From \\(F = \\dfrac{Gm_1m_2}{r^2}\\), \\(G = \\dfrac{Fr^2}{m^2}\\). Force is \\(MLT^{-2}\\), so \\(G = \\dfrac{MLT^{-2} \\times L^2}{M^2} = M^{-1}L^3T^{-2}\\). So \\(x = -1\\), \\(y = 3\\), \\(z = -2\\).",
   "A": "This has the sign of the mass power wrong.",
   "C": "The powers of L and T are wrong.",
   "D": "The powers are all wrong."
  },
  "phy-310": {
-  "why": "Distance in the nth second = u + a(2n − 1) ÷ 2 = 0 + 4 × 9 ÷ 2 = 18 m. (Check: total in 5 s is 50 m, in 4 s is 32 m, and 50 − 32 = 18 m.)",
+  "why": "Distance in the \\(n\\)th second \\(= u + \\dfrac{a(2n - 1)}{2} = 0 + \\dfrac{4 \\times 9}{2} = 18\\,\\text{m}\\). (Check: total in 5 s is 50 m, in 4 s is 32 m, and \\(50 - 32 = 18\\,\\text{m}\\).)",
   "A": "100 m is double the 5-second total.",
   "B": "50 m is the total in 5 seconds, not the fifth second.",
   "C": "32 m is the total in 4 seconds."
  },
  "phy-311": {
-  "why": "Momentum before = momentum after.\nBefore: 12 × 4.2 + 18 × 0 = 50.4 kg m/s.\nAfter: (12 + 18) × v = 30v.\nv = 50.4 ÷ 30 ≈ 1.7 m/s.",
+  "why": "Momentum before = momentum after.\nBefore: \\(12 \\times 4.2 + 18 \\times 0 = 50.4\\,\\text{kg m/s}\\).\nAfter: \\((12 + 18) \\times v = 30v\\).\n\\(v = \\dfrac{50.4}{30} \\approx 1.7\\,\\text{m/s}\\).",
   "A": "1.5 m/s does not follow.",
   "B": "1.4 m/s does not follow.",
   "C": "2.1 m/s halves 4.2, ignoring the different masses."
@@ -1872,25 +1872,25 @@
   "C": "A force cannot equal a velocity."
  },
  "phy-313": {
-  "why": "Ideal gas equation: PV = nRT, so P = nRT ÷ V.\nT = 27 + 273 = 300 K.\nP = 2 × 8.313 × 300 ÷ 0.01 = 4987.8 ÷ 0.01.\n≈ 4.99 × 10⁵ N/m².",
-  "B": "9.80 × 10³ does not follow.",
-  "C": "4.98 × 10³ is a hundred times too small.",
-  "D": "9.80 × 10⁵ does not follow."
+  "why": "Ideal gas equation: \\(PV = nRT\\), so \\(P = \\dfrac{nRT}{V}\\).\n\\(T = 27 + 273 = 300\\,\\text{K}\\).\n\\(P = \\dfrac{2 \\times 8.313 \\times 300}{0.01} = \\dfrac{4987.8}{0.01}\\).\n\\(\\approx 4.99 \\times 10^5\\,\\text{N/m}^2\\).",
+  "B": "\\(9.80 \\times 10^3\\) does not follow.",
+  "C": "\\(4.98 \\times 10^3\\) is a hundred times too small.",
+  "D": "\\(9.80 \\times 10^5\\) does not follow."
  },
  "phy-314": {
-  "why": "Wave equation: c = fλ, so f = c ÷ λ.\nλ = 500 nm = 500 × 10⁻⁹ m = 5 × 10⁻⁷ m.\nf = 3 × 10⁸ ÷ 5 × 10⁻⁷.\n= 6.0 × 10¹⁴ Hz.",
-  "A": "3.0 × 10¹⁴ is half the correct value.",
-  "C": "6.0 × 10¹² is a hundred times too small.",
-  "D": "2.5 × 10¹⁴ does not follow."
+  "why": "Wave equation: \\(c = f\\lambda\\), so \\(f = \\dfrac{c}{\\lambda}\\).\n\\(\\lambda = 500\\,\\text{nm} = 500 \\times 10^{-9}\\,\\text{m} = 5 \\times 10^{-7}\\,\\text{m}\\).\n\\(f = \\dfrac{3 \\times 10^8}{5 \\times 10^{-7}}\\).\n\\(= 6.0 \\times 10^{14}\\,\\text{Hz}\\).",
+  "A": "\\(3.0 \\times 10^{14}\\) is half the correct value.",
+  "C": "\\(6.0 \\times 10^{12}\\) is a hundred times too small.",
+  "D": "\\(2.5 \\times 10^{14}\\) does not follow."
  },
  "phy-315": {
-  "why": "Useful work = load × height = 20 × 10 = 200 J. Efficiency 40% means work in = 200 ÷ 0.4 = 500 J.",
+  "why": "Useful work = load × height \\(= 20 \\times 10 = 200\\,\\text{J}\\). Efficiency 40% means work in \\(= \\dfrac{200}{0.4} = 500\\,\\text{J}\\).",
   "A": "80 J multiplies by 0.4 instead of dividing.",
   "C": "300 J does not follow.",
   "D": "120 J does not follow."
  },
  "phy-316": {
-  "why": "Liquid pressure = hρg: it depends on depth (h) and density (ρ). It does not depend on the surface area.",
+  "why": "Liquid pressure \\(= h\\rho g\\): it depends on depth \\((h)\\) and density \\((\\rho)\\). It does not depend on the surface area.",
   "B": "Surface area does not affect pressure.",
   "C": "III is wrong.",
   "D": "III is wrong, and depth is left out."
@@ -1932,13 +1932,13 @@
   "C": "Coagulation is clotting or clumping."
  },
  "phy-323": {
-  "why": "Pressure at a point in a liquid = hρg, so it depends on depth and density.",
+  "why": "Pressure at a point in a liquid \\(= h\\rho g\\), so it depends on depth and density.",
   "B": "Mass and volume of the whole liquid do not matter.",
   "C": "Quantity and surface area do not matter.",
   "D": "Surface area and viscosity do not matter."
  },
  "phy-324": {
-  "why": "Upthrust = weight of air displaced = Vρg.\n= 300 × 1.3 × 10.\n= 3900 N.",
+  "why": "Upthrust = weight of air displaced \\(= V\\rho g\\).\n\\(= 300 \\times 1.3 \\times 10\\).\n= 3900 N.",
   "A": "3000 N uses an air density of 1.",
   "B": "3800 N does not follow.",
   "D": "4200 N does not follow."
@@ -1950,28 +1950,28 @@
   "C": "It uses mercury, not alcohol."
  },
  "phy-326": {
-  "why": "Increase = L × α × Δθ, and Δθ is the same for both. Ratio = (3 × 2) : (4 × 3) = 6 : 12 = 1 : 2.",
+  "why": "Increase \\(= L \\times \\alpha \\times \\Delta\\theta\\), and \\(\\Delta\\theta\\) is the same for both. Ratio \\(= (3 \\times 2) : (4 \\times 3) = 6 : 12 = 1 : 2\\).",
   "B": "2 : 1 is upside down.",
   "C": "8 : 9 divides the ratios instead of multiplying.",
   "D": "9 : 8 does not follow."
  },
  "phy-327": {
-  "why": "At s.t.p.: P = 760 mmHg and T = 273 K. Here T₁ = 27 + 273 = 300 K.\nGeneral gas law: V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁).\nV₂ = 2000 × (700 ÷ 760) × (273 ÷ 300).\n≈ 1676.3 cm³.",
+  "why": "At s.t.p.: \\(P = 760\\,\\text{mmHg}\\) and \\(T = 273\\,\\text{K}\\). Here \\(T_1 = 27 + 273 = 300\\,\\text{K}\\).\nGeneral gas law: \\(V_2 = V_1 \\times \\dfrac{P_1}{P_2} \\times \\dfrac{T_2}{T_1}\\).\n\\(V_2 = 2000 \\times \\dfrac{700}{760} \\times \\dfrac{273}{300}\\).\n\\(\\approx 1676.3\\,\\text{cm}^3\\).",
   "A": "1896.5 cm³ forgets the temperature change.",
   "B": "1767.3 cm³ does not follow.",
   "D": "1456.5 cm³ does not follow."
  },
  "phy-328": {
-  "why": "Heat Q = mcΔθ, so Δθ = Q ÷ (mc).\nm = 100 g = 0.1 kg, so mc = 0.1 × 4200 = 420.\nΔθ = 500 ÷ 420 ≈ 1.2 °C.",
+  "why": "Heat \\(Q = mc\\Delta\\theta\\), so \\(\\Delta\\theta = \\dfrac{Q}{mc}\\).\n\\(m = 100\\,\\text{g} = 0.1\\,\\text{kg}\\), so \\(mc = 0.1 \\times 4200 = 420\\).\n\\(\\Delta\\theta = \\dfrac{500}{420} \\approx 1.2\\,^\\circ\\text{C}\\).",
   "A": "12.1 °C uses 10 g instead of 100 g.",
   "B": "2.1 °C does not follow.",
   "D": "0.1 °C does not follow."
  },
  "phy-329": {
-  "why": "Warm the ice to 0 °C: 1 × 2100 × 30 = 63 000 J. Melt it: 1 × 350 000 = 350 000 J. Total = 413 000 J = 4.13 × 10⁵ J.",
-  "A": "4.13 × 10⁶ is ten times too large.",
-  "C": "3.56 × 10⁴ does not follow.",
-  "D": "3.56 × 10² does not follow."
+  "why": "Warm the ice to 0 °C: \\(1 \\times 2100 \\times 30 = 63\\,000\\,\\text{J}\\). Melt it: \\(1 \\times 350\\,000 = 350\\,000\\,\\text{J}\\). Total \\(= 413\\,000\\,\\text{J} = 4.13 \\times 10^5\\,\\text{J}\\).",
+  "A": "\\(4.13 \\times 10^6\\) is ten times too large.",
+  "C": "\\(3.56 \\times 10^4\\) does not follow.",
+  "D": "\\(3.56 \\times 10^2\\) does not follow."
  },
  "phy-330": {
   "why": "Brownian motion is the irregular jiggling of tiny particles (I). It shows that molecules exist (II) and move randomly (IV). It happens in liquids as well as gases, so III is false.",
@@ -1980,43 +1980,43 @@
   "C": "III is false."
  },
  "phy-331": {
-  "why": "VR = effort arm ÷ load arm = 2. MA = 0.9 × 2 = 1.8. Effort = load ÷ MA = 180 ÷ 1.8 = 100 N.",
+  "why": "\\(\\text{VR} = \\dfrac{\\text{effort arm}}{\\text{load arm}} = 2\\). \\(\\text{MA} = 0.9 \\times 2 = 1.8\\). Effort \\(= \\dfrac{\\text{load}}{\\text{MA}} = \\dfrac{180}{1.8} = 100\\,\\text{N}\\).",
   "A": "80 N would mean efficiency above 100%.",
   "B": "90 N is the effort for a perfect (100%) machine.",
   "D": "120 N does not follow."
  },
  "phy-332": {
-  "why": "Work done stretching a spring = ½ × force × extension.\nExtension = 50 mm = 0.05 m.\nW = ½ × 20 × 0.05.\n= 0.5 J.",
+  "why": "Work done stretching a spring \\(= \\dfrac{1}{2} \\times \\text{force} \\times \\text{extension}\\).\nExtension = 50 mm = 0.05 m.\n\\(W = \\dfrac{1}{2} \\times 20 \\times 0.05\\).\n= 0.5 J.",
   "B": "1.5 J does not follow.",
   "C": "2.0 J does not follow.",
   "D": "2.5 J does not follow."
  },
  "phy-333": {
-  "why": "Mass of petrol = 4.2 × 720 = 3024 kg. Volume of alcohol = 3024 ÷ 840 = 3.6 m³.",
+  "why": "Mass of petrol \\(= 4.2 \\times 720 = 3024\\,\\text{kg}\\). Volume of alcohol \\(= \\dfrac{3024}{840} = 3.6\\,\\text{m}^3\\).",
   "A": "0.8 m³ does not follow.",
   "B": "1.4 m³ does not follow.",
   "D": "4.9 m³ uses the inverse ratio."
  },
  "phy-334": {
-  "why": "From ice point to steam point is 100 °C over 400 mm.\nSo each degree is 400 ÷ 100 = 4 mm.\n20 °C = 20 × 4 = 80 mm.",
+  "why": "From ice point to steam point is 100 °C over 400 mm.\nSo each degree is \\(\\dfrac{400}{100} = 4\\,\\text{mm}\\).\n20 °C \\(= 20 \\times 4 = 80\\,\\text{mm}\\).",
   "A": "20 mm assumes 1 mm per degree.",
   "B": "30 mm does not follow.",
   "C": "60 mm does not follow."
  },
  "phy-335": {
-  "why": "Temperature change = −40 K. Change in length = 100 × 2 × 10⁻⁵ × 40 = 0.08 m. New length = 100 − 0.08 = 99.92 m.",
+  "why": "Temperature change = −40 K. Change in length \\(= 100 \\times 2 \\times 10^{-5} \\times 40 = 0.08\\,\\text{m}\\). New length \\(= 100 - 0.08 = 99.92\\,\\text{m}\\).",
   "A": "100.08 m adds instead of subtracting.",
   "B": "100.04 m adds and uses the wrong change.",
   "C": "99.96 m uses half the change."
  },
  "phy-336": {
-  "why": "Work done by a gas at constant pressure = PΔV.\nΔV = 1.2 − 0.6 = 0.6 m³.\nW = 10⁵ × 0.6.\n= 6.0 × 10⁴ J.",
-  "A": "7.0 × 10⁶ does not follow.",
-  "B": "6.0 × 10⁶ is a hundred times too large.",
-  "C": "6.0 × 10⁵ is ten times too large."
+  "why": "Work done by a gas at constant pressure \\(= P\\Delta V\\).\n\\(\\Delta V = 1.2 - 0.6 = 0.6\\,\\text{m}^3\\).\n\\(W = 10^5 \\times 0.6\\).\n\\(= 6.0 \\times 10^4\\,\\text{J}\\).",
+  "A": "\\(7.0 \\times 10^6\\) does not follow.",
+  "B": "\\(6.0 \\times 10^6\\) is a hundred times too large.",
+  "C": "\\(6.0 \\times 10^5\\) is ten times too large."
  },
  "phy-337": {
-  "why": "Q = mcΔθ with Q and m equal, so c ∝ 1/Δθ. X's rise is double, so its c is half: 1 : 2.",
+  "why": "\\(Q = mc\\Delta\\theta\\) with \\(Q\\) and \\(m\\) equal, so \\(c \\propto \\dfrac{1}{\\Delta\\theta}\\). X's rise is double, so its \\(c\\) is half: 1 : 2.",
   "A": "2 : 1 is upside down.",
   "C": "4 : 1 does not follow.",
   "D": "1 : 4 squares the ratio wrongly."
@@ -2052,9 +2052,9 @@
   "D": "Charles Newton is not linked to the electron."
  },
  "phy-343": {
-  "why": "Efficiency = (MA ÷ VR) × 100%.",
-  "B": "MA = E × VR, not E ÷ VR.",
-  "C": "VR = MA ÷ E, not MA × E.",
+  "why": "\\(\\text{Efficiency} = \\dfrac{\\text{MA}}{\\text{VR}} \\times 100\\%\\).",
+  "B": "\\(\\text{MA} = E \\times \\text{VR}\\), not \\(\\dfrac{E}{\\text{VR}}\\).",
+  "C": "\\(\\text{VR} = \\dfrac{\\text{MA}}{E}\\), not \\(\\text{MA} \\times E\\).",
   "D": "This has no basis."
  },
  "phy-344": {
@@ -2070,16 +2070,16 @@
   "D": "In orbit he is still in Earth's gravitational field; gravity keeps him in orbit."
  },
  "phy-346": {
-  "why": "VR = number of pulleys = 6. MA = 200 ÷ 50 = 4. Efficiency = 4 ÷ 6 × 100% = 66.7%.",
+  "why": "VR = number of pulleys = 6. \\(\\text{MA} = \\dfrac{200}{50} = 4\\). Efficiency \\(= \\dfrac{4}{6} \\times 100\\% = 66.7\\%\\).",
   "A": "80% does not follow.",
   "B": "76.6% does not follow.",
   "D": "60.7% does not follow."
  },
  "phy-347": {
-  "why": "1/R = 1/3 + 1/3 + 1/3 = 1, so R = 1 Ω. (For n equal resistors in parallel, R ÷ n = 3 ÷ 3 = 1.)",
+  "why": "\\(\\dfrac{1}{R} = \\dfrac{1}{3} + \\dfrac{1}{3} + \\dfrac{1}{3} = 1\\), so \\(R = 1\\,\\Omega\\). (For \\(n\\) equal resistors in parallel, \\(\\dfrac{R}{n} = \\dfrac{3}{3} = 1\\).)",
   "B": "9 Ω is the series total.",
   "C": "3 Ω is just one resistor.",
-  "D": "0.33 Ω is 1/R, not R."
+  "D": "0.33 Ω is \\(\\dfrac{1}{R}\\), not \\(R\\)."
  },
  "phy-348": {
   "why": "An air conditioner controls both the temperature and the humidity of air in a room.",
@@ -2094,26 +2094,26 @@
   "C": "Ions differ in electrons, not isotopes."
  },
  "phy-350": {
-  "why": "Image height ÷ object height = image distance ÷ object distance. Image = 70 × 12 ÷ 60 = 14 cm.",
+  "why": "\\(\\dfrac{\\text{image height}}{\\text{object height}} = \\dfrac{\\text{image distance}}{\\text{object distance}}\\). Image \\(= \\dfrac{70 \\times 12}{60} = 14\\,\\text{cm}\\).",
   "A": "10 cm does not follow.",
   "B": "16 cm does not follow.",
   "C": "5 cm does not follow."
  },
  "phy-351": {
-  "why": "c = Q ÷ (mΔθ). For P the mass is half and the rise is double, so mΔθ is the same as for Q: (½m)(2Δθ) = mΔθ. With equal Q, the specific heat capacities are equal: 1 : 1.",
+  "why": "\\(c = \\dfrac{Q}{m\\Delta\\theta}\\). For P the mass is half and the rise is double, so \\(m\\Delta\\theta\\) is the same as for Q: \\(\\left(\\tfrac{1}{2}m\\right)(2\\Delta\\theta) = m\\Delta\\theta\\). With equal \\(Q\\), the specific heat capacities are equal: 1 : 1.",
   "A": "1 : 4 would follow if both the mass and the rise were doubled.",
   "B": "4 : 1 would follow if both were halved.",
   "D": "2 : 1 counts only one of the two changes."
  },
  "phy-352": {
-  "why": "Peak value = r.m.s. value × √2.\n= 240 × 1.414.\n≈ 340 V.",
+  "why": "Peak value = r.m.s. value \\(\\times \\sqrt{2}\\).\n\\(= 240 \\times 1.414\\).\n\\(\\approx 340\\,\\text{V}\\).",
   "A": "240 V is the r.m.s. value itself.",
-  "C": "480 V doubles instead of multiplying by √2.",
+  "C": "480 V doubles instead of multiplying by \\(\\sqrt{2}\\).",
   "D": "57 600 V is 240 squared."
  },
  "phy-353": {
-  "why": "Newton's law of gravitation: F = Gm₁m₂ ÷ r².\nm₁m₂ = 10²⁴ × 10²⁷ = 10⁵¹, and r² = (10²⁰)² = 10⁴⁰.\nF = 6.67 × 10⁻¹¹ × 10⁵¹ ÷ 10⁴⁰ = 6.67 × 10⁰.\n= 6.67 N.",
-  "B": "6.56 N is a slip in G.",
+  "why": "Newton's law of gravitation: \\(F = \\dfrac{Gm_1m_2}{r^2}\\).\n\\(m_1m_2 = 10^{24} \\times 10^{27} = 10^{51}\\), and \\(r^2 = (10^{20})^2 = 10^{40}\\).\n\\(F = \\dfrac{6.67 \\times 10^{-11} \\times 10^{51}}{10^{40}} = 6.67 \\times 10^0\\).\n= 6.67 N.",
+  "B": "6.56 N is a slip in \\(G\\).",
   "C": "7.5 N does not follow.",
   "D": "8.6 N does not follow."
  },
@@ -2124,7 +2124,7 @@
   "D": "Vernier callipers read to 0.1 mm, not fine enough for a thin wire."
  },
  "phy-355": {
-  "why": "Density = relative density × density of water.\n= 0.72 × 1000.\n= 720 kg/m³.",
+  "why": "Density = relative density × density of water.\n\\(= 0.72 \\times 1000\\).\n= 720 kg/m³.",
   "A": "72 kg/m³ is ten times too small.",
   "C": "7200 kg/m³ is ten times too large.",
   "D": "72 000 kg/m³ is a hundred times too large."
@@ -2142,31 +2142,31 @@
   "D": "20 km/h is the difference, used only when they move the same way."
  },
  "phy-358": {
-  "why": "Average speed = (u + v) ÷ 2 is true only when acceleration is uniform (constant).",
+  "why": "Average speed \\(= \\dfrac{u + v}{2}\\) is true only when acceleration is uniform (constant).",
   "A": "With changing acceleration this formula fails.",
   "C": "Increasing acceleration makes the formula wrong.",
   "D": "Decreasing acceleration makes the formula wrong."
  },
  "phy-359": {
-  "why": "Time to fall 45 m: h = ½gt², so t² = 9 and t = 3 s. Horizontal speed = 30 ÷ 3 = 10 m/s.",
+  "why": "Time to fall 45 m: \\(h = \\dfrac{1}{2}gt^2\\), so \\(t^2 = 9\\) and \\(t = 3\\,\\text{s}\\). Horizontal speed \\(= \\dfrac{30}{3} = 10\\,\\text{m/s}\\).",
   "B": "15 m/s would carry it 45 m.",
   "C": "20 m/s would carry it 60 m.",
   "D": "30 m/s would carry it 90 m."
  },
  "phy-360": {
   "why": "The spacing between molecules is very different: close in ice and water, far apart in vapour. So 'equal intermolecular distances' is not correct.",
-  "B": "True: all three are H₂O molecules.",
+  "B": "True: all three are \\(\\text{H}_2\\text{O}\\) molecules.",
   "C": "True: vapour molecules are far apart and attract only weakly.",
   "D": "True: liquids are much harder to compress than gases."
  },
  "phy-361": {
-  "why": "Volume = (4/3)πr³ with r = d/2, so V = πd³ ÷ 6. Density = m ÷ V = 6m ÷ (πd³).",
-  "A": "This uses r³ with d in place of r.",
+  "why": "Volume \\(= \\dfrac{4}{3}\\pi r^3\\) with \\(r = \\dfrac{d}{2}\\), so \\(V = \\dfrac{\\pi d^3}{6}\\). Density \\(= \\dfrac{m}{V} = \\dfrac{6m}{\\pi d^3}\\).",
+  "A": "This uses \\(r^3\\) with \\(d\\) in place of \\(r\\).",
   "B": "This multiplies instead of dividing.",
-  "D": "This is not the volume of a sphere in terms of d."
+  "D": "This is not the volume of a sphere in terms of \\(d\\)."
  },
  "phy-362": {
-  "why": "Volume = mass ÷ density = 1.76 ÷ 7000 = 2.514 × 10⁻⁴ m³. Length = volume ÷ area = 2.514 × 10⁻⁴ ÷ 0.001257 = 0.20 m.",
+  "why": "Volume \\(= \\dfrac{\\text{mass}}{\\text{density}} = \\dfrac{1.76}{7000} = 2.514 \\times 10^{-4}\\,\\text{m}^3\\). Length \\(= \\dfrac{\\text{volume}}{\\text{area}} = \\dfrac{2.514 \\times 10^{-4}}{0.001257} = 0.20\\,\\text{m}\\).",
   "B": "0.25 m does not follow.",
   "C": "0.40 m is double.",
   "D": "0.50 m does not follow."
@@ -2190,14 +2190,14 @@
   "D": "Work done is not shown on this graph."
  },
  "phy-366": {
-  "why": "Weight is the force of gravity on a mass (W = mg). With no gravity, the weight is zero; the mass stays.",
+  "why": "Weight is the force of gravity on a mass \\((W = mg)\\). With no gravity, the weight is zero; the mass stays.",
   "A": "Mass stays, but weight becomes zero, not equal to mass.",
   "C": "Density is not related to weight in this way.",
   "D": "Volume is not related to weight in this way."
  },
  "phy-367": {
-  "why": "A quarter of 100 m is 25 m.\nThe potential energy lost becomes kinetic energy: KE = mgh.\nm = 300 g = 0.3 kg, so KE = 0.3 × 10 × 25.\n= 75 J.",
-  "A": "750 J uses 300 instead of 0.3 kg, or a slip.",
+  "why": "A quarter of 100 m is 25 m.\nThe potential energy lost becomes kinetic energy: \\(\\text{KE} = mgh\\).\n\\(m = 300\\,\\text{g} = 0.3\\,\\text{kg}\\), so \\(\\text{KE} = 0.3 \\times 10 \\times 25\\).\n= 75 J.",
+  "A": "750 J is ten times too large: it takes the mass as 3 kg instead of 0.3 kg.",
   "B": "225 J is three quarters of the total 300 J.",
   "D": "22.5 J does not follow."
  },
@@ -2208,10 +2208,10 @@
   "D": "Surface tension causes the effect but is not its name."
  },
  "phy-369": {
-  "why": "Watt = joule per second. A joule is kg m² s⁻², so a watt is kg m² s⁻³.",
-  "A": "kg m s⁻² is the newton.",
-  "C": "kg m² s⁻² is the joule.",
-  "D": "kg m² s⁻¹ is the unit of angular momentum."
+  "why": "Watt = joule per second. A joule is \\(\\text{kg m}^2\\,\\text{s}^{-2}\\), so a watt is \\(\\text{kg m}^2\\,\\text{s}^{-3}\\).",
+  "A": "\\(\\text{kg m s}^{-2}\\) is the newton.",
+  "C": "\\(\\text{kg m}^2\\,\\text{s}^{-2}\\) is the joule.",
+  "D": "\\(\\text{kg m}^2\\,\\text{s}^{-1}\\) is the unit of angular momentum."
  },
  "phy-370": {
   "why": "Both friction and viscosity always act to oppose motion.",
@@ -2226,13 +2226,13 @@
   "D": "A distance (not displacement) graph gives speed, not velocity."
  },
  "phy-372": {
-  "why": "On a smooth slope, acceleration down the plane a = g sin θ.\na = 10 × sin 60° = 10 × 0.866.\n≈ 8.7 m/s².",
+  "why": "On a smooth slope, acceleration down the plane \\(a = g\\sin\\theta\\).\n\\(a = 10 \\times \\sin 60^\\circ = 10 \\times 0.866\\).\n\\(\\approx 8.7\\,\\text{m/s}^2\\).",
   "A": "3.1 m/s² does not follow.",
   "B": "5.2 m/s² does not follow.",
   "C": "6.0 m/s² does not follow."
  },
  "phy-373": {
-  "why": "It takes half the time, 0.6 s, to rise. At the top v = 0, so u = gt = 10 × 0.6 = 6.0 m/s.",
+  "why": "It takes half the time, 0.6 s, to rise. At the top \\(v = 0\\), so \\(u = gt = 10 \\times 0.6 = 6.0\\,\\text{m/s}\\).",
   "A": "1.2 m/s confuses time with speed.",
   "C": "12 m/s uses the full 1.2 s for the rise.",
   "D": "0.6 m/s confuses time with speed."
@@ -2263,7 +2263,7 @@
  },
  "phy-378": {
   "why": "Newton's first law (the law of inertia): a body stays at rest or keeps moving uniformly in a straight line unless a net external force acts.",
-  "B": "The second law is F = ma.",
+  "B": "The second law is \\(F = ma\\).",
   "C": "The third law is action and reaction.",
   "D": "The law of gravitation concerns attraction between masses."
  },
@@ -2274,22 +2274,22 @@
   "D": "Soap lowers surface tension so water can wet and clean plates."
  },
  "phy-380": {
-  "why": "Take up as positive: −2 = 10t − 5t². So 5t² − 10t − 2 = 0, and t = (10 + √140) ÷ 10 ≈ 2.18 s.",
+  "why": "Take up as positive: \\(-2 = 10t - 5t^2\\). So \\(5t^2 - 10t - 2 = 0\\), and \\(t = \\dfrac{10 + \\sqrt{140}}{10} \\approx 2.18\\,\\text{s}\\).",
   "A": "1.00 s is only the time to the highest point.",
   "B": "2.00 s is the time to return to the launch point, but it must fall 2 m more.",
   "D": "3.00 s is too long."
  },
  "phy-381": {
-  "why": "Impulse = force × time = change in momentum, with units kg m s⁻¹. Its dimensions are MLT⁻¹.",
-  "B": "MLT⁻² is force.",
-  "C": "MLT is not impulse.",
-  "D": "ML is not impulse."
+  "why": "Impulse = force × time = change in momentum, with units \\(\\text{kg m s}^{-1}\\). Its dimensions are \\(MLT^{-1}\\).",
+  "B": "\\(MLT^{-2}\\) is force.",
+  "C": "\\(MLT\\) is not impulse.",
+  "D": "\\(ML\\) is not impulse."
  },
  "phy-382": {
-  "why": "Use v² = u² + 2as. From rest, u = 0.\nv² = 0 + 2 × 2 × 9 = 36.\nv = √36 = 6 m/s.",
+  "why": "Use \\(v^2 = u^2 + 2as\\). From rest, \\(u = 0\\).\n\\(v^2 = 0 + 2 \\times 2 \\times 9 = 36\\).\n\\(v = \\sqrt{36} = 6\\,\\text{m/s}\\).",
   "A": "3 m/s is half.",
   "B": "4.5 m/s does not follow.",
-  "D": "18 m/s is v², roughly halved, not v."
+  "D": "18 m/s is \\(v^2\\), roughly halved, not \\(v\\)."
  },
  "phy-383": {
   "why": "With no air resistance, the only force is the weight, which is constant (II). That gives a constant downward acceleration, so the vertical speed keeps increasing (III).",
@@ -2298,7 +2298,7 @@
   "C": "I is false."
  },
  "phy-384": {
-  "why": "Upthrust = weight of water displaced.\n200 g = 0.2 kg.\nUpthrust = 0.2 × 10 = 2.0 N.",
+  "why": "Upthrust = weight of water displaced.\n200 g = 0.2 kg.\nUpthrust \\(= 0.2 \\times 10 = 2.0\\,\\text{N}\\).",
   "B": "3.0 N does not follow.",
   "C": "3.5 N does not follow.",
   "D": "7.0 N is half the body's weight."
@@ -2310,19 +2310,19 @@
   "D": "Density needs both mass and volume."
  },
  "phy-386": {
-  "why": "72 km/h = 72 ÷ 3.6 = 20 m/s. Distance = 20 × 0.4 = 8.0 m.",
+  "why": "\\(72\\,\\text{km/h} = \\dfrac{72}{3.6} = 20\\,\\text{m/s}\\). Distance \\(= 20 \\times 0.4 = 8.0\\,\\text{m}\\).",
   "A": "50 m does not follow.",
-  "B": "28.8 m uses 72 × 0.4 without converting units.",
+  "B": "28.8 m uses \\(72 \\times 0.4\\) without converting units.",
   "C": "18 m does not follow."
  },
  "phy-387": {
-  "why": "Maximum speed in SHM, at the centre, = ωA. ω = 2π ÷ T = 2π ÷ 0.02 = 100π. Speed = 100π × 0.25 = 25π m/s.",
-  "A": "125π does not follow.",
-  "C": "100π is ω alone, without the amplitude.",
-  "D": "400π does not follow."
+  "why": "Maximum speed in SHM, at the centre, \\(= \\omega A\\). \\(\\omega = \\dfrac{2\\pi}{T} = \\dfrac{2\\pi}{0.02} = 100\\pi\\). Speed \\(= 100\\pi \\times 0.25 = 25\\pi\\,\\text{m/s}\\).",
+  "A": "\\(125\\pi\\) does not follow.",
+  "C": "\\(100\\pi\\) is \\(\\omega\\) alone, without the amplitude.",
+  "D": "\\(400\\pi\\) does not follow."
  },
  "phy-388": {
-  "why": "Newton's second law: F = ma.\nF = 25.0 × 20.0.\n= 500 N.",
+  "why": "Newton's second law: \\(F = ma\\).\n\\(F = 25.0 \\times 20.0\\).\n= 500 N.",
   "A": "1.25 N divides instead of multiplying.",
   "B": "8.00 N does not follow.",
   "C": "45 N adds the numbers."
@@ -2334,7 +2334,7 @@
   "D": "This does not define a lever class."
  },
  "phy-390": {
-  "why": "θ = (P − P₀) ÷ (P₁₀₀ − P₀) × 100, where P₀ is the ice point and P₁₀₀ the steam point.\nP − P₀ = 380 − 440 = −60, and P₁₀₀ − P₀ = 680 − 440 = 240.\nθ = −60 ÷ 240 × 100.\n= −25 °C.",
+  "why": "\\(\\theta = \\dfrac{P - P_0}{P_{100} - P_0} \\times 100\\), where \\(P_0\\) is the ice point and \\(P_{100}\\) the steam point.\n\\(P - P_0 = 380 - 440 = -60\\), and \\(P_{100} - P_0 = 680 - 440 = 240\\).\n\\(\\theta = \\dfrac{-60}{240} \\times 100\\).\n\\(= -25\\,^\\circ\\text{C}\\).",
   "B": "−20 °C does not follow.",
   "C": "20 °C has the wrong sign.",
   "D": "25 °C has the wrong sign."
@@ -2346,9 +2346,9 @@
   "D": "The cork supports reduce conduction."
  },
  "phy-392": {
-  "why": "The general gas law is PV ÷ T = constant, which rearranges to 1 ÷ T = constant ÷ (PV).",
-  "A": "PV = constant ÷ T would mean PV falls as T rises, which is wrong.",
-  "B": "P ÷ T = constant holds only at fixed volume.",
+  "why": "The general gas law is \\(\\dfrac{PV}{T} = \\text{constant}\\), which rearranges to \\(\\dfrac{1}{T} = \\dfrac{\\text{constant}}{PV}\\).",
+  "A": "\\(PV = \\dfrac{\\text{constant}}{T}\\) would mean \\(PV\\) falls as \\(T\\) rises, which is wrong.",
+  "B": "\\(\\dfrac{P}{T} = \\text{constant}\\) holds only at fixed volume.",
   "C": "This is not a rearrangement of the gas law."
  },
  "phy-393": {
@@ -2364,13 +2364,13 @@
   "D": "Mass does not affect the period."
  },
  "phy-395": {
-  "why": "Momentum = mass × velocity.\n= 5.0 × 10.\n= 50 kg m/s.",
+  "why": "Momentum = mass × velocity.\n\\(= 5.0 \\times 10\\).\n= 50 kg m/s.",
   "B": "15 is the sum, not the product.",
-  "C": "2 is 10 ÷ 5.",
-  "D": "0.5 is 5 ÷ 10."
+  "C": "2 is \\(\\dfrac{10}{5}\\).",
+  "D": "0.5 is \\(\\dfrac{5}{10}\\)."
  },
  "phy-396": {
-  "why": "Fall time: 1.5 = 5t², so t = √0.3 ≈ 0.548 s. Horizontal distance = 15 × 0.548 ≈ 8.22 m.",
+  "why": "Fall time: \\(1.5 = 5t^2\\), so \\(t = \\sqrt{0.3} \\approx 0.548\\,\\text{s}\\). Horizontal distance \\(= 15 \\times 0.548 \\approx 8.22\\,\\text{m}\\).",
   "A": "0.75 m does not follow.",
   "B": "2.25 m does not follow.",
   "D": "15 m assumes it falls for 1 s."
@@ -2382,7 +2382,7 @@
   "D": "That describes a force."
  },
  "phy-398": {
-  "why": "VR = R ÷ r = 30 ÷ 6 = 5. At 100% efficiency MA = 5, so effort = 120 ÷ 5 = 24 N.",
+  "why": "\\(\\text{VR} = \\dfrac{R}{r} = \\dfrac{30}{6} = 5\\). At 100% efficiency \\(\\text{MA} = 5\\), so effort \\(= \\dfrac{120}{5} = 24\\,\\text{N}\\).",
   "A": "600 N multiplies instead of dividing.",
   "B": "40 N does not follow.",
   "D": "20 N does not follow."
@@ -2394,13 +2394,13 @@
   "D": "Relative density is measured with a hydrometer or density bottle."
  },
  "phy-400": {
-  "why": "A solid expands in all three directions, so its cubic expansivity is about three times its linear expansivity: γ = 3α.",
-  "A": "γ = α ignores the other two directions.",
+  "why": "A solid expands in all three directions, so its cubic expansivity is about three times its linear expansivity: \\(\\gamma = 3\\alpha\\).",
+  "A": "\\(\\gamma = \\alpha\\) ignores the other two directions.",
   "B": "This formula has no meaning.",
-  "C": "2α is the area (superficial) expansivity."
+  "C": "\\(2\\alpha\\) is the area (superficial) expansivity."
  },
  "phy-401": {
-  "why": "Work = force × distance = 20 × 500 = 10 000 J. Time = work ÷ power = 10 000 ÷ 400 = 25 s.",
+  "why": "Work = force × distance \\(= 20 \\times 500 = 10\\,000\\,\\text{J}\\). Time \\(= \\dfrac{\\text{work}}{\\text{power}} = \\dfrac{10\\,000}{400} = 25\\,\\text{s}\\).",
   "A": "0.2 s does not follow.",
   "B": "2.5 s is ten times too short.",
   "D": "250 s uses 40 W instead of 400 W."
@@ -2412,9 +2412,9 @@
   "D": "Raising of the centre of gravity clearly shows stable equilibrium."
  },
  "phy-403": {
-  "why": "Period = time ÷ number of oscillations.\nOne minute = 60 s.\nT = 60 ÷ 50 = 1.2 s.",
+  "why": "Period = time ÷ number of oscillations.\nOne minute = 60 s.\n\\(T = \\dfrac{60}{50} = 1.2\\,\\text{s}\\).",
   "A": "0.04 s does not follow.",
-  "B": "0.83 s is the frequency (50 ÷ 60) in hertz, not the period.",
+  "B": "0.83 s is the frequency \\(\\left(\\dfrac{50}{60}\\right)\\) in hertz, not the period.",
   "D": "50 s is the number of oscillations, not the period."
  },
  "phy-404": {
@@ -2424,13 +2424,13 @@
   "D": "Momentum is mass × velocity."
  },
  "phy-405": {
-  "why": "a = F ÷ m = 15 ÷ 0.25 = 60 m/s². Convert 250 g to 0.25 kg first.",
+  "why": "\\(a = \\dfrac{F}{m} = \\dfrac{15}{0.25} = 60\\,\\text{m/s}^2\\). Convert 250 g to 0.25 kg first.",
   "A": "0.06 m/s² uses 250 kg.",
   "B": "3.75 m/s² multiplies instead of dividing.",
   "C": "16.67 m/s² does not follow."
  },
  "phy-406": {
-  "why": "A scale reads less than her true weight when the lift accelerates downward: reading = m(g − a).",
+  "why": "A scale reads less than her true weight when the lift accelerates downward: reading \\(= m(g - a)\\).",
   "A": "At uniform speed the reading equals her weight.",
   "B": "Accelerating upward makes the reading greater.",
   "C": "At uniform speed the reading equals her weight."
@@ -2442,10 +2442,10 @@
   "D": "The ampere is the unit of current."
  },
  "phy-408": {
-  "why": "Area expansivity = 2α = 0.000034 per K. Increase = 100 × 0.000034 × 70 = 0.238 cm². New area ≈ 100.24 cm².",
+  "why": "Area expansivity \\(= 2\\alpha = 0.000034\\) per K. Increase \\(= 100 \\times 0.000034 \\times 70 = 0.238\\,\\text{cm}^2\\). New area \\(\\approx 100.24\\,\\text{cm}^2\\).",
   "A": "100.06 cm² does not follow.",
-  "B": "100.12 cm² uses α instead of 2α.",
-  "D": "100.36 cm² uses 3α."
+  "B": "100.12 cm² uses \\(\\alpha\\) instead of \\(2\\alpha\\).",
+  "D": "100.36 cm² uses \\(3\\alpha\\)."
  },
  "phy-409": {
   "why": "A thermopile is many thermocouples joined together. It gives a voltage when radiant heat falls on it, so it detects radiant energy.",
@@ -2490,13 +2490,13 @@
   "D": "That describes condensation."
  },
  "phy-416": {
-  "why": "Δθ = ΔL ÷ (Lα) = 0.007 ÷ (1.8 × 2.3 × 10⁻⁵) ≈ 169 °C. Final temperature = 10 + 169 = 179 °C.",
+  "why": "\\(\\Delta\\theta = \\dfrac{\\Delta L}{L\\alpha} = \\dfrac{0.007}{1.8 \\times 2.3 \\times 10^{-5}} \\approx 169\\,^\\circ\\text{C}\\). Final temperature \\(= 10 + 169 = 179\\,^\\circ\\text{C}\\).",
   "A": "155 °C does not follow.",
   "B": "160 °C does not follow.",
   "C": "169 °C is the temperature rise, not the final temperature."
  },
  "phy-417": {
-  "why": "The 100 °C range covers 29 − 4 = 25 cm. Temperature = (9 − 4) ÷ 25 × 100 = 20 °C.",
+  "why": "The 100 °C range covers \\(29 - 4 = 25\\,\\text{cm}\\). Temperature \\(= \\dfrac{9 - 4}{25} \\times 100 = 20\\,^\\circ\\text{C}\\).",
   "A": "13 °C does not follow.",
   "C": "33 °C does not follow.",
   "D": "38 °C does not follow."
@@ -2514,10 +2514,10 @@
   "D": "Inertia depends on mass, not weight."
  },
  "phy-420": {
-  "why": "F = 110 N. A = πr² = 3.142 × (0.001)² = 3.142 × 10⁻⁶ m². Extension e = FL ÷ (AE) = 110 × 2 ÷ (3.142 × 10⁻⁶ × 7 × 10¹⁰) ≈ 1.0 × 10⁻³ m. Energy = ½Fe = ½ × 110 × 1.0 × 10⁻³ ≈ 5.5 × 10⁻² J.",
-  "A": "1.1 × 10⁻¹ J forgets the ½.",
-  "C": "1.1 × 10⁻⁴ J is far too small.",
-  "D": "5.5 × 10⁻⁸ J is far too small."
+  "why": "\\(F = 110\\,\\text{N}\\). \\(A = \\pi r^2 = 3.142 \\times (0.001)^2 = 3.142 \\times 10^{-6}\\,\\text{m}^2\\). Extension \\(e = \\dfrac{FL}{AE} = \\dfrac{110 \\times 2}{3.142 \\times 10^{-6} \\times 7 \\times 10^{10}} \\approx 1.0 \\times 10^{-3}\\,\\text{m}\\). Energy \\(= \\dfrac{1}{2}Fe = \\dfrac{1}{2} \\times 110 \\times 1.0 \\times 10^{-3} \\approx 5.5 \\times 10^{-2}\\,\\text{J}\\).",
+  "A": "\\(1.1 \\times 10^{-1}\\,\\text{J}\\) forgets the \\(\\dfrac{1}{2}\\).",
+  "C": "\\(1.1 \\times 10^{-4}\\,\\text{J}\\) is far too small.",
+  "D": "\\(5.5 \\times 10^{-8}\\,\\text{J}\\) is far too small."
  },
  "phy-421": {
   "why": "The constant-volume gas thermometer is very accurate and works over a wide range, so it is the standard for calibrating other thermometers.",
@@ -2526,22 +2526,22 @@
   "D": "Thermocouples are themselves calibrated against a standard."
  },
  "phy-422": {
-  "why": "At s.t.p.: P = 760 mmHg and T = 273 K. Here T₁ = 27 + 273 = 300 K.\nGeneral gas law: V₂ = V₁ × (P₁ ÷ P₂) × (T₂ ÷ T₁).\nV₂ = 76 × (800 ÷ 760) × (273 ÷ 300).\n≈ 72.8 cm³.",
+  "why": "At s.t.p.: \\(P = 760\\,\\text{mmHg}\\) and \\(T = 273\\,\\text{K}\\). Here \\(T_1 = 27 + 273 = 300\\,\\text{K}\\).\nGeneral gas law: \\(V_2 = V_1 \\times \\dfrac{P_1}{P_2} \\times \\dfrac{T_2}{T_1}\\).\n\\(V_2 = 76 \\times \\dfrac{800}{760} \\times \\dfrac{273}{300}\\).\n\\(\\approx 72.8\\,\\text{cm}^3\\).",
   "A": "100 cm³ does not follow.",
   "C": "60 cm³ does not follow.",
   "D": "36.4 cm³ is half the correct value."
  },
  "phy-423": {
-  "why": "Warm the ice: 10 × 2.1 × 5 = 105 J. Melt it: 10 × 336 = 3360 J. Total = 3465 J.",
+  "why": "Warm the ice: \\(10 \\times 2.1 \\times 5 = 105\\,\\text{J}\\). Melt it: \\(10 \\times 336 = 3360\\,\\text{J}\\). Total = 3465 J.",
   "A": "105 J is only the warming stage.",
   "B": "3255 J subtracts instead of adding.",
   "D": "16 821 J does not follow."
  },
  "phy-424": {
-  "why": "Heat = I²Rt, with t in seconds.\nt = 2 minutes = 120 s.\nHeat = 4² × 50 × 120 = 16 × 50 × 120.\n= 96 000 J.",
+  "why": "Heat \\(= I^2Rt\\), with \\(t\\) in seconds.\n\\(t = 2\\) minutes \\(= 120\\,\\text{s}\\).\nHeat \\(= 4^2 \\times 50 \\times 120 = 16 \\times 50 \\times 120\\).\n\\(= 96\\,000\\,\\text{J}\\).",
   "A": "400 J does not follow.",
   "B": "1600 J leaves out the time.",
-  "C": "24 000 J uses I instead of I²."
+  "C": "24 000 J uses \\(I\\) instead of \\(I^2\\)."
  },
  "phy-425": {
   "why": "Dissolved salt lowers the freezing point of water. That is why salt is spread on icy roads.",
@@ -2550,13 +2550,13 @@
   "D": "There is no rise then fall."
  },
  "phy-426": {
-  "why": "Time for X's 20 oscillations = 20 × 5 = 100 s. In that time Y makes 50, so its period = 100 ÷ 50 = 2.0 s.",
+  "why": "Time for X's 20 oscillations \\(= 20 \\times 5 = 100\\,\\text{s}\\). In that time Y makes 50, so its period \\(= \\dfrac{100}{50} = 2.0\\,\\text{s}\\).",
   "A": "12.5 s does not follow.",
   "B": "2.5 s does not follow.",
   "D": "1.2 s does not follow."
  },
  "phy-427": {
-  "why": "Volume of alcohol = 21 ÷ 0.7 = 30 cm³; water = 10 cm³. Total mass = 31 g, total volume = 40 cm³. Density = 31 ÷ 40 = 0.775 g/cm³.",
+  "why": "Volume of alcohol \\(= \\dfrac{21}{0.7} = 30\\,\\text{cm}^3\\); water = 10 cm³. Total mass = 31 g, total volume = 40 cm³. Density \\(= \\dfrac{31}{40} = 0.775\\,\\text{g/cm}^3\\).",
   "B": "0.875 g/cm³ does not follow.",
   "C": "0.780 g/cm³ is a rounding slip.",
   "D": "0.880 g/cm³ does not follow."
@@ -2568,9 +2568,9 @@
   "D": "A transformer changes a.c. voltage."
  },
  "phy-429": {
-  "why": "One turn moves the effort through 2πr while the load rises by one pitch P. VR = 2πr ÷ P.",
-  "A": "r should not be squared.",
-  "C": "This puts r in the wrong place.",
+  "why": "One turn moves the effort through \\(2\\pi r\\) while the load rises by one pitch \\(P\\). \\(\\text{VR} = \\dfrac{2\\pi r}{P}\\).",
+  "A": "\\(r\\) should not be squared.",
+  "C": "This puts \\(r\\) in the wrong place.",
   "D": "This is upside down."
  },
  "phy-430": {
@@ -2592,13 +2592,13 @@
   "D": "The boiling point is for liquid to gas."
  },
  "phy-433": {
-  "why": "Resolving the weight Mg on a slope at angle θ, the part along the slope is Mg sin θ.",
-  "B": "Mg cos θ is the part perpendicular to the slope.",
-  "C": "Mg tan θ is not a component of the weight.",
-  "D": "Mg sec θ is not a component of the weight."
+  "why": "Resolving the weight \\(Mg\\) on a slope at angle \\(\\theta\\), the part along the slope is \\(Mg\\sin\\theta\\).",
+  "B": "\\(Mg\\cos\\theta\\) is the part perpendicular to the slope.",
+  "C": "\\(Mg\\tan\\theta\\) is not a component of the weight.",
+  "D": "\\(Mg\\sec\\theta\\) is not a component of the weight."
  },
  "phy-434": {
-  "why": "Range = u² sin 2θ ÷ g is greatest when sin 2θ = 1, which is when θ = 45°.",
+  "why": "Range \\(= \\dfrac{u^2\\sin 2\\theta}{g}\\) is greatest when \\(\\sin 2\\theta = 1\\), which is when \\(\\theta = 45^\\circ\\).",
   "A": "30° gives a shorter range (same as 60°).",
   "C": "60° gives a shorter range.",
   "D": "At 90° the range is zero."
@@ -2610,16 +2610,16 @@
   "C": "Translational motion is a type."
  },
  "phy-436": {
-  "why": "Heat to melt the ice = 50 × 336 = 16 800 J. This is 70% of the total, so total = 16 800 ÷ 0.7 = 24 000 J.",
+  "why": "Heat to melt the ice \\(= 50 \\times 336 = 16\\,800\\,\\text{J}\\). This is 70% of the total, so total \\(= \\dfrac{16\\,800}{0.7} = 24\\,000\\,\\text{J}\\).",
   "A": "2400 J is ten times too small.",
   "B": "6800 J does not follow.",
   "C": "7251 J does not follow."
  },
  "phy-437": {
-  "why": "Effort moves along the slope (length L) while the load rises the height h = L sin θ. VR = L ÷ h = 1 ÷ sin θ.",
-  "A": "sin θ is the inverse.",
-  "B": "tan θ is not the VR.",
-  "D": "1 ÷ tan θ is not the VR."
+  "why": "Effort moves along the slope (length \\(L\\)) while the load rises the height \\(h = L\\sin\\theta\\). \\(\\text{VR} = \\dfrac{L}{h} = \\dfrac{1}{\\sin\\theta}\\).",
+  "A": "\\(\\sin\\theta\\) is the inverse.",
+  "B": "\\(\\tan\\theta\\) is not the VR.",
+  "D": "\\(\\dfrac{1}{\\tan\\theta}\\) is not the VR."
  },
  "phy-438": {
   "why": "A solar cell converts light energy directly into electrical energy.",
@@ -2646,7 +2646,7 @@
   "D": "273 °C is a temperature at which water would be steam."
  },
  "phy-442": {
-  "why": "At the highest point v = 0. Use v² = u² − 2gh.\n0 = u² − 2 × 10 × 500, so u² = 10 000.\nu = √10 000 = 100 m/s.",
+  "why": "At the highest point \\(v = 0\\). Use \\(v^2 = u^2 - 2gh\\).\n\\(0 = u^2 - 2 \\times 10 \\times 500\\), so \\(u^2 = 10\\,000\\).\n\\(u = \\sqrt{10\\,000} = 100\\,\\text{m/s}\\).",
   "A": "500 m/s confuses height with speed.",
   "C": "70 m/s does not follow.",
   "D": "50 m/s does not follow."
@@ -2658,7 +2658,7 @@
   "C": "Contraction happens when they cool, in the evening."
  },
  "phy-444": {
-  "why": "Heat lost by hot water = heat gained by cold water. The c of water cancels.\nHot water falls 100 − 60 = 40 °C. Cold water rises 60 − 10 = 50 °C.\nm × 40 = 400 × 50 = 20 000.\nm = 500 g.",
+  "why": "Heat lost by hot water = heat gained by cold water. The \\(c\\) of water cancels.\nHot water falls \\(100 - 60 = 40\\,^\\circ\\text{C}\\). Cold water rises \\(60 - 10 = 50\\,^\\circ\\text{C}\\).\n\\(m \\times 40 = 400 \\times 50 = 20\\,000\\).\n\\(m = 500\\,\\text{g}\\).",
   "A": "200 g does not follow.",
   "B": "320 g does not follow.",
   "C": "400 g would give 55 °C, not 60 °C."
@@ -2670,19 +2670,19 @@
   "C": "100 K is −173 °C."
  },
  "phy-446": {
-  "why": "Energy = Pt = 400 × 20 = 8000 J. Rise = 8000 ÷ (0.4 × 400) = 50 °C.",
+  "why": "Energy \\(= Pt = 400 \\times 20 = 8000\\,\\text{J}\\). Rise \\(= \\dfrac{8000}{0.4 \\times 400} = 50\\,^\\circ\\text{C}\\).",
   "A": "100 °C uses 0.2 kg.",
   "B": "75 °C does not follow.",
   "D": "45 °C does not follow."
  },
  "phy-447": {
-  "why": "Warm to 60 °C: 0.5 × 2000 × 10 = 10 000 J. Melt: 0.5 × 1000 = 500 J. Total = 10 500 J.",
+  "why": "Warm to 60 °C: \\(0.5 \\times 2000 \\times 10 = 10\\,000\\,\\text{J}\\). Melt: \\(0.5 \\times 1000 = 500\\,\\text{J}\\). Total = 10 500 J.",
   "A": "1500 J does not follow.",
   "B": "10 000 J leaves out the melting.",
   "D": "15 000 J does not follow."
  },
  "phy-448": {
-  "why": "The distance between two crests is the wavelength.\nλ = v ÷ f = 20 ÷ 0.25.\n= 80 m.",
+  "why": "The distance between two crests is the wavelength.\n\\(\\lambda = \\dfrac{v}{f} = \\dfrac{20}{0.25}\\).\n= 80 m.",
   "A": "5 m multiplies instead of dividing.",
   "B": "40 m is half the wavelength.",
   "C": "50 m does not follow."
@@ -2706,10 +2706,10 @@
   "D": "An image at C needs the object at C."
  },
  "phy-452": {
-  "why": "Refractive index = speed in air ÷ speed in water. Since v = fλ and f is unchanged, this equals wavelength in air ÷ wavelength in water.",
+  "why": "Refractive index \\(= \\dfrac{\\text{speed in air}}{\\text{speed in water}}\\). Since \\(v = f\\lambda\\) and \\(f\\) is unchanged, this equals \\(\\dfrac{\\text{wavelength in air}}{\\text{wavelength in water}}\\).",
   "A": "This is upside down.",
-  "B": "This is upside down; n = sin i ÷ sin r.",
-  "C": "This is upside down; n = real ÷ apparent depth."
+  "B": "This is upside down; \\(n = \\dfrac{\\sin i}{\\sin r}\\).",
+  "C": "This is upside down; \\(n = \\dfrac{\\text{real depth}}{\\text{apparent depth}}\\)."
  },
  "phy-453": {
   "why": "A lens thinner in the middle than at the edges is concave, a diverging lens.",
@@ -2718,7 +2718,7 @@
   "D": "A converging meniscus is thicker in the middle."
  },
  "phy-454": {
-  "why": "Heat lost by metal = heat gained by water.\nMetal: 0.2 × c × (100 − 30) = 14c.\nWater: 0.1 × 4200 × (30 − 25) = 2100.\n14c = 2100, so c = 150 J kg⁻¹ K⁻¹.",
+  "why": "Heat lost by metal = heat gained by water.\nMetal: \\(0.2 \\times c \\times (100 - 30) = 14c\\).\nWater: \\(0.1 \\times 4200 \\times (30 - 25) = 2100\\).\n\\(14c = 2100\\), so \\(c = 150\\,\\text{J kg}^{-1}\\,\\text{K}^{-1}\\).",
   "B": "300 does not follow.",
   "C": "320 does not follow.",
   "D": "1960 does not follow."
@@ -2742,15 +2742,15 @@
   "D": "Travelling into air is needed, but only angles beyond the critical angle reflect totally."
  },
  "phy-458": {
-  "why": "Absolute refractive index = speed of light in a vacuum ÷ speed in the medium = C ÷ V.",
+  "why": "Absolute refractive index = speed of light in a vacuum ÷ speed in the medium \\(= \\dfrac{C}{V}\\).",
   "A": "Adding the speeds is meaningless here.",
-  "C": "V ÷ C is upside down; it would be less than 1.",
+  "C": "\\(\\dfrac{V}{C}\\) is upside down; it would be less than 1.",
   "D": "Subtracting the speeds is meaningless here."
  },
  "phy-459": {
-  "why": "Lens formula: 1/f = 1/u + 1/v, so 1/v = 1/f − 1/u.\n1/v = 1/15 − 1/20 = 4/60 − 3/60 = 1/60.\nv = 60 cm.",
+  "why": "Lens formula: \\(\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v}\\), so \\(\\dfrac{1}{v} = \\dfrac{1}{f} - \\dfrac{1}{u}\\).\n\\(\\dfrac{1}{v} = \\dfrac{1}{15} - \\dfrac{1}{20} = \\dfrac{4}{60} - \\dfrac{3}{60} = \\dfrac{1}{60}\\).\n\\(v = 60\\,\\text{cm}\\).",
   "A": "1.3 cm does not follow.",
-  "B": "8.6 cm adds 1/15 and 1/20.",
+  "B": "8.6 cm adds \\(\\dfrac{1}{15}\\) and \\(\\dfrac{1}{20}\\).",
   "C": "35 cm adds the distances."
  },
  "phy-460": {
@@ -2760,7 +2760,7 @@
   "D": "A long eyeball causes short sight (myopia)."
  },
  "phy-461": {
-  "why": "In normal adjustment, magnification = focal length of objective ÷ focal length of eyepiece = f₂ ÷ f₁.",
+  "why": "In normal adjustment, magnification \\(= \\dfrac{\\text{focal length of objective}}{\\text{focal length of eyepiece}} = \\dfrac{f_2}{f_1}\\).",
   "B": "This formula does not apply to telescopes.",
   "C": "This formula does not apply to telescopes.",
   "D": "This is upside down."
@@ -2784,8 +2784,8 @@
   "C": "All waves can be diffracted."
  },
  "phy-465": {
-  "why": "1/v = 1/15 − 1/10 = −1/30, so v = −30 cm (a virtual image on the same side). Magnification = 30 ÷ 10 = 3.0.",
-  "B": "1.5 is 15 ÷ 10.",
+  "why": "\\(\\dfrac{1}{v} = \\dfrac{1}{15} - \\dfrac{1}{10} = -\\dfrac{1}{30}\\), so \\(v = -30\\,\\text{cm}\\) (a virtual image on the same side). Magnification \\(= \\dfrac{30}{10} = 3.0\\).",
+  "B": "1.5 is \\(\\dfrac{15}{10}\\).",
   "C": "0.6 does not follow.",
   "D": "0.3 does not follow."
  },
@@ -2814,19 +2814,19 @@
   "D": "Molecules do not contract."
  },
  "phy-470": {
-  "why": "The wave equation is v = fλ, which rearranges to f = v ÷ λ.",
-  "A": "f is not squared.",
-  "C": "λ is not squared.",
-  "D": "This is not a rearrangement of v = fλ."
+  "why": "The wave equation is \\(v = f\\lambda\\), which rearranges to \\(f = \\dfrac{v}{\\lambda}\\).",
+  "A": "\\(f\\) is not squared.",
+  "C": "\\(\\lambda\\) is not squared.",
+  "D": "This is not a rearrangement of \\(v = f\\lambda\\)."
  },
  "phy-471": {
-  "why": "The distance between two troughs is the wavelength: λ = 0.4 m.\nv = fλ = 825 × 0.4.\n= 330 m/s.",
+  "why": "The distance between two troughs is the wavelength: \\(\\lambda = 0.4\\,\\text{m}\\).\n\\(v = f\\lambda = 825 \\times 0.4\\).\n= 330 m/s.",
   "A": "165 m/s is half the correct value.",
   "C": "41.5 m/s does not follow.",
   "D": "85 m/s does not follow."
  },
  "phy-472": {
-  "why": "All electromagnetic waves travel at the same speed in a vacuum, 3 × 10⁸ m/s.",
+  "why": "All electromagnetic waves travel at the same speed in a vacuum, \\(3 \\times 10^8\\,\\text{m/s}\\).",
   "A": "Electromagnetic waves are transverse.",
   "B": "X-rays have much higher frequency.",
   "C": "X-rays have much shorter wavelength."
@@ -2856,13 +2856,13 @@
   "D": "The image is always upright."
  },
  "phy-477": {
-  "why": "Critical angle: sin C = 1 ÷ n.\nsin C = 1 ÷ 1.5 = 0.667.\nC ≈ 42°.",
+  "why": "Critical angle: \\(\\sin C = \\dfrac{1}{n}\\).\n\\(\\sin C = \\dfrac{1}{1.5} = 0.667\\).\n\\(C \\approx 42^\\circ\\).",
   "A": "19° does not follow.",
   "B": "21° does not follow.",
   "C": "39° does not follow."
  },
  "phy-478": {
-  "why": "For a diverging lens the image is virtual, so take f = −30 and v = −20.\n1/u = 1/f − 1/v = −1/30 + 1/20.\n= −2/60 + 3/60 = 1/60.\nu = 60 cm.",
+  "why": "For a diverging lens the image is virtual, so take \\(f = -30\\) and \\(v = -20\\).\n\\(\\dfrac{1}{u} = \\dfrac{1}{f} - \\dfrac{1}{v} = -\\dfrac{1}{30} + \\dfrac{1}{20}\\).\n\\(= -\\dfrac{2}{60} + \\dfrac{3}{60} = \\dfrac{1}{60}\\).\n\\(u = 60\\,\\text{cm}\\).",
   "A": "10 cm does not follow.",
   "B": "12 cm does not follow.",
   "C": "50 cm adds the distances."
@@ -2874,10 +2874,10 @@
   "C": "X-rays are higher."
  },
  "phy-480": {
-  "why": "f ∝ √T. Quadrupling the tension doubles the frequency: 14 × 2 = 28 Hz.",
+  "why": "\\(f \\propto \\sqrt{T}\\). Quadrupling the tension doubles the frequency: \\(14 \\times 2 = 28\\,\\text{Hz}\\).",
   "A": "14 Hz assumes no change.",
   "B": "18 Hz does not follow.",
-  "D": "56 Hz assumes f ∝ T."
+  "D": "56 Hz assumes \\(f \\propto T\\)."
  },
  "phy-481": {
   "why": "A closed pipe has a node at the closed end and an antinode at the open end, so only odd harmonics (1st, 3rd, 5th ...) can form.",
@@ -2892,13 +2892,13 @@
   "D": "The leakage is through the body to earth."
  },
  "phy-483": {
-  "why": "Heat gained = heat lost: m_cold × 20 = m_hot × 30. Ratio m_cold : m_hot = 30 : 20 = 3 : 2.",
+  "why": "Heat gained = heat lost: \\(m_\\text{cold} \\times 20 = m_\\text{hot} \\times 30\\). Ratio \\(m_\\text{cold} : m_\\text{hot} = 30 : 20 = 3 : 2\\).",
   "A": "7 : 2 does not follow.",
   "C": "2 : 5 does not follow.",
   "D": "1 : 2 does not follow."
  },
  "phy-484": {
-  "why": "At steady speed the engine force equals the friction: 100 N.\nPower = force × velocity = 100 × 30 = 3000 W = 3 kW.\nIn horsepower: 3 ÷ 0.75 = 4.00 hp.",
+  "why": "At steady speed the engine force equals the friction: 100 N.\nPower = force × velocity \\(= 100 \\times 30 = 3000\\,\\text{W} = 3\\,\\text{kW}\\).\nIn horsepower: \\(\\dfrac{3}{0.75} = 4.00\\,\\text{hp}\\).",
   "A": "0.23 hp does not follow.",
   "B": "0.40 hp is ten times too small.",
   "D": "4.40 hp does not follow."
@@ -2922,7 +2922,7 @@
   "D": "A mirror reflects light; it does not absorb it."
  },
  "phy-488": {
-  "why": "Real depth = apparent depth × n = 1.5 × 1.3 = 1.95 m. Apparent displacement = 1.95 − 1.5 = 0.45 m.",
+  "why": "Real depth = apparent depth \\(\\times\\, n = 1.5 \\times 1.3 = 1.95\\,\\text{m}\\). Apparent displacement \\(= 1.95 - 1.5 = 0.45\\,\\text{m}\\).",
   "A": "2.50 m does not follow.",
   "B": "1.95 m is the real depth, not the displacement.",
   "C": "1.50 m is the apparent depth."
@@ -2946,10 +2946,10 @@
   "D": "There are 5 antinodes, not 4."
  },
  "phy-492": {
-  "why": "In y = A sin(kx − ωt), A is the amplitude, the largest displacement. Here A = 10.",
+  "why": "In \\(y = A\\sin(kx - \\omega t)\\), \\(A\\) is the amplitude, the largest displacement. Here \\(A = 10\\).",
   "A": "Acceleration is not given directly by this number.",
-  "B": "Speed is ω ÷ k = 50.",
-  "D": "Wavelength is 2π ÷ k = 2π."
+  "B": "Speed is \\(\\dfrac{\\omega}{k} = 50\\).",
+  "D": "Wavelength is \\(\\dfrac{2\\pi}{k} = 2\\pi\\)."
  },
  "phy-493": {
   "why": "Waves spreading out after passing through a narrow gap is diffraction.",
@@ -2958,19 +2958,19 @@
   "C": "Refraction is bending when the medium changes."
  },
  "phy-494": {
-  "why": "Number of images = (360 ÷ θ) − 1.\n360 ÷ 20 = 18.\n18 − 1 = 17 images.",
+  "why": "Number of images \\(= \\dfrac{360}{\\theta} - 1\\).\n\\(\\dfrac{360}{20} = 18\\).\n\\(18 - 1 = 17\\) images.",
   "B": "18 forgets to subtract 1.",
   "C": "19 adds 1 instead of subtracting.",
   "D": "20 does not follow."
  },
  "phy-495": {
-  "why": "An upright, magnified image from a convex lens is virtual, so v = −3u. 1/u − 1/(3u) = 1/10, so 2/(3u) = 1/10 and u = 6.67 cm; v = 20 cm on the same side. Distance between them = 20 − 6.67 ≈ 13.3 cm.",
+  "why": "An upright, magnified image from a convex lens is virtual, so \\(v = -3u\\). \\(\\dfrac{1}{u} - \\dfrac{1}{3u} = \\dfrac{1}{10}\\), so \\(\\dfrac{2}{3u} = \\dfrac{1}{10}\\) and \\(u = 6.67\\,\\text{cm}\\); \\(v = 20\\,\\text{cm}\\) on the same side. Distance between them \\(= 20 - 6.67 \\approx 13.3\\,\\text{cm}\\).",
   "A": "6.6 cm is the object distance.",
   "B": "11.1 cm does not follow.",
   "D": "20 cm is the image distance."
  },
  "phy-496": {
-  "why": "Beat frequency = 12 − 10 = 2 Hz. Beat period = 1 ÷ 2 = 0.5 s.",
+  "why": "Beat frequency \\(= 12 - 10 = 2\\,\\text{Hz}\\). Beat period \\(= \\dfrac{1}{2} = 0.5\\,\\text{s}\\).",
   "B": "1.0 s does not follow.",
   "C": "1.2 s does not follow.",
   "D": "2.0 s is the beat frequency, not the period."
@@ -2982,13 +2982,13 @@
   "D": "Both can come from any reflecting surface."
  },
  "phy-498": {
-  "why": "At the surface, mg = GMm ÷ R², so g = GM ÷ R².",
-  "A": "R must be squared.",
-  "C": "M should not be squared.",
-  "D": "M should not be squared."
+  "why": "At the surface, \\(mg = \\dfrac{GMm}{R^2}\\), so \\(g = \\dfrac{GM}{R^2}\\).",
+  "A": "\\(R\\) must be squared.",
+  "C": "\\(M\\) should not be squared.",
+  "D": "\\(M\\) should not be squared."
  },
  "phy-499": {
-  "why": "A dielectric between the plates increases the capacitance (C = εA ÷ d).",
+  "why": "A dielectric between the plates increases the capacitance \\(\\left(C = \\dfrac{\\varepsilon A}{d}\\right)\\).",
   "A": "Bringing the plates closer increases capacitance.",
   "B": "Capacitance does not depend on the voltage applied.",
   "C": "It is the other way round."
@@ -3012,10 +3012,10 @@
   "D": "The ohm is the unit of resistance."
  },
  "phy-503": {
-  "why": "R = ρl ÷ A, so ρ = RA ÷ l.",
+  "why": "\\(R = \\dfrac{\\rho l}{A}\\), so \\(\\rho = \\dfrac{RA}{l}\\).",
   "B": "This is upside down.",
   "C": "The area and length are swapped.",
-  "D": "This is not a rearrangement of R = ρl ÷ A."
+  "D": "This is not a rearrangement of \\(R = \\dfrac{\\rho l}{A}\\)."
  },
  "phy-504": {
   "why": "Like charges repel. Pushing them together needs work against the field, and that work is stored, so the potential energy increases.",
@@ -3024,14 +3024,14 @@
   "D": "Work against the field increases, not decreases, the energy."
  },
  "phy-505": {
-  "why": "In parallel each capacitor has the full 120 V. Q = CV = 2 × 10⁻⁶ × 120 = 2.4 × 10⁻⁴ C.",
-  "A": "6.0 × 10⁻⁵ C does not follow.",
-  "B": "1.2 × 10⁻⁴ C uses 1 μF.",
-  "D": "4.8 × 10⁻⁴ C is the total charge on both."
+  "why": "In parallel each capacitor has the full 120 V. \\(Q = CV = 2 \\times 10^{-6} \\times 120 = 2.4 \\times 10^{-4}\\,\\text{C}\\).",
+  "A": "\\(6.0 \\times 10^{-5}\\,\\text{C}\\) does not follow.",
+  "B": "\\(1.2 \\times 10^{-4}\\,\\text{C}\\) uses \\(1\\,\\mu\\text{F}\\).",
+  "D": "\\(4.8 \\times 10^{-4}\\,\\text{C}\\) is the total charge on both."
  },
  "phy-506": {
-  "why": "Identical cells in parallel give e.m.f. = 2.0 V and internal resistance = 1 ÷ 6 Ω. I = 2 ÷ (3 + 0.167) ≈ 0.63 A.",
-  "B": "0.50 A ignores the internal resistance in a different way.",
+  "why": "Identical cells in parallel give e.m.f. = 2.0 V and internal resistance \\(= \\dfrac{1}{6}\\,\\Omega\\). \\(I = \\dfrac{2}{3 + 0.167} \\approx 0.63\\,\\text{A}\\).",
+  "B": "0.50 A uses the internal resistance of one cell only: \\(\\dfrac{2}{3 + 1}\\). Six identical cells in parallel have an internal resistance of \\(\\dfrac{1}{6}\\,\\Omega\\).",
   "C": "0.31 A does not follow.",
   "D": "0.22 A does not follow."
  },
@@ -3048,7 +3048,7 @@
   "D": "Reversal is eased by using soft iron, not by laminating."
  },
  "phy-509": {
-  "why": "Power loss in cables = I²R. Sending power at high voltage and low current keeps losses small, and a.c. is easy to step up and down with transformers.",
+  "why": "Power loss in cables \\(= I^2R\\). Sending power at high voltage and low current keeps losses small, and a.c. is easy to step up and down with transformers.",
   "A": "High current wastes much energy.",
   "B": "High current wastes much energy.",
   "D": "Low voltage d.c. needs a high current, which wastes energy."
@@ -3072,44 +3072,44 @@
   "D": "Interference needs two sets of waves overlapping. The diagram shows only one gap and one set of waves."
  },
  "phy-702": {
-  "why": "At the knot, only T₁ has a vertical part, so T₁ sin 38° = mg = 220 × 9.8 = 2156 N, giving T₁ = 2156 ÷ 0.616 ≈ 3502 N. Horizontally T₂ = T₁ cos 38° = 3502 × 0.788 ≈ 2760 N.",
-  "A": "These numbers do not satisfy T₁ sin 38° = 2156 N.",
-  "B": "These numbers do not satisfy T₁ sin 38° = 2156 N, and T₂ must be smaller than T₁ because it equals T₁ cos 38°.",
-  "D": "This swaps the two tensions. T₁ is the slanted cord carrying all the weight, so it must be the larger one."
+  "why": "At the knot, only \\(T_1\\) has a vertical part, so \\(T_1\\sin 38^\\circ = mg = 220 \\times 9.8 = 2156\\,\\text{N}\\), giving \\(T_1 = \\dfrac{2156}{0.616} \\approx 3502\\,\\text{N}\\). Horizontally \\(T_2 = T_1\\cos 38^\\circ = 3502 \\times 0.788 \\approx 2760\\,\\text{N}\\).",
+  "A": "These numbers do not satisfy \\(T_1\\sin 38^\\circ = 2156\\,\\text{N}\\).",
+  "B": "These numbers do not satisfy \\(T_1\\sin 38^\\circ = 2156\\,\\text{N}\\), and \\(T_2\\) must be smaller than \\(T_1\\) because it equals \\(T_1\\cos 38^\\circ\\).",
+  "D": "This swaps the two tensions. \\(T_1\\) is the slanted cord carrying all the weight, so it must be the larger one."
  },
  "phy-703": {
-  "why": "The machine is a wedge. Its mechanical advantage is its length divided by its thickness: 15 cm ÷ 0.5 cm = 30.",
-  "A": "7.5 is 15 ÷ 2, which uses neither dimension correctly.",
+  "why": "The machine is a wedge. Its mechanical advantage is its length divided by its thickness: \\(\\dfrac{15\\,\\text{cm}}{0.5\\,\\text{cm}} = 30\\).",
+  "A": "7.5 is \\(\\dfrac{15}{2}\\), which uses neither dimension correctly.",
   "B": "15.5 comes from adding the two lengths. Mechanical advantage is a ratio, so you divide.",
   "D": "60 is double the correct ratio. Use the full thickness of 0.5 cm, not half of it."
  },
  "phy-704": {
-  "why": "Relative humidity = actual vapour pressure ÷ saturated vapour pressure at the same temperature × 100. From the table, the s.v.p. at 40°C is 55.3 mmHg, so 38.8 ÷ 55.3 × 100 ≈ 70%.",
-  "B": "62% does not come from 38.8 ÷ 55.3. Check you used the s.v.p. at 40°C.",
+  "why": "Relative humidity \\(= \\dfrac{\\text{actual vapour pressure}}{\\text{saturated vapour pressure at the same temperature}} \\times 100\\). From the table, the s.v.p. at 40°C is 55.3 mmHg, so \\(\\dfrac{38.8}{55.3} \\times 100 \\approx 70\\%\\).",
+  "B": "62% does not come from \\(\\dfrac{38.8}{55.3}\\). Check you used the s.v.p. at 40°C.",
   "C": "80% is too high. It would need a s.v.p. of about 48.5 mmHg, which is not in the table at 40°C.",
   "D": "42% comes from dividing by the s.v.p. at 50°C (92.5 mmHg). The air is at 40°C."
  },
  "phy-705": {
-  "why": "The two 2 Ω resistors are in parallel: 2 × 2 ÷ (2 + 2) = 1 Ω. That 1 Ω is in series with the 3 Ω and 4 Ω resistors, so the total is 3 + 1 + 4 = 8 Ω.",
+  "why": "The two 2 Ω resistors are in parallel: \\(\\dfrac{2 \\times 2}{2 + 2} = 1\\,\\Omega\\). That 1 Ω is in series with the 3 Ω and 4 Ω resistors, so the total is \\(3 + 1 + 4 = 8\\,\\Omega\\).",
   "B": "11 Ω treats every resistor as being in series. The two 2 Ω resistors share the same two points, so they are in parallel.",
   "C": "4 Ω leaves out one of the series resistors.",
   "D": "3.6 Ω treats more of the network as parallel than it really is. Only the two 2 Ω resistors are in parallel."
  },
  "phy-706": {
-  "why": "Each cord makes 30° with the horizontal, so each pulls upward with T sin 30° = T ÷ 2. The two vertical parts hold up the 40 N weight: 2 × T ÷ 2 = 40, so T = 40 N.",
+  "why": "Each cord makes 30° with the horizontal, so each pulls upward with \\(T\\sin 30^\\circ = \\dfrac{T}{2}\\). The two vertical parts hold up the 40 N weight: \\(2 \\times \\dfrac{T}{2} = 40\\), so \\(T = 40\\,\\text{N}\\).",
   "A": "30 N would give an upward pull of only 30 N in total.",
   "B": "10 N is far too small. Two cords of 10 N at 30° give just 10 N upward.",
   "C": "20 N assumes each cord pulls straight up and shares the load equally. At 30° each cord gives only half its tension upward."
  },
  "phy-707": {
-  "why": "With K open, current flows through one 8 Ω resistor and the 2 Ω resistor: I = 6 ÷ 10 = 0.6 A. Closing K puts the second 8 Ω in parallel, making 4 Ω, so the total is 6 Ω and I = 6 ÷ 6 = 1.0 A. The current rises by 0.4 A.",
+  "why": "With K open, current flows through one 8 Ω resistor and the 2 Ω resistor: \\(I = \\dfrac{6}{10} = 0.6\\,\\text{A}\\). Closing K puts the second 8 Ω in parallel, making 4 Ω, so the total is 6 Ω and \\(I = \\dfrac{6}{6} = 1.0\\,\\text{A}\\). The current rises by 0.4 A.",
   "B": "Closing K adds a parallel path, which lowers the resistance, so the current goes up, not down.",
   "C": "0.6 A is the current before the key is closed, not the change.",
   "D": "The current increases when K is closed, and the change is 0.4 A, not 0.6 A."
  },
  "phy-708": {
-  "why": "The block and tackle has 6 pulleys, so its velocity ratio is 6. Efficiency = MA ÷ VR, so MA = 0.4 × 6 = 2.4. Effort W = load ÷ MA = 120 ÷ 2.4 = 50 N.",
-  "A": "28 N would mean MA = 120 ÷ 28 ≈ 4.3, an efficiency of about 71%, not 40%.",
+  "why": "The block and tackle has 6 pulleys, so its velocity ratio is 6. Efficiency \\(= \\dfrac{\\text{MA}}{\\text{VR}}\\), so \\(\\text{MA} = 0.4 \\times 6 = 2.4\\). Effort \\(W = \\dfrac{\\text{load}}{\\text{MA}} = \\dfrac{120}{2.4} = 50\\,\\text{N}\\).",
+  "A": "28 N would mean \\(\\text{MA} = \\dfrac{120}{28} \\approx 4.3\\), an efficiency of about 71%, not 40%.",
   "B": "48 N would mean MA = 2.5, which is an efficiency of about 42%, not 40%.",
   "C": "233 N is more than the load itself. A pulley system with efficiency 40% and VR 6 still gives a mechanical advantage above 1."
  },
@@ -3126,25 +3126,25 @@
   "D": "The earth's field near the ground is roughly uniform, shown as parallel lines, not circles."
  },
  "phy-711": {
-  "why": "The multiplier R is in series with the galvanometer. At full scale the current is 20 mA, so the total resistance must be V ÷ I = 40 ÷ 0.020 = 2000 Ω. Subtract the meter's own 10 Ω: R = 2000 − 10 = 1990 Ω.",
-  "A": "1885 Ω does not come from 40 ÷ 0.020 − 10.",
+  "why": "The multiplier \\(R\\) is in series with the galvanometer. At full scale the current is 20 mA, so the total resistance must be \\(\\dfrac{V}{I} = \\dfrac{40}{0.020} = 2000\\,\\Omega\\). Subtract the meter's own 10 Ω: \\(R = 2000 - 10 = 1990\\,\\Omega\\).",
+  "A": "1885 Ω does not come from \\(\\dfrac{40}{0.020} - 10\\).",
   "C": "1995 Ω subtracts only 5 Ω. The galvanometer resistance is 10 Ω.",
   "D": "1100 Ω gives a total of 1110 Ω, which would read up to only about 22 V."
  },
  "phy-712": {
-  "why": "On the verge of sliding, the friction on m₁ equals the pull of the string, which is the weight of m₂. So μ m₁ g = m₂ g, and μ = m₂ ÷ m₁.",
-  "A": "This is upside down. Friction depends on m₁ pressing on the table, so m₁ goes on the bottom.",
-  "B": "The coefficient of friction has no units. m₁g ÷ m₂ has units of acceleration and is also upside down.",
-  "D": "m₂g ÷ m₁ has units of acceleration. The g cancels from both sides, leaving a plain ratio."
+  "why": "On the verge of sliding, the friction on \\(m_1\\) equals the pull of the string, which is the weight of \\(m_2\\). So \\(\\mu m_1 g = m_2 g\\), and \\(\\mu = \\dfrac{m_2}{m_1}\\).",
+  "A": "This is upside down. Friction depends on \\(m_1\\) pressing on the table, so \\(m_1\\) goes on the bottom.",
+  "B": "The coefficient of friction has no units. \\(\\dfrac{m_1g}{m_2}\\) has units of acceleration and is also upside down.",
+  "D": "\\(\\dfrac{m_2g}{m_1}\\) has units of acceleration. The \\(g\\) cancels from both sides, leaving a plain ratio."
  },
  "phy-713": {
-  "why": "The load is 200 × 10 = 2000 N at 10 m from P, and the effort is at 110 − 10 = 100 m. The ideal effort from moments is 2000 × 10 ÷ 100 = 200 N. At 80% efficiency you need 200 ÷ 0.8 = 250 N.",
+  "why": "The load is \\(200 \\times 10 = 2000\\,\\text{N}\\) at 10 m from P, and the effort is at \\(110 - 10 = 100\\,\\text{m}\\). The ideal effort from moments is \\(\\dfrac{2000 \\times 10}{100} = 200\\,\\text{N}\\). At 80% efficiency you need \\(\\dfrac{200}{0.8} = 250\\,\\text{N}\\).",
   "B": "300 N does not match 80% efficiency. It would mean an efficiency of about 67%.",
   "C": "450 N is far too large for a lever with such a long effort arm.",
   "D": "200 N is the effort for a perfect lever. At 80% efficiency you need more effort than that."
  },
  "phy-714": {
-  "why": "The liquid in the open arm stands 10 − 3 = 7 cm (70 mm) higher than on the side joined to G. So the gas in G pushes harder than the air: 760 + 70 = 830 mm.",
+  "why": "The liquid in the open arm stands \\(10 - 3 = 7\\,\\text{cm}\\) (70 mm) higher than on the side joined to G. So the gas in G pushes harder than the air: \\(760 + 70 = 830\\,\\text{mm}\\).",
   "A": "660 mm subtracts 100 mm. The level difference is 70 mm, and since the open side is higher the gas pressure is above atmospheric.",
   "C": "690 mm subtracts the difference. The liquid is pushed up the open arm, which means the gas pressure is greater than atmospheric.",
   "D": "860 mm adds 100 mm, using the full 10 cm instead of the difference in levels."

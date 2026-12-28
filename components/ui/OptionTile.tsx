@@ -1,6 +1,7 @@
 import { memo } from 'react'
 import { cx } from '@/lib/cx'
 import type { Choice } from '@/lib/types'
+import { MathText } from '@/components/MathText'
 import { Icon } from './Icon'
 
 export type OptionState = 'default' | 'selected' | 'correct' | 'wrong'
@@ -38,7 +39,7 @@ export const OptionTile = memo(function OptionTile({ letter, text, state = 'defa
       </span>
       <span className={cx('flex-1 text-left', state === 'selected' || state === 'correct' ? 'text-body font-semibold' : 'text-body')}>
         <span className="sr-only">Option {letter}: </span>
-        {text}
+        <MathText text={text} />
         <span className="sr-only">{status}</span>
       </span>
       {state === 'correct' && <Icon name="check" size={22} className="shrink-0 text-primary" />}

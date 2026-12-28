@@ -11,6 +11,7 @@ import { CHALLENGE, challengeLabel, challengeSeconds, challengeSubjects } from '
 import type { Choice } from '@/lib/types'
 import { ChallengePlay } from './ChallengePlay'
 import { DeclineButton } from '../CompeteClient'
+import { MathText } from '@/components/MathText'
 import { QuestionImage } from '@/components/test/QuestionImage'
 
 export const metadata: Metadata = { title: 'Challenge' }
@@ -147,10 +148,10 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
           return (
             <li key={qid} className="flex flex-col gap-2 rounded-md border border-border bg-surface p-4">
               <p className="text-small text-muted">Question {n + 1}</p>
-              <p className="text-body font-semibold whitespace-pre-line">{q.question}</p>
+              <p className="text-body font-semibold whitespace-pre-line"><MathText text={q.question} /></p>
               <QuestionImage id={q.id} />
               <p className="text-body">
-                <span className="font-semibold text-primary">Answer: {q.answer}.</span> {q.options[q.answer]}
+                <span className="font-semibold text-primary">Answer: {q.answer}.</span> <MathText text={q.options[q.answer]} />
               </p>
               <p className="text-small break-words [overflow-wrap:anywhere]">
                 <span className={a === q.answer ? 'text-primary' : 'text-wrong'}>You: {a ? `${a} ${a === q.answer ? '✓' : '✗'}` : 'no answer'}</span>
@@ -159,7 +160,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ id: 
                   {themName}: {b ? `${b} ${b === q.answer ? '✓' : '✗'}` : 'no answer'}
                 </span>
               </p>
-              {why[qid]?.why && <p className="text-small text-muted whitespace-pre-line">{why[qid].why}</p>}
+              {why[qid]?.why && <p className="text-small text-muted whitespace-pre-line"><MathText text={why[qid].why} /></p>}
             </li>
           )
         })}

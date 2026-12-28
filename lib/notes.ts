@@ -19,6 +19,7 @@ const FILES: Partial<Record<Subject, () => Promise<{ default: NoteTopic[] }>>> =
   mathematics: () => import('@/data/notes/mathematics.json'),
   physics: () => import('@/data/notes/physics.json'),
   crs: () => import('@/data/notes/crs.json'),
+  irs: () => import('@/data/notes/irs.json'),
   geography: () => import('@/data/notes/geography.json'),
   accounting: () => import('@/data/notes/accounting.json'),
   economics: () => import('@/data/notes/economics.json'),

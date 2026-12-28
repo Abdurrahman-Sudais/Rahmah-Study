@@ -14,7 +14,7 @@ if (!url || !key) {
 
 type Raw = { id: string; source: string; question: string; options: Record<'A' | 'B' | 'C' | 'D', string>; answer: string }
 // Every subject in the shared question bank (Rahmah's app doesn't show mathematics; Abdurraheem's does).
-const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies', 'mathematics', 'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education'] as const
+const SUBJECTS = ['biology', 'physics', 'chemistry', 'english', 'computer_studies', 'mathematics', 'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'irs', 'civic_education'] as const
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
 
 const rows: Record<string, unknown>[] = []
@@ -22,7 +22,7 @@ const problems: string[] = []
 for (const subject of SUBJECTS) {
   for (const q of data[subject] ?? []) {
     const { exam, year } = parseSource(q.source)
-    if (!exam || !year) problems.push(`${q.id}: could not parse source "${q.source}"`)
+    if ((!exam || !year) && q.source !== 'Practice') problems.push(`${q.id}: could not parse source "${q.source}"`)
     if (!['A', 'B', 'C', 'D'].includes(q.answer)) problems.push(`${q.id}: bad answer "${q.answer}"`)
     if (!['A', 'B', 'C', 'D'].every((k) => typeof q.options?.[k as 'A'] === 'string')) problems.push(`${q.id}: options must have A–D`)
     rows.push({ id: q.id, subject, source: q.source, exam, year, question: q.question, options: q.options, answer: q.answer })

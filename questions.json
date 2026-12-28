@@ -81506,5 +81506,4057 @@
       },
       "answer": "D"
     }
+  ],
+  "irs": [
+    {
+      "id": "irs-001",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first revelation came to the Prophet (SAW) in the cave of",
+      "options": {
+        "A": "Thawr",
+        "B": "Uhud",
+        "C": "Hira",
+        "D": "Safa"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-002",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The angel who brought revelation to the Prophet (SAW) was",
+      "options": {
+        "A": "Mika'il",
+        "B": "Israfil",
+        "C": "Malik",
+        "D": "Jibril"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-003",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first verses of the Qur'an to be revealed are found in Surah",
+      "options": {
+        "A": "al-Fatihah",
+        "B": "al-Alaq",
+        "C": "al-Muddaththir",
+        "D": "al-Baqarah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-004",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Qur'an was revealed to the Prophet (SAW) over a period of about",
+      "options": {
+        "A": "10 years",
+        "B": "13 years",
+        "C": "23 years",
+        "D": "40 years"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-005",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The night on which the Qur'an was first sent down is called",
+      "options": {
+        "A": "Laylat al-Mi'raj",
+        "B": "Laylat al-Bara'ah",
+        "C": "Laylat al-Qadr",
+        "D": "Yawm Arafah"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-006",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 2:185, the Qur'an was sent down in the month of",
+      "options": {
+        "A": "Muharram",
+        "B": "Ramadan",
+        "C": "Rajab",
+        "D": "Dhul Hijjah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-007",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first caliph to order the collection of the Qur'an into one volume was",
+      "options": {
+        "A": "Uthman",
+        "B": "Umar",
+        "C": "Ali",
+        "D": "Abu Bakr"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-008",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The death of many memorisers of the Qur'an that led to its first compilation occurred at the Battle of",
+      "options": {
+        "A": "Yamamah",
+        "B": "Badr",
+        "C": "Uhud",
+        "D": "Khandaq"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-009",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The companion who led the compilation of the Qur'an under both Abu Bakr and Uthman was",
+      "options": {
+        "A": "Abdullah ibn Mas'ud",
+        "B": "Zayd ibn Thabit",
+        "C": "Bilal ibn Rabah",
+        "D": "Khalid ibn al-Walid"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-010",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Before Uthman borrowed them to make standard copies, the compiled sheets (suhuf) of the Qur'an were kept by",
+      "options": {
+        "A": "A'ishah bint Abi Bakr",
+        "B": "Fatimah bint Muhammad",
+        "C": "Hafsah bint Umar",
+        "D": "Khadijah bint Khuwaylid"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-011",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Uthman made standard copies of the Qur'an mainly because",
+      "options": {
+        "A": "Muslims in the new provinces differed over its recitation",
+        "B": "the earlier compilation had been destroyed",
+        "C": "he wanted to translate it into Persian",
+        "D": "the Prophet (SAW) had left no written verses"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-012",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Uthman instructed that where the committee differed, the Qur'an should be written in the dialect of",
+      "options": {
+        "A": "the Aws",
+        "B": "the Quraysh",
+        "C": "the Tamim",
+        "D": "the Hudhayl"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-013",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The total number of surahs in the Qur'an is",
+      "options": {
+        "A": "99",
+        "B": "110",
+        "C": "124",
+        "D": "114"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-014",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 25:32 explains that the Qur'an was revealed gradually in order to",
+      "options": {
+        "A": "strengthen the heart of the Prophet (SAW)",
+        "B": "make it difficult to memorise",
+        "C": "delay the spread of Islam",
+        "D": "allow the Prophet (SAW) to choose which verses to keep"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-015",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In a hadith in Sahih al-Bukhari, the Prophet (SAW) said the form of revelation that was hardest on him came like",
+      "options": {
+        "A": "a true dream",
+        "B": "the angel in the form of a man",
+        "C": "a written tablet",
+        "D": "the ringing of a bell"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-016",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Tafsir means",
+      "options": {
+        "A": "memorisation of the Qur'an",
+        "B": "rules of correct recitation",
+        "C": "explanation and interpretation of the Qur'an",
+        "D": "collection of hadith"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-017",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The science of reciting the Qur'an correctly, giving each letter its due, is",
+      "options": {
+        "A": "Tajwid",
+        "B": "Tafsir",
+        "C": "Fiqh",
+        "D": "Isnad"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-018",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Asbab al-Nuzul refers to",
+      "options": {
+        "A": "the abrogation of verses",
+        "B": "the occasions or circumstances of revelation",
+        "C": "the arrangement of surahs",
+        "D": "the different modes of recitation"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-019",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In the sciences of the Qur'an, naskh means",
+      "options": {
+        "A": "recitation",
+        "B": "interpretation",
+        "C": "abrogation",
+        "D": "translation"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-020",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The main emphasis of the Makkan surahs is",
+      "options": {
+        "A": "detailed laws of inheritance",
+        "B": "rules of warfare and treaties",
+        "C": "the conduct of the hypocrites",
+        "D": "the Oneness of Allah and the Hereafter"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-021",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Madinan surahs are mainly concerned with",
+      "options": {
+        "A": "only stories of earlier prophets",
+        "B": "only short verses on the Hereafter",
+        "C": "the first call to Islam in Makkah",
+        "D": "laws and the organisation of the Muslim community"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-022",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 3:7, verses that are clear and decisive in meaning are called",
+      "options": {
+        "A": "Mutashabihat",
+        "B": "Mansukhat",
+        "C": "Muhkamat",
+        "D": "Muqatta'at"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-023",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Letters such as Alif Lam Mim at the beginning of some surahs are known as",
+      "options": {
+        "A": "Ayat al-Kursi",
+        "B": "al-Qira'at",
+        "C": "al-Isra'iliyyat",
+        "D": "al-Huruf al-Muqatta'at"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-024",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Tafsir bi al-Ma'thur is interpretation of the Qur'an based on",
+      "options": {
+        "A": "the Qur'an, the Sunnah and reports of the Companions",
+        "B": "personal opinion alone",
+        "C": "modern science only",
+        "D": "Arabic poetry only"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-025",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Interpretation of the Qur'an based on sound reasoning and independent judgement is called",
+      "options": {
+        "A": "Tafsir bi al-Ra'y",
+        "B": "Tafsir bi al-Ma'thur",
+        "C": "Asbab al-Nuzul",
+        "D": "Tajwid"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-026",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The tafsir known as Jami' al-Bayan was written by",
+      "options": {
+        "A": "al-Bukhari",
+        "B": "Ibn Khaldun",
+        "C": "al-Tabari",
+        "D": "Imam Malik"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-027",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Tafsir al-Jalalayn was written by",
+      "options": {
+        "A": "Ibn Kathir and al-Tabari",
+        "B": "Jalal al-Din al-Mahalli and Jalal al-Din al-Suyuti",
+        "C": "Abu Hanifah and Malik",
+        "D": "al-Bukhari and Muslim"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-028",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Companion known as Tarjuman al-Qur'an (the interpreter of the Qur'an) was",
+      "options": {
+        "A": "Abdullah ibn Abbas",
+        "B": "Abu Hurayrah",
+        "C": "Khalid ibn al-Walid",
+        "D": "Bilal ibn Rabah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-029",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Narrations taken from Jewish and Christian sources and found in some books of tafsir are called",
+      "options": {
+        "A": "Muhkamat",
+        "B": "Ahadith Qudsiyyah",
+        "C": "Asbab al-Nuzul",
+        "D": "Isra'iliyyat"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-030",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The longest surah in the Qur'an is",
+      "options": {
+        "A": "Al Imran",
+        "B": "al-Baqarah",
+        "C": "al-Nisa",
+        "D": "Yasin"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-031",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah al-Fatihah is also known as",
+      "options": {
+        "A": "Ayat al-Kursi",
+        "B": "Umm al-Kitab",
+        "C": "al-Mu'awwidhatayn",
+        "D": "al-Zahrawayn"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-032",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Ayat al-Kursi is found in Surah",
+      "options": {
+        "A": "Al Imran",
+        "B": "al-Baqarah",
+        "C": "al-Nisa",
+        "D": "Yasin"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-033",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The main theme of Surah al-Ikhlas is",
+      "options": {
+        "A": "the absolute Oneness of Allah",
+        "B": "the story of the People of the Elephant",
+        "C": "the destruction of Abu Lahab",
+        "D": "the Night of Power"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-034",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surahs al-Falaq and al-Nas are together known as",
+      "options": {
+        "A": "al-Zahrawayn",
+        "B": "Umm al-Kitab",
+        "C": "al-Hawamim",
+        "D": "al-Mu'awwidhatayn"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-035",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah al-Fil refers to the army that attacked the Ka'bah under",
+      "options": {
+        "A": "Abrahah",
+        "B": "Abu Jahl",
+        "C": "Fir'awn",
+        "D": "Abu Sufyan"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-036",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah Quraysh reminds the Quraysh of Allah's favour in their",
+      "options": {
+        "A": "winter and summer journeys",
+        "B": "victory at Badr",
+        "C": "migration to Abyssinia",
+        "D": "defeat of the Romans"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-037",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Surah al-Asr, mankind is in loss except those who",
+      "options": {
+        "A": "gather wealth and count it",
+        "B": "compete in piling up worldly things",
+        "C": "fast every day of the year",
+        "D": "believe, do righteous deeds and urge one another to truth and patience"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-038",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah al-Ma'un condemns the person who",
+      "options": {
+        "A": "seeks refuge from evil",
+        "B": "worships the Lord of the Ka'bah",
+        "C": "drives away the orphan",
+        "D": "glorifies Allah and seeks forgiveness"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-039",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "\"For you is your religion, and for me is my religion\" is the last verse of Surah",
+      "options": {
+        "A": "al-Ikhlas",
+        "B": "al-Nasr",
+        "C": "al-Kawthar",
+        "D": "al-Kafirun"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-040",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah al-Masad (al-Lahab) condemns",
+      "options": {
+        "A": "Abu Talib and his son",
+        "B": "Abrahah and his army",
+        "C": "Abu Lahab and his wife",
+        "D": "the hypocrites of Madinah"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-041",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah al-Nasr speaks of the coming of Allah's help and victory, and of people",
+      "options": {
+        "A": "leaving Makkah for Abyssinia",
+        "B": "turning away from the Qur'an",
+        "C": "building the mosque of Quba",
+        "D": "entering the religion of Allah in crowds"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-042",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah al-Qadr states that the Night of Power is better than",
+      "options": {
+        "A": "a thousand months",
+        "B": "a thousand years",
+        "C": "seventy nights",
+        "D": "a hundred months"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-043",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In Surah Luqman, the first advice Luqman gave his son was not to",
+      "options": {
+        "A": "walk proudly on the earth",
+        "B": "associate partners with Allah",
+        "C": "raise his voice",
+        "D": "neglect his prayer"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-044",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 49:13, the most honoured of people in the sight of Allah is the one who is most",
+      "options": {
+        "A": "wealthy",
+        "B": "noble in tribe",
+        "C": "righteous",
+        "D": "powerful"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-045",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "\"Your Lord has not forsaken you, nor is He displeased\" is found in Surah",
+      "options": {
+        "A": "al-Inshirah",
+        "B": "al-Duha",
+        "C": "al-Tin",
+        "D": "al-Alaq"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-046",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In its technical meaning, Hadith refers to the Prophet's (SAW)",
+      "options": {
+        "A": "family tree only",
+        "B": "sayings, actions and tacit approvals",
+        "C": "battles only",
+        "D": "revealed verses only"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-047",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The chain of narrators through which a hadith is transmitted is called the",
+      "options": {
+        "A": "Matn",
+        "B": "Tafsir",
+        "C": "Isnad",
+        "D": "Riddah"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-048",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The actual text or content of a hadith is known as the",
+      "options": {
+        "A": "Matn",
+        "B": "Isnad",
+        "C": "Rawi",
+        "D": "Mursal"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-049",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A Hadith Qudsi is one in which",
+      "options": {
+        "A": "the words are part of the Qur'an",
+        "B": "a Companion gives his own opinion",
+        "C": "the chain of narrators is broken",
+        "D": "the meaning is from Allah but the words are the Prophet's (SAW)"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-050",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The hadith collection regarded by Sunni scholars as the most authentic book after the Qur'an is",
+      "options": {
+        "A": "Sahih al-Bukhari",
+        "B": "Sunan Ibn Majah",
+        "C": "Sunan Abu Dawud",
+        "D": "Musnad Ahmad"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-051",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The six major Sunni collections of hadith are together called",
+      "options": {
+        "A": "al-Kutub al-Sittah",
+        "B": "al-Asma' al-Husna",
+        "C": "al-Mu'awwidhatayn",
+        "D": "al-Khulafa' al-Rashidun"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-052",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A hadith whose chain or narrators fail to meet the conditions of acceptance is classified as",
+      "options": {
+        "A": "Sahih",
+        "B": "Da'if",
+        "C": "Hasan",
+        "D": "Mutawatir"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-053",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A hadith narrated at every stage by so many people that they could not have agreed upon a lie is",
+      "options": {
+        "A": "Ahad",
+        "B": "Mawdu'",
+        "C": "Mutawatir",
+        "D": "Mursal"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-054",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A fabricated report falsely attributed to the Prophet (SAW) is called",
+      "options": {
+        "A": "Hasan",
+        "B": "Muttafaq alayh",
+        "C": "Mawdu'",
+        "D": "Mutawatir"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-055",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Umayyad caliph who ordered scholars to write down and collect hadith officially was",
+      "options": {
+        "A": "Mu'awiyah ibn Abi Sufyan",
+        "B": "Harun al-Rashid",
+        "C": "Yazid ibn Mu'awiyah",
+        "D": "Umar ibn Abd al-Aziz"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-056",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Companion who narrated the largest number of hadith was",
+      "options": {
+        "A": "Abdullah ibn Umar",
+        "B": "Abu Hurayrah",
+        "C": "Anas ibn Malik",
+        "D": "A'ishah bint Abi Bakr"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-057",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Sahih al-Bukhari was compiled by",
+      "options": {
+        "A": "Muslim ibn al-Hajjaj",
+        "B": "Ahmad ibn Hanbal",
+        "C": "Muhammad ibn Isma'il al-Bukhari",
+        "D": "Abu Isa al-Tirmidhi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-058",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "al-Muwatta' is a collection of hadith and legal opinions compiled by",
+      "options": {
+        "A": "Imam Abu Hanifah",
+        "B": "Imam al-Nasa'i",
+        "C": "Imam al-Shafi'i",
+        "D": "Imam Malik ibn Anas"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-059",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A hadith in which a Successor (Tabi'i) reports directly from the Prophet (SAW) without naming the Companion is called",
+      "options": {
+        "A": "Mursal",
+        "B": "Musnad",
+        "C": "Mutawatir",
+        "D": "Qudsi"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-060",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A hadith reported by both al-Bukhari and Muslim is described as",
+      "options": {
+        "A": "Gharib",
+        "B": "Muttafaq alayh",
+        "C": "Mawdu'",
+        "D": "Munqati'"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-061",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The hadith \"Actions are judged by intentions\" was narrated by",
+      "options": {
+        "A": "Umar ibn al-Khattab",
+        "B": "Abu Hurayrah",
+        "C": "Anas ibn Malik",
+        "D": "Ali ibn Abi Talib"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-062",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In the Hadith of Jibril, Ihsan is defined as",
+      "options": {
+        "A": "believing in Allah and His angels",
+        "B": "establishing Salah and paying Zakah",
+        "C": "worshipping Allah as though you see Him",
+        "D": "knowing when the Hour will come"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-063",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these is NOT among the five things on which Islam is built, according to the well-known hadith?",
+      "options": {
+        "A": "Jihad",
+        "B": "Salah",
+        "C": "Zakah",
+        "D": "Fasting in Ramadan"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-064",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "\"None of you truly believes until he loves for his brother what he loves for himself\" teaches",
+      "options": {
+        "A": "the duty to pay Zakah",
+        "B": "concern for others as for oneself",
+        "C": "the rules of inheritance",
+        "D": "the virtue of fasting"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-065",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to a hadith, whoever believes in Allah and the Last Day should",
+      "options": {
+        "A": "speak good or keep silent",
+        "B": "fast every Monday",
+        "C": "give all his wealth in charity",
+        "D": "migrate to Madinah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-066",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The hadith \"The halal is clear and the haram is clear\" advises Muslims to",
+      "options": {
+        "A": "eat whatever they wish",
+        "B": "ignore what is unclear",
+        "C": "follow their desires",
+        "D": "avoid doubtful matters"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-067",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A man asked the Prophet (SAW) for advice, and he repeated several times:",
+      "options": {
+        "A": "\"Pray at night\"",
+        "B": "\"Give charity\"",
+        "C": "\"Go on Hajj\"",
+        "D": "\"Do not become angry\""
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-068",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to a hadith, part of the excellence of a person's Islam is",
+      "options": {
+        "A": "knowing many languages",
+        "B": "leaving what does not concern him",
+        "C": "having many children",
+        "D": "living in Makkah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-069",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "\"al-Din al-nasihah\" means religion is",
+      "options": {
+        "A": "fasting",
+        "B": "sincerity and sincere advice",
+        "C": "pilgrimage",
+        "D": "fighting"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-070",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In the hadith \"Whoever among you sees an evil, let him change it with his hand\", the weakest level of faith is to",
+      "options": {
+        "A": "change it with the hand",
+        "B": "speak against it",
+        "C": "hate it in the heart",
+        "D": "report it to the ruler"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-071",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The hadith \"Allah is Good and accepts only that which is good\" teaches the importance of",
+      "options": {
+        "A": "long prayers at night",
+        "B": "travelling for knowledge",
+        "C": "building mosques",
+        "D": "lawful earnings and pure deeds"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-072",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "\"Fear Allah wherever you are, and follow a bad deed with a good deed\" adds that the good deed will",
+      "options": {
+        "A": "double the bad deed",
+        "B": "replace the need for prayer",
+        "C": "wipe out the bad deed",
+        "D": "be written only for the angels"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-073",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to a hadith in al-Bukhari and Muslim, the strong man is the one who",
+      "options": {
+        "A": "wins every wrestling match",
+        "B": "controls himself when angry",
+        "C": "has the most wealth",
+        "D": "leads the army"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-074",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to a hadith in Sahih Muslim, purification (al-tuhur) is",
+      "options": {
+        "A": "a quarter of faith",
+        "B": "a third of faith",
+        "C": "the whole of faith",
+        "D": "half of faith"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-075",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to a hadith narrated by Uthman in Sahih al-Bukhari, the best of you are those who",
+      "options": {
+        "A": "travel the most",
+        "B": "build the largest houses",
+        "C": "learn the Qur'an and teach it",
+        "D": "fight in every battle"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-076",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these is NOT one of the articles of faith (Arkan al-Iman)?",
+      "options": {
+        "A": "Payment of Zakah",
+        "B": "Belief in the angels",
+        "C": "Belief in the revealed books",
+        "D": "Belief in al-Qadar"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-077",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Belief that Allah alone is the Creator, Owner and Sustainer of everything is called Tawhid",
+      "options": {
+        "A": "al-Uluhiyyah",
+        "B": "al-Asma' wa al-Sifat",
+        "C": "al-Nubuwwah",
+        "D": "al-Rububiyyah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-078",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Directing all acts of worship to Allah alone is known as Tawhid",
+      "options": {
+        "A": "al-Rububiyyah",
+        "B": "al-Asma' wa al-Sifat",
+        "C": "al-Uluhiyyah",
+        "D": "al-Qadar"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-079",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Affirming the names and attributes of Allah as stated in the Qur'an and Sunnah is Tawhid",
+      "options": {
+        "A": "al-Rububiyyah",
+        "B": "al-Uluhiyyah",
+        "C": "al-Asma' wa al-Sifat",
+        "D": "al-Risalah"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-080",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Zabur was revealed to Prophet",
+      "options": {
+        "A": "Dawud",
+        "B": "Musa",
+        "C": "Isa",
+        "D": "Ibrahim"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-081",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The angel who will blow the trumpet on the Last Day is",
+      "options": {
+        "A": "Jibril",
+        "B": "Israfil",
+        "C": "Mika'il",
+        "D": "Malik"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-082",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The angels who record a person's deeds are referred to in Qur'an 82:11 as",
+      "options": {
+        "A": "Munkar and Nakir",
+        "B": "Harut and Marut",
+        "C": "Ridwan and Malik",
+        "D": "Kiraman Katibin"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-083",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The two angels who question the dead in the grave are",
+      "options": {
+        "A": "Harut and Marut",
+        "B": "Munkar and Nakir",
+        "C": "Jibril and Mika'il",
+        "D": "Raqib and Atid"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-084",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In Qur'an 33:40 the Prophet (SAW) is called Khatam al-Nabiyyin, meaning",
+      "options": {
+        "A": "the Seal of the Prophets",
+        "B": "the first of the prophets",
+        "C": "the friend of Allah",
+        "D": "the one spoken to by Allah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-085",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "al-Qadar, the sixth article of faith, means belief in",
+      "options": {
+        "A": "the angels",
+        "B": "the revealed books",
+        "C": "divine decree",
+        "D": "the Day of Judgement"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-086",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The stage of existence between death and resurrection is called",
+      "options": {
+        "A": "al-Sirat",
+        "B": "al-Mizan",
+        "C": "Barzakh",
+        "D": "al-Hawd"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-087",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The bridge over Hell which all people must cross on the Day of Judgement is",
+      "options": {
+        "A": "al-A'raf",
+        "B": "al-Sirat",
+        "C": "al-Kawthar",
+        "D": "Barzakh"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-088",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The number of prophets mentioned by name in the Qur'an is",
+      "options": {
+        "A": "25",
+        "B": "12",
+        "C": "40",
+        "D": "313"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-089",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these is counted among the Ulul Azm (prophets of firm resolve)?",
+      "options": {
+        "A": "Yunus",
+        "B": "Lut",
+        "C": "Hud",
+        "D": "Ibrahim"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-090",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 32:11 refers to the angel who takes the souls of people at death as",
+      "options": {
+        "A": "Ridwan",
+        "B": "Mika'il",
+        "C": "Jibril",
+        "D": "Malak al-Mawt"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-091",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Shirk means",
+      "options": {
+        "A": "denying the Prophet's (SAW) message only",
+        "B": "associating partners with Allah",
+        "C": "hiding disbelief while showing faith",
+        "D": "introducing new practices into the religion"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-092",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 4:48, the sin Allah will not forgive if a person dies upon it is",
+      "options": {
+        "A": "backbiting",
+        "B": "lying",
+        "C": "shirk",
+        "D": "missing a fast"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-093",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Performing worship in order to be seen and praised by people (riya') is described in a hadith as",
+      "options": {
+        "A": "major shirk",
+        "B": "minor shirk",
+        "C": "nifaq al-i'tiqadi",
+        "D": "an act of charity"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-094",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The word kufr literally means",
+      "options": {
+        "A": "to submit",
+        "B": "to cover or conceal",
+        "C": "to believe",
+        "D": "to migrate"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-095",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A person who outwardly shows Islam but hides disbelief in the heart is called a",
+      "options": {
+        "A": "Munafiq",
+        "B": "Mushrik",
+        "C": "Murtadd",
+        "D": "Mu'min"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-096",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to the hadith on the signs of a hypocrite, which of these is one of the signs?",
+      "options": {
+        "A": "He gives charity secretly",
+        "B": "He fasts on Mondays",
+        "C": "He visits the sick",
+        "D": "He breaks his promises"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-097",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The leader of the hypocrites in Madinah was",
+      "options": {
+        "A": "Abu Jahl",
+        "B": "Abu Sufyan",
+        "C": "Abu Lahab",
+        "D": "Abdullah ibn Ubayy ibn Salul"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-098",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The surah of the Qur'an named after the hypocrites is",
+      "options": {
+        "A": "Surah 63",
+        "B": "Surah 109",
+        "C": "Surah 49",
+        "D": "Surah 107"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-099",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 4:145 states that the hypocrites will be in",
+      "options": {
+        "A": "the highest level of Paradise",
+        "B": "al-A'raf",
+        "C": "the lowest depths of the Fire",
+        "D": "a place of rest"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-100",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In Qur'an 31:13, Luqman describes shirk as",
+      "options": {
+        "A": "a small mistake",
+        "B": "a great wrong",
+        "C": "a sign of wisdom",
+        "D": "permitted in hardship"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-101",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Renouncing Islam after accepting it is called",
+      "options": {
+        "A": "Riddah",
+        "B": "Nifaq",
+        "C": "Bid'ah",
+        "D": "Fisq"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-102",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Believing that a charm or amulet by itself can protect a person from harm is regarded in Islam as",
+      "options": {
+        "A": "an act of Tawhid",
+        "B": "a recommended Sunnah",
+        "C": "a form of shirk",
+        "D": "a form of Zakah"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-103",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Ingratitude for the blessings of Allah is called",
+      "options": {
+        "A": "Shirk al-Akbar",
+        "B": "Nifaq al-Amali",
+        "C": "Riddah",
+        "D": "Kufr al-Ni'mah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-104",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The mosque built by hypocrites to cause harm and division, mentioned in Surah al-Tawbah, is",
+      "options": {
+        "A": "Masjid al-Dirar",
+        "B": "Masjid Quba",
+        "C": "Masjid al-Qiblatayn",
+        "D": "Masjid al-Aqsa"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-105",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The worship of idols by the pre-Islamic Arabs of Makkah is an example of",
+      "options": {
+        "A": "minor shirk",
+        "B": "nifaq",
+        "C": "bid'ah in Salah",
+        "D": "major shirk"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-106",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first and most important source of the Shari'ah is",
+      "options": {
+        "A": "the Qur'an",
+        "B": "Ijma'",
+        "C": "Qiyas",
+        "D": "Urf"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-107",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Ijma' as a source of Islamic law means",
+      "options": {
+        "A": "analogical deduction",
+        "B": "the consensus of Muslim jurists on a ruling",
+        "C": "the custom of a people",
+        "D": "the opinion of one scholar"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-108",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Applying the prohibition of wine to other intoxicants because they share the same cause (intoxication) is an example of",
+      "options": {
+        "A": "Ijma'",
+        "B": "Istihsan",
+        "C": "Urf",
+        "D": "Qiyas"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-109",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Prophet (SAW) approved the use of independent reasoning (ijtihad) when he sent to Yemen",
+      "options": {
+        "A": "Bilal ibn Rabah",
+        "B": "Khalid ibn al-Walid",
+        "C": "Zayd ibn Thabit",
+        "D": "Mu'adh ibn Jabal"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-110",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The founder of the Hanafi school of law was",
+      "options": {
+        "A": "Malik ibn Anas",
+        "B": "Muhammad ibn Idris al-Shafi'i",
+        "C": "Abu Hanifah al-Nu'man ibn Thabit",
+        "D": "Ahmad ibn Hanbal"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-111",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The school of law most widely followed by Muslims in Nigeria and West Africa is the",
+      "options": {
+        "A": "Hanafi school",
+        "B": "Shafi'i school",
+        "C": "Hanbali school",
+        "D": "Maliki school"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-112",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The jurist widely regarded as the founder of the science of Usul al-Fiqh is",
+      "options": {
+        "A": "al-Bukhari",
+        "B": "al-Shafi'i",
+        "C": "al-Tabari",
+        "D": "Ibn Khaldun"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-113",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The founder of a school of law who also compiled the large hadith collection called al-Musnad was",
+      "options": {
+        "A": "Abu Hanifah",
+        "B": "Malik ibn Anas",
+        "C": "Ahmad ibn Hanbal",
+        "D": "al-Shafi'i"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-114",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Imam Malik ibn Anas lived and taught in",
+      "options": {
+        "A": "Madinah",
+        "B": "Kufah",
+        "C": "Baghdad",
+        "D": "Cairo"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-115",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The principle of Istihsan (juristic preference) is most associated with the",
+      "options": {
+        "A": "Hanafi school",
+        "B": "Hanbali school",
+        "C": "Shafi'i school",
+        "D": "Zahiri school"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-116",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "al-Maslahah al-Mursalah, a principle used especially in the Maliki school, refers to",
+      "options": {
+        "A": "the consensus of the Companions",
+        "B": "the custom of Madinah",
+        "C": "consideration of public interest",
+        "D": "a weak hadith"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-117",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In Islamic law, Urf refers to",
+      "options": {
+        "A": "custom and common practice",
+        "B": "analogy",
+        "C": "consensus",
+        "D": "revelation"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-118",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The word Shari'ah literally means",
+      "options": {
+        "A": "understanding",
+        "B": "a path leading to water",
+        "C": "submission",
+        "D": "consensus"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-119",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The word Fiqh literally means",
+      "options": {
+        "A": "a path to water",
+        "B": "understanding",
+        "C": "custom",
+        "D": "a chain of narrators"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-120",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "An act which is rewarded when done but not punished when left is classified as",
+      "options": {
+        "A": "Wajib",
+        "B": "Makruh",
+        "C": "Mandub",
+        "D": "Haram"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-121",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The five daily prayers were made obligatory during",
+      "options": {
+        "A": "the Battle of Badr",
+        "B": "al-Isra' wa al-Mi'raj",
+        "C": "the Farewell Pilgrimage",
+        "D": "the Treaty of Hudaybiyyah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-122",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Tayammum is performed with",
+      "options": {
+        "A": "perfume",
+        "B": "clean earth",
+        "C": "milk",
+        "D": "clean cloth only"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-123",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these breaks wudu?",
+      "options": {
+        "A": "Drinking water",
+        "B": "Combing the hair",
+        "C": "Passing wind",
+        "D": "Reciting the Qur'an"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-124",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these requires a person to take a ritual bath (ghusl)?",
+      "options": {
+        "A": "Eating food",
+        "B": "The end of menstruation",
+        "C": "Urinating",
+        "D": "Wearing new clothes"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-125",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The number of rak'at in the obligatory Maghrib prayer is",
+      "options": {
+        "A": "two",
+        "B": "four",
+        "C": "one",
+        "D": "three"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-126",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The number of rak'at in the obligatory Fajr prayer is",
+      "options": {
+        "A": "three",
+        "B": "four",
+        "C": "two",
+        "D": "six"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-127",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first mu'adhdhin (caller to prayer) in Islam was",
+      "options": {
+        "A": "Zayd ibn Harithah",
+        "B": "Abu Hurayrah",
+        "C": "Salman al-Farisi",
+        "D": "Bilal ibn Rabah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-128",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 5:6, in wudu the arms are washed up to",
+      "options": {
+        "A": "the wrists",
+        "B": "the elbows",
+        "C": "the shoulders",
+        "D": "the fingers only"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-129",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Jumu'ah prayer is offered in place of",
+      "options": {
+        "A": "Fajr",
+        "B": "Asr",
+        "C": "Isha",
+        "D": "Zuhr"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-130",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Following Qur'an 2:144, the Qiblah was changed from Bayt al-Maqdis to",
+      "options": {
+        "A": "Masjid Quba",
+        "B": "Mount Arafah",
+        "C": "Masjid al-Nabawi",
+        "D": "the Ka'bah in Makkah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-131",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Shortening a four rak'ah prayer to two rak'at during a journey is called",
+      "options": {
+        "A": "Jam'",
+        "B": "Qada'",
+        "C": "Qasr",
+        "D": "Witr"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-132",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Salat al-Janazah differs from the daily prayers because it has",
+      "options": {
+        "A": "no ruku' or sujud",
+        "B": "five rak'at",
+        "C": "no takbir",
+        "D": "no intention"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-133",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Salat al-Istisqa' is a prayer offered to ask Allah for",
+      "options": {
+        "A": "victory in battle",
+        "B": "a safe journey",
+        "C": "rain",
+        "D": "guidance in a choice"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-134",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The prayer offered during an eclipse of the sun is",
+      "options": {
+        "A": "Salat al-Kusuf",
+        "B": "Salat al-Duha",
+        "C": "Salat al-Tarawih",
+        "D": "Salat al-Khawf"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-135",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Two prostrations made to make up for a mistake such as forgetting part of the prayer are called",
+      "options": {
+        "A": "Sujud al-Sahw",
+        "B": "Sujud al-Tilawah",
+        "C": "Sujud al-Shukr",
+        "D": "Salat al-Witr"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-136",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The word Zakah literally means",
+      "options": {
+        "A": "fasting",
+        "B": "pilgrimage",
+        "C": "purification and growth",
+        "D": "prayer"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-137",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The nisab (minimum amount) of gold on which Zakah becomes due is",
+      "options": {
+        "A": "20 dinars",
+        "B": "5 dinars",
+        "C": "200 dinars",
+        "D": "40 dinars"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-138",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The rate of Zakah on gold, silver and money held for a full year is",
+      "options": {
+        "A": "10 percent",
+        "B": "2.5 percent",
+        "C": "5 percent",
+        "D": "20 percent"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-139",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Hawl, as a condition of Zakah on wealth, means",
+      "options": {
+        "A": "possession for one full lunar year",
+        "B": "the minimum amount of wealth",
+        "C": "the collector of Zakah",
+        "D": "a gift to relatives"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-140",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The eight categories of people entitled to receive Zakah are listed in",
+      "options": {
+        "A": "Surah al-Baqarah",
+        "B": "Surah al-Ma'idah",
+        "C": "Surah Yasin",
+        "D": "Surah al-Tawbah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-141",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these is one of the eight recipients of Zakah named in Qur'an 9:60?",
+      "options": {
+        "A": "Wealthy traders",
+        "B": "Government road builders",
+        "C": "Those in debt (al-gharimin)",
+        "D": "Tourists on holiday"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-142",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Zakat al-Fitr is paid",
+      "options": {
+        "A": "at the end of Ramadan before the Eid prayer",
+        "B": "at the beginning of Muharram",
+        "C": "on the Day of Arafah",
+        "D": "only once in a lifetime"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-143",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The amount of Zakat al-Fitr fixed by the Prophet (SAW) for each person is",
+      "options": {
+        "A": "one tenth of income",
+        "B": "one sa' of food",
+        "C": "2.5 percent of savings",
+        "D": "one sheep"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-144",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Fasting in Ramadan was made obligatory in the",
+      "options": {
+        "A": "first year of prophethood",
+        "B": "year of the conquest of Makkah",
+        "C": "second year after the Hijrah",
+        "D": "year of the Prophet's (SAW) death"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-145",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 2:183, fasting was prescribed so that believers may",
+      "options": {
+        "A": "lose weight",
+        "B": "save money",
+        "C": "avoid work",
+        "D": "attain taqwa (God-consciousness)"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-146",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The meal taken before dawn by a person intending to fast is called",
+      "options": {
+        "A": "Iftar",
+        "B": "Walimah",
+        "C": "Aqiqah",
+        "D": "Suhur"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-147",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these breaks the fast of a person fasting in Ramadan?",
+      "options": {
+        "A": "Eating deliberately",
+        "B": "Eating out of forgetfulness",
+        "C": "Taking a bath",
+        "D": "Swallowing one's own saliva"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-148",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 2:184, a person who is sick or on a journey during Ramadan should",
+      "options": {
+        "A": "pay a fine of a camel",
+        "B": "fast twice as many days",
+        "C": "make up the missed days later",
+        "D": "never make up the days"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-149",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Feeding a poor person for each day missed, by one who is permanently unable to fast, is called",
+      "options": {
+        "A": "Kaffarah of Zihar",
+        "B": "Fidyah",
+        "C": "Zakat al-Mal",
+        "D": "Sadaqah Jariyah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-150",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Staying in the mosque for worship, especially in the last ten days of Ramadan, is called",
+      "options": {
+        "A": "Tawaf",
+        "B": "Sa'y",
+        "C": "Hijrah",
+        "D": "I'tikaf"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-151",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Hajj is performed in the Islamic month of",
+      "options": {
+        "A": "Dhul Hijjah",
+        "B": "Ramadan",
+        "C": "Muharram",
+        "D": "Sha'ban"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-152",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The verse that makes Hajj a duty on those able to make the journey is found in Surah",
+      "options": {
+        "A": "al-Nisa",
+        "B": "al-Anfal",
+        "C": "Yasin",
+        "D": "Al Imran"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-153",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The state of consecration a pilgrim enters, with the man wearing two unstitched white garments, is called",
+      "options": {
+        "A": "Tawaf",
+        "B": "Wuquf",
+        "C": "Ihram",
+        "D": "Ramy"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-154",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The chant \"Labbayk Allahumma labbayk\" recited by pilgrims is called",
+      "options": {
+        "A": "Takbir",
+        "B": "Tasbih",
+        "C": "Iqamah",
+        "D": "Talbiyah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-155",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In Tawaf, a pilgrim goes round the Ka'bah",
+      "options": {
+        "A": "seven times",
+        "B": "three times",
+        "C": "five times",
+        "D": "ten times"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-156",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Sa'y between Safa and Marwah commemorates",
+      "options": {
+        "A": "the Prophet's (SAW) Hijrah",
+        "B": "Ibrahim's building of the Ka'bah",
+        "C": "Hajar's search for water for Isma'il",
+        "D": "the Battle of Badr"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-157",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The rite of Hajj without which the Hajj is not valid is",
+      "options": {
+        "A": "drinking Zamzam water",
+        "B": "visiting Madinah",
+        "C": "buying a sacrificial animal in Makkah",
+        "D": "standing at Arafah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-158",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The stoning of the Jamarat (pillars) takes place at",
+      "options": {
+        "A": "Arafah",
+        "B": "Madinah",
+        "C": "Mina",
+        "D": "Quba"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-159",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "After leaving Arafah, pilgrims spend the night at",
+      "options": {
+        "A": "Ta'if",
+        "B": "Jeddah",
+        "C": "Badr",
+        "D": "Muzdalifah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-160",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The animal sacrifice on Eid al-Adha commemorates",
+      "options": {
+        "A": "the birth of the Prophet (SAW)",
+        "B": "Ibrahim's willingness to sacrifice his son",
+        "C": "the end of Ramadan",
+        "D": "the victory at Badr"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-161",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Umrah differs from Hajj in that Umrah",
+      "options": {
+        "A": "can be performed at any time of the year",
+        "B": "has no Tawaf",
+        "C": "has no Ihram",
+        "D": "is performed only in Madinah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-162",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A place fixed by the Prophet (SAW) at which pilgrims must enter Ihram is called a",
+      "options": {
+        "A": "Mihrab",
+        "B": "Miqat",
+        "C": "Minbar",
+        "D": "Ribat"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-163",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The well of Zamzam is associated with",
+      "options": {
+        "A": "Hajar and Isma'il",
+        "B": "Musa and Harun",
+        "C": "Nuh and his son",
+        "D": "Yusuf and Ya'qub"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-164",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Tawaf performed after the standing at Arafah, which is a pillar of Hajj, is",
+      "options": {
+        "A": "Tawaf al-Wada'",
+        "B": "Tawaf al-Ifadah",
+        "C": "Tawaf al-Qudum",
+        "D": "Tawaf al-Nafl"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-165",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these is forbidden to a pilgrim in the state of Ihram?",
+      "options": {
+        "A": "Drinking Zamzam",
+        "B": "Using perfume",
+        "C": "Reciting the Qur'an",
+        "D": "Making supplication"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-166",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The gift a husband must give his wife at marriage, mentioned in Qur'an 4:4, is the",
+      "options": {
+        "A": "Walimah",
+        "B": "Mahr",
+        "C": "Iddah",
+        "D": "Nafaqah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-167",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 4:3 permits a man to marry up to four wives on condition that he",
+      "options": {
+        "A": "is a scholar",
+        "B": "lives in Makkah",
+        "C": "deals justly between them",
+        "D": "has performed Hajj"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-168",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In the Maliki school, which of these is necessary for a valid marriage contract?",
+      "options": {
+        "A": "A wedding feast",
+        "B": "A mahr paid in gold only",
+        "C": "A guardian (wali) for the bride",
+        "D": "A marriage in a mosque"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-169",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The iddah of a divorced woman who menstruates is",
+      "options": {
+        "A": "three menstrual cycles (quru')",
+        "B": "four months and ten days",
+        "C": "until she gives birth",
+        "D": "one week"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-170",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The iddah of a widow who is not pregnant is",
+      "options": {
+        "A": "three months",
+        "B": "one year",
+        "C": "four months and ten days",
+        "D": "forty days"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-171",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The iddah of a divorced woman who is pregnant is",
+      "options": {
+        "A": "three months",
+        "B": "until she delivers",
+        "C": "three menstrual cycles",
+        "D": "two years"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-172",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A divorce initiated by the wife, in which she returns the mahr or gives compensation, is called",
+      "options": {
+        "A": "Zihar",
+        "B": "Li'an",
+        "C": "Ila'",
+        "D": "Khul'"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-173",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 2:229 states that the revocable divorce may be pronounced",
+      "options": {
+        "A": "once only",
+        "B": "four times",
+        "C": "without limit",
+        "D": "twice"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-174",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these may a Muslim man lawfully marry?",
+      "options": {
+        "A": "The daughter of his paternal uncle",
+        "B": "His foster (milk) sister",
+        "C": "His wife's mother",
+        "D": "His brother's daughter"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-175",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Zihar refers to a husband",
+      "options": {
+        "A": "taking an oath to stay away from his wife",
+        "B": "accusing his wife of adultery without witnesses",
+        "C": "likening his wife to his mother",
+        "D": "giving his wife her mahr"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-176",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "When a husband accuses his wife of adultery and has no witnesses, the procedure in Qur'an 24:6 to 9 is",
+      "options": {
+        "A": "Li'an",
+        "B": "Khul'",
+        "C": "Zihar",
+        "D": "Raj'ah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-177",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The feast held to celebrate a marriage is called",
+      "options": {
+        "A": "Aqiqah",
+        "B": "Walimah",
+        "C": "Udhiyah",
+        "D": "Iftar"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-178",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 5:5 permits a Muslim man to marry chaste women from among",
+      "options": {
+        "A": "idol worshippers",
+        "B": "any religion without condition",
+        "C": "those who have no religion",
+        "D": "the People of the Book"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-179",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 17:23 commands that children should not say to their aged parents even",
+      "options": {
+        "A": "a word of contempt such as \"uff\"",
+        "B": "\"peace be upon you\"",
+        "C": "\"thank you\"",
+        "D": "\"may Allah have mercy on you\""
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-180",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 2:233, the full period of suckling a child is",
+      "options": {
+        "A": "six months",
+        "B": "two years",
+        "C": "one year",
+        "D": "four years"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-181",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Islamic science of dividing the estate of a deceased person among the heirs is called",
+      "options": {
+        "A": "Ilm al-Tajwid",
+        "B": "Ilm al-Kalam",
+        "C": "Ilm al-Fara'id",
+        "D": "Ilm al-Hadith"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-182",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The detailed shares of inheritance are mainly given in Surah",
+      "options": {
+        "A": "al-Baqarah",
+        "B": "al-Nisa",
+        "C": "al-Anfal",
+        "D": "al-Nur"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-183",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 4:11, when a deceased leaves sons and daughters, a son receives",
+      "options": {
+        "A": "the same share as a daughter",
+        "B": "half the share of a daughter",
+        "C": "the whole estate",
+        "D": "twice the share of a daughter"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-184",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 4:12, a wife whose deceased husband left a child receives",
+      "options": {
+        "A": "one eighth",
+        "B": "one quarter",
+        "C": "one half",
+        "D": "two thirds"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-185",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to Qur'an 4:12, a husband whose deceased wife left no child receives",
+      "options": {
+        "A": "one quarter",
+        "B": "one half",
+        "C": "one eighth",
+        "D": "one sixth"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-186",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Prophet (SAW) limited a bequest (wasiyyah) to",
+      "options": {
+        "A": "one half of the estate",
+        "B": "the whole estate",
+        "C": "one third of the estate",
+        "D": "one tenth of the estate"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-187",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Following the hadith \"There is no bequest for an heir\", a Muslim may not make a wasiyyah in favour of",
+      "options": {
+        "A": "a poor neighbour",
+        "B": "a mosque",
+        "C": "a distant relative who does not inherit",
+        "D": "someone who is already a legal heir"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-188",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these prevents a person from inheriting from the deceased?",
+      "options": {
+        "A": "Being female",
+        "B": "Unlawfully killing the deceased",
+        "C": "Being a minor",
+        "D": "Living in another town"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-189",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "\"Allah has permitted trade and forbidden riba\" is found in Surah",
+      "options": {
+        "A": "al-Baqarah",
+        "B": "al-Fatihah",
+        "C": "al-Ikhlas",
+        "D": "al-Kawthar"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-190",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "In Islamic economics, riba refers to",
+      "options": {
+        "A": "a gift to the poor",
+        "B": "profit from lawful trade",
+        "C": "a fixed increase charged on a loan (interest)",
+        "D": "a share of inheritance"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-191",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A sale involving excessive uncertainty, such as selling fish still in the sea, is forbidden because of",
+      "options": {
+        "A": "Gharar",
+        "B": "Riba",
+        "C": "Zakah",
+        "D": "Mudarabah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-192",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Withholding goods from the market so that their prices will rise is called",
+      "options": {
+        "A": "Mudarabah",
+        "B": "Ihtikar",
+        "C": "Musharakah",
+        "D": "Waqf"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-193",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "A partnership in which one party provides the capital and the other provides labour and skill, sharing the profit, is",
+      "options": {
+        "A": "Riba",
+        "B": "Ihtikar",
+        "C": "Gharar",
+        "D": "Mudarabah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-194",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Surah al-Mutaffifin opens by condemning those who",
+      "options": {
+        "A": "refuse to fast",
+        "B": "do not perform Hajj",
+        "C": "give short measure and weight",
+        "D": "worship idols"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-195",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The public treasury of the Muslim state, as developed under the caliphs, was called",
+      "options": {
+        "A": "Bayt al-Hikmah",
+        "B": "Dar al-Arqam",
+        "C": "Dar al-Nadwah",
+        "D": "Bayt al-Mal"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-196",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The term Akhlaq in Islam refers to",
+      "options": {
+        "A": "moral conduct and character",
+        "B": "rules of inheritance",
+        "C": "the history of the caliphs",
+        "D": "the rules of recitation"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-197",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "\"And indeed you are of a great moral character\" was said of the Prophet (SAW) in Surah",
+      "options": {
+        "A": "al-Alaq",
+        "B": "al-Qalam",
+        "C": "al-Kahf",
+        "D": "al-Fil"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-198",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Even before his prophethood, the Quraysh called the Prophet (SAW)",
+      "options": {
+        "A": "al-Faruq",
+        "B": "al-Siddiq",
+        "C": "al-Amin",
+        "D": "Dhu al-Nurayn"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-199",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 49:12 likens backbiting (ghibah) to",
+      "options": {
+        "A": "drinking wine",
+        "B": "eating the flesh of one's dead brother",
+        "C": "stealing from an orphan",
+        "D": "worshipping idols"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-200",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Wishing for another person to lose a blessing Allah has given him is called",
+      "options": {
+        "A": "Sabr",
+        "B": "Hasad",
+        "C": "Shukr",
+        "D": "Haya'"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-201",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 2:153 says that Allah is with those who are",
+      "options": {
+        "A": "wealthy",
+        "B": "proud",
+        "C": "patient",
+        "D": "powerful"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-202",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 49:6 commands believers, when a wicked person brings them news, to",
+      "options": {
+        "A": "verify it",
+        "B": "spread it at once",
+        "C": "ignore all news",
+        "D": "punish the messenger at once"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-203",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 49:11 forbids believers to",
+      "options": {
+        "A": "greet one another",
+        "B": "trade with one another",
+        "C": "visit one another",
+        "D": "mock one another or call each other by offensive nicknames"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-204",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Luqman advised his son not to turn his cheek in contempt nor walk insolently on the earth. This warns against",
+      "options": {
+        "A": "arrogance",
+        "B": "generosity",
+        "C": "patience",
+        "D": "humility"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-205",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Prophet (SAW) said Jibril kept advising him about the neighbour until he thought the neighbour would be made",
+      "options": {
+        "A": "a judge",
+        "B": "a leader of prayer",
+        "C": "an heir",
+        "D": "a guardian of orphans"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-206",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "According to a hadith in al-Bukhari and Muslim, haya' (modesty) is",
+      "options": {
+        "A": "a sign of weakness",
+        "B": "a form of hypocrisy",
+        "C": "only for women",
+        "D": "a branch of faith"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-207",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 5:90 describes intoxicants, gambling, idols and divining arrows as",
+      "options": {
+        "A": "lawful in small amounts",
+        "B": "acts of worship",
+        "C": "filth from the work of Satan",
+        "D": "permitted during festivals"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-208",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Qur'an 17:32 commands believers not to come near",
+      "options": {
+        "A": "the mosque",
+        "B": "their parents",
+        "C": "the orphan",
+        "D": "unlawful sexual relations (zina)"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-209",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Which of these is NOT a condition of sincere repentance (tawbah)?",
+      "options": {
+        "A": "Stopping the sin",
+        "B": "Regretting the sin",
+        "C": "Resolving not to return to it",
+        "D": "Announcing the sin to the public"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-210",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Truthfulness in speech and action is called",
+      "options": {
+        "A": "Sidq",
+        "B": "Kidhb",
+        "C": "Ghibah",
+        "D": "Namimah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-211",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Prophet (SAW) was born in the year known as",
+      "options": {
+        "A": "the Year of Sorrow",
+        "B": "the Year of Delegations",
+        "C": "the year of the Hijrah",
+        "D": "the Year of the Elephant"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-212",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The father of the Prophet (SAW) was",
+      "options": {
+        "A": "Abdullah ibn Abd al-Muttalib",
+        "B": "Abu Talib",
+        "C": "Abd al-Muttalib",
+        "D": "al-Abbas"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-213",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The mother of the Prophet (SAW), who died when he was about six years old, was",
+      "options": {
+        "A": "Halimah al-Sa'diyyah",
+        "B": "Khadijah bint Khuwaylid",
+        "C": "Fatimah bint Asad",
+        "D": "Aminah bint Wahb"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-214",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Prophet (SAW) spent his early childhood in the desert with his wet nurse",
+      "options": {
+        "A": "Halimah al-Sa'diyyah",
+        "B": "Aminah bint Wahb",
+        "C": "Sumayyah bint Khayyat",
+        "D": "Hafsah bint Umar"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-215",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "After the death of his grandfather Abd al-Muttalib, the Prophet (SAW) was raised by his uncle",
+      "options": {
+        "A": "Abu Talib",
+        "B": "Abu Lahab",
+        "C": "Hamzah",
+        "D": "al-Abbas"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-216",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Prophet (SAW) married Khadijah when he was",
+      "options": {
+        "A": "40 years old",
+        "B": "25 years old",
+        "C": "15 years old",
+        "D": "53 years old"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-217",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "When the Quraysh disputed over who should replace the Black Stone, the Prophet (SAW) solved it by",
+      "options": {
+        "A": "casting lots",
+        "B": "placing it himself without consulting them",
+        "C": "placing it on a cloth held by all the clan leaders",
+        "D": "asking Abrahah to decide"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-218",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Night Journey from al-Masjid al-Haram to al-Masjid al-Aqsa is mentioned in",
+      "options": {
+        "A": "Qur'an 2:255",
+        "B": "Qur'an 96:1",
+        "C": "Qur'an 17:1",
+        "D": "Qur'an 112:1"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-219",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first child (youth) to accept Islam was",
+      "options": {
+        "A": "Abu Bakr",
+        "B": "Zayd ibn Harithah",
+        "C": "Uthman ibn Affan",
+        "D": "Ali ibn Abi Talib"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-220",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first martyr in Islam was",
+      "options": {
+        "A": "Hamzah",
+        "B": "Sumayyah",
+        "C": "Bilal",
+        "D": "Khadijah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-221",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Christian ruler of Abyssinia who protected the Muslim emigrants was",
+      "options": {
+        "A": "Heraclius",
+        "B": "Abrahah",
+        "C": "al-Najashi (the Negus)",
+        "D": "Chosroes"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-222",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "During the boycott by the Quraysh, the Prophet (SAW) and his clan were confined in",
+      "options": {
+        "A": "the cave of Thawr",
+        "B": "Shi'b Abi Talib",
+        "C": "Ta'if",
+        "D": "Dar al-Arqam"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-223",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The year in which both Khadijah and Abu Talib died is called",
+      "options": {
+        "A": "Am al-Fil",
+        "B": "Am al-Huzn (the Year of Sorrow)",
+        "C": "Am al-Wufud",
+        "D": "Am al-Jama'ah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-224",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "When the Prophet (SAW) went to preach in Ta'if, the people",
+      "options": {
+        "A": "accepted Islam at once",
+        "B": "made him their king",
+        "C": "invited him to settle there",
+        "D": "rejected him and stoned him"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-225",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The pledges made by people of Yathrib with the Prophet (SAW) before the Hijrah are known as the Pledges of",
+      "options": {
+        "A": "al-Aqabah",
+        "B": "al-Ridwan",
+        "C": "Hilf al-Fudul",
+        "D": "Hudaybiyyah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-226",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Hijrah of the Prophet (SAW) from Makkah to Madinah took place in",
+      "options": {
+        "A": "570 CE",
+        "B": "622 CE",
+        "C": "610 CE",
+        "D": "632 CE"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-227",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "During the Hijrah, the Prophet (SAW) hid in the cave of Thawr with",
+      "options": {
+        "A": "Ali ibn Abi Talib",
+        "B": "Abu Bakr",
+        "C": "Umar ibn al-Khattab",
+        "D": "Zayd ibn Harithah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-228",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first mosque built by the Prophet (SAW) on his arrival near Madinah was",
+      "options": {
+        "A": "Masjid al-Haram",
+        "B": "Masjid al-Aqsa",
+        "C": "Masjid al-Dirar",
+        "D": "Masjid Quba"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-229",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Before the Hijrah, the city of Madinah was called",
+      "options": {
+        "A": "Ta'if",
+        "B": "Khaybar",
+        "C": "Yathrib",
+        "D": "Bakkah"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-230",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The bond of brotherhood the Prophet (SAW) established between the Muhajirun and the Ansar is called",
+      "options": {
+        "A": "al-Mu'akhah",
+        "B": "al-Riddah",
+        "C": "al-Hudnah",
+        "D": "al-Hijrah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-231",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The written agreement setting out the rights and duties of Muslims, Jews and others in Madinah is known as",
+      "options": {
+        "A": "the Constitution (Charter) of Madinah",
+        "B": "the Treaty of Hudaybiyyah",
+        "C": "the Pledge of al-Aqabah",
+        "D": "the Farewell Sermon"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-232",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Battle of Badr was fought in",
+      "options": {
+        "A": "3 AH",
+        "B": "5 AH",
+        "C": "2 AH",
+        "D": "8 AH"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-233",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The uncle of the Prophet (SAW) who was martyred at the Battle of Uhud was",
+      "options": {
+        "A": "Hamzah ibn Abd al-Muttalib",
+        "B": "Abu Talib",
+        "C": "al-Abbas",
+        "D": "Abu Lahab"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-234",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The idea of digging a trench to defend Madinah in 5 AH was suggested by",
+      "options": {
+        "A": "Salman al-Farisi",
+        "B": "Abu Bakr",
+        "C": "Khalid ibn al-Walid",
+        "D": "Abu Sufyan"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-235",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Treaty of Hudaybiyyah between the Muslims and the Quraysh was signed in",
+      "options": {
+        "A": "2 AH",
+        "B": "8 AH",
+        "C": "10 AH",
+        "D": "6 AH"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-236",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Muslims conquered Makkah in",
+      "options": {
+        "A": "6 AH",
+        "B": "4 AH",
+        "C": "11 AH",
+        "D": "8 AH"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-237",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The expedition of Tabuk in 9 AH was directed against",
+      "options": {
+        "A": "the Persians",
+        "B": "the Quraysh",
+        "C": "the Byzantines",
+        "D": "the Abyssinians"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-238",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Farewell Sermon of the Prophet (SAW) was delivered during his Farewell Pilgrimage at",
+      "options": {
+        "A": "Quba",
+        "B": "Arafah",
+        "C": "Badr",
+        "D": "Uhud"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-239",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Prophet (SAW) died in Madinah in the year",
+      "options": {
+        "A": "9 AH",
+        "B": "10 AH",
+        "C": "11 AH",
+        "D": "13 AH"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-240",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The ninth year after the Hijrah, when many Arab tribes sent representatives to accept Islam, is called",
+      "options": {
+        "A": "the Year of the Elephant",
+        "B": "the Year of Delegations",
+        "C": "the Year of Sorrow",
+        "D": "the Year of the Trench"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-241",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Abu Bakr was chosen as the first caliph at",
+      "options": {
+        "A": "Dar al-Nadwah",
+        "B": "Mount Arafah",
+        "C": "Saqifah Banu Sa'idah",
+        "D": "Dar al-Arqam"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-242",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The wars fought by Abu Bakr against tribes that renounced Islam or refused to pay Zakah are called",
+      "options": {
+        "A": "the Crusades",
+        "B": "the Battle of the Camel",
+        "C": "the Battle of Siffin",
+        "D": "the Riddah wars"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-243",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Abu Bakr was given the title",
+      "options": {
+        "A": "al-Faruq",
+        "B": "Dhu al-Nurayn",
+        "C": "Asad Allah",
+        "D": "al-Siddiq"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-244",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The caliph known as al-Faruq, the one who distinguishes truth from falsehood, was",
+      "options": {
+        "A": "Abu Bakr",
+        "B": "Uthman ibn Affan",
+        "C": "Umar ibn al-Khattab",
+        "D": "Ali ibn Abi Talib"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-245",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Islamic (Hijri) calendar dating from the Hijrah was introduced by",
+      "options": {
+        "A": "Umar ibn al-Khattab",
+        "B": "Abu Bakr",
+        "C": "Uthman ibn Affan",
+        "D": "Ali ibn Abi Talib"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-246",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The caliph who travelled personally to receive the surrender of Jerusalem was",
+      "options": {
+        "A": "Abu Bakr",
+        "B": "Uthman ibn Affan",
+        "C": "Ali ibn Abi Talib",
+        "D": "Umar ibn al-Khattab"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-247",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Umar ibn al-Khattab was stabbed while leading the prayer by",
+      "options": {
+        "A": "Abu Lu'lu'ah, a Persian slave",
+        "B": "Ibn Muljam, a Kharijite",
+        "C": "Wahshi",
+        "D": "Abu Jahl"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-248",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Before his death, Umar appointed a council to choose the next caliph consisting of",
+      "options": {
+        "A": "two Companions",
+        "B": "ten Companions",
+        "C": "the whole army",
+        "D": "six Companions"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-249",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Uthman ibn Affan was called Dhu al-Nurayn because he",
+      "options": {
+        "A": "compiled two copies of the Qur'an",
+        "B": "married two daughters of the Prophet (SAW)",
+        "C": "fought in two battles",
+        "D": "built two mosques"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-250",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The third caliph, Uthman, was killed",
+      "options": {
+        "A": "in the Battle of Siffin",
+        "B": "by rebels who besieged his house in Madinah",
+        "C": "at the dawn prayer by a Persian slave",
+        "D": "in a battle against the Byzantines"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-251",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Ali ibn Abi Talib moved the seat of the caliphate from Madinah to",
+      "options": {
+        "A": "Kufah",
+        "B": "Damascus",
+        "C": "Baghdad",
+        "D": "Makkah"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-252",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Battle of the Camel was fought between Ali and",
+      "options": {
+        "A": "Mu'awiyah ibn Abi Sufyan",
+        "B": "the party of A'ishah, Talhah and al-Zubayr",
+        "C": "the Byzantines",
+        "D": "the Kharijites"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-253",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The battle between Ali and Mu'awiyah that ended in arbitration was the Battle of",
+      "options": {
+        "A": "the Camel",
+        "B": "Siffin",
+        "C": "Yamamah",
+        "D": "Qadisiyyah"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-254",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The group that broke away from Ali because he accepted arbitration were the",
+      "options": {
+        "A": "Ansar",
+        "B": "Muhajirun",
+        "C": "Kharijites",
+        "D": "Murji'ah"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-255",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Ali ibn Abi Talib was assassinated in Kufah by",
+      "options": {
+        "A": "Abu Lu'lu'ah",
+        "B": "Mu'awiyah ibn Abi Sufyan",
+        "C": "Abd al-Rahman ibn Muljam",
+        "D": "Khalid ibn al-Walid"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-256",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Islam first reached West Africa mainly through",
+      "options": {
+        "A": "British colonial officers",
+        "B": "Portuguese sailors",
+        "C": "Christian missionaries",
+        "D": "trans-Saharan traders and scholars"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-257",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The first ruler of Kanem to accept Islam was",
+      "options": {
+        "A": "Mai Umme Jilmi",
+        "B": "Mansa Musa",
+        "C": "Askia Muhammad",
+        "D": "Muhammad Rumfa"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-258",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The ruler of Mali famous for his lavish pilgrimage to Makkah in 1324 was",
+      "options": {
+        "A": "Mansa Musa",
+        "B": "Sunni Ali",
+        "C": "Mai Idris Alooma",
+        "D": "Usman dan Fodio"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-259",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Songhai ruler who performed Hajj and sought advice from the scholar al-Maghili was",
+      "options": {
+        "A": "Sunni Ali",
+        "B": "Mansa Musa",
+        "C": "Askia Muhammad",
+        "D": "Mai Umme Jilmi"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-260",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The North African scholar who wrote a work of advice on government for Muhammad Rumfa of Kano was",
+      "options": {
+        "A": "Ibn Battutah",
+        "B": "Muhammad al-Maghili",
+        "C": "Ibn Khaldun",
+        "D": "al-Kanemi"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-261",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Wangarawa, who are credited with bringing Islam to Kano, came from",
+      "options": {
+        "A": "Egypt",
+        "B": "Oyo",
+        "C": "Benin",
+        "D": "Mali"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-262",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The leader of the jihad that led to the establishment of the Sokoto Caliphate was",
+      "options": {
+        "A": "Muhammad al-Kanemi",
+        "B": "Mansa Musa",
+        "C": "Shehu Usman dan Fodio",
+        "D": "Askia Muhammad"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-263",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The jihad of Shehu Usman dan Fodio began in",
+      "options": {
+        "A": "1704",
+        "B": "1850",
+        "C": "1804",
+        "D": "1903"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-264",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The king of Gobir whose hostility led to the jihad of Usman dan Fodio was",
+      "options": {
+        "A": "Muhammad Rumfa",
+        "B": "Yunfa",
+        "C": "Ali Yaji",
+        "D": "Mai Idris Alooma"
+      },
+      "answer": "B"
+    },
+    {
+      "id": "irs-265",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The daughter of Usman dan Fodio famous as a scholar, poet and teacher of women was",
+      "options": {
+        "A": "Nana Asma'u",
+        "B": "Queen Amina",
+        "C": "Sumayyah",
+        "D": "Moremi"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-266",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The son of Usman dan Fodio who became the first Sultan of Sokoto was",
+      "options": {
+        "A": "Muhammad Bello",
+        "B": "Abdullahi dan Fodio",
+        "C": "Yunfa",
+        "D": "Ahmadu Bello"
+      },
+      "answer": "A"
+    },
+    {
+      "id": "irs-267",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Sufi order to which Shehu Usman dan Fodio belonged was the",
+      "options": {
+        "A": "Tijaniyyah",
+        "B": "Ahmadiyyah",
+        "C": "Mevleviyyah",
+        "D": "Qadiriyyah"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-268",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Borno leader who resisted the Sokoto jihadists and debated with Muhammad Bello in letters was",
+      "options": {
+        "A": "Mai Umme Jilmi",
+        "B": "Nana Asma'u",
+        "C": "Muhammad Rumfa",
+        "D": "Muhammad al-Amin al-Kanemi"
+      },
+      "answer": "D"
+    },
+    {
+      "id": "irs-269",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "Jama'atu Nasril Islam (JNI) was founded with the support of",
+      "options": {
+        "A": "Nnamdi Azikiwe",
+        "B": "Obafemi Awolowo",
+        "C": "Sir Ahmadu Bello, the Sardauna of Sokoto",
+        "D": "Herbert Macaulay"
+      },
+      "answer": "C"
+    },
+    {
+      "id": "irs-270",
+      "subject": "irs",
+      "source": "Practice",
+      "exam": null,
+      "year": null,
+      "question": "The Sankore mosque, a famous centre of Islamic learning in West Africa, is located in",
+      "options": {
+        "A": "Kano",
+        "B": "Timbuktu",
+        "C": "Ile-Ife",
+        "D": "Kukawa"
+      },
+      "answer": "B"
+    }
   ]
 }

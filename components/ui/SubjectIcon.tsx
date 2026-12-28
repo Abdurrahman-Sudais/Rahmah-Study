@@ -79,6 +79,11 @@ const ICONS: Record<Subject, React.ReactNode> = {
       <path d="M12 3v18M7 8h10" /><rect x="9.5" y="3" width="5" height="18" rx="1" fill="currentColor" fillOpacity=".14" stroke="none" />
     </>
   ),
+  irs: (
+    <>
+      <path d="M15.5 4.5a8 8 0 1 0 4 12.3A6.5 6.5 0 1 1 15.5 4.5z" fill="currentColor" fillOpacity=".14" /><path d="M17.5 8.5l.7 1.6 1.7.2-1.3 1.1.4 1.7-1.5-.9-1.5.9.4-1.7-1.3-1.1 1.7-.2z" />
+    </>
+  ),
   civic_education: (
     <>
       <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z" fill="currentColor" fillOpacity=".14" /><path d="M9 12l2 2 4-4" />

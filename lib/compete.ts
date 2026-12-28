@@ -88,7 +88,7 @@ export function rankRows<T extends { xp: number; name: string }>(rows: T[]): (T 
 /** Question ids start with their subject: "phy-702" is physics. */
 const ID_PREFIX: Record<string, Subject> = {
   bio: 'biology', phy: 'physics', chem: 'chemistry', eng: 'english', cs: 'computer_studies', math: 'mathematics', acc: 'accounting',
-  crs: 'crs', eco: 'economics', gov: 'government', com: 'commerce', lit: 'literature', geo: 'geography', civ: 'civic_education',
+  crs: 'crs', eco: 'economics', gov: 'government', com: 'commerce', lit: 'literature', geo: 'geography', civ: 'civic_education', irs: 'irs',
 }
 export function subjectOfId(id: string): Subject | null {
   return ID_PREFIX[id.split('-')[0]] ?? null

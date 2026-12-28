@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="470" fill="#ffffff"/>
+  <path d="M110 40 V430" stroke="#0f7a4a" stroke-width="4" fill="none"/>
+  <g fill="#ffffff" stroke="#0f7a4a" stroke-width="3">
+    <circle cx="110" cy="50" r="11"/>
+    <circle cx="110" cy="125" r="11"/>
+    <circle cx="110" cy="200" r="11"/>
+    <circle cx="110" cy="275" r="11"/>
+    <circle cx="110" cy="350" r="11"/>
+    <circle cx="110" cy="425" r="11"/>
+  </g>
+  <circle cx="110" cy="125" r="11" fill="#0f7a4a"/>
+  <g font-size="16" font-weight="bold" fill="#1f2937" text-anchor="end">
+    <text x="88" y="56">8th</text>
+    <text x="88" y="131">9th</text>
+    <text x="88" y="198">Night</text>
+    <text x="88" y="216">of 10th</text>
+    <text x="88" y="281">10th</text>
+    <text x="88" y="356">11th to</text>
+    <text x="88" y="374">13th</text>
+    <text x="88" y="431">Leaving</text>
+  </g>
+  <g font-size="17" font-weight="bold">
+    <text x="136" y="46" fill="#2563eb">MINA</text>
+    <text x="136" y="121" fill="#0f7a4a">ARAFAH (the heart of hajj)</text>
+    <text x="136" y="196" fill="#2563eb">MUZDALIFAH</text>
+    <text x="136" y="271" fill="#2563eb">MINA and MAKKAH</text>
+    <text x="136" y="346" fill="#2563eb">MINA (days of tashriq)</text>
+    <text x="136" y="421" fill="#b7791f">MAKKAH</text>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="136" y="70">Ihram for hajj; pray the five prayers, shortened</text>
+    <text x="136" y="145">Wuquf from midday to sunset; Zuhr and Asr combined</text>
+    <text x="136" y="220">Combine Maghrib and Isha; sleep; collect pebbles</text>
+    <text x="136" y="295">Stone Jamrat al-Aqabah (7); sacrifice; shave;</text>
+    <text x="136" y="315">tawaf al-ifadah and sa'y (Eid al-Adha)</text>
+    <text x="136" y="370">Stone all three jamarat, 7 pebbles each, daily;</text>
+    <text x="136" y="390">may leave on the 12th before sunset</text>
+    <text x="136" y="445">Tawaf al-wada' (the farewell tawaf)</text>
+  </g>
+</svg>

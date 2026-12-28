@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="320" fill="#ffffff"/>
+  <text x="320" y="34" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Estate of ₦2,400,000 split into 24 equal parts</text>
+  <!-- bar: 576 px wide, 24 px per part -->
+  <rect x="32" y="70" width="72" height="80" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <rect x="104" y="70" width="96" height="80" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <rect x="200" y="70" width="408" height="80" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <g font-size="17" font-weight="bold" text-anchor="middle">
+    <text x="68" y="116" fill="#c0392b">3</text>
+    <text x="152" y="116" fill="#b7791f">4</text>
+    <text x="404" y="116" fill="#2563eb">17 parts</text>
+  </g>
+  <!-- labels -->
+  <g stroke="#1f2937" stroke-width="1.5" fill="none">
+    <path d="M68 150 V180"/>
+    <path d="M152 150 V180"/>
+    <path d="M404 150 V178"/>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="20" y="200" font-weight="bold" fill="#c0392b">Wife: 1/8</text>
+    <text x="20" y="222">3/24</text>
+    <text x="20" y="244">₦300,000</text>
+    <text x="140" y="200" font-weight="bold" fill="#b7791f">Mother: 1/6</text>
+    <text x="140" y="222">4/24</text>
+    <text x="140" y="244">₦400,000</text>
+    <text x="404" y="200" font-weight="bold" fill="#2563eb" text-anchor="middle">Son: residue</text>
+    <text x="404" y="222" text-anchor="middle">17/24</text>
+    <text x="404" y="244" text-anchor="middle">₦1,700,000</text>
+  </g>
+  <text x="320" y="300" font-size="15" fill="#6b7280" text-anchor="middle">Funeral costs and debts were paid first; there was a child, so wife 1/8 and mother 1/6</text>
+</svg>

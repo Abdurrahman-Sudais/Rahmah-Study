@@ -97,7 +97,7 @@ export const attemptsFixture: AttemptRow[] = [
 /** Questions per subject for the preview pages (the real app counts the database). */
 export const PREVIEW_COUNTS = Object.fromEntries(SUBJECTS.map((s) => [s, bank[s]?.length ?? 0])) as Record<Subject, number>
 
-export const bestFixture: Record<Subject, number | null> = { biology: 78, physics: 62, chemistry: 55, english: 81, computer_studies: null, mathematics: null, economics: 64, government: null, literature: null, commerce: null, accounting: null, geography: null, crs: null, civic_education: null }
+export const bestFixture: Record<Subject, number | null> = { biology: 78, physics: 62, chemistry: 55, english: 81, computer_studies: null, mathematics: null, economics: 64, government: null, literature: null, commerce: null, accounting: null, geography: null, crs: null, irs: null, civic_education: null }
 
 /** Questions that come with a diagram, one or two per subject: for checking how pictures look on a phone. */
 const DIAGRAMS = ['phy-702', 'chem-714', 'math-739', 'geo-722', 'eco-707', 'acc-706', 'math-790', 'chem-738']

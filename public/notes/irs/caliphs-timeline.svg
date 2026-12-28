@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <!-- scale: 11 AH at x=40, 41 AH at x=600; 18.667 px per year -->
+  <text x="320" y="28" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">The Rightly Guided Caliphs, 11 to 40 AH (632 to 661 CE)</text>
+  <rect x="40" y="70" width="37" height="80" fill="#e6f4ec" stroke="#0f7a4a" stroke-width="2"/>
+  <rect x="77" y="70" width="187" height="80" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <rect x="264" y="70" width="224" height="80" fill="#fef3c7" stroke="#b7791f" stroke-width="2"/>
+  <rect x="488" y="70" width="93" height="80" fill="#fde2e2" stroke="#c0392b" stroke-width="2"/>
+  <g font-size="17" font-weight="bold" text-anchor="middle">
+    <text x="170" y="106" fill="#2563eb">Umar</text>
+    <text x="376" y="106" fill="#b7791f">Uthman</text>
+    <text x="534" y="106" fill="#c0392b">Ali</text>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="170" y="130">10 years</text>
+    <text x="376" y="130">about 12 years</text>
+    <text x="534" y="130">5 years</text>
+  </g>
+  <!-- Abu Bakr label outside the narrow box -->
+  <path d="M58 70 V52 H90" stroke="#0f7a4a" stroke-width="1.5" fill="none"/>
+  <text x="96" y="57" font-size="16" font-weight="bold" fill="#0f7a4a">Abu Bakr (about 2 years)</text>
+  <!-- axis -->
+  <path d="M40 170 H600" stroke="#1f2937" stroke-width="2" fill="none"/>
+  <g stroke="#1f2937" stroke-width="2" fill="none">
+    <path d="M40 164 V176"/><path d="M77 164 V176"/><path d="M264 164 V176"/><path d="M488 164 V176"/><path d="M581 164 V176"/>
+  </g>
+  <g font-size="15" fill="#1f2937" text-anchor="middle">
+    <text x="40" y="194">11</text>
+    <text x="80" y="194">13</text>
+    <text x="264" y="194">23</text>
+    <text x="488" y="194">35</text>
+    <text x="581" y="194">40 AH</text>
+  </g>
+  <g font-size="15" fill="#6b7280" text-anchor="middle">
+    <text x="40" y="214">632</text>
+    <text x="84" y="214">634</text>
+    <text x="264" y="214">644</text>
+    <text x="488" y="214">656</text>
+    <text x="581" y="214">661 CE</text>
+  </g>
+  <g font-size="15" fill="#1f2937">
+    <text x="40" y="250">Abu Bakr: Riddah wars, Qur'an collected</text>
+    <text x="40" y="272">Umar: conquests, diwan, Hijri calendar</text>
+    <text x="340" y="250">Uthman: standard copies, navy</text>
+    <text x="340" y="272">Ali: Camel, Siffin, Khawarij</text>
+  </g>
+</svg>

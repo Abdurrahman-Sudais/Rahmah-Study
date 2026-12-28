@@ -1,0 +1,1622 @@
+{
+ "irs-001": {
+  "why": "The Prophet (SAW) used to retreat to the cave of Hira near Makkah, and it was there that Jibril brought the first verses, as reported in Sahih al-Bukhari.",
+  "A": "Thawr is the cave where he hid with Abu Bakr during the Hijrah.",
+  "B": "Uhud is a mountain near Madinah where a battle was fought.",
+  "D": "Safa is a hill in Makkah linked with Sa'y and his first public call."
+ },
+ "irs-002": {
+  "why": "Jibril is the angel of revelation, called the Trustworthy Spirit (al-Ruh al-Amin) in Qur'an 26:193.",
+  "A": "Mika'il is associated with rain and provision.",
+  "B": "Israfil is the angel who will blow the trumpet.",
+  "C": "Malik is the keeper of Hell (Qur'an 43:77)."
+ },
+ "irs-003": {
+  "why": "The first five verses of Surah al-Alaq, beginning \"Read in the name of your Lord\", were the first revelation.",
+  "A": "al-Fatihah is the first surah in the arrangement of the Mushaf, not the first revealed.",
+  "C": "al-Muddaththir came early, but after al-Alaq.",
+  "D": "al-Baqarah is a Madinan surah revealed much later."
+ },
+ "irs-004": {
+  "why": "Revelation began when the Prophet (SAW) was 40 and continued until shortly before his death, about 23 years in all.",
+  "A": "About 10 years is the length of the Madinan period only.",
+  "B": "About 13 years is the length of the Makkan period only.",
+  "D": "40 was his age when revelation began."
+ },
+ "irs-005": {
+  "why": "Surah al-Qadr (97:1) says Allah sent the Qur'an down on the Night of Power, Laylat al-Qadr.",
+  "A": "Laylat al-Mi'raj is the night of the Prophet's (SAW) ascension.",
+  "B": "Laylat al-Bara'ah is a name used for the middle of Sha'ban, not the night of revelation.",
+  "D": "Yawm Arafah is the ninth day of Dhul Hijjah during Hajj."
+ },
+ "irs-006": {
+  "why": "Qur'an 2:185 says: \"The month of Ramadan in which the Qur'an was sent down\".",
+  "A": "Muharram is the first month of the Islamic year.",
+  "C": "Rajab is a sacred month but not the month of revelation.",
+  "D": "Dhul Hijjah is the month of Hajj."
+ },
+ "irs-007": {
+  "why": "After many reciters were killed at Yamamah, Abu Bakr, on Umar's advice, ordered the Qur'an to be collected into one compilation (Sahih al-Bukhari).",
+  "A": "Uthman later made standard copies from Abu Bakr's compilation.",
+  "B": "Umar suggested the collection, but Abu Bakr ordered it as caliph.",
+  "C": "Ali was the fourth caliph and did not order the first compilation."
+ },
+ "irs-008": {
+  "why": "Many huffaz were killed fighting Musaylimah at Yamamah, which made Umar fear that parts of the Qur'an could be lost.",
+  "B": "Badr was the first major battle, in 2 AH, and did not lead to the compilation.",
+  "C": "Uhud was fought in the lifetime of the Prophet (SAW).",
+  "D": "Khandaq (the Trench) was a siege in the Prophet's (SAW) lifetime."
+ },
+ "irs-009": {
+  "why": "Zayd ibn Thabit, a scribe of revelation, was chosen by Abu Bakr and again headed Uthman's committee (Sahih al-Bukhari).",
+  "A": "Ibn Mas'ud was a great reciter but did not head the compilation.",
+  "C": "Bilal was the mu'adhdhin of the Prophet (SAW).",
+  "D": "Khalid was a military commander."
+ },
+ "irs-010": {
+  "why": "The suhuf passed from Abu Bakr to Umar, and after Umar's death they stayed with his daughter Hafsah, a wife of the Prophet (SAW).",
+  "A": "A'ishah was a wife of the Prophet (SAW) but did not keep the suhuf.",
+  "B": "Fatimah died a few months after the Prophet (SAW), before the compilation began.",
+  "D": "Khadijah died in Makkah before the Hijrah."
+ },
+ "irs-011": {
+  "why": "Hudhayfah ibn al-Yaman warned Uthman about disputes over recitation among Muslims in the conquered lands, so Uthman had standard copies sent out (Sahih al-Bukhari).",
+  "B": "Abu Bakr's compilation was safe with Hafsah and was used as the source.",
+  "C": "The Uthmanic copies were in Arabic, not a translation.",
+  "D": "Verses had been written down by scribes in the Prophet's (SAW) lifetime."
+ },
+ "irs-012": {
+  "why": "Uthman told the committee to write in the dialect of the Quraysh because the Qur'an was revealed in their tongue (Sahih al-Bukhari).",
+  "A": "The Aws were a tribe of Madinah.",
+  "C": "The Tamim were a large Arabian tribe, but their dialect was not chosen.",
+  "D": "The Hudhayl dialect was not the one Uthman named."
+ },
+ "irs-013": {
+  "why": "The Qur'an contains 114 surahs, from al-Fatihah to al-Nas.",
+  "A": "99 is the number commonly linked with the Beautiful Names of Allah.",
+  "B": "110 is incorrect.",
+  "C": "124 is incorrect."
+ },
+ "irs-014": {
+  "why": "When the unbelievers asked why it was not sent all at once, Allah replied that it was so, in order to strengthen his heart (25:32).",
+  "B": "Gradual revelation made memorising easier, not harder.",
+  "C": "The gradual method helped, not delayed, the growth of the community.",
+  "D": "The Prophet (SAW) conveyed all that was revealed."
+ },
+ "irs-015": {
+  "why": "Asked how revelation came, the Prophet (SAW) said sometimes it came like the ringing of a bell, which was the hardest on him (Sahih al-Bukhari).",
+  "A": "True dreams came at the start and were not described as the hardest.",
+  "B": "When the angel came as a man and spoke, it was easier for him.",
+  "C": "Revelation was not handed to him as a tablet."
+ },
+ "irs-016": {
+  "why": "Tafsir is the science of explaining the meanings of the Qur'an.",
+  "A": "Memorisation of the Qur'an is called hifz.",
+  "B": "Rules of correct recitation are called tajwid.",
+  "D": "Collecting hadith is a different science."
+ },
+ "irs-017": {
+  "why": "Tajwid deals with correct pronunciation and the rules of reciting the Qur'an.",
+  "B": "Tafsir is explanation of meanings.",
+  "C": "Fiqh is Islamic jurisprudence.",
+  "D": "Isnad is the chain of narrators of a hadith."
+ },
+ "irs-018": {
+  "why": "Asbab al-Nuzul are the events or questions that led to the revelation of particular verses, and they help in understanding them.",
+  "A": "Abrogation is called naskh.",
+  "C": "The arrangement of surahs is a separate topic.",
+  "D": "Modes of recitation are called qira'at."
+ },
+ "irs-019": {
+  "why": "Naskh is the replacement of an earlier ruling by a later one, as referred to in Qur'an 2:106.",
+  "A": "Recitation is tilawah or qira'ah.",
+  "B": "Interpretation is tafsir.",
+  "D": "Translation is tarjamah."
+ },
+ "irs-020": {
+  "why": "Makkan surahs mostly call to Tawhid, warn of the Day of Judgement and tell stories of past prophets.",
+  "A": "Detailed inheritance laws are in Madinan surahs such as al-Nisa.",
+  "B": "War and treaty rules came mainly in Madinah.",
+  "C": "The hypocrites appeared in Madinah, so they feature in Madinan surahs."
+ },
+ "irs-021": {
+  "why": "After the Hijrah the Muslims became a community, so Madinan surahs contain much legislation on worship, family, trade and society.",
+  "A": "Stories of prophets appear in both periods and are not the main concern of Madinan surahs.",
+  "B": "Short, forceful verses on the Hereafter are typical of Makkan surahs.",
+  "C": "The first call belongs to the Makkan period."
+ },
+ "irs-022": {
+  "why": "Qur'an 3:7 says some verses are muhkamat, the foundation of the Book, and others are mutashabihat.",
+  "A": "Mutashabihat are verses whose meaning is not fully clear.",
+  "B": "Mansukhat are verses whose ruling has been abrogated.",
+  "D": "Muqatta'at are the separate letters at the start of some surahs."
+ },
+ "irs-023": {
+  "why": "These disjointed letters open 29 surahs, and their full meaning is known to Allah.",
+  "A": "Ayat al-Kursi is Qur'an 2:255.",
+  "B": "Qira'at are the modes of recitation.",
+  "C": "Isra'iliyyat are reports taken from Jewish and Christian sources."
+ },
+ "irs-024": {
+  "why": "Tafsir bi al-Ma'thur relies on transmitted sources: the Qur'an itself, the Sunnah, and the sayings of the Companions.",
+  "B": "Interpretation by reasoning is called tafsir bi al-ra'y.",
+  "C": "Scientific interpretation is a later and separate approach.",
+  "D": "Poetry may help with word meanings but is not the basis of this method."
+ },
+ "irs-025": {
+  "why": "Tafsir bi al-Ra'y uses reasoning and knowledge of Arabic, and is acceptable when it agrees with the Qur'an and Sunnah.",
+  "B": "Tafsir bi al-Ma'thur depends on transmitted reports.",
+  "C": "Asbab al-Nuzul are occasions of revelation.",
+  "D": "Tajwid is the science of recitation."
+ },
+ "irs-026": {
+  "why": "Muhammad ibn Jarir al-Tabari wrote Jami' al-Bayan, a leading tafsir bi al-ma'thur.",
+  "A": "al-Bukhari compiled the Sahih collection of hadith.",
+  "B": "Ibn Khaldun was a historian, author of the Muqaddimah.",
+  "D": "Imam Malik compiled al-Muwatta."
+ },
+ "irs-027": {
+  "why": "The work is named \"of the two Jalals\" because al-Mahalli began it and his student al-Suyuti completed it.",
+  "A": "Ibn Kathir and al-Tabari each wrote their own separate tafsir.",
+  "C": "Abu Hanifah and Malik were jurists who founded schools of law.",
+  "D": "al-Bukhari and Muslim were compilers of hadith."
+ },
+ "irs-028": {
+  "why": "Ibn Abbas was famous for his knowledge of tafsir, and the Prophet (SAW) prayed for him to be given understanding of the religion.",
+  "B": "Abu Hurayrah is best known as the narrator of the most hadith.",
+  "C": "Khalid is known as a military commander.",
+  "D": "Bilal is known as the mu'adhdhin."
+ },
+ "irs-029": {
+  "why": "Isra'iliyyat are reports from the People of the Book, and scholars treat them with caution.",
+  "A": "Muhkamat are clear verses of the Qur'an.",
+  "B": "Ahadith Qudsiyyah are sayings the Prophet (SAW) related from Allah.",
+  "C": "Asbab al-Nuzul are the occasions of revelation."
+ },
+ "irs-030": {
+  "why": "Surah al-Baqarah, with 286 verses, is the longest surah.",
+  "A": "Al Imran is long but shorter than al-Baqarah.",
+  "C": "al-Nisa is long but shorter than al-Baqarah.",
+  "D": "Yasin is a medium length surah."
+ },
+ "irs-031": {
+  "why": "al-Fatihah is called Umm al-Kitab (Mother of the Book) and al-Sab' al-Mathani (the seven oft-repeated verses).",
+  "A": "Ayat al-Kursi is verse 255 of al-Baqarah.",
+  "C": "al-Mu'awwidhatayn are Surahs al-Falaq and al-Nas.",
+  "D": "al-Zahrawayn (the two bright ones) are al-Baqarah and Al Imran."
+ },
+ "irs-032": {
+  "why": "Ayat al-Kursi, the Verse of the Throne, is Qur'an 2:255.",
+  "A": "Al Imran is the third surah and does not contain it.",
+  "C": "al-Nisa does not contain Ayat al-Kursi.",
+  "D": "Yasin does not contain Ayat al-Kursi."
+ },
+ "irs-033": {
+  "why": "al-Ikhlas declares that Allah is One, Self-Sufficient, neither begets nor is begotten, and has no equal (112:1 to 4).",
+  "B": "That story is in Surah al-Fil.",
+  "C": "That is the subject of Surah al-Masad.",
+  "D": "That is the subject of Surah al-Qadr."
+ },
+ "irs-034": {
+  "why": "Both surahs begin \"Say: I seek refuge\", so they are called the two surahs of seeking refuge.",
+  "A": "al-Zahrawayn refers to al-Baqarah and Al Imran.",
+  "B": "Umm al-Kitab is a name of al-Fatihah.",
+  "C": "al-Hawamim are the surahs that begin with Ha Mim."
+ },
+ "irs-035": {
+  "why": "Abrahah, the Abyssinian ruler of Yemen, marched on Makkah with elephants, and Allah destroyed his army with birds (105:1 to 5).",
+  "B": "Abu Jahl was a Qurayshi enemy of the Prophet (SAW) killed at Badr.",
+  "C": "Fir'awn (Pharaoh) opposed Musa in Egypt.",
+  "D": "Abu Sufyan was a leader of the Quraysh who later accepted Islam."
+ },
+ "irs-036": {
+  "why": "Surah Quraysh mentions their trading journeys of winter and summer and calls them to worship the Lord of the Ka'bah (106:1 to 4).",
+  "B": "The Quraysh were defeated at Badr.",
+  "C": "Muslims, not the Quraysh leaders, migrated to Abyssinia.",
+  "D": "The Romans are mentioned in Surah al-Rum."
+ },
+ "irs-037": {
+  "why": "Surah al-Asr (103:1 to 3) excepts from loss those who believe, do good, and counsel one another to truth and to patience.",
+  "A": "Gathering and counting wealth is condemned in Surah al-Humazah.",
+  "B": "Rivalry in worldly increase is condemned in Surah al-Takathur.",
+  "C": "The surah does not mention fasting."
+ },
+ "irs-038": {
+  "why": "Surah al-Ma'un (107:1 to 2) describes the one who denies the Judgement as the one who repels the orphan.",
+  "A": "Seeking refuge is taught in al-Falaq and al-Nas.",
+  "B": "That is what Surah Quraysh calls for.",
+  "D": "That is commanded in Surah al-Nasr."
+ },
+ "irs-039": {
+  "why": "Surah al-Kafirun (109:6) ends with this verse, rejecting any compromise in worship with the idolaters.",
+  "A": "al-Ikhlas ends by saying none is equal to Allah.",
+  "B": "al-Nasr ends with a command to seek forgiveness.",
+  "C": "al-Kawthar ends by saying the Prophet's (SAW) enemy is the one cut off."
+ },
+ "irs-040": {
+  "why": "Surah al-Masad (111) foretells the ruin of Abu Lahab, the Prophet's (SAW) uncle, and his wife, the carrier of firewood.",
+  "A": "Abu Talib protected the Prophet (SAW) and is not condemned in this surah.",
+  "B": "Abrahah's army is in Surah al-Fil.",
+  "D": "The hypocrites are condemned in Surah al-Munafiqun."
+ },
+ "irs-041": {
+  "why": "Surah al-Nasr (110:2) says the Prophet (SAW) would see people entering Allah's religion in multitudes.",
+  "A": "The surah does not mention the Hijrah to Abyssinia.",
+  "B": "The surah describes acceptance, not rejection.",
+  "C": "The surah does not mention any mosque."
+ },
+ "irs-042": {
+  "why": "Qur'an 97:3 says: \"The Night of Power is better than a thousand months.\"",
+  "B": "The verse says months, not years.",
+  "C": "Seventy nights is not mentioned.",
+  "D": "The verse says a thousand months."
+ },
+ "irs-043": {
+  "why": "Qur'an 31:13 records Luqman telling his son not to commit shirk, for it is a great wrong.",
+  "A": "This advice comes later, in 31:18.",
+  "C": "Lowering the voice is advised later, in 31:19.",
+  "D": "Establishing prayer is mentioned later, in 31:17."
+ },
+ "irs-044": {
+  "why": "Qur'an 49:13 says the most noble of you in the sight of Allah is the most righteous (atqakum).",
+  "A": "Wealth is not the measure of honour in this verse.",
+  "B": "The verse says tribes exist only so people may know one another.",
+  "D": "Power is not the measure given in the verse."
+ },
+ "irs-045": {
+  "why": "Surah al-Duha (93:3) was revealed to console the Prophet (SAW) after a pause in revelation.",
+  "A": "al-Inshirah speaks of the expanding of his breast.",
+  "C": "al-Tin swears by the fig and olive and speaks of man's creation.",
+  "D": "al-Alaq begins with the command to read."
+ },
+ "irs-046": {
+  "why": "A hadith is a report of what the Prophet (SAW) said, did or approved by his silence.",
+  "A": "His genealogy is part of the Sirah, not the definition of hadith.",
+  "C": "His battles (maghazi) are only one part of what is reported.",
+  "D": "Revealed verses make up the Qur'an."
+ },
+ "irs-047": {
+  "why": "The isnad (or sanad) is the list of people who passed the hadith on, one from another.",
+  "A": "The matn is the text of the hadith.",
+  "B": "Tafsir is explanation of the Qur'an.",
+  "D": "Riddah is apostasy."
+ },
+ "irs-048": {
+  "why": "The matn is the wording that the chain of narrators carries.",
+  "B": "The isnad is the chain of narrators.",
+  "C": "A rawi is a single narrator.",
+  "D": "Mursal is a type of hadith with a gap in its chain."
+ },
+ "irs-049": {
+  "why": "In a Hadith Qudsi the Prophet (SAW) relates what Allah said, in his own words, and it is not part of the Qur'an.",
+  "A": "Hadith Qudsi is not recited as Qur'an.",
+  "B": "A Companion's own statement is called athar or mawquf.",
+  "C": "A broken chain is a matter of grading, not of Hadith Qudsi."
+ },
+ "irs-050": {
+  "why": "Sunni scholars hold Sahih al-Bukhari to be the most authentic book after the Qur'an, followed by Sahih Muslim.",
+  "B": "Sunan Ibn Majah is one of the six books but ranked below the two Sahihs.",
+  "C": "Sunan Abu Dawud is ranked below the two Sahihs.",
+  "D": "Musnad Ahmad is a large collection but is not ranked first."
+ },
+ "irs-051": {
+  "why": "al-Kutub al-Sittah means the Six Books: Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah.",
+  "B": "al-Asma' al-Husna are the Beautiful Names of Allah.",
+  "C": "al-Mu'awwidhatayn are Surahs al-Falaq and al-Nas.",
+  "D": "al-Khulafa' al-Rashidun are the Rightly Guided Caliphs."
+ },
+ "irs-052": {
+  "why": "A da'if (weak) hadith lacks one or more conditions of a sahih or hasan hadith, such as a connected chain or reliable narrators.",
+  "A": "Sahih is the highest grade of authenticity.",
+  "C": "Hasan is an acceptable grade just below sahih.",
+  "D": "Mutawatir is narrated by so many that it is certain."
+ },
+ "irs-053": {
+  "why": "A mutawatir report gives certain knowledge because of the large number of narrators at every level.",
+  "A": "Ahad is a report that does not reach the level of tawatur.",
+  "B": "Mawdu' means fabricated.",
+  "D": "Mursal has a missing Companion in the chain."
+ },
+ "irs-054": {
+  "why": "Mawdu' means invented, and scholars agree it must be rejected.",
+  "A": "Hasan is a good, acceptable hadith.",
+  "B": "Muttafaq alayh is a hadith agreed upon by Bukhari and Muslim.",
+  "D": "Mutawatir is the most certain form of report."
+ },
+ "irs-055": {
+  "why": "Umar ibn Abd al-Aziz feared hadith would be lost as scholars died, so he ordered it to be collected, notably by Ibn Shihab al-Zuhri.",
+  "A": "Mu'awiyah founded the Umayyad dynasty but did not order this.",
+  "B": "Harun al-Rashid was an Abbasid, not an Umayyad, caliph.",
+  "C": "Yazid is not associated with collecting hadith."
+ },
+ "irs-056": {
+  "why": "Abu Hurayrah stayed close to the Prophet (SAW) and is credited with narrating more hadith than any other Companion.",
+  "A": "Ibn Umar narrated many hadith, but fewer than Abu Hurayrah.",
+  "C": "Anas narrated many hadith, but fewer than Abu Hurayrah.",
+  "D": "A'ishah narrated many hadith, but fewer than Abu Hurayrah."
+ },
+ "irs-057": {
+  "why": "Imam Muhammad ibn Isma'il al-Bukhari compiled al-Jami' al-Sahih.",
+  "A": "Muslim ibn al-Hajjaj compiled Sahih Muslim.",
+  "B": "Ahmad ibn Hanbal compiled al-Musnad.",
+  "D": "al-Tirmidhi compiled the Jami' or Sunan al-Tirmidhi."
+ },
+ "irs-058": {
+  "why": "Imam Malik of Madinah compiled al-Muwatta', one of the earliest surviving books of hadith and fiqh.",
+  "A": "Abu Hanifah did not compile al-Muwatta'.",
+  "B": "al-Nasa'i compiled the Sunan al-Nasa'i.",
+  "C": "al-Shafi'i was a student of Malik but did not compile al-Muwatta'."
+ },
+ "irs-059": {
+  "why": "In a mursal hadith the Companion's link is missing, as the Tabi'i attributes it straight to the Prophet (SAW).",
+  "B": "A musnad hadith has a connected chain to the Prophet (SAW).",
+  "C": "Mutawatir is narrated by very many people.",
+  "D": "Qudsi refers to a hadith relating words of Allah."
+ },
+ "irs-060": {
+  "why": "Muttafaq alayh means agreed upon, and refers to a hadith found in both Sahihs.",
+  "A": "Gharib is a hadith with a single narrator at some stage.",
+  "C": "Mawdu' is a fabricated report.",
+  "D": "Munqati' is a hadith with a break in the chain."
+ },
+ "irs-061": {
+  "why": "This hadith, reported by al-Bukhari and Muslim, was narrated by Umar ibn al-Khattab and is the first hadith in al-Nawawi's Forty Hadith.",
+  "B": "Abu Hurayrah narrated many hadith, but not this one.",
+  "C": "Anas did not narrate this hadith.",
+  "D": "Ali did not narrate this hadith."
+ },
+ "irs-062": {
+  "why": "The Prophet (SAW) said Ihsan is to worship Allah as though you see Him, and though you do not see Him, He sees you (Sahih Muslim).",
+  "A": "Belief in Allah and His angels is part of the definition of Iman.",
+  "B": "Salah and Zakah are part of the definition of Islam.",
+  "D": "The Prophet (SAW) said the one asked knows no more about the Hour than the one asking."
+ },
+ "irs-063": {
+  "why": "The hadith narrated by Ibn Umar lists the Shahadah, Salah, Zakah, Hajj and fasting in Ramadan (al-Bukhari and Muslim).",
+  "B": "Salah is one of the five.",
+  "C": "Zakah is one of the five.",
+  "D": "Fasting in Ramadan is one of the five."
+ },
+ "irs-064": {
+  "why": "This hadith, narrated by Anas (al-Bukhari and Muslim), makes wishing good for others a sign of complete faith.",
+  "A": "The hadith does not deal with Zakah.",
+  "C": "The hadith does not deal with inheritance.",
+  "D": "The hadith does not deal with fasting."
+ },
+ "irs-065": {
+  "why": "This hadith, narrated by Abu Hurayrah (al-Bukhari and Muslim), teaches control of the tongue.",
+  "B": "The hadith does not mention fasting.",
+  "C": "The hadith does not say this.",
+  "D": "The hadith does not mention migration."
+ },
+ "irs-066": {
+  "why": "Narrated by al-Nu'man ibn Bashir (al-Bukhari and Muslim), it says whoever avoids doubtful things protects his religion and honour.",
+  "A": "The hadith calls for caution, not freedom from limits.",
+  "B": "It warns that falling into doubtful things can lead to the haram.",
+  "C": "The hadith warns against approaching forbidden limits."
+ },
+ "irs-067": {
+  "why": "Abu Hurayrah narrated that the man asked repeatedly and each time the Prophet (SAW) said, \"Do not become angry\" (Sahih al-Bukhari).",
+  "A": "That was not the advice given in this hadith.",
+  "B": "That was not the advice given in this hadith.",
+  "C": "That was not the advice given in this hadith."
+ },
+ "irs-068": {
+  "why": "This hadith, reported by al-Tirmidhi and included in al-Nawawi's Forty, teaches avoiding needless matters.",
+  "A": "The hadith does not mention languages.",
+  "C": "The hadith does not mention children.",
+  "D": "The hadith does not mention place of residence."
+ },
+ "irs-069": {
+  "why": "Narrated by Tamim al-Dari (Sahih Muslim): religion is sincerity, to Allah, His Book, His Messenger, the leaders and the common folk.",
+  "A": "Fasting is an act of worship, not the meaning of nasihah.",
+  "C": "Pilgrimage is Hajj.",
+  "D": "Fighting is not the meaning of nasihah."
+ },
+ "irs-070": {
+  "why": "The hadith (Sahih Muslim) gives three levels: by hand, then by tongue, then by the heart, which is the weakest of faith.",
+  "A": "Changing it by hand is the first and strongest level.",
+  "B": "Speaking against it is the second level.",
+  "D": "This is not one of the three levels in the hadith."
+ },
+ "irs-071": {
+  "why": "In this hadith (Sahih Muslim) the Prophet (SAW) mentions a man whose food and clothing are unlawful, so his supplication is not answered.",
+  "A": "The hadith is about purity of earnings, not the length of prayer.",
+  "B": "The hadith does not mention travel for knowledge.",
+  "C": "The hadith does not mention building mosques."
+ },
+ "irs-072": {
+  "why": "In this hadith reported by al-Tirmidhi, the Prophet (SAW) said the good deed will wipe out the bad one, and told us to treat people with good character.",
+  "A": "Good deeds remove sins, they do not increase them.",
+  "B": "No deed replaces obligatory prayer.",
+  "D": "The hadith does not say this."
+ },
+ "irs-073": {
+  "why": "The Prophet (SAW) said the strong man is not the good wrestler but the one who controls himself in anger.",
+  "A": "The hadith says strength is not in wrestling.",
+  "C": "Wealth is not mentioned.",
+  "D": "Leading armies is not mentioned."
+ },
+ "irs-074": {
+  "why": "The Prophet (SAW) said \"Purification is half of faith\" (Sahih Muslim, narrated by Abu Malik al-Ash'ari).",
+  "A": "The hadith says half.",
+  "B": "The hadith says half.",
+  "C": "The hadith says half."
+ },
+ "irs-075": {
+  "why": "The Prophet (SAW) said: \"The best of you are those who learn the Qur'an and teach it.\"",
+  "A": "Travel is not mentioned.",
+  "B": "This is not mentioned in the hadith.",
+  "D": "This is not mentioned in the hadith."
+ },
+ "irs-076": {
+  "why": "The six articles of faith are belief in Allah, His angels, His books, His messengers, the Last Day and al-Qadar. Zakah is a pillar of Islam.",
+  "B": "Belief in angels is an article of faith.",
+  "C": "Belief in the books is an article of faith.",
+  "D": "Belief in divine decree is an article of faith."
+ },
+ "irs-077": {
+  "why": "Tawhid al-Rububiyyah is the oneness of Allah's Lordship: He alone creates, owns and controls all things.",
+  "A": "Tawhid al-Uluhiyyah concerns directing all worship to Allah alone.",
+  "B": "This concerns Allah's names and attributes.",
+  "C": "Nubuwwah is prophethood, not a category of Tawhid."
+ },
+ "irs-078": {
+  "why": "Tawhid al-Uluhiyyah (or al-Ibadah) means that prayer, supplication, sacrifice and all worship are for Allah alone.",
+  "A": "Rububiyyah concerns Allah as Creator and Lord.",
+  "B": "This concerns affirming Allah's names and attributes.",
+  "D": "al-Qadar is divine decree."
+ },
+ "irs-079": {
+  "why": "Tawhid al-Asma' wa al-Sifat is belief in Allah's names and attributes without likening Him to His creation (Qur'an 42:11).",
+  "A": "Rububiyyah concerns Allah's Lordship.",
+  "B": "Uluhiyyah concerns worship.",
+  "D": "Risalah is the message of the prophets."
+ },
+ "irs-080": {
+  "why": "The Qur'an says \"and to Dawud We gave the Zabur\" (4:163).",
+  "B": "Musa received the Tawrah.",
+  "C": "Isa received the Injil.",
+  "D": "Ibrahim received the Suhuf (scrolls)."
+ },
+ "irs-081": {
+  "why": "Israfil is, according to well-known reports, the angel charged with blowing the trumpet (al-Sur).",
+  "A": "Jibril is the angel of revelation.",
+  "C": "Mika'il is associated with rain and provision.",
+  "D": "Malik is the keeper of Hell."
+ },
+ "irs-082": {
+  "why": "Qur'an 82:10 to 11 speaks of noble recorders (kiraman katibin) who know what you do.",
+  "A": "Munkar and Nakir question the dead in the grave.",
+  "B": "Harut and Marut are the two angels at Babylon in Qur'an 2:102.",
+  "C": "These are names given to the keepers of Paradise and Hell."
+ },
+ "irs-083": {
+  "why": "Hadith reports name Munkar and Nakir as the angels who ask the dead about their Lord, religion and prophet.",
+  "A": "Harut and Marut are mentioned in Qur'an 2:102 at Babylon.",
+  "C": "Jibril and Mika'il have other duties.",
+  "D": "Raqib and Atid describe, in Qur'an 50:18, the watcher ready to record speech."
+ },
+ "irs-084": {
+  "why": "Qur'an 33:40 calls Muhammad (SAW) the Messenger of Allah and the Seal of the Prophets, so no prophet comes after him.",
+  "B": "Adam is regarded as the first prophet.",
+  "C": "Khalil Allah (friend of Allah) is a title of Ibrahim.",
+  "D": "Kalim Allah is a title of Musa."
+ },
+ "irs-085": {
+  "why": "al-Qadar is belief that Allah knows, has written, wills and creates all that happens.",
+  "A": "Belief in angels is a separate article.",
+  "B": "Belief in books is a separate article.",
+  "D": "Belief in the Last Day is a separate article."
+ },
+ "irs-086": {
+  "why": "Qur'an 23:100 says that behind the dead is a barrier (barzakh) until the Day they are raised.",
+  "A": "al-Sirat is the bridge over Hell.",
+  "B": "al-Mizan is the scale for weighing deeds.",
+  "D": "al-Hawd is the Prophet's (SAW) pool on the Day of Judgement."
+ },
+ "irs-087": {
+  "why": "Authentic hadith in al-Bukhari and Muslim describe al-Sirat as a bridge laid over Hell.",
+  "A": "al-A'raf is the height between Paradise and Hell (Qur'an 7:46).",
+  "C": "al-Kawthar is a river in Paradise given to the Prophet (SAW).",
+  "D": "Barzakh is the life of the grave."
+ },
+ "irs-088": {
+  "why": "Twenty five prophets are named in the Qur'an, from Adam to Muhammad (SAW).",
+  "B": "12 is too few.",
+  "C": "40 is incorrect.",
+  "D": "313 is the number of Muslims commonly given for Badr."
+ },
+ "irs-089": {
+  "why": "The Ulul Azm are commonly listed as Nuh, Ibrahim, Musa, Isa and Muhammad (SAW), based on Qur'an 33:7 and 42:13.",
+  "A": "Yunus is not counted among them, and the Prophet (SAW) is told not to be like the companion of the fish (68:48).",
+  "B": "Lut is a prophet but is not counted among the Ulul Azm.",
+  "C": "Hud is a prophet but is not counted among the Ulul Azm."
+ },
+ "irs-090": {
+  "why": "Qur'an 32:11 says: \"The angel of death (malak al-mawt), who has been put in charge of you, will take your souls.\"",
+  "A": "Ridwan is a name given to the keeper of Paradise.",
+  "B": "Mika'il is associated with rain and provision.",
+  "C": "Jibril is the angel of revelation."
+ },
+ "irs-091": {
+  "why": "Shirk is giving any share of Allah's lordship, worship, names or attributes to another being.",
+  "A": "Denying the message is a form of kufr, but shirk specifically means setting up partners.",
+  "C": "That is nifaq (hypocrisy).",
+  "D": "That is bid'ah (innovation)."
+ },
+ "irs-092": {
+  "why": "Qur'an 4:48 says Allah does not forgive that partners be set up with Him, but forgives anything less to whom He wills.",
+  "A": "Backbiting is a major sin but can be forgiven with repentance.",
+  "B": "Lying is a sin that Allah can forgive.",
+  "D": "A missed fast is made up and can be forgiven."
+ },
+ "irs-093": {
+  "why": "In a hadith reported by Ahmad, the Prophet (SAW) said what he feared most for his ummah was minor shirk, and he explained it as riya'.",
+  "A": "Riya' does not take a person out of Islam, so it is not major shirk.",
+  "C": "Hypocrisy of belief is hidden disbelief, not showing off.",
+  "D": "Showing off spoils deeds, it is not charity."
+ },
+ "irs-094": {
+  "why": "Kufr comes from a root meaning to cover, as a disbeliever covers the truth. A farmer who covers seed is also called kafir in Arabic.",
+  "A": "To submit is the meaning of Islam.",
+  "C": "To believe is iman.",
+  "D": "To migrate is hijrah."
+ },
+ "irs-095": {
+  "why": "A munafiq is a hypocrite, and Qur'an 2:8 to 10 describes those who say they believe but do not.",
+  "B": "A mushrik openly associates partners with Allah.",
+  "C": "A murtadd is one who openly leaves Islam.",
+  "D": "A mu'min is a true believer."
+ },
+ "irs-096": {
+  "why": "The Prophet (SAW) said: when he speaks he lies, when he promises he breaks it, and when he is trusted he betrays (al-Bukhari and Muslim).",
+  "A": "Secret charity is praised, not a sign of hypocrisy.",
+  "B": "Voluntary fasting is a good deed.",
+  "C": "Visiting the sick is a right of a Muslim."
+ },
+ "irs-097": {
+  "why": "Abdullah ibn Ubayy hoped to rule Madinah before the Hijrah and led the hypocrites, withdrawing about a third of the army before Uhud.",
+  "A": "Abu Jahl was an open enemy in Makkah.",
+  "B": "Abu Sufyan led the Makkan forces and later accepted Islam.",
+  "C": "Abu Lahab was the Prophet's (SAW) uncle and an open enemy in Makkah."
+ },
+ "irs-098": {
+  "why": "Surah al-Munafiqun is the 63rd surah and exposes the hypocrites of Madinah.",
+  "B": "Surah 109 is al-Kafirun.",
+  "C": "Surah 49 is al-Hujurat.",
+  "D": "Surah 107 is al-Ma'un."
+ },
+ "irs-099": {
+  "why": "Qur'an 4:145 says the hypocrites will be in the lowest depth of the Fire, and they will find no helper.",
+  "A": "Paradise is promised to the believers.",
+  "B": "al-A'raf is not the fate given for the hypocrites in this verse.",
+  "D": "The verse describes punishment, not rest."
+ },
+ "irs-100": {
+  "why": "Luqman tells his son: \"Do not associate anything with Allah, for shirk is a great wrong (zulm azim).\"",
+  "A": "The verse calls it great, not small.",
+  "C": "Shirk is the opposite of the wisdom Luqman was given.",
+  "D": "Shirk is never permitted."
+ },
+ "irs-101": {
+  "why": "Riddah is apostasy, and one who commits it is called a murtadd.",
+  "B": "Nifaq is hypocrisy.",
+  "C": "Bid'ah is innovation in religion.",
+  "D": "Fisq is disobedience while remaining a Muslim."
+ },
+ "irs-102": {
+  "why": "Only Allah brings benefit or removes harm (Qur'an 6:17), so trusting an object to do so is treated by scholars as shirk.",
+  "A": "It goes against Tawhid.",
+  "B": "It is not a Sunnah.",
+  "D": "It has nothing to do with Zakah."
+ },
+ "irs-103": {
+  "why": "Kufr al-Ni'mah means denying or being ungrateful for favours, and Qur'an 14:7 warns that ingratitude brings severe punishment.",
+  "A": "Shirk al-Akbar is setting up partners with Allah.",
+  "B": "Nifaq al-Amali is hypocrisy in actions.",
+  "C": "Riddah is apostasy."
+ },
+ "irs-104": {
+  "why": "Qur'an 9:107 speaks of those who built a mosque to cause harm and disbelief and division among the believers.",
+  "B": "Masjid Quba was the first mosque built by the Prophet (SAW), not a mosque of the hypocrites.",
+  "C": "Masjid al-Qiblatayn is linked with the change of Qiblah.",
+  "D": "Masjid al-Aqsa is in Jerusalem."
+ },
+ "irs-105": {
+  "why": "Worshipping idols beside Allah is major shirk (shirk al-akbar), which takes a person out of Islam.",
+  "A": "Minor shirk, such as showing off, does not involve worshipping idols.",
+  "B": "Nifaq is hidden disbelief, while idol worship was open.",
+  "C": "This is not about the form of Salah."
+ },
+ "irs-106": {
+  "why": "The Qur'an is the word of Allah and the foundation of all Islamic law, followed by the Sunnah.",
+  "B": "Ijma' is a secondary source.",
+  "C": "Qiyas is a secondary source.",
+  "D": "Urf (custom) is a subsidiary source."
+ },
+ "irs-107": {
+  "why": "Ijma' is the agreement of qualified scholars of the ummah, after the Prophet (SAW), on a legal matter.",
+  "A": "Analogical deduction is qiyas.",
+  "C": "Custom is urf.",
+  "D": "One scholar's view is ijtihad, not consensus."
+ },
+ "irs-108": {
+  "why": "Qiyas extends a ruling from an original case to a new case that shares the same effective cause (illah).",
+  "A": "Ijma' is consensus, not analogy.",
+  "B": "Istihsan is juristic preference.",
+  "C": "Urf is custom."
+ },
+ "irs-109": {
+  "why": "In a well-known report in Abu Dawud and al-Tirmidhi, Mu'adh said he would judge by the Qur'an, then the Sunnah, then his own reasoning, and the Prophet (SAW) praised him.",
+  "A": "Bilal was not sent to Yemen as a judge.",
+  "B": "Khalid is not the Companion in this report.",
+  "C": "Zayd is known as a scribe and compiler of the Qur'an."
+ },
+ "irs-110": {
+  "why": "Abu Hanifah of Kufah founded the Hanafi school, the oldest of the four Sunni schools.",
+  "A": "Malik founded the Maliki school.",
+  "B": "al-Shafi'i founded the Shafi'i school.",
+  "D": "Ahmad founded the Hanbali school."
+ },
+ "irs-111": {
+  "why": "The Maliki school spread across North and West Africa and is the main school in Nigeria.",
+  "A": "The Hanafi school is widespread in Turkey and South Asia.",
+  "B": "The Shafi'i school is widespread in East Africa and South East Asia.",
+  "C": "The Hanbali school is followed mainly in Arabia."
+ },
+ "irs-112": {
+  "why": "Imam al-Shafi'i was the first to set out the principles of jurisprudence in a systematic book, his al-Risalah.",
+  "A": "al-Bukhari was a compiler of hadith.",
+  "C": "al-Tabari is famous for his tafsir and history.",
+  "D": "Ibn Khaldun was a historian."
+ },
+ "irs-113": {
+  "why": "Imam Ahmad ibn Hanbal of Baghdad compiled al-Musnad and his school is the Hanbali school.",
+  "A": "Abu Hanifah did not compile al-Musnad.",
+  "B": "Malik compiled al-Muwatta'.",
+  "D": "al-Shafi'i is known for al-Risalah and al-Umm."
+ },
+ "irs-114": {
+  "why": "Imam Malik spent his life in Madinah and gave weight to the practice of the people of Madinah (amal ahl al-Madinah).",
+  "B": "Kufah was the city of Abu Hanifah.",
+  "C": "Baghdad was the city of Ahmad ibn Hanbal.",
+  "D": "al-Shafi'i, not Malik, spent his last years in Egypt."
+ },
+ "irs-115": {
+  "why": "The Hanafi jurists are best known for using istihsan, preferring one ruling over strict analogy for a stronger reason.",
+  "B": "The Hanbali school is known for close adherence to texts.",
+  "C": "al-Shafi'i famously criticised istihsan.",
+  "D": "The Zahiri school rejected qiyas and istihsan."
+ },
+ "irs-116": {
+  "why": "Maslahah mursalah is a ruling based on public benefit where no specific text affirms or rejects it.",
+  "A": "That is ijma'.",
+  "B": "That is amal ahl al-Madinah.",
+  "D": "A weak hadith is a matter of hadith grading."
+ },
+ "irs-117": {
+  "why": "Urf is the accepted custom of a people, which may be considered where it does not contradict the Shari'ah.",
+  "B": "Analogy is qiyas.",
+  "C": "Consensus is ijma'.",
+  "D": "Revelation is wahy."
+ },
+ "irs-118": {
+  "why": "Shari'ah literally means the way to a watering place, the source of life, and so the path Allah has laid down.",
+  "A": "Understanding is the literal meaning of fiqh.",
+  "C": "Submission is the meaning of Islam.",
+  "D": "Consensus is ijma'."
+ },
+ "irs-119": {
+  "why": "Fiqh literally means understanding, and technically it is knowledge of practical legal rulings from their sources.",
+  "A": "That is the meaning of Shari'ah.",
+  "C": "Custom is urf.",
+  "D": "A chain of narrators is isnad."
+ },
+ "irs-120": {
+  "why": "Mandub (also called Sunnah or mustahabb) is recommended: doing it earns reward, leaving it brings no sin.",
+  "A": "Leaving a wajib act is sinful.",
+  "B": "A makruh act is disliked; leaving it is rewarded.",
+  "D": "A haram act is punishable when done."
+ },
+ "irs-121": {
+  "why": "Authentic hadith in al-Bukhari and Muslim report that the five daily prayers were ordained on the night of the Prophet's (SAW) ascension.",
+  "A": "Badr was a battle, not the occasion of the command of Salah.",
+  "C": "Salah was ordained years before the Farewell Pilgrimage.",
+  "D": "Hudaybiyyah was a treaty with the Quraysh."
+ },
+ "irs-122": {
+  "why": "Qur'an 5:6 permits seeking clean earth (sa'idan tayyiban) when water cannot be found or used.",
+  "A": "Perfume is not used for purification.",
+  "C": "Milk is not used for tayammum.",
+  "D": "Tayammum uses clean earth, not cloth."
+ },
+ "irs-123": {
+  "why": "The Prophet (SAW) said the prayer of one who has broken his wudu (hadath) is not accepted until he makes wudu again, and Abu Hurayrah explained hadath as passing wind (Sahih al-Bukhari).",
+  "A": "Drinking water does not break wudu.",
+  "B": "Combing the hair does not break wudu.",
+  "D": "Recitation does not break wudu."
+ },
+ "irs-124": {
+  "why": "Ghusl is required after janabah and at the end of menstruation and postnatal bleeding (Qur'an 2:222 and 5:6).",
+  "A": "Eating does not require ghusl.",
+  "C": "Urinating requires istinja' and wudu, not ghusl.",
+  "D": "Wearing clothes has no effect on purity."
+ },
+ "irs-125": {
+  "why": "Maghrib, the sunset prayer, is the only obligatory daily prayer of three rak'at.",
+  "A": "Two rak'at is Fajr.",
+  "B": "Four rak'at is Zuhr, Asr or Isha.",
+  "C": "No obligatory daily prayer has one rak'ah."
+ },
+ "irs-126": {
+  "why": "Fajr, the dawn prayer, has two obligatory rak'at.",
+  "A": "Three rak'at is Maghrib.",
+  "B": "Four rak'at is Zuhr, Asr or Isha.",
+  "D": "No obligatory prayer has six rak'at."
+ },
+ "irs-127": {
+  "why": "Bilal, a freed slave with a strong voice, was chosen by the Prophet (SAW) to give the adhan in Madinah.",
+  "A": "Zayd was the Prophet's (SAW) adopted son, not the mu'adhdhin.",
+  "B": "Abu Hurayrah is known as a narrator of hadith.",
+  "C": "Salman is known for suggesting the trench."
+ },
+ "irs-128": {
+  "why": "Qur'an 5:6 commands washing the face and the hands up to the elbows, wiping the head and washing the feet to the ankles.",
+  "A": "The verse says to the elbows, not the wrists.",
+  "C": "The verse does not say the shoulders.",
+  "D": "The verse says up to the elbows."
+ },
+ "irs-129": {
+  "why": "On Friday the congregational Jumu'ah prayer, with its sermon, is prayed at the time of Zuhr and replaces it (Qur'an 62:9).",
+  "A": "Fajr is prayed as usual on Friday.",
+  "B": "Asr is prayed as usual on Friday.",
+  "C": "Isha is prayed as usual on Friday."
+ },
+ "irs-130": {
+  "why": "Qur'an 2:144 commands the Prophet (SAW) to turn his face towards al-Masjid al-Haram.",
+  "A": "Quba is a mosque near Madinah, not the Qiblah.",
+  "B": "Arafah is a place of Hajj, not the Qiblah.",
+  "C": "The Prophet's (SAW) mosque is in Madinah, not the Qiblah."
+ },
+ "irs-131": {
+  "why": "Qur'an 4:101 permits shortening prayers when travelling, and this is called qasr.",
+  "A": "Jam' is combining two prayers in one time.",
+  "B": "Qada' is making up a missed prayer.",
+  "D": "Witr is an odd-numbered night prayer."
+ },
+ "irs-132": {
+  "why": "The funeral prayer is offered standing, with four takbirs and no bowing or prostration.",
+  "B": "It is not prayed in rak'at with bowing.",
+  "C": "It contains four takbirs.",
+  "D": "Every prayer requires an intention."
+ },
+ "irs-133": {
+  "why": "The Prophet (SAW) went out to pray Salat al-Istisqa' when rain was withheld (al-Bukhari and Muslim).",
+  "A": "There is no special prayer by this name for battle.",
+  "B": "That is a supplication, not Istisqa'.",
+  "D": "Prayer for guidance in a choice is Salat al-Istikharah."
+ },
+ "irs-134": {
+  "why": "When the sun was eclipsed in his time, the Prophet (SAW) led a special prayer and said the sun and moon are signs of Allah (al-Bukhari and Muslim).",
+  "B": "Salat al-Duha is a voluntary forenoon prayer.",
+  "C": "Tarawih is prayed at night in Ramadan.",
+  "D": "Salat al-Khawf is the prayer in time of danger."
+ },
+ "irs-135": {
+  "why": "Sujud al-Sahw, the prostration of forgetfulness, was taught by the Prophet (SAW) for errors in Salah.",
+  "B": "Sujud al-Tilawah is made when reciting certain verses.",
+  "C": "Sujud al-Shukr is a prostration of thanks.",
+  "D": "Witr is a night prayer."
+ },
+ "irs-136": {
+  "why": "Zakah comes from a root meaning to purify and to grow; giving it purifies wealth and the soul (Qur'an 9:103).",
+  "A": "Fasting is sawm.",
+  "B": "Pilgrimage is Hajj.",
+  "D": "Prayer is Salah."
+ },
+ "irs-137": {
+  "why": "The nisab of gold is 20 dinars (mithqal), about 85 grams, and that of silver is 200 dirhams.",
+  "B": "5 dinars is below the nisab.",
+  "C": "200 is the number of dirhams for the nisab of silver.",
+  "D": "40 is not the nisab of gold."
+ },
+ "irs-138": {
+  "why": "Zakah on gold, silver and cash is one fortieth, that is 2.5 percent of the wealth.",
+  "A": "10 percent is a rate for crops watered by rain.",
+  "C": "5 percent is a rate for irrigated crops.",
+  "D": "20 percent (one fifth) is the rate on buried treasure (rikaz)."
+ },
+ "irs-139": {
+  "why": "Zakah on money and trade goods becomes due only after the nisab has been held for a full lunar year (hawl).",
+  "B": "The minimum amount is the nisab.",
+  "C": "The collector is called amil.",
+  "D": "A gift is sadaqah or hibah."
+ },
+ "irs-140": {
+  "why": "Qur'an 9:60 names the poor, the needy, the collectors, those whose hearts are to be reconciled, slaves, debtors, the cause of Allah and the wayfarer.",
+  "A": "al-Baqarah commands Zakah but does not give the list of eight.",
+  "B": "al-Ma'idah does not contain this list.",
+  "C": "Yasin does not contain this list."
+ },
+ "irs-141": {
+  "why": "al-Gharimin, people burdened with debt they cannot pay, are one of the eight categories in Qur'an 9:60.",
+  "A": "The wealthy are not among the recipients.",
+  "B": "Road building is not one of the named categories.",
+  "D": "The wayfarer (ibn al-sabil) is one stranded on a journey, not a holiday maker."
+ },
+ "irs-142": {
+  "why": "Ibn Umar reported that the Prophet (SAW) ordered Zakat al-Fitr to be given before people went out to the Eid prayer (al-Bukhari and Muslim).",
+  "B": "It is linked to the end of Ramadan.",
+  "C": "Arafah is in Dhul Hijjah.",
+  "D": "It is due every year at the end of Ramadan."
+ },
+ "irs-143": {
+  "why": "Ibn Umar reported that the Prophet (SAW) prescribed one sa' of dates or barley for every Muslim (al-Bukhari and Muslim).",
+  "A": "One tenth is a rate on crops.",
+  "C": "2.5 percent is Zakah on wealth.",
+  "D": "One sheep is the Zakah on the first 40 sheep, not Zakat al-Fitr."
+ },
+ "irs-144": {
+  "why": "The command of Qur'an 2:183 was revealed in Madinah in the second year of the Hijrah.",
+  "A": "In the first years in Makkah the focus was belief.",
+  "B": "Makkah was conquered in 8 AH, long after fasting was prescribed.",
+  "D": "Fasting was prescribed many years before he died."
+ },
+ "irs-145": {
+  "why": "Qur'an 2:183 ends with \"so that you may become righteous (la'allakum tattaqun)\".",
+  "A": "Health may benefit, but the verse gives taqwa as the aim.",
+  "B": "Saving money is not the aim stated.",
+  "C": "Fasting does not excuse a person from work."
+ },
+ "irs-146": {
+  "why": "The Prophet (SAW) said: \"Take suhur, for in suhur there is blessing\" (al-Bukhari and Muslim).",
+  "A": "Iftar is the meal that breaks the fast at sunset.",
+  "B": "Walimah is the wedding feast.",
+  "C": "Aqiqah is the sacrifice for a newborn."
+ },
+ "irs-147": {
+  "why": "Deliberate eating or drinking during daylight breaks the fast. The Prophet (SAW) said one who eats out of forgetfulness should complete his fast (al-Bukhari and Muslim).",
+  "B": "The hadith says Allah fed him, so his fast continues.",
+  "C": "Bathing does not break the fast.",
+  "D": "Swallowing saliva does not break the fast."
+ },
+ "irs-148": {
+  "why": "Qur'an 2:184 says whoever is sick or on a journey should fast an equal number of other days.",
+  "A": "No such fine is mentioned.",
+  "B": "The verse says an equal number of days.",
+  "D": "The verse requires the days to be made up."
+ },
+ "irs-149": {
+  "why": "Qur'an 2:184 mentions a ransom (fidyah) of feeding a poor person for those who can fast only with great hardship, such as the very old.",
+  "A": "That is an expiation for zihar in marriage.",
+  "C": "Zakat al-Mal is the yearly Zakah on wealth.",
+  "D": "Sadaqah Jariyah is continuing charity."
+ },
+ "irs-150": {
+  "why": "A'ishah reported that the Prophet (SAW) used to observe i'tikaf in the last ten days of Ramadan (al-Bukhari and Muslim).",
+  "A": "Tawaf is circling the Ka'bah.",
+  "B": "Sa'y is walking between Safa and Marwah.",
+  "C": "Hijrah is migration."
+ },
+ "irs-151": {
+  "why": "The main rites of Hajj take place from the 8th to the 13th of Dhul Hijjah.",
+  "B": "Ramadan is the month of fasting.",
+  "C": "Muharram is the first month of the Islamic year.",
+  "D": "Sha'ban comes before Ramadan."
+ },
+ "irs-152": {
+  "why": "Qur'an 3:97 says pilgrimage to the House is a duty owed to Allah by people who are able to find a way there.",
+  "A": "al-Nisa does not contain this verse.",
+  "B": "al-Anfal deals mainly with Badr and spoils of war.",
+  "C": "Yasin does not contain this verse."
+ },
+ "irs-153": {
+  "why": "Ihram is entered with intention at the miqat, and certain acts become forbidden until it ends.",
+  "A": "Tawaf is the circling of the Ka'bah.",
+  "B": "Wuquf is the standing at Arafah.",
+  "D": "Ramy is the stoning of the pillars."
+ },
+ "irs-154": {
+  "why": "The Talbiyah is said from entering Ihram, declaring that the pilgrim answers Allah's call.",
+  "A": "Takbir is saying Allahu Akbar.",
+  "B": "Tasbih is saying Subhan Allah.",
+  "C": "Iqamah is the call just before congregational prayer."
+ },
+ "irs-155": {
+  "why": "Each tawaf consists of seven circuits around the Ka'bah, as the Prophet (SAW) did.",
+  "B": "Three is too few.",
+  "C": "Five is not the number of circuits.",
+  "D": "Ten is not the number of circuits."
+ },
+ "irs-156": {
+  "why": "Hajar ran between the two hills searching for water for her son, and Allah brought out Zamzam (Sahih al-Bukhari). Qur'an 2:158 calls Safa and Marwah symbols of Allah.",
+  "A": "The Hijrah was to Madinah and is not commemorated by Sa'y.",
+  "B": "Building the Ka'bah is not what Sa'y recalls.",
+  "D": "Badr has no link with Sa'y."
+ },
+ "irs-157": {
+  "why": "The Prophet (SAW) said \"Hajj is Arafah\" (reported by al-Tirmidhi and others), so missing the wuquf on the 9th means missing Hajj.",
+  "A": "Drinking Zamzam is recommended, not a pillar.",
+  "B": "Visiting Madinah is not part of Hajj.",
+  "C": "Where the animal is bought is not a rite of Hajj."
+ },
+ "irs-158": {
+  "why": "Pilgrims stone the Jamarat at Mina on the Day of Sacrifice and the days of Tashriq.",
+  "A": "Arafah is the place of standing on the 9th.",
+  "B": "Madinah is not a place of Hajj rites.",
+  "D": "Quba is near Madinah."
+ },
+ "irs-159": {
+  "why": "Qur'an 2:198 commands remembering Allah at al-Mash'ar al-Haram, which is at Muzdalifah, after departing from Arafah.",
+  "A": "Ta'if is a town outside the Hajj route.",
+  "B": "Jeddah is a port city, not a station of Hajj.",
+  "C": "Badr is the site of a battle."
+ },
+ "irs-160": {
+  "why": "Qur'an 37:102 to 107 tells how Ibrahim was ready to sacrifice his son and Allah ransomed him with a great sacrifice.",
+  "A": "Eid al-Adha is not linked to his birth.",
+  "C": "The end of Ramadan is marked by Eid al-Fitr.",
+  "D": "Badr is not commemorated by Eid al-Adha."
+ },
+ "irs-161": {
+  "why": "Umrah has no fixed days, while Hajj is performed only on set days in Dhul Hijjah.",
+  "B": "Umrah includes Tawaf.",
+  "C": "Umrah is begun in Ihram.",
+  "D": "Umrah is performed at the Ka'bah in Makkah."
+ },
+ "irs-162": {
+  "why": "The Prophet (SAW) fixed mawaqit such as Dhul Hulayfah for the people of Madinah (al-Bukhari and Muslim).",
+  "A": "A mihrab is the prayer niche in a mosque.",
+  "C": "A minbar is the pulpit.",
+  "D": "A ribat is a fortified post."
+ },
+ "irs-163": {
+  "why": "Zamzam gushed out for Hajar and her infant son Isma'il in the valley of Makkah (Sahih al-Bukhari).",
+  "B": "Musa and Harun are linked with Egypt and Sinai.",
+  "C": "Nuh is linked with the flood.",
+  "D": "Yusuf was thrown into a well in another story."
+ },
+ "irs-164": {
+  "why": "Tawaf al-Ifadah (also called Tawaf al-Ziyarah) is done on or after the Day of Sacrifice and is an essential rite (Qur'an 22:29).",
+  "A": "Tawaf al-Wada' is the farewell tawaf before leaving Makkah.",
+  "C": "Tawaf al-Qudum is the arrival tawaf.",
+  "D": "A nafl tawaf is voluntary."
+ },
+ "irs-165": {
+  "why": "Using perfume is one of the agreed prohibitions of Ihram, along with cutting the hair, hunting and marital relations.",
+  "A": "Drinking water is allowed.",
+  "C": "Recitation is encouraged.",
+  "D": "Du'a is encouraged throughout Hajj."
+ },
+ "irs-166": {
+  "why": "Qur'an 4:4 commands giving women their bridal gifts (saduqat) freely; this is the mahr.",
+  "A": "Walimah is the wedding feast.",
+  "C": "Iddah is the waiting period after divorce or death.",
+  "D": "Nafaqah is maintenance after marriage."
+ },
+ "irs-167": {
+  "why": "The verse adds that if a man fears he cannot be just, he should marry only one.",
+  "A": "No such condition is given.",
+  "B": "No such condition is given.",
+  "D": "No such condition is given."
+ },
+ "irs-168": {
+  "why": "The Maliki school holds that a marriage without the bride's wali is not valid, based on the hadith \"No marriage without a wali\".",
+  "A": "The walimah is a Sunnah, not a condition of validity.",
+  "B": "The mahr may be in any lawful form.",
+  "D": "The contract need not be done in a mosque."
+ },
+ "irs-169": {
+  "why": "Qur'an 2:228 says divorced women shall wait for three quru'.",
+  "B": "That is the iddah of a widow.",
+  "C": "That is the iddah of a pregnant woman.",
+  "D": "No such period is given in the Qur'an."
+ },
+ "irs-170": {
+  "why": "Qur'an 2:234 says widows shall wait four months and ten days.",
+  "A": "Three months is the iddah of a divorced woman who does not menstruate.",
+  "B": "A full year is not the fixed iddah in 2:234.",
+  "D": "Forty days is not the iddah of a widow."
+ },
+ "irs-171": {
+  "why": "Qur'an 65:4 says the term of pregnant women is until they deliver.",
+  "A": "Three months applies to some women who do not menstruate.",
+  "C": "That applies to divorced women who menstruate.",
+  "D": "Two years is the full period of suckling in 2:233."
+ },
+ "irs-172": {
+  "why": "Qur'an 2:229 allows the wife to give something to free herself, and the Prophet (SAW) approved this for the wife of Thabit ibn Qays (Sahih al-Bukhari).",
+  "A": "Zihar is likening the wife to one's mother.",
+  "B": "Li'an is mutual cursing over an accusation of adultery.",
+  "C": "Ila' is an oath to stay away from one's wife."
+ },
+ "irs-173": {
+  "why": "\"Divorce is twice; then either keep her in an acceptable manner or release her with kindness\" (2:229). After a third divorce she is not lawful to him until she marries another (2:230).",
+  "A": "The verse says twice.",
+  "B": "The verse says twice.",
+  "C": "The verse sets a limit."
+ },
+ "irs-174": {
+  "why": "Cousins are not among the women forbidden in Qur'an 4:23, and 33:50 mentions daughters of paternal uncles as lawful.",
+  "B": "Qur'an 4:23 forbids foster sisters.",
+  "C": "Qur'an 4:23 forbids the mothers of one's wives.",
+  "D": "Qur'an 4:23 forbids brothers' daughters."
+ },
+ "irs-175": {
+  "why": "Qur'an 58:2 to 4 condemns zihar, when a man says his wife is like his mother's back, and sets an expiation for it.",
+  "A": "That is ila'.",
+  "B": "That leads to li'an.",
+  "D": "Giving mahr is a duty, not zihar."
+ },
+ "irs-176": {
+  "why": "In li'an each spouse swears four times and then invokes Allah's curse or wrath, and they are separated.",
+  "B": "Khul' is divorce at the wife's request.",
+  "C": "Zihar is likening the wife to one's mother.",
+  "D": "Raj'ah is taking back a wife during iddah."
+ },
+ "irs-177": {
+  "why": "The Prophet (SAW) told Abd al-Rahman ibn Awf to hold a walimah even if with one sheep (al-Bukhari and Muslim).",
+  "A": "Aqiqah is for a newborn child.",
+  "C": "Udhiyah is the Eid al-Adha sacrifice.",
+  "D": "Iftar is breaking the fast."
+ },
+ "irs-178": {
+  "why": "Qur'an 5:5 makes lawful chaste women of those given the Book before you, that is Jews and Christians.",
+  "A": "Qur'an 2:221 forbids marrying idolatresses until they believe.",
+  "B": "The permission is limited to the People of the Book.",
+  "C": "They are not included in the permission."
+ },
+ "irs-179": {
+  "why": "Qur'an 17:23 says: do not say to them \"uff\", nor repel them, but speak to them a noble word.",
+  "B": "Greeting parents is good, not forbidden.",
+  "C": "Thanking parents is encouraged.",
+  "D": "Praying for parents is commanded in 17:24."
+ },
+ "irs-180": {
+  "why": "Qur'an 2:233 says mothers may suckle their children for two whole years for whoever wishes to complete it.",
+  "A": "Six months is too short.",
+  "C": "The verse says two years.",
+  "D": "The verse says two years."
+ },
+ "irs-181": {
+  "why": "Ilm al-Fara'id (also called mirath) deals with the shares fixed for heirs in the Qur'an and Sunnah.",
+  "A": "Tajwid concerns recitation of the Qur'an.",
+  "B": "Kalam is theology.",
+  "D": "Hadith science deals with reports of the Prophet (SAW)."
+ },
+ "irs-182": {
+  "why": "Qur'an 4:11, 4:12 and 4:176 in Surah al-Nisa set out the main shares of heirs.",
+  "A": "al-Baqarah mentions bequest but not the detailed shares.",
+  "C": "al-Anfal deals with the spoils of war.",
+  "D": "al-Nur deals mainly with modesty and family conduct."
+ },
+ "irs-183": {
+  "why": "Qur'an 4:11 says: \"for the male, the like of the portion of two females\".",
+  "A": "The verse gives the son a double share.",
+  "B": "This reverses the ruling of the verse.",
+  "C": "Daughters also inherit with sons."
+ },
+ "irs-184": {
+  "why": "Qur'an 4:12 gives wives one quarter if there is no child, and one eighth if there is a child.",
+  "B": "One quarter is her share when there is no child.",
+  "C": "One half is the husband's share from a childless wife.",
+  "D": "Two thirds is the share of two or more daughters."
+ },
+ "irs-185": {
+  "why": "Qur'an 4:12 gives the husband half of what his wife leaves if she has no child, and a quarter if she has one.",
+  "A": "One quarter is his share when she has a child.",
+  "C": "One eighth is a wife's share when there is a child.",
+  "D": "One sixth is a share of parents in some cases."
+ },
+ "irs-186": {
+  "why": "When Sa'd ibn Abi Waqqas wished to bequeath more, the Prophet (SAW) said \"A third, and a third is much\" (al-Bukhari and Muslim).",
+  "A": "He refused a half.",
+  "B": "He refused a bequest of all the wealth.",
+  "D": "One tenth is not the limit given."
+ },
+ "irs-187": {
+  "why": "This hadith, reported by Abu Dawud and al-Tirmidhi, means heirs take their fixed shares and cannot also receive a bequest without the consent of the other heirs.",
+  "A": "A bequest to a non-heir neighbour is allowed within one third.",
+  "B": "A bequest to a mosque is allowed within one third.",
+  "C": "A non-inheriting relative may receive a bequest."
+ },
+ "irs-188": {
+  "why": "Scholars agree that a killer does not inherit from the person he killed, based on the hadith \"The killer does not inherit\".",
+  "A": "Women inherit, as the Qur'an gives them shares.",
+  "C": "Children inherit regardless of age.",
+  "D": "Distance does not affect inheritance."
+ },
+ "irs-189": {
+  "why": "This statement is in Qur'an 2:275, part of the passage on riba in Surah al-Baqarah.",
+  "B": "al-Fatihah does not mention trade.",
+  "C": "al-Ikhlas is about the Oneness of Allah.",
+  "D": "al-Kawthar is about the abundance given to the Prophet (SAW)."
+ },
+ "irs-190": {
+  "why": "Riba is any unlawful increase, especially interest charged on borrowed money, and it is forbidden (Qur'an 2:275 to 279).",
+  "A": "A gift to the poor is sadaqah.",
+  "B": "Trade profit is permitted.",
+  "D": "That is mirath."
+ },
+ "irs-191": {
+  "why": "The Prophet (SAW) forbade gharar sales, those based on uncertainty or risk (Sahih Muslim).",
+  "B": "Riba is an unlawful increase on loans or exchange.",
+  "C": "Zakah is obligatory charity.",
+  "D": "Mudarabah is a lawful partnership."
+ },
+ "irs-192": {
+  "why": "The Prophet (SAW) said \"No one hoards but a sinner\" (Sahih Muslim). Ihtikar is hoarding to raise prices.",
+  "A": "Mudarabah is a profit sharing partnership.",
+  "C": "Musharakah is a joint venture partnership.",
+  "D": "Waqf is a charitable endowment."
+ },
+ "irs-193": {
+  "why": "In mudarabah the investor provides money and the manager provides work, and profits are shared at an agreed ratio.",
+  "A": "Riba is interest and is forbidden.",
+  "B": "Ihtikar is hoarding.",
+  "C": "Gharar is excessive uncertainty."
+ },
+ "irs-194": {
+  "why": "Qur'an 83:1 to 3 says woe to those who take full measure from others but give less when they measure for them.",
+  "A": "The surah does not open with fasting.",
+  "B": "The surah does not open with Hajj.",
+  "D": "The opening verses are about cheating in measure."
+ },
+ "irs-195": {
+  "why": "Bayt al-Mal held revenue such as Zakah, kharaj and jizyah for public needs, and was organised especially under Umar.",
+  "A": "Bayt al-Hikmah was the Abbasid House of Wisdom in Baghdad.",
+  "B": "Dar al-Arqam was the early meeting place of Muslims in Makkah.",
+  "C": "Dar al-Nadwah was the council house of the Quraysh."
+ },
+ "irs-196": {
+  "why": "Akhlaq is the plural of khuluq, meaning character, and covers good conduct towards Allah and people.",
+  "B": "Inheritance is fara'id.",
+  "C": "That is part of Islamic history.",
+  "D": "That is tajwid."
+ },
+ "irs-197": {
+  "why": "Qur'an 68:4 praises the character of the Prophet (SAW).",
+  "A": "al-Alaq contains the first revelation.",
+  "C": "al-Kahf tells the story of the People of the Cave.",
+  "D": "al-Fil tells of the People of the Elephant."
+ },
+ "irs-198": {
+  "why": "Because of his honesty and trustworthiness, the people of Makkah called him al-Amin, the trustworthy one.",
+  "A": "al-Faruq was the title of Umar.",
+  "B": "al-Siddiq was the title of Abu Bakr.",
+  "D": "Dhu al-Nurayn was the title of Uthman."
+ },
+ "irs-199": {
+  "why": "Qur'an 49:12 asks whether any of you would like to eat the flesh of his dead brother, and says you would hate it.",
+  "A": "The verse does not compare backbiting to wine.",
+  "C": "That comparison is not in the verse.",
+  "D": "That comparison is not in the verse."
+ },
+ "irs-200": {
+  "why": "Hasad is envy, and Surah al-Falaq (113:5) teaches seeking refuge from the evil of the envier when he envies.",
+  "A": "Sabr is patience.",
+  "C": "Shukr is gratitude.",
+  "D": "Haya' is modesty."
+ },
+ "irs-201": {
+  "why": "\"O you who believe, seek help through patience and prayer. Indeed, Allah is with the patient\" (2:153).",
+  "A": "The verse does not mention wealth.",
+  "B": "Pride is condemned in the Qur'an.",
+  "D": "The verse does not mention power."
+ },
+ "irs-202": {
+  "why": "The verse says to investigate, lest you harm a people out of ignorance and then regret what you did.",
+  "B": "Spreading unverified news is what the verse warns against.",
+  "C": "The verse calls for checking, not ignoring.",
+  "D": "The verse does not command punishment."
+ },
+ "irs-203": {
+  "why": "Qur'an 49:11 says let not a people ridicule another people, and do not insult one another with nicknames.",
+  "A": "Greeting is encouraged.",
+  "B": "Trade is permitted.",
+  "C": "Visiting is encouraged."
+ },
+ "irs-204": {
+  "why": "Qur'an 31:18 says Allah does not like everyone who is self-deluded and boastful.",
+  "B": "Generosity is praised in Islam.",
+  "C": "Patience is praised in the same passage (31:17).",
+  "D": "Humility is what the verse encourages."
+ },
+ "irs-205": {
+  "why": "This hadith, reported by al-Bukhari and Muslim, shows how great the rights of the neighbour are.",
+  "A": "The hadith says an heir.",
+  "B": "The hadith says an heir.",
+  "D": "The hadith says an heir."
+ },
+ "irs-206": {
+  "why": "The Prophet (SAW) said faith has many branches, and haya' is a branch of faith.",
+  "A": "Islam praises haya'.",
+  "B": "Haya' is a virtue, not hypocrisy.",
+  "C": "Haya' is required of men and women alike."
+ },
+ "irs-207": {
+  "why": "The verse calls them abomination (rijs) of Satan's handiwork and commands believers to avoid them.",
+  "A": "The verse commands avoiding them entirely.",
+  "B": "They are not acts of worship.",
+  "D": "No such exception is given."
+ },
+ "irs-208": {
+  "why": "Qur'an 17:32 says do not approach zina, for it is an immorality and an evil way.",
+  "A": "Muslims are encouraged to attend the mosque.",
+  "B": "Kindness to parents is commanded in 17:23.",
+  "C": "Qur'an 17:34 forbids approaching the orphan's property, not the orphan."
+ },
+ "irs-209": {
+  "why": "Scholars list stopping the sin, regretting it, resolving not to return and restoring the rights of others. Exposing one's sin publicly is not required.",
+  "A": "Stopping the sin is a condition.",
+  "B": "Regret is a condition.",
+  "C": "Resolve not to return is a condition."
+ },
+ "irs-210": {
+  "why": "The Prophet (SAW) said truthfulness leads to righteousness and righteousness leads to Paradise (al-Bukhari and Muslim).",
+  "B": "Kidhb is lying.",
+  "C": "Ghibah is backbiting.",
+  "D": "Namimah is spreading tales to cause trouble."
+ },
+ "irs-211": {
+  "why": "He was born in Makkah in the Year of the Elephant, around 570 CE, when Abrahah attacked the Ka'bah.",
+  "A": "The Year of Sorrow was when Khadijah and Abu Talib died.",
+  "B": "The Year of Delegations was 9 AH in Madinah.",
+  "C": "The Hijrah took place when he was over fifty."
+ },
+ "irs-212": {
+  "why": "His father Abdullah died before he was born.",
+  "B": "Abu Talib was his uncle who raised him.",
+  "C": "Abd al-Muttalib was his grandfather.",
+  "D": "al-Abbas was his uncle."
+ },
+ "irs-213": {
+  "why": "Aminah died at al-Abwa' on the way back from Madinah when he was about six.",
+  "A": "Halimah was his wet nurse.",
+  "B": "Khadijah was his first wife.",
+  "C": "Fatimah bint Asad was the wife of Abu Talib and mother of Ali."
+ },
+ "irs-214": {
+  "why": "Following Arab custom he was nursed among the Banu Sa'd by Halimah.",
+  "B": "Aminah was his mother.",
+  "C": "Sumayyah was the first martyr of Islam.",
+  "D": "Hafsah was a later wife of the Prophet (SAW)."
+ },
+ "irs-215": {
+  "why": "Abu Talib cared for him from about the age of eight and protected him after prophethood.",
+  "B": "Abu Lahab became an enemy of Islam.",
+  "C": "Hamzah was an uncle who accepted Islam later.",
+  "D": "al-Abbas did not raise him."
+ },
+ "irs-216": {
+  "why": "Impressed by his honesty in her trade, Khadijah proposed and they married when he was 25.",
+  "A": "40 was his age at the first revelation.",
+  "C": "15 is too young.",
+  "D": "53 was his age at the Hijrah."
+ },
+ "irs-217": {
+  "why": "He put the stone on a cloth, let each clan leader hold an edge to lift it, and then placed it with his own hands.",
+  "A": "Lots were not used.",
+  "B": "He involved all the clans.",
+  "D": "Abrahah had died long before."
+ },
+ "irs-218": {
+  "why": "Surah al-Isra' opens: \"Glory be to Him who took His servant by night from al-Masjid al-Haram to al-Masjid al-Aqsa.\"",
+  "A": "2:255 is Ayat al-Kursi.",
+  "B": "96:1 is the first revelation.",
+  "D": "112:1 opens Surah al-Ikhlas."
+ },
+ "irs-219": {
+  "why": "Ali, who lived in the Prophet's (SAW) house, accepted Islam as a boy.",
+  "A": "Abu Bakr was the first free adult man to accept Islam.",
+  "B": "Zayd was the first freed slave to accept Islam.",
+  "C": "Uthman accepted Islam through Abu Bakr as an adult."
+ },
+ "irs-220": {
+  "why": "Sumayyah, mother of Ammar ibn Yasir, was killed by Abu Jahl for refusing to give up Islam.",
+  "A": "Hamzah was martyred later at Uhud.",
+  "C": "Bilal was tortured but survived.",
+  "D": "Khadijah died a natural death in Makkah."
+ },
+ "irs-221": {
+  "why": "The Negus heard Ja'far ibn Abi Talib recite from Surah Maryam and refused to hand the Muslims over to the Quraysh.",
+  "A": "Heraclius was the Byzantine emperor.",
+  "B": "Abrahah attacked the Ka'bah before the Prophet's (SAW) birth.",
+  "D": "Chosroes (Kisra) was the Persian emperor."
+ },
+ "irs-222": {
+  "why": "The Banu Hashim and Banu al-Muttalib were confined in the valley of Abu Talib for about three years.",
+  "A": "Thawr was the hiding place during the Hijrah.",
+  "C": "Ta'if was a town he visited to preach.",
+  "D": "Dar al-Arqam was a meeting house, not the place of the boycott."
+ },
+ "irs-223": {
+  "why": "Losing his wife and his protector in the same year greatly grieved the Prophet (SAW), so it was called the Year of Sorrow.",
+  "A": "Am al-Fil is the Year of the Elephant.",
+  "C": "Am al-Wufud is the Year of Delegations.",
+  "D": "This name is not used for that year."
+ },
+ "irs-224": {
+  "why": "The leaders of Ta'if rejected him and set their youths to throw stones at him until his feet bled.",
+  "A": "They did not accept him at that time.",
+  "B": "They rejected him.",
+  "C": "They drove him out."
+ },
+ "irs-225": {
+  "why": "At al-Aqabah near Mina, men of Yathrib pledged in two successive years to accept Islam and later to protect the Prophet (SAW).",
+  "B": "Bay'at al-Ridwan was at Hudaybiyyah in 6 AH.",
+  "C": "Hilf al-Fudul was a pact for justice made before prophethood.",
+  "D": "Hudaybiyyah was a treaty with the Quraysh."
+ },
+ "irs-226": {
+  "why": "The Hijrah took place in 622 CE, and the Islamic calendar is counted from that year.",
+  "A": "570 CE is about the year of his birth.",
+  "C": "610 CE is about the year of the first revelation.",
+  "D": "632 CE is the year of his death."
+ },
+ "irs-227": {
+  "why": "Qur'an 9:40 mentions \"the second of two, when they were in the cave\" and he told his companion not to grieve. The companion was Abu Bakr.",
+  "A": "Ali stayed behind in the Prophet's (SAW) bed in Makkah.",
+  "C": "Umar made his own Hijrah separately.",
+  "D": "Zayd was not his companion in the cave."
+ },
+ "irs-228": {
+  "why": "He stopped at Quba on the way to Madinah and founded its mosque, which many scholars identify with the mosque founded on piety in Qur'an 9:108.",
+  "A": "Masjid al-Haram is in Makkah around the Ka'bah.",
+  "B": "Masjid al-Aqsa is in Jerusalem.",
+  "C": "Masjid al-Dirar was built by hypocrites."
+ },
+ "irs-229": {
+  "why": "Yathrib became known as Madinat al-Nabi, the City of the Prophet (SAW), after the Hijrah. Qur'an 33:13 uses the old name.",
+  "A": "Ta'if is a separate town south east of Makkah.",
+  "B": "Khaybar was a Jewish oasis north of Madinah.",
+  "D": "Bakkah is a name of Makkah (Qur'an 3:96)."
+ },
+ "irs-230": {
+  "why": "In al-Mu'akhah each emigrant was paired with a helper who shared his home and wealth.",
+  "B": "al-Riddah is apostasy.",
+  "C": "Hudnah means a truce.",
+  "D": "Hijrah is the migration itself."
+ },
+ "irs-231": {
+  "why": "The Sahifat al-Madinah made the groups of Madinah one community for defence, with the Prophet (SAW) as final judge.",
+  "B": "Hudaybiyyah was a treaty with the Quraysh of Makkah.",
+  "C": "The Aqabah pledges were made before the Hijrah.",
+  "D": "The Farewell Sermon was given in 10 AH."
+ },
+ "irs-232": {
+  "why": "Badr was fought in Ramadan 2 AH, and Qur'an 3:123 reminds the believers that Allah helped them at Badr when they were few.",
+  "A": "3 AH is the year of Uhud.",
+  "B": "5 AH is the year of the Trench.",
+  "D": "8 AH is the year of the conquest of Makkah."
+ },
+ "irs-233": {
+  "why": "Hamzah, the Lion of Allah, was killed at Uhud by Wahshi.",
+  "B": "Abu Talib died in Makkah before the Hijrah.",
+  "C": "al-Abbas lived on and was not killed at Uhud.",
+  "D": "Abu Lahab died in Makkah soon after Badr."
+ },
+ "irs-234": {
+  "why": "Salman, from Persia, suggested the trench, a method known in his homeland.",
+  "B": "Abu Bakr did not suggest the trench.",
+  "C": "Khalid was still fighting for the Quraysh at that time.",
+  "D": "Abu Sufyan led the attacking Confederates."
+ },
+ "irs-235": {
+  "why": "In 6 AH the Muslims set out for Umrah and agreed a ten year truce with the Quraysh at Hudaybiyyah. Surah al-Fath refers to it as a clear victory.",
+  "A": "2 AH is the year of Badr.",
+  "B": "8 AH is the year of the conquest of Makkah.",
+  "C": "10 AH is the year of the Farewell Pilgrimage."
+ },
+ "irs-236": {
+  "why": "After the Quraysh broke the Treaty of Hudaybiyyah, the Prophet (SAW) entered Makkah peacefully in Ramadan 8 AH and cleared the Ka'bah of idols.",
+  "A": "6 AH is the year of Hudaybiyyah.",
+  "B": "4 AH is too early.",
+  "C": "11 AH is the year of his death."
+ },
+ "irs-237": {
+  "why": "The Prophet (SAW) led a large army north to Tabuk against the Byzantines, and the hypocrites who stayed behind are criticised in Surah al-Tawbah.",
+  "A": "The Persians were not the target of Tabuk.",
+  "B": "Makkah had already been conquered.",
+  "D": "Abyssinia had protected the Muslims."
+ },
+ "irs-238": {
+  "why": "During the Farewell Pilgrimage in 10 AH he addressed the pilgrims at Arafah on the sanctity of life, property and honour.",
+  "A": "Quba is near Madinah.",
+  "C": "Badr is a battlefield.",
+  "D": "Uhud is a mountain near Madinah."
+ },
+ "irs-239": {
+  "why": "He died in Rabi' al-Awwal 11 AH (632 CE) and was buried in the room of A'ishah.",
+  "A": "9 AH is the Year of Delegations.",
+  "B": "10 AH is the year of the Farewell Pilgrimage.",
+  "D": "13 AH is the year Abu Bakr died."
+ },
+ "irs-240": {
+  "why": "In 9 AH (Am al-Wufud) delegations came to Madinah from across Arabia to accept Islam.",
+  "A": "That is the year of the Prophet's (SAW) birth.",
+  "C": "That is the year Khadijah and Abu Talib died.",
+  "D": "The Trench was in 5 AH."
+ },
+ "irs-241": {
+  "why": "After the Prophet's (SAW) death the Muhajirun and Ansar met at the hall of Banu Sa'idah, where Umar pledged allegiance to Abu Bakr and others followed.",
+  "A": "Dar al-Nadwah was the council house of the pre-Islamic Quraysh.",
+  "B": "Arafah is a place of Hajj.",
+  "D": "Dar al-Arqam was the early meeting place in Makkah."
+ },
+ "irs-242": {
+  "why": "Abu Bakr insisted that Zakah be paid as in the Prophet's (SAW) time and fought the apostates and false prophets.",
+  "A": "The Crusades were centuries later.",
+  "B": "The Battle of the Camel was in Ali's caliphate.",
+  "C": "Siffin was fought between Ali and Mu'awiyah."
+ },
+ "irs-243": {
+  "why": "Abu Bakr was called al-Siddiq, the truthful, because he at once believed the Prophet's (SAW) account of the Night Journey.",
+  "A": "al-Faruq was the title of Umar.",
+  "B": "Dhu al-Nurayn was the title of Uthman.",
+  "C": "Asad Allah (Lion of Allah) was a title of Hamzah."
+ },
+ "irs-244": {
+  "why": "Umar was called al-Faruq because of his firmness in separating truth from falsehood.",
+  "A": "Abu Bakr was called al-Siddiq.",
+  "B": "Uthman was called Dhu al-Nurayn.",
+  "D": "Ali was known by other titles such as Abu Turab."
+ },
+ "irs-245": {
+  "why": "Umar, on consultation with the Companions, fixed the Hijrah as the starting point of the Muslim calendar.",
+  "B": "Abu Bakr did not introduce the calendar.",
+  "C": "Uthman is known for the standard copies of the Qur'an.",
+  "D": "Ali is reported to have suggested the Hijrah as the start, but it was Umar who introduced it as caliph."
+ },
+ "irs-246": {
+  "why": "The people of Jerusalem asked that the caliph himself come, and Umar went and granted them a treaty of safety.",
+  "A": "Jerusalem had not been taken in Abu Bakr's time.",
+  "B": "Jerusalem was taken before Uthman became caliph.",
+  "C": "Jerusalem was taken before Ali became caliph."
+ },
+ "irs-247": {
+  "why": "Abu Lu'lu'ah Fayruz stabbed Umar at the dawn prayer in Madinah in 23 AH.",
+  "B": "Ibn Muljam killed Ali.",
+  "C": "Wahshi killed Hamzah at Uhud.",
+  "D": "Abu Jahl died at Badr."
+ },
+ "irs-248": {
+  "why": "Umar named a shura of six: Uthman, Ali, Talhah, al-Zubayr, Abd al-Rahman ibn Awf and Sa'd ibn Abi Waqqas.",
+  "A": "The council was larger than two.",
+  "B": "Ten is the number of those promised Paradise, not the council.",
+  "C": "The choice was given to a small council."
+ },
+ "irs-249": {
+  "why": "Uthman married Ruqayyah, and after her death, Umm Kulthum, so he was called the possessor of the two lights.",
+  "A": "He sent several copies, and that is not the reason for the title.",
+  "C": "The title has nothing to do with battles.",
+  "D": "The title is not about mosques."
+ },
+ "irs-250": {
+  "why": "Rebels from Egypt, Kufah and Basrah besieged Uthman's house and killed him in 35 AH.",
+  "A": "Siffin was fought after his death.",
+  "C": "That was how Umar was killed.",
+  "D": "He was not killed in battle."
+ },
+ "irs-251": {
+  "why": "Ali made Kufah in Iraq his capital, where he had strong support.",
+  "B": "Damascus was the seat of Mu'awiyah.",
+  "C": "Baghdad was founded later by the Abbasids.",
+  "D": "Makkah was never his capital."
+ },
+ "irs-252": {
+  "why": "The battle near Basrah in 36 AH took its name from the camel on which A'ishah rode.",
+  "A": "Ali fought Mu'awiyah at Siffin.",
+  "C": "The Byzantines were not involved.",
+  "D": "Ali fought the Kharijites at Nahrawan."
+ },
+ "irs-253": {
+  "why": "At Siffin in 37 AH Mu'awiyah's army raised copies of the Qur'an on spears and the matter was put to arbitration.",
+  "A": "The Battle of the Camel was against A'ishah's party.",
+  "C": "Yamamah was fought under Abu Bakr.",
+  "D": "Qadisiyyah was fought against the Persians under Umar."
+ },
+ "irs-254": {
+  "why": "The Khawarij rejected arbitration, saying \"judgement belongs to Allah alone\", and later fought Ali at Nahrawan.",
+  "A": "The Ansar were the Muslims of Madinah who helped the Prophet (SAW).",
+  "B": "The Muhajirun were the emigrants from Makkah.",
+  "D": "The Murji'ah were a later theological group."
+ },
+ "irs-255": {
+  "why": "Ibn Muljam, a Kharijite, struck Ali in the mosque of Kufah in 40 AH.",
+  "A": "Abu Lu'lu'ah killed Umar.",
+  "B": "Mu'awiyah did not kill Ali.",
+  "D": "Khalid died in Umar's caliphate."
+ },
+ "irs-256": {
+  "why": "North African Muslim traders and scholars crossing the Sahara brought Islam to the kingdoms of the Western Sudan.",
+  "A": "Islam arrived centuries before British rule.",
+  "B": "The Portuguese came by sea long after Islam arrived and were not Muslims.",
+  "C": "Missionaries spread Christianity, not Islam."
+ },
+ "irs-257": {
+  "why": "Mai Umme (Humme) Jilmi accepted Islam in the 11th century through the scholar Muhammad ibn Mani.",
+  "B": "Mansa Musa was a ruler of Mali.",
+  "C": "Askia Muhammad was a ruler of Songhai.",
+  "D": "Muhammad Rumfa was a ruler of Kano."
+ },
+ "irs-258": {
+  "why": "Mansa Musa travelled through Cairo with great wealth in gold and brought back scholars and architects.",
+  "B": "Sunni Ali was a Songhai ruler.",
+  "C": "Idris Alooma was a ruler of Borno.",
+  "D": "Usman dan Fodio was a 19th century reformer."
+ },
+ "irs-259": {
+  "why": "Askia Muhammad (Askia the Great) strengthened Islam in Songhai and wrote questions to al-Maghili on governing by Islamic law.",
+  "A": "Sunni Ali was known as a harsh ruler and not for these consultations.",
+  "B": "Mansa Musa ruled Mali, not Songhai.",
+  "D": "Umme Jilmi ruled Kanem."
+ },
+ "irs-260": {
+  "why": "al-Maghili visited Kano in the late 15th century and wrote for Rumfa on the obligations of princes.",
+  "A": "Ibn Battutah was a traveller who wrote of Mali.",
+  "C": "Ibn Khaldun was a historian in North Africa.",
+  "D": "al-Kanemi was a 19th century leader in Borno."
+ },
+ "irs-261": {
+  "why": "The Kano Chronicle records that Wangarawa traders and scholars from Mali came to Kano in the reign of Ali Yaji in the 14th century.",
+  "A": "Egypt is not the homeland of the Wangarawa.",
+  "B": "Oyo is a Yoruba kingdom.",
+  "C": "Benin is not the homeland of the Wangarawa."
+ },
+ "irs-262": {
+  "why": "Usman dan Fodio, a Fulani scholar, led the jihad and founded the Sokoto Caliphate.",
+  "A": "al-Kanemi defended Borno against the jihadists.",
+  "B": "Mansa Musa ruled Mali in the 14th century.",
+  "D": "Askia Muhammad ruled Songhai in the 16th century."
+ },
+ "irs-263": {
+  "why": "After his hijrah from Degel to Gudu, the Shehu's followers began the jihad against Gobir in 1804.",
+  "A": "1704 is a century too early.",
+  "B": "By 1850 the caliphate was already established.",
+  "D": "1903 is the year the British conquered Sokoto."
+ },
+ "irs-264": {
+  "why": "Yunfa, once a pupil of the Shehu, turned against him, and this conflict began the jihad.",
+  "A": "Rumfa ruled Kano in the 15th century.",
+  "C": "Ali Yaji ruled Kano in the 14th century.",
+  "D": "Idris Alooma ruled Borno in the 16th century."
+ },
+ "irs-265": {
+  "why": "Nana Asma'u wrote many poems and organised the education of women through the Yan Taru movement.",
+  "B": "Amina was a warrior queen of Zazzau.",
+  "C": "Sumayyah was the first martyr of Islam.",
+  "D": "Moremi is a heroine of Ile-Ife tradition."
+ },
+ "irs-266": {
+  "why": "Muhammad Bello governed the eastern part from Sokoto, while Abdullahi, the Shehu's brother, governed from Gwandu.",
+  "B": "Abdullahi was the Shehu's brother, based at Gwandu.",
+  "C": "Yunfa was the king of Gobir.",
+  "D": "Sir Ahmadu Bello was a 20th century premier of Northern Nigeria."
+ },
+ "irs-267": {
+  "why": "The Shehu was a member of the Qadiriyyah order, named after Abd al-Qadir al-Jilani.",
+  "A": "The Tijaniyyah was spread in West Africa later, notably by al-Hajj Umar Tall.",
+  "B": "The Ahmadiyyah movement began in India in the late 19th century.",
+  "C": "The Mevlevi order is associated with Turkey."
+ },
+ "irs-268": {
+  "why": "al-Kanemi argued that Borno was already a Muslim land and that the jihad against it was not justified.",
+  "A": "Umme Jilmi lived in the 11th century.",
+  "B": "Nana Asma'u was the Shehu's daughter.",
+  "C": "Rumfa ruled Kano in the 15th century."
+ },
+ "irs-269": {
+  "why": "The Sardauna supported the founding of JNI to unite Muslims in Northern Nigeria and promote Islam.",
+  "A": "Azikiwe was the first President of Nigeria and not a founder of JNI.",
+  "B": "Awolowo was the premier of the Western Region.",
+  "D": "Macaulay was an early nationalist in Lagos."
+ },
+ "irs-270": {
+  "why": "Timbuktu, with its Sankore mosque, was a great centre of scholarship in the Mali and Songhai empires.",
+  "A": "Kano had its own scholars but Sankore is not there.",
+  "C": "Ile-Ife is a Yoruba city.",
+  "D": "Kukawa was a capital of Borno in the 19th century."
+ }
+}

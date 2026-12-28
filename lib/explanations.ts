@@ -17,6 +17,7 @@ const FILES: Partial<Record<Subject, () => Promise<{ default: Table }>>> = {
   economics: () => import('@/data/explanations/economics.json'),
   commerce: () => import('@/data/explanations/commerce.json'),
   crs: () => import('@/data/explanations/crs.json'),
+  irs: () => import('@/data/explanations/irs.json'),
   civic_education: () => import('@/data/explanations/civic_education.json'),
   government: () => import('@/data/explanations/government.json'),
   geography: () => import('@/data/explanations/geography.json'),
@@ -25,7 +26,7 @@ const FILES: Partial<Record<Subject, () => Promise<{ default: Table }>>> = {
 }
 
 /** Question ids start with their subject's prefix: bio-001, chem-001, cs-001, eng-001, math-001, phy-001. */
-const PREFIX: Record<string, Subject> = { bio: 'biology', chem: 'chemistry', cs: 'computer_studies', eng: 'english', math: 'mathematics', phy: 'physics', eco: 'economics', gov: 'government', lit: 'literature', com: 'commerce', acc: 'accounting', geo: 'geography', crs: 'crs', civ: 'civic_education' }
+const PREFIX: Record<string, Subject> = { bio: 'biology', chem: 'chemistry', cs: 'computer_studies', eng: 'english', math: 'mathematics', phy: 'physics', eco: 'economics', gov: 'government', lit: 'literature', com: 'commerce', acc: 'accounting', geo: 'geography', crs: 'crs', irs: 'irs', civ: 'civic_education' }
 
 export function subjectOfId(id: string): Subject | undefined {
   return PREFIX[id.slice(0, id.indexOf('-'))]

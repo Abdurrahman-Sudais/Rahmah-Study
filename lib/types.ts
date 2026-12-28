@@ -1,6 +1,6 @@
 export const SUBJECTS = [
   'mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies',
-  'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education',
+  'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'irs', 'civic_education',
 ] as const
 /** The original six: shown on Home until a student picks their own subjects. */
 export const CORE_SUBJECTS = ['mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies'] as const
@@ -53,6 +53,7 @@ export const SUBJECT_LABEL: Record<TestSubject, string> = {
   accounting: 'Accounting',
   geography: 'Geography',
   crs: 'CRS',
+  irs: 'IRS',
   civic_education: 'Civic Education',
   mix: 'UTME mix',
 }
@@ -70,6 +71,7 @@ export const SUBJECT_ABBREV: Record<Subject, string> = {
   accounting: 'Ac',
   geography: 'Ge',
   crs: 'Cr',
+  irs: 'Ir',
   civic_education: 'Cv',
 }
 

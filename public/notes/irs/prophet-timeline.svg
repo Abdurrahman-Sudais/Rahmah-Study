@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="520" fill="#ffffff"/>
+  <text x="320" y="30" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Main events in the Prophet's life (dates CE, approximate)</text>
+  <!-- Makkah band -->
+  <rect x="20" y="48" width="600" height="282" rx="10" fill="#e6f4ec"/>
+  <text x="604" y="72" font-size="16" font-weight="bold" fill="#0f7a4a" text-anchor="end">MAKKAH</text>
+  <!-- Madinah band -->
+  <rect x="20" y="338" width="600" height="170" rx="10" fill="#dbeafe"/>
+  <text x="604" y="362" font-size="16" font-weight="bold" fill="#2563eb" text-anchor="end">MADINAH</text>
+  <path d="M120 62 V494" stroke="#1f2937" stroke-width="3" fill="none"/>
+  <g fill="#1f2937">
+    <circle cx="120" cy="74" r="6"/><circle cx="120" cy="104" r="6"/><circle cx="120" cy="134" r="6"/>
+    <circle cx="120" cy="164" r="6"/><circle cx="120" cy="194" r="6"/><circle cx="120" cy="224" r="6"/>
+    <circle cx="120" cy="254" r="6"/><circle cx="120" cy="284" r="6"/><circle cx="120" cy="314" r="6"/>
+    <circle cx="120" cy="374" r="6"/><circle cx="120" cy="404" r="6"/><circle cx="120" cy="434" r="6"/>
+    <circle cx="120" cy="464" r="6"/><circle cx="120" cy="490" r="6"/>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#1f2937" text-anchor="end">
+    <text x="104" y="80">570</text>
+    <text x="104" y="110">576</text>
+    <text x="104" y="140">595</text>
+    <text x="104" y="170">605</text>
+    <text x="104" y="200">610</text>
+    <text x="104" y="230">615</text>
+    <text x="104" y="260">619</text>
+    <text x="104" y="290">621</text>
+    <text x="104" y="320">622</text>
+    <text x="104" y="380">624</text>
+    <text x="104" y="410">625</text>
+    <text x="104" y="440">627/628</text>
+    <text x="104" y="470">630</text>
+    <text x="104" y="496">632</text>
+  </g>
+  <g font-size="16" fill="#1f2937">
+    <text x="136" y="80">Birth in the Year of the Elephant</text>
+    <text x="136" y="110">Mother Aminah dies (he is about 6)</text>
+    <text x="136" y="140">Marries Khadijah (he is 25)</text>
+    <text x="136" y="170">Settles the Black Stone dispute (about 35)</text>
+    <text x="136" y="200" font-weight="bold">First revelation in Cave Hira (40)</text>
+    <text x="136" y="230">Migration to Abyssinia</text>
+    <text x="136" y="260">Year of Sorrow; journey to Ta'if</text>
+    <text x="136" y="290">First Pledge of Aqabah</text>
+    <text x="136" y="320" font-weight="bold">Hijrah to Madinah (1 AH)</text>
+    <text x="136" y="380">Battle of Badr (2 AH)</text>
+    <text x="136" y="410">Battle of Uhud (3 AH)</text>
+    <text x="136" y="440">Trench (5 AH); Hudaybiyyah (6 AH)</text>
+    <text x="136" y="470">Conquest of Makkah (8 AH)</text>
+    <text x="136" y="496" font-weight="bold">Farewell Hajj (10 AH); death (11 AH)</text>
+  </g>
+</svg>

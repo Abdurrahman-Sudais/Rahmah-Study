@@ -7,7 +7,7 @@ import { percent } from '@/lib/scoring'
 /** Every subject the shared database allows (see supabase/migrations), in display order. */
 export const ADMIN_SUBJECTS = [
   'mathematics', 'english', 'biology', 'physics', 'chemistry', 'computer_studies',
-  'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'civic_education',
+  'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'irs', 'civic_education',
 ] as const
 
 const LABEL: Record<string, string> = {
@@ -24,6 +24,7 @@ const LABEL: Record<string, string> = {
   accounting: 'Accounting',
   geography: 'Geography',
   crs: 'CRS',
+  irs: 'IRS',
   civic_education: 'Civic Education',
 }
 const UTME_FOUR = ['english', 'biology', 'physics', 'chemistry']

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="470" fill="#ffffff"/>
+  <!-- sea -->
+  <path d="M20 20 H620 V70 C560 92 520 70 470 88 C420 104 380 80 330 96 C280 110 230 76 180 84 C130 92 90 70 20 92 Z" fill="#dbeafe"/>
+  <text x="330" y="50" font-size="16" fill="#2563eb" text-anchor="middle">Mediterranean Sea</text>
+  <!-- desert band -->
+  <rect x="20" y="160" width="600" height="120" fill="#fef3c7"/>
+  <text x="240" y="186" font-size="17" font-weight="bold" fill="#b7791f" text-anchor="middle">SAHARA DESERT</text>
+  <!-- savanna band -->
+  <rect x="20" y="280" width="600" height="170" fill="#e6f4ec"/>
+  <text x="610" y="304" font-size="16" font-weight="bold" fill="#0f7a4a" text-anchor="end">Sahel and savanna</text>
+  <!-- river Niger -->
+  <path d="M60 440 C90 380 120 320 160 300 C190 288 220 300 240 320 C262 345 270 390 285 445" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <text x="250" y="420" font-size="15" fill="#2563eb" text-anchor="end">R. Niger</text>
+  <!-- lake chad -->
+  <ellipse cx="420" cy="372" rx="22" ry="15" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="450" y="398" font-size="15" fill="#2563eb">Lake Chad</text>
+  <!-- routes -->
+  <g stroke="#c0392b" stroke-width="2.5" stroke-dasharray="8 6" fill="none">
+    <path d="M120 118 L72 322"/>
+    <path d="M120 118 L160 296"/>
+    <path d="M350 104 L332 362"/>
+    <path d="M350 104 L424 340"/>
+    <path d="M560 132 L430 336"/>
+  </g>
+  <!-- towns north -->
+  <g fill="#1f2937">
+    <circle cx="120" cy="118" r="6"/><circle cx="350" cy="104" r="6"/><circle cx="560" cy="132" r="6"/>
+    <circle cx="72" cy="326" r="6"/><circle cx="160" cy="300" r="6"/><circle cx="240" cy="320" r="6"/>
+    <circle cx="332" cy="366" r="6"/><circle cx="426" cy="342" r="6"/>
+  </g>
+  <g font-size="16" fill="#1f2937" font-weight="bold">
+    <text x="132" y="124">Sijilmasa</text>
+    <text x="362" y="124">Tripoli</text>
+    <text x="548" y="128" text-anchor="end">Cairo</text>
+    <text x="30" y="352">Kumbi Saleh</text>
+    <text x="140" y="276">Timbuktu</text>
+    <text x="252" y="316">Gao</text>
+    <text x="300" y="394">Kano</text>
+    <text x="440" y="336">Kanem-Borno</text>
+  </g>
+  <!-- goods -->
+  <g font-size="15" fill="#1f2937">
+    <text x="243" y="226" text-anchor="middle">Salt and books south</text>
+    <text x="243" y="248" text-anchor="middle">Gold and kola north</text>
+  </g>
+  <!-- legend -->
+  <path d="M480 436 H520" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="8 6" fill="none"/>
+  <text x="528" y="441" font-size="15" fill="#1f2937">trade route</text>
+  <text x="610" y="40" font-size="15" fill="#6b7280" text-anchor="end">sketch, not to scale</text>
+</svg>

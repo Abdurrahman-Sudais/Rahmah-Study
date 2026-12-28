@@ -2,6 +2,7 @@
 // results wait in a queue until the server can save them (it re-marks them with its own key).
 import { scoreAttempt } from './scoring'
 import { selectQuestions, type Rng } from './selection'
+import { groupByPassage } from './passage-order'
 import { orderSubjects, SUBJECTS, type Choice, type Explanation, type PublicQuestion, type Subject, type TestSubject } from './types'
 
 export interface BankQuestion extends PublicQuestion {
@@ -154,8 +155,10 @@ export function bankCounts(bank: Bank | null): Record<Subject, number> {
 export function buildOfflineTest(bank: Bank, opts: { subjects: readonly Subject[]; count: number; shuffle: boolean; rng?: Rng }) {
   const subjects = orderSubjects(opts.subjects)
   const byId = new Map(bank.questions.map((q) => [q.id, q]))
-  const ids = selectQuestions(bank.questions, { subjects, count: opts.count, shuffle: opts.shuffle, rng: opts.rng })
-  if (!ids.length) return null
+  const picked = selectQuestions(bank.questions, { subjects, count: opts.count, shuffle: opts.shuffle, rng: opts.rng })
+  if (!picked.length) return null
+  // Same as the server: a passage's questions sit together.
+  const ids = groupByPassage(picked, (id) => byId.get(id)?.passage?.id, (a, b) => a.localeCompare(b, 'en', { numeric: true }))
   const questions: PublicQuestion[] = ids.map((id) => {
     const { answer: _answer, explanation: _explanation, ...q } = byId.get(id)!
     return q

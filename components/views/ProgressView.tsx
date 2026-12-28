@@ -10,6 +10,7 @@ import { STUDY_TZ, visibleStreak } from '@/lib/streak'
 import { attemptLabel, SUBJECT_LABEL } from '@/lib/types'
 import { cx } from '@/lib/cx'
 import { WeakTopics } from '@/components/WeakTopics'
+import { MistakesCard } from '@/components/home/MistakesCard'
 import type { TopicScore } from '@/lib/topics'
 
 export interface ProgressViewProps {
@@ -19,10 +20,12 @@ export interface ProgressViewProps {
   today: string
   month: string
   weakTopics?: TopicScore[]
+  /** Questions she last got wrong or skipped. */
+  mistakes?: number
 }
 
 /** 06 Rahmah's Progress (no Figma frame yet — designed from the system). */
-export function ProgressView({ name, attempts, streakState, today, month, weakTopics = [] }: ProgressViewProps) {
+export function ProgressView({ name, attempts, streakState, today, month, weakTopics = [], mistakes = 0 }: ProgressViewProps) {
   const avgs = subjectAverages(subjectRows(attempts))
   const weakest = weakestSubject(avgs)
   const totals = attempts.reduce((acc, a) => ({ c: acc.c + a.correct, t: acc.t + a.total }), { c: 0, t: 0 })
@@ -74,6 +77,7 @@ export function ProgressView({ name, attempts, streakState, today, month, weakTo
               </section>
             )}
             <WeakTopics topics={weakTopics} />
+            <MistakesCard count={mistakes} />
             <Card className="flex flex-col gap-4" aria-labelledby="avg-title">
               <h2 id="avg-title" className="text-h3">
                 Average score per subject

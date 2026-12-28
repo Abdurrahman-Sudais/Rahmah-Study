@@ -12,7 +12,8 @@ import { SetupForm } from '@/app/(app)/practice/SetupForm'
 import { PreviewTest } from './PreviewTest'
 import { NOVEL, StudyHome, SubjectNotes, TopicNotes, subjectShelf } from '@/components/study/StudyViews'
 import { getNotes, getNovelNotes } from '@/lib/notes'
-import { diagramReviewFixture, diagramTestFixture, PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, mockTestFixture, TODAY } from '../fixtures'
+import { diagramReviewFixture, diagramTestFixture, PREVIEW_COUNTS, attemptsFixture, bestFixture, resultsFixture, reviewFixture, testFixture, mockTestFixture, passageTestFixture, TODAY } from '../fixtures'
+import { SharePreview } from './SharePreview'
 import { lastSevenDays } from '@/lib/streak'
 import { AdminShell } from '@/components/admin/AdminShell'
 import { AdminOverview, AttemptDetail, StudentDetail } from '@/components/admin/AdminViews'
@@ -81,6 +82,36 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
           />
         </Shell>
       )
+    case 'home-plus':
+    case 'home-target':
+      return (
+        <Shell>
+          <HomeView
+            name="Rahmah"
+            dateLine="Tuesday, 8 December"
+            serverHour={19}
+            jambDate="2027-04-15"
+            today={TODAY}
+            streak={{ current: 6, practisedToday: true }}
+            week={lastSevenDays(['2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', TODAY], TODAY)}
+            best={bestFixture}
+            counts={PREVIEW_COUNTS}
+            target={
+              screen === 'home-plus'
+                ? { progress: { target: 280, best: 243, latest: 231, toGo: 37, focus: { subject: 'physics', score: 48 } }, course: 'Medicine and Surgery' }
+                : { progress: null, course: null }
+            }
+            mistakes={screen === 'home-plus' ? 46 : 0}
+            weakTopic={screen === 'home-plus' ? { subject: 'chemistry', order: 6, title: 'Chemical Equilibrium', answered: 12, correct: 4, percent: 33 } : null}
+          />
+        </Shell>
+      )
+    case 'test-passage':
+      return <PreviewTest fixture={passageTestFixture()} />
+    case 'test-cloze':
+      return <PreviewTest fixture={passageTestFixture(true)} />
+    case 'share-card':
+      return <SharePreview />
     case 'setup':
       return (
         <Shell>
@@ -102,7 +133,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
     case 'results':
       return (
         <Shell>
-          <ResultsView a={resultsFixture} name="Rahmah" personalBest />
+          <ResultsView a={resultsFixture} name="Rahmah" personalBest topics={[{ subject: 'physics', order: 4, title: 'Work, Energy and Power', answered: 4, correct: 1, percent: 25 }]} />
         </Shell>
       )
     case 'results-low':
@@ -146,7 +177,7 @@ export default async function Preview({ params }: { params: Promise<{ screen: st
     case 'settings':
       return (
         <Shell>
-          <SettingsView email="rahmah@example.com" profile={{ display_name: 'Rahmah', jamb_date: '2027-04-15', dark_mode: false }} reminder={{ enabled: true, time: '19:00' }} stats={{ tests: 12, average: 74, streak: 5, daysToJamb: 117 }} />
+          <SettingsView email="rahmah@example.com" profile={{ display_name: 'Rahmah', jamb_date: '2027-04-15', dark_mode: false, target_score: 280, target_course: 'Medicine and Surgery' }} reminder={{ enabled: true, time: '19:00' }} stats={{ tests: 12, average: 74, streak: 5, daysToJamb: 117 }} />
         </Shell>
       )
     case 'admin':

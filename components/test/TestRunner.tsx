@@ -18,6 +18,8 @@ import { QuestionImage } from '@/components/test/QuestionImage'
 import { Calculator, type CalculatorHandle } from './Calculator'
 import { cx } from '@/lib/cx'
 import { MOCK_TOTAL } from '@/lib/mock'
+import { PassageBox } from '@/components/test/PassageBox'
+import { gapNumber } from '@/lib/passage-order'
 import type { Subject } from '@/lib/types'
 
 type Phase = 'loading' | 'running' | 'submitting' | 'offline' | 'error'
@@ -352,6 +354,7 @@ export function TestRunner({ name }: { name: string }) {
 
       <main id="main" className="mx-auto grid max-w-[1440px] gap-6 px-4 py-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10 lg:px-10 lg:py-10">
         <div ref={swipeRef} className="mx-auto flex w-full max-w-[880px] flex-col gap-4">
+          {q.passage && <PassageBox key={q.passage.id} passage={q.passage} gap={gapNumber(q.question)} />}
           <article key={q.id} className="flex flex-col gap-4 rounded-md border border-border bg-surface p-5 animate-slide-in lg:p-8" aria-labelledby="q-heading">
             <div className="flex items-center justify-between gap-2">
               <SourceTag source={q.source} />

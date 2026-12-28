@@ -1,5 +1,5 @@
 'use client'
-import { useActionState, useRef, useState, useTransition } from 'react'
+import { useActionState, useEffect, useRef, useState, useTransition } from 'react'
 import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/Button'
 import { Toggle } from '@/components/ui/Toggle'
@@ -7,7 +7,7 @@ import { clearTest } from '@/lib/test-storage'
 import { setOnLeaderboard } from '@/app/(app)/compete/actions'
 import { SubjectPicker } from '@/components/subjects/SubjectPicker'
 import type { Subject } from '@/lib/types'
-import { resetProgress, saveJambDate, saveName, saveSubjects, setDarkMode } from './actions'
+import { resetProgress, saveJambDate, saveName, saveSubjects, saveTarget, setDarkMode } from './actions'
 
 export function NameForm({ initial }: { initial: string }) {
   const [state, action, pending] = useActionState(saveName, null)
@@ -73,6 +73,30 @@ export function JambDateForm({ initial }: { initial: string | null }) {
           {pending ? 'Saving…' : 'Save'}
         </Button>
       </div>
+      <p role="status" className={state?.ok === false ? 'text-small text-wrong' : 'text-small text-primary'}>
+        {state?.message}
+      </p>
+    </form>
+  )
+}
+
+export function TargetForm({ score, course }: { score: number | null; course: string | null }) {
+  const [state, action, pending] = useActionState(saveTarget, null)
+  const field = 'h-11 min-w-0 rounded-md border border-border-strong bg-surface px-3 text-body text-ink'
+  return (
+    <form action={action} className="flex flex-col gap-3">
+      <p className="text-small text-muted">The UTME score you’re aiming for. Home shows how your JAMB mocks compare.</p>
+      <label htmlFor="target-score" className="flex flex-col gap-1 text-small font-semibold">
+        Score out of 400
+        <input id="target-score" name="target_score" type="number" inputMode="numeric" min={100} max={400} step={1} placeholder="e.g. 280" defaultValue={score ?? ''} className={field} />
+      </label>
+      <label htmlFor="target-course" className="flex flex-col gap-1 text-small font-semibold">
+        Course (optional)
+        <input id="target-course" name="target_course" type="text" maxLength={60} placeholder="e.g. Medicine and Surgery" defaultValue={course ?? ''} className={field} />
+      </label>
+      <Button type="submit" variant="primary" disabled={pending} className="self-start">
+        {pending ? 'Saving…' : 'Save'}
+      </Button>
       <p role="status" className={state?.ok === false ? 'text-small text-wrong' : 'text-small text-primary'}>
         {state?.message}
       </p>
@@ -148,8 +172,17 @@ export function ResetProgress({ name }: { name: string }) {
 /** A settings row that opens in place to edit, so nothing is open until she taps it. */
 export function ExpandRow({ id, label, value, children }: { id: string; label: string; value: string; children: React.ReactNode }) {
   const [open, setOpen] = useState(false)
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    // Links like /settings#target or /settings#jamb-date open the matching row.
+    const want = decodeURIComponent(location.hash.slice(1))
+    if (want === id || want.startsWith(`${id}-`)) {
+      setOpen(true)
+      requestAnimationFrame(() => box.current?.scrollIntoView({ block: 'center' }))
+    }
+  }, [id])
   return (
-    <div>
+    <div ref={box}>
       <button
         type="button"
         aria-expanded={open}

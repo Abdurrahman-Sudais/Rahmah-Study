@@ -127,3 +127,25 @@ export async function diagramReviewFixture(): Promise<ReviewItem[]> {
     return { id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen: i % 2 ? other : q.answer, explanation: explained[q.id] }
   })
 }
+
+const SAMPLE_PASSAGE = {
+  id: 'dev-p1',
+  title: 'Read the passage and answer the questions that follow.',
+  text: 'Every evening at six, the generators on Adewale Street start up one after another. The noise is so familiar that children do their homework through it and old men argue over draughts without raising their voices.\n\nLast year a few shop owners clubbed together to buy solar panels. At first their neighbours laughed, saying the sun was for drying pepper, not for running freezers. By December the laughter had stopped. The solar shops stayed open later, their drinks were colder, and they no longer queued for fuel.\n\nNot everyone is convinced. Panels are costly, and batteries must be replaced every few years. Still, the street is noticeably quieter on Sundays now, and more than one generator has been sold.',
+}
+const SAMPLE_CLOZE = {
+  id: 'dev-p2',
+  title: 'In the passage below, the numbered gaps have been left blank. Choose the option that best fills each gap.',
+  text: 'Our school farm was (1) ____ in 1998 by a group of teachers who believed that students should learn where food comes from. Every term, each class is (2) ____ a plot, and the best plot wins a prize at the end of the year.\n\nThe work is hard, (3) ____ most students enjoy it. They learn to (4) ____ the soil, plant at the right time and keep pests away.',
+}
+
+/** A test whose current question is on a comprehension passage (or a cloze gap). */
+export function passageTestFixture(cloze = false) {
+  const t = testFixture()
+  const passage = cloze ? SAMPLE_CLOZE : SAMPLE_PASSAGE
+  const q = t.questions[t.current]
+  t.questions[t.current] = cloze
+    ? { ...q, subject: 'english', source: 'Practice', question: 'Gap 3', options: { A: 'so', B: 'but', C: 'because', D: 'unless' }, passage }
+    : { ...q, subject: 'english', source: 'Practice', question: 'The neighbours laughed at first because they', options: { A: 'thought solar power was not useful', B: 'disliked the shop owners', C: 'preferred colder drinks', D: 'could not afford fuel' }, passage }
+  return t
+}

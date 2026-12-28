@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { ProgressView } from '@/components/views/ProgressView'
 import { getAnswerRows, getAttempts, getProfile, requireUser } from '@/lib/data'
 import { weakTopics } from '@/lib/topics'
+import { mistakeIds } from '@/lib/mistakes'
 import { dateKey } from '@/lib/streak'
 
 export const metadata: Metadata = { title: 'Progress' }
@@ -19,6 +20,7 @@ export default async function ProgressPage({ searchParams }: { searchParams: Pro
       today={today}
       month={month}
       weakTopics={weakTopics(answers)}
+      mistakes={mistakeIds(answers, new Map(attempts.map((a) => [a.id, a.created_at]))).length}
     />
   )
 }

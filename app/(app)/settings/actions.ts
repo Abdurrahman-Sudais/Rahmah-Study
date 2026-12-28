@@ -9,6 +9,7 @@ import { cleanName } from '@/lib/names'
 import { isReminderTime, parsePushSub } from '@/lib/reminders'
 import { pickedSubjects } from '@/lib/types'
 import { forgetPlayers } from '@/lib/compete-data'
+import { parseTarget } from '@/lib/target'
 
 const THEME_COOKIE = { name: 'rpr-theme', maxAge: 60 * 60 * 24 * 400, path: '/', sameSite: 'lax' as const }
 
@@ -44,6 +45,21 @@ export async function saveSubjects(_: unknown, form: FormData): Promise<{ ok: bo
   revalidatePath('/', 'layout')
   forgetPlayers() // challenge pickers and profiles show the new subjects straight away
   redirect('/')
+}
+
+/** Her UTME target score and course. Saved by the server, like subjects, so students can't set odd values. */
+export async function saveTarget(_: unknown, form: FormData): Promise<{ ok: boolean; message: string }> {
+  const score = parseTarget(String(form.get('target_score') ?? ''))
+  if (score === undefined) return { ok: false, message: 'Type a score from 100 to 400.' }
+  const course = String(form.get('target_course') ?? '').trim().replace(/\s+/g, ' ').slice(0, 60) || null
+  const { uid } = await requireUser()
+  const { error } = await createAdminClient()
+    .from('profile')
+    .update({ target_score: score, target_course: score === null ? null : course, updated_at: new Date().toISOString() })
+    .eq('user_id', uid)
+  if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
+  revalidatePath('/', 'layout')
+  return { ok: true, message: score === null ? 'Target cleared.' : `Saved. Aiming for ${score}.` }
 }
 
 export async function setDarkMode(on: boolean) {

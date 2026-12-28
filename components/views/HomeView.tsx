@@ -5,6 +5,11 @@ import { LogoMark } from '@/components/ui/Logo'
 import { SubjectCard } from '@/components/ui/SubjectCard'
 import { ButtonLink } from '@/components/ui/Button'
 import { Greeting } from '@/components/Greeting'
+import { TargetCard } from '@/components/home/TargetCard'
+import { MistakesCard } from '@/components/home/MistakesCard'
+import { WeakTopics } from '@/components/WeakTopics'
+import type { TargetProgress } from '@/lib/target'
+import type { TopicScore } from '@/lib/topics'
 import { daysUntil } from '@/lib/messages'
 import { CORE_SUBJECTS, type Subject } from '@/lib/types'
 import { cx } from '@/lib/cx'
@@ -22,10 +27,16 @@ export interface HomeViewProps {
   counts?: Record<Subject, number>
   /** The subjects they chose; the original six if not given. */
   mine?: readonly Subject[]
+  /** Her UTME target against her mocks; null when she hasn't set one. Undefined hides the card. */
+  target?: { progress: TargetProgress | null; course: string | null }
+  /** Questions she last got wrong or skipped. */
+  mistakes?: number
+  /** Her weakest topic, if she has one below 60%. */
+  weakTopic?: TopicScore | null
 }
 
 /** 01 Home (Figma frame "01 Home"). */
-export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, week, best, counts, mine = CORE_SUBJECTS }: HomeViewProps) {
+export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, week, best, counts, mine = CORE_SUBJECTS, target, mistakes = 0, weakTopic }: HomeViewProps) {
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5">
       <section className="flex flex-col gap-1" aria-label="Greeting">
@@ -73,6 +84,10 @@ export function HomeView({ name, dateLine, serverHour, jambDate, today, streak, 
           ))}
         </ol>
       </Card>
+
+      {target && <TargetCard progress={target.progress} course={target.course} />}
+      {weakTopic && <WeakTopics topics={[weakTopic]} title="Your weakest topic" blurb="Where most of your marks are being lost right now." />}
+      <MistakesCard count={mistakes} />
 
       <section className="flex flex-col gap-4" aria-labelledby="subjects-title">
         <div className="flex items-center justify-between">

@@ -7,7 +7,15 @@ import type { TopicScore } from '@/lib/topics'
 import { SUBJECT_LABEL } from '@/lib/types'
 
 /** The topics a student gets wrong most, each with its notes and a short test on just that topic. */
-export function WeakTopics({ topics }: { topics: TopicScore[] }) {
+export function WeakTopics({
+  topics,
+  title = 'Topics to work on',
+  blurb = 'Where most of your marks are being lost. Read the notes, then test just that topic.',
+}: {
+  topics: TopicScore[]
+  title?: string
+  blurb?: string
+}) {
   if (topics.length === 0) return null
   return (
     <Card className="flex flex-col gap-4" aria-labelledby="weak-title">
@@ -17,9 +25,9 @@ export function WeakTopics({ topics }: { topics: TopicScore[] }) {
         </span>
         <div className="min-w-0">
           <h2 id="weak-title" className="text-h3">
-            Topics to work on
+            {title}
           </h2>
-          <p className="text-small text-muted">Where most of your marks are being lost. Read the notes, then test just that topic.</p>
+          <p className="text-small text-muted">{blurb}</p>
         </div>
       </div>
       <ul className="flex flex-col gap-3">

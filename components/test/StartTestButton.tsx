@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/Button'
 import { saveTest } from '@/lib/test-storage'
 import type { Subject } from '@/lib/types'
 
-export type StartBody = { subjects: Subject[]; count?: number; minutes?: number; shuffle?: boolean; mock?: boolean; topic?: number }
+export type StartBody = { subjects: Subject[]; count?: number; minutes?: number; shuffle?: boolean; mock?: boolean; topic?: number; mistakes?: boolean }
 
 /** Starts a test straight from a button (a topic test, the JAMB mock) without going through the setup form. */
 export function StartTestButton({ body, children, variant = 'primary', className, disabled }: { body: StartBody; children: ReactNode; variant?: 'primary' | 'secondary' | 'ghost'; className?: string; disabled?: boolean }) {

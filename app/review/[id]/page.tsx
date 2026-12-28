@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { ReviewRunner, type ReviewItem } from '@/components/test/ReviewRunner'
 import { requireUser } from '@/lib/data'
 import { explanationsFor } from '@/lib/explanations'
+import { passageOf } from '@/lib/passages'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { attemptLabel, type Choice, type Subject, type TestSubject } from '@/lib/types'
 
@@ -38,6 +39,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
         answer: q.answer as Choice,
         chosen: (a.chosen as Choice | null) ?? null,
         explanation: explained[q.id as string],
+        passage: passageOf(q.id as string),
       }
     })
     .filter((x): x is ReviewItem => x !== null)

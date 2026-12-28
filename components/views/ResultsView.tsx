@@ -4,6 +4,9 @@ import { Card } from '@/components/ui/Card'
 import { Icon } from '@/components/ui/Icon'
 import { LogoMark } from '@/components/ui/Logo'
 import { ScoreRing } from '@/components/ScoreRing'
+import { ShareResult } from '@/components/ShareResult'
+import { WeakTopics } from '@/components/WeakTopics'
+import type { TopicScore } from '@/lib/topics'
 import { SubjectBars } from '@/components/SubjectBars'
 import type { AttemptRow } from '@/lib/data'
 import { formatDuration, resultMessage } from '@/lib/messages'
@@ -12,7 +15,20 @@ import { isMockAttempt, utmeBand, utmeScore } from '@/lib/mock'
 import { attemptLabel, attemptSubjects, SUBJECT_LABEL, SUBJECTS } from '@/lib/types'
 
 /** 04 Results (no Figma frame yet — designed from the system). */
-export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptRow; name: string; personalBest: boolean; reviewHref?: string }) {
+export function ResultsView({
+  a,
+  name,
+  personalBest,
+  reviewHref,
+  topics = [],
+}: {
+  a: AttemptRow
+  name: string
+  personalBest: boolean
+  reviewHref?: string
+  /** Topics this test showed she's weak in. */
+  topics?: TopicScore[]
+}) {
   const pct = percent(a.correct, a.total)
   const msg = resultMessage(pct, name)
   const skippedOrWrong = a.total - a.correct
@@ -21,6 +37,16 @@ export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptR
     const r = a.by_subject[s]!
     return { subject: s, percent: percent(r.correct, r.total), detail: `${r.correct}/${r.total} · ${percent(r.correct, r.total)}%` }
   })
+  const mock = isMockAttempt(a)
+  const share = {
+    name,
+    label: mock ? 'JAMB mock' : label,
+    correct: a.correct,
+    total: a.total,
+    utme: mock ? utmeScore(a.by_subject).total : null,
+    parts: rows.length > 1 ? (mock ? utmeScore(a.by_subject).parts.map((p) => ({ label: SUBJECT_LABEL[p.subject], value: `${p.score}/100` })) : rows.map((r) => ({ label: SUBJECT_LABEL[r.subject], value: `${r.percent}%` }))) : [],
+    date: new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(a.created_at)),
+  }
   return (
     <div className="mx-auto flex max-w-[640px] flex-col gap-5 lg:grid lg:max-w-none lg:grid-cols-[400px_minmax(0,1fr)] lg:items-start lg:gap-8">
       <div className="flex flex-col gap-5">
@@ -33,7 +59,7 @@ export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptR
             <p className="text-body text-muted">{msg.sub}</p>
           </div>
           <ScoreRing correct={a.correct} total={a.total} />
-          {isMockAttempt(a) && <UtmeScore by={a.by_subject} />}
+          {mock && <UtmeScore by={a.by_subject} />}
           {personalBest && (
             <p className="inline-flex items-center gap-2 rounded-full bg-rose-tint px-3 py-1 text-label text-ink">
               <Icon name="sparkles" size={16} className="text-rose" /> New personal best in {label}
@@ -49,6 +75,7 @@ export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptR
           <ButtonLink href={`/practice?subjects=${attemptSubjects(a).join(',')}`} variant="secondary" size="lg" className="w-full">
             <Icon name="rotate-ccw" size={20} /> Try again
           </ButtonLink>
+          <ShareResult data={share} />
         </div>
       </div>
 
@@ -67,6 +94,7 @@ export function ResultsView({ a, name, personalBest, reviewHref }: { a: AttemptR
           </div>
           <SubjectBars rows={rows} />
         </Card>
+        <WeakTopics topics={topics} title="What this test showed" blurb="The topics you missed most here. Read the notes, then test just that topic." />
         <p className="text-small text-muted">
           {new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }).format(new Date(a.created_at))}
           {a.time_limit_s ? ` · ${a.time_limit_s / 60}-minute limit` : ''}

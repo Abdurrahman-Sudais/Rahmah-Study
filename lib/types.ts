@@ -1,3 +1,4 @@
+import type { Passage } from './passage-order'
 export const SUBJECTS = [
   'mathematics', 'biology', 'physics', 'chemistry', 'english', 'computer_studies',
   'economics', 'government', 'literature', 'commerce', 'accounting', 'geography', 'crs', 'irs', 'civic_education',
@@ -85,6 +86,8 @@ export interface PublicQuestion {
   source: string
   question: string
   options: Record<Choice, string>
+  /** The comprehension or cloze passage it is about, if any. */
+  passage?: Passage
 }
 
 export interface AnswerKeyQuestion {

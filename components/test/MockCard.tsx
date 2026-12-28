@@ -22,7 +22,7 @@ export function MockCard({ counts, initial }: { counts: Record<Subject, number>;
   }
 
   return (
-    <section className="flex flex-col gap-4 rounded-md border border-border bg-surface p-4 sm:p-5" aria-labelledby="mock-title">
+    <section id="mock" className="flex scroll-mt-20 flex-col gap-4 rounded-md border border-border bg-surface p-4 sm:p-5" aria-labelledby="mock-title">
       <div className="flex items-start gap-3">
         <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
           <Icon name="clock" size={22} />

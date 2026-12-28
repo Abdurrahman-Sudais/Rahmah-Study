@@ -1,13 +1,22 @@
 import { HomeView } from '@/components/views/HomeView'
 import { mySubjects } from '@/lib/types'
-import { bestBySubject, getAttempts, getProfile, getQuestionCounts, practiceDays, requireUser } from '@/lib/data'
+import { bestBySubject, getAnswerRows, getAttempts, getProfile, getQuestionCounts, practiceDays, requireUser } from '@/lib/data'
+import { mistakeIds } from '@/lib/mistakes'
+import { targetProgress } from '@/lib/target'
+import { weakTopics } from '@/lib/topics'
 import { ReminderPrompt } from '@/components/reminders/ReminderPrompt'
 import { getReminder } from '@/lib/push'
 import { dateKey, lastSevenDays, STUDY_TZ, visibleStreak } from '@/lib/streak'
 
 export default async function HomePage() {
   const { supabase, uid } = await requireUser()
-  const [profile, attempts, counts, reminder] = await Promise.all([getProfile(), getAttempts(supabase), getQuestionCounts(), getReminder(uid)])
+  const [profile, attempts, counts, reminder, answers] = await Promise.all([
+    getProfile(),
+    getAttempts(supabase),
+    getQuestionCounts(),
+    getReminder(uid),
+    getAnswerRows(supabase).catch(() => []),
+  ])
   const now = new Date()
   const today = dateKey(now)
   return (
@@ -24,6 +33,9 @@ export default async function HomePage() {
         best={bestBySubject(attempts)}
         counts={counts}
         mine={mySubjects(profile.subjects)}
+        target={{ progress: profile.target_score ? targetProgress(profile.target_score, attempts) : null, course: profile.target_course ?? null }}
+        mistakes={mistakeIds(answers, new Map(attempts.map((a) => [a.id, a.created_at]))).length}
+        weakTopic={weakTopics(answers, 1)[0] ?? null}
       />
     </>
   )

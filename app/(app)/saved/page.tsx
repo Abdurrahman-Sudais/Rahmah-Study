@@ -8,6 +8,9 @@ import { explanationsFor } from '@/lib/explanations'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { topicTitle } from '@/lib/topics'
 import { CHOICES, isSubject, SUBJECT_LABEL, type Choice, type Subject } from '@/lib/types'
+import { PassageBox } from '@/components/test/PassageBox'
+import { gapNumber } from '@/lib/passage-order'
+import { passageOf } from '@/lib/passages'
 import { QuestionImage } from '@/components/test/QuestionImage'
 
 export const metadata: Metadata = { title: 'Saved' }
@@ -83,6 +86,7 @@ export default async function SavedPage() {
                 </span>
                 <BookmarkStar item={`q:${q.id}`} />
               </div>
+              {passageOf(q.id) && <PassageBox passage={passageOf(q.id)!} gap={gapNumber(q.question)} defaultOpen={false} />}
               <p className="whitespace-pre-line text-body">{q.question}</p>
               <QuestionImage id={q.id} />
               <ul className="flex flex-col gap-1">

@@ -60,7 +60,7 @@ function OfflineResult() {
     const byId = new Map((bank?.questions ?? []).map((q) => [q.id, q]))
     const items: ReviewItem[] = r.ids.flatMap((qid) => {
       const q = byId.get(qid)
-      return q ? [{ id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen: r.answers[qid] ?? null, explanation: q.explanation }] : []
+      return q ? [{ id: q.id, subject: q.subject, source: q.source, question: q.question, options: q.options, answer: q.answer, chosen: r.answers[qid] ?? null, explanation: q.explanation, passage: q.passage }] : []
     })
     const when = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Lagos', day: 'numeric', month: 'short' }).format(new Date(r.createdAt))
     return <ReviewRunner attemptId={r.localId} label={subjectsLabel(r.subjects)} items={items} correct={r.correct} when={when} backHref={self} />

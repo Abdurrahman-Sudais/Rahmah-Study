@@ -6,6 +6,7 @@ import { selectAll } from '@/lib/supabase/select-all'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { dateKey } from '@/lib/streak'
 import { percent } from '@/lib/scoring'
+import { mistakeIds, type AnswerRow } from '@/lib/mistakes'
 import { SUBJECTS, type Subject, type TestSubject } from '@/lib/types'
 
 export interface Profile {
@@ -22,6 +23,9 @@ export interface Profile {
   onboarded?: boolean
   /** Their own subject combination; missing or empty means not chosen (see mySubjects). */
   subjects?: string[] | null
+  /** UTME target out of 400 and the course, from migration 0014; missing or null means not set. */
+  target_score?: number | null
+  target_course?: string | null
 }
 
 export interface AttemptRow {
@@ -70,13 +74,19 @@ export async function getAttempts(supabase: Awaited<ReturnType<typeof createClie
   return (data ?? []) as AttemptRow[]
 }
 
-/** Every answer this student has given (right or wrong), for per-topic scores. RLS keeps it to their own. */
-export async function getAnswerRows(supabase: Awaited<ReturnType<typeof createClient>>): Promise<{ question_id: string; is_correct: boolean }[]> {
-  const { data, error } = await selectAll<{ question_id: string; is_correct: boolean }>((from, to) =>
-    supabase.from('attempt_answers').select('question_id, is_correct').order('attempt_id').order('question_id').range(from, to),
+/** Every answer this student has given (right or wrong), for per-topic scores and "My mistakes". RLS keeps it to their own. */
+export async function getAnswerRows(supabase: Awaited<ReturnType<typeof createClient>>): Promise<AnswerRow[]> {
+  const { data, error } = await selectAll<AnswerRow>((from, to) =>
+    supabase.from('attempt_answers').select('question_id, is_correct, attempt_id').order('attempt_id').order('question_id').range(from, to),
   )
   if (error) throw new Error(error.message)
   return data
+}
+
+/** The questions she last got wrong (or left blank), newest first. */
+export async function getMistakeIds(supabase: Awaited<ReturnType<typeof createClient>>): Promise<string[]> {
+  const [rows, attempts] = await Promise.all([getAnswerRows(supabase), getAttempts(supabase, 2000)])
+  return mistakeIds(rows, new Map(attempts.map((a) => [a.id, a.created_at])))
 }
 
 /** How many questions each subject has. A subject with none yet is shown as "Coming soon". Server only (answer key table). */

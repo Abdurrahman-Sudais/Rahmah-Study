@@ -10,6 +10,7 @@ import { isReminderTime, parsePushSub } from '@/lib/reminders'
 import { pickedSubjects } from '@/lib/types'
 import { forgetPlayers } from '@/lib/compete-data'
 import { parseTarget } from '@/lib/target'
+import { isPalette, PALETTE_COOKIE, type PaletteId } from '@/lib/palette'
 
 const THEME_COOKIE = { name: 'rpr-theme', maxAge: 60 * 60 * 24 * 400, path: '/', sameSite: 'lax' as const }
 
@@ -66,6 +67,13 @@ export async function setDarkMode(on: boolean) {
   const { supabase, uid } = await requireUser()
   await supabase.from('profile').update({ dark_mode: on, updated_at: new Date().toISOString() }).eq('user_id', uid)
   ;(await cookies()).set({ ...THEME_COOKIE, value: on ? 'dark' : 'light' })
+}
+
+/** The colour theme, kept on this phone (like dark mode's cookie) so pages render in it straight away. */
+export async function setPalette(id: PaletteId) {
+  await requireUser()
+  if (!isPalette(id)) return
+  ;(await cookies()).set({ ...THEME_COOKIE, name: PALETTE_COOKIE, value: id })
 }
 
 export async function saveReminder(enabled: boolean, time: string): Promise<{ ok: boolean }> {

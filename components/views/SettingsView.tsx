@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Icon } from '@/components/ui/Icon'
 import { mySubjects } from '@/lib/types'
-import { DarkModeRow, ExpandRow, LeaderboardRow, JambDateForm, NameForm, ResetProgress, SubjectsForm, TargetForm } from '@/app/(app)/settings/SettingsClient'
+import { DarkModeRow, ExpandRow, LeaderboardRow, JambDateForm, NameForm, PaletteRow, ResetProgress, SubjectsForm, TargetForm } from '@/app/(app)/settings/SettingsClient'
 import { AvatarPicker } from '@/app/(app)/settings/AvatarPicker'
 import { signOut } from '@/app/(app)/settings/actions'
 import { ReminderSettingsCard } from '@/components/reminders/ReminderSettings'
@@ -89,7 +89,7 @@ export function SettingsView({
           </ExpandRow>
         </NeedsInternet>
         <NeedsInternet>
-          <ExpandRow id="target" label="UTME target" value={profile.target_score ? `${profile.target_score}${profile.target_course ? `, ${profile.target_course}` : ''}` : 'Not set'}>
+          <ExpandRow id="target" label="Target" value={profile.target_score ? `${profile.target_score}${profile.target_course ? `, ${profile.target_course}` : ''}` : 'Not set'}>
             <TargetForm score={profile.target_score ?? null} course={profile.target_course ?? null} />
           </ExpandRow>
         </NeedsInternet>
@@ -106,6 +106,12 @@ export function SettingsView({
             <Icon name="moon" />
           </span>
           <DarkModeRow initial={profile.dark_mode} />
+        </div>
+        <div className="flex min-h-14 items-start gap-3 px-4 py-3">
+          <span className="grid size-10 shrink-0 place-items-center rounded-md bg-mint text-primary" aria-hidden="true">
+            <Icon name="sparkles" />
+          </span>
+          <PaletteRow />
         </div>
         <NeedsInternet>
           <div className="flex min-h-14 items-center gap-3 px-4 py-3">

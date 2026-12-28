@@ -1,0 +1,61 @@
+/*
+ * Colour themes a student can pick in Settings (both apps carry both). With no choice made, each app keeps
+ * its own colours from globals.css. html[data-palette] outranks :root and .dark, so these win wherever set.
+ */
+html[data-palette='green'] {
+  --color-primary: #0f7a4a;
+  --color-primary-hover: #0b6139;
+  --color-mint: #e6f4ec;
+  --color-rose: #e8a0b4;
+  --color-rose-tint: #fbeff3;
+  --color-bg: #f7faf8;
+  --color-subtle: #eef3f0;
+  --color-border: #dce7e0;
+  --color-border-strong: #b9ccc0;
+  --color-ink: #14231b;
+  --color-muted: #5b6b62;
+}
+html.dark[data-palette='green'] {
+  --color-primary: #3dbe7e;
+  --color-primary-hover: #5acf93;
+  --color-mint: #163a2a;
+  --color-rose: #e8a0b4;
+  --color-rose-tint: #3a2a2f;
+  --color-bg: #0e1512;
+  --color-surface: #17211c;
+  --color-subtle: #1e2a24;
+  --color-border: #2a3832;
+  --color-border-strong: #3c4f45;
+  --color-ink: #e8f0eb;
+  --color-muted: #9db0a5;
+  --color-on-primary: #0e1512;
+}
+
+html[data-palette='navy'] {
+  --color-primary: #1e3a8a;
+  --color-primary-hover: #172e6e;
+  --color-mint: #e8eefb;
+  --color-rose: #e8971f;
+  --color-rose-tint: #fdf3e3;
+  --color-bg: #f6f8fc;
+  --color-subtle: #edf1f8;
+  --color-border: #dbe2ee;
+  --color-border-strong: #b6c2d6;
+  --color-ink: #121a2e;
+  --color-muted: #566079;
+}
+html.dark[data-palette='navy'] {
+  --color-primary: #7ea1f2;
+  --color-primary-hover: #9db8f6;
+  --color-mint: #1a2647;
+  --color-rose: #f2a93b;
+  --color-rose-tint: #3a2d18;
+  --color-bg: #0d1220;
+  --color-surface: #151c2e;
+  --color-subtle: #1c2438;
+  --color-border: #283149;
+  --color-border-strong: #3a4561;
+  --color-ink: #e7ecf7;
+  --color-muted: #a0aac2;
+  --color-on-primary: #0d1220;
+}

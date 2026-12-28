@@ -7,7 +7,8 @@ import { clearTest } from '@/lib/test-storage'
 import { setOnLeaderboard } from '@/app/(app)/compete/actions'
 import { SubjectPicker } from '@/components/subjects/SubjectPicker'
 import type { Subject } from '@/lib/types'
-import { resetProgress, saveJambDate, saveName, saveSubjects, saveTarget, setDarkMode } from './actions'
+import { resetProgress, saveJambDate, saveName, saveSubjects, saveTarget, setDarkMode, setPalette } from './actions'
+import { PALETTES, isPalette, type PaletteId } from '@/lib/palette'
 
 export function NameForm({ initial }: { initial: string }) {
   const [state, action, pending] = useActionState(saveName, null)
@@ -101,6 +102,51 @@ export function TargetForm({ score, course }: { score: number | null; course: st
         {state?.message}
       </p>
     </form>
+  )
+}
+
+/** Colour theme: swaps the app's colours straight away; the cookie keeps it for next time on this phone. */
+export function PaletteRow() {
+  const [current, setCurrent] = useState<PaletteId | null>(null)
+  const [, start] = useTransition()
+  useEffect(() => {
+    // No choice saved yet: work out which set the app is showing from its main colour.
+    const html = document.documentElement
+    const set = html.dataset.palette
+    if (isPalette(set)) return setCurrent(set)
+    const primary = getComputedStyle(html).getPropertyValue('--color-primary').trim().toLowerCase()
+    const dark = html.classList.contains('dark')
+    setCurrent(primary === (dark ? '#3dbe7e' : '#0f7a4a') ? 'green' : 'navy')
+  }, [])
+  function pick(id: PaletteId) {
+    setCurrent(id)
+    document.documentElement.dataset.palette = id
+    start(() => setPalette(id))
+  }
+  return (
+    <div className="flex flex-1 flex-col gap-3">
+      <span id="palette-title" className="text-body font-semibold">
+        Colours
+      </span>
+      <div role="radiogroup" aria-labelledby="palette-title" className="grid grid-cols-2 gap-2">
+        {PALETTES.map((p) => (
+          <button
+            key={p.id}
+            type="button"
+            role="radio"
+            aria-checked={current === p.id}
+            onClick={() => pick(p.id)}
+            className={`flex min-h-12 items-center gap-2 rounded-md border px-3 text-left text-small font-semibold transition-colors ${current === p.id ? 'border-primary bg-mint' : 'border-border hover:bg-subtle'}`}
+          >
+            <span className="flex shrink-0" aria-hidden="true">
+              <span className="size-5 rounded-full border-2 border-surface" style={{ background: p.primary }} />
+              <span className="-ml-2 size-5 rounded-full border-2 border-surface" style={{ background: p.accent }} />
+            </span>
+            {p.label}
+          </button>
+        ))}
+      </div>
+    </div>
   )
 }
 

@@ -23,3 +23,10 @@ describe('my mistakes', () => {
     expect(mistakeIds([{ attempt_id: 'gone', question_id: 'x-1', is_correct: false }], times)).toEqual([])
   })
 })
+
+describe('retired questions', () => {
+  it('never offers a retired duplicate as a mistake', () => {
+    const times = new Map([['t1', '2026-12-01T10:00:00Z']])
+    expect(mistakeIds([{ question_id: 'math-192', is_correct: false, attempt_id: 't1' }, { question_id: 'math-043', is_correct: false, attempt_id: 't1' }], times)).toEqual(['math-043'])
+  })
+})

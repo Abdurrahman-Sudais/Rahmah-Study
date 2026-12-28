@@ -11,6 +11,7 @@ import { getMistakeIds } from '@/lib/data'
 import { MISTAKE_TEST_SIZE } from '@/lib/mistakes'
 import { subjectOfId } from '@/lib/compete'
 import { groupIds, withPassage } from '@/lib/passages'
+import { isLive } from '@/lib/retired'
 import { MIX_SUBJECTS, orderSubjects, QUESTION_COUNTS, TIME_LIMITS_MIN, type PublicQuestion, type Subject, type TestSubject } from '@/lib/types'
 
 export const dynamic = 'force-dynamic'
@@ -49,7 +50,8 @@ export async function POST(req: Request) {
   if (!bank?.length) return NextResponse.json({ error: 'There are no questions for that subject yet.' }, { status: 404 })
 
   const inTopic = topic && new Set(questionsInTopic(topic.subject, topic.order))
-  const pool = inTopic ? (bank as BankItem[]).filter((q) => inTopic.has(q.id)) : (bank as BankItem[])
+  const live = (bank as BankItem[]).filter((q) => isLive(q.id))
+  const pool = inTopic ? live.filter((q) => inTopic.has(q.id)) : live
   if (!pool.length) return NextResponse.json({ error: 'There are no questions for that topic yet.' }, { status: 404 })
   const ids = selectQuestions(pool, { subjects, count, shuffle: body.shuffle !== false, perSubject: mock ? mockCounts(subjects) : undefined, sections: mock })
   return issueTest(admin, uid, ids, subjects, minutes)

@@ -8,6 +8,7 @@ import { sendToUser } from '@/lib/push'
 import { CHALLENGE, challengeLabel, challengeSeconds, grade, mixPool, outcome, timing } from '@/lib/compete'
 import { forgetPlayers, getChallenge, loadPlayers, stateFor, type ChallengeRow } from '@/lib/compete-data'
 import { hasPassage } from '@/lib/passages'
+import { isLive } from '@/lib/retired'
 import { isTestSubject, SUBJECTS, type PublicQuestion } from '@/lib/types'
 
 /** A notification is a bonus: the challenge works without one. */
@@ -40,7 +41,7 @@ export async function createChallenge(opponent: string, subject: string): Promis
   const { data: bank, error } = await selectAll((from, to) => db.from('questions').select('id').in('subject', subjects).order('id').range(from, to))
   if (error || bank.length < CHALLENGE.questions) return { ok: false, message: 'Couldn’t load questions. Try another subject.' }
   // Passage questions are left out: a quick challenge has no room for reading a passage.
-  const ids = pickRandom((bank as { id: string }[]).map((q) => q.id).filter((id) => !hasPassage(id)), CHALLENGE.questions)
+  const ids = pickRandom((bank as { id: string }[]).map((q) => q.id).filter((id) => !hasPassage(id) && isLive(id)), CHALLENGE.questions)
 
   const { data, error: e2 } = await db.from('challenges').insert({ challenger: uid, opponent, subject, question_ids: ids }).select('id').single()
   if (e2 || !data) return { ok: false, message: 'Couldn’t create the challenge. Check your connection and try again.' }

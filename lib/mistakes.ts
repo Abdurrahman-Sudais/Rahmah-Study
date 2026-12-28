@@ -1,3 +1,5 @@
+import { isLive } from './retired'
+
 /** One answer, with when its test was taken (ISO time), so the latest try at each question wins. */
 export type AnswerRow = { question_id: string; is_correct: boolean; attempt_id: string }
 
@@ -14,7 +16,7 @@ export function mistakeIds(rows: readonly AnswerRow[], attemptTime: ReadonlyMap<
     if (!prev || at > prev.at) last.set(r.question_id, { at, right: r.is_correct })
   }
   return [...last.entries()]
-    .filter(([, v]) => !v.right)
+    .filter(([id, v]) => !v.right && isLive(id))
     .sort((a, b) => (a[1].at < b[1].at ? 1 : a[1].at > b[1].at ? -1 : a[0].localeCompare(b[0])))
     .map(([id]) => id)
 }

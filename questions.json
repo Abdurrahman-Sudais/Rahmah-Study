@@ -44456,36 +44456,6 @@
       "answer": "C"
     },
     {
-      "id": "math-191",
-      "subject": "mathematics",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "Find the rate of change of the volume \\(V\\) of a hemisphere with respect to its radius \\(r\\) when \\(r = 2\\).",
-      "options": {
-        "A": "\\(8\\pi\\)",
-        "B": "\\(16\\pi\\)",
-        "C": "\\(2\\pi\\)",
-        "D": "\\(4\\pi\\)"
-      },
-      "answer": "A"
-    },
-    {
-      "id": "math-192",
-      "subject": "mathematics",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "Find the derivative of \\(y = 2x^2(2x - 1)\\) at the point \\(x = -1\\).",
-      "options": {
-        "A": "18",
-        "B": "16",
-        "C": "\\(-4\\)",
-        "D": "\\(-6\\)"
-      },
-      "answer": "B"
-    },
-    {
       "id": "math-193",
       "subject": "mathematics",
       "source": "JAMB 2004",
@@ -44512,21 +44482,6 @@
         "B": "21",
         "C": "28",
         "D": "32"
-      },
-      "answer": "B"
-    },
-    {
-      "id": "math-195",
-      "subject": "mathematics",
-      "source": "JAMB 2004",
-      "exam": "JAMB",
-      "year": 2004,
-      "question": "In how many ways can 2 students be selected from a group of 5 students in a debating competition?",
-      "options": {
-        "A": "25",
-        "B": "10",
-        "C": "15",
-        "D": "20"
       },
       "answer": "B"
     },

@@ -2,6 +2,7 @@
 // This is an alternative to `npm run seed`: it needs no secret key on your machine. Safe to re-run (upserts by id).
 // Usage: npm run seed:sql            (every subject → supabase/seed.sql)
 //        npm run seed:sql -- more    (only the subjects added in migration 0011 → supabase/seed-more-subjects.sql)
+//        npm run seed:sql -- passages (only the English comprehension and cloze questions, ids eng-p… → supabase/seed-passages.sql)
 //        npm run seed:sql -- irs     (only the IRS practice questions → supabase/seed-irs.sql, after migration 0013)
 //        npm run seed:sql -- images  (questions with a picture, plus the picture-import batch, ids 701 up → supabase/seed-image-questions.sql)
 import { readFileSync, writeFileSync } from 'node:fs'
@@ -15,8 +16,9 @@ const LATER = ['irs'] // practice questions written for the app: no past papers 
 const onlyMore = process.argv.includes('more')
 const onlyImages = process.argv.includes('images')
 const onlyIrs = process.argv.includes('irs')
-const SUBJECTS = onlyIrs ? LATER : onlyMore ? MORE : [...FIRST, ...MORE, ...LATER]
-const OUT = onlyIrs ? 'supabase/seed-irs.sql' : onlyImages ? 'supabase/seed-image-questions.sql' : onlyMore ? 'supabase/seed-more-subjects.sql' : 'supabase/seed.sql'
+const onlyPassages = process.argv.includes('passages')
+const SUBJECTS = onlyPassages ? ['english'] : onlyIrs ? LATER : onlyMore ? MORE : [...FIRST, ...MORE, ...LATER]
+const OUT = onlyPassages ? 'supabase/seed-passages.sql' : onlyIrs ? 'supabase/seed-irs.sql' : onlyImages ? 'supabase/seed-image-questions.sql' : onlyMore ? 'supabase/seed-more-subjects.sql' : 'supabase/seed.sql'
 const data = JSON.parse(readFileSync('questions.json', 'utf8')) as Record<string, Raw[]>
 const pictured = new Set(Object.keys(JSON.parse(readFileSync('data/question-images.json', 'utf8')) as Record<string, unknown>))
 
@@ -29,7 +31,9 @@ const lit = (s: string) => {
 const values: string[] = []
 for (const subject of SUBJECTS) {
   for (const q of data[subject] ?? []) {
-    if (onlyImages && !pictured.has(q.id) && Number(q.id.split('-')[1]) < 701) continue
+    const passage = q.id.startsWith('eng-p') // passage questions have their own batch
+    if (onlyPassages && !passage) continue
+    if (onlyImages && (passage || (!pictured.has(q.id) && Number(q.id.split('-')[1]) < 701))) continue
     const { exam, year } = parseSource(q.source)
     const practice = q.source === 'Practice' // written in the style of the exam, so no exam or year
     if ((!practice && (!exam || !year)) || !['A', 'B', 'C', 'D'].includes(q.answer)) throw new Error(`Bad question ${q.id}`)

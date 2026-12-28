@@ -3430,5 +3430,773 @@
   "A": "There are no such birds.",
   "B": "The wolf story is only one lesson.",
   "C": "There is no war in the novel."
+ },
+ "eng-p001": {
+  "why": "She told him, 'Money that I cannot hold is not money.' This shows that at first she did not trust payments she could not see or handle.",
+  "A": "She was not angry; she even gave him a free sachet of milk.",
+  "B": "Nothing suggests eagerness; she plainly rejected the idea at first.",
+  "D": "A woman who fears a thief does not send him off with a gift; her objection was to the idea, not the man."
+ },
+ "eng-p002": {
+  "why": "The passage says 'What changed her mind was not the young man but her customers', and adds that the trader at the next kiosk sold more bread because she accepted transfers.",
+  "A": "The loans came later, as a result of her using transfers, not as the reason she began.",
+  "B": "The passage says directly that it was not the young man who changed her mind.",
+  "C": "The network failures were problems she met after she had already started."
+ },
+ "eng-p003": {
+  "why": "She has learnt to be wary of people who show fake alerts, so she now waits for her own phone to beep. Being careful and watchful in this way is what 'wary' means.",
+  "B": "Her waiting for the beep shows care, not tiredness.",
+  "C": "She knows about the fake alerts, so she is not ignorant of them.",
+  "D": "Nobody is fond of people who try to cheat them; the context points to suspicion."
+ },
+ "eng-p004": {
+  "why": "The passage lists less cash kept overnight, clearer records and small loans from her bank. Interest on transfers is never mentioned.",
+  "A": "This is mentioned: she no longer keeps large sums of cash in the kiosk overnight.",
+  "C": "This is mentioned: every transfer leaves a trace, so her records are clearer.",
+  "D": "This is mentioned: her bank offers small loans based on her record."
+ },
+ "eng-p005": {
+  "why": "She says the world came to the kiosk and she 'simply let it in'. She presents herself as someone who allowed change to arrive, not someone who went looking for it.",
+  "B": "She speaks of the change with good humour, and she has listed its benefits.",
+  "C": "She let the world in, which shows acceptance, not opposition.",
+  "D": "She only words the idea differently from him; she does not criticise his understanding."
+ },
+ "eng-p006": {
+  "why": "The passage explains how gullies begin and grow, what damage they do, and how they can be checked. Only this title covers all three parts.",
+  "A": "The canyons are described as shocking and destructive, not beautiful.",
+  "B": "Collapsing roads are only one of the effects mentioned; the title is too narrow.",
+  "C": "Vetiver grass appears in one paragraph as an example of a solution, not as the main subject."
+ },
+ "eng-p007": {
+  "why": "The writer goes on to describe a thin channel 'that a child could step across'. The word stresses how harmless the beginning looks compared with the gorge it becomes.",
+  "A": "The child is mentioned only to show how small the channel is, not as a cause.",
+  "C": "The passage says it begins with rainwater running across bare ground.",
+  "D": "The writer stresses acting early; a large gully is described as a crisis."
+ },
+ "eng-p008": {
+  "why": "The second paragraph says a gully 'tends to grow towards higher ground, eating backwards into land that was once safe'.",
+  "B": "The passage says it keeps deepening and widening with each storm.",
+  "C": "Storms deepen the gully; they do not fill it.",
+  "D": "The passage says it eats backwards towards higher ground, not downhill."
+ },
+ "eng-p009": {
+  "why": "The third paragraph names clearing trees and grass, roads without proper drains, and gutters that end at a slope. Cattle grazing is never mentioned.",
+  "A": "This is mentioned: trees and grass are cleared for farming, building or firewood.",
+  "B": "This is mentioned: such roads send large volumes of water to a single point.",
+  "D": "This is mentioned: the water is left 'to finish the job'."
+ },
+ "eng-p010": {
+  "why": "The writer says their work 'saves land quietly, season by season'. Although it is not dramatic, the writer clearly values it.",
+  "A": "The writer takes care to praise their work, so the writer is not indifferent.",
+  "B": "Calling the work undramatic is not mockery; the writer goes on to say it saves land.",
+  "C": "Nothing in the passage questions their motives."
+ },
+ "eng-p011": {
+  "why": "The second paragraph says those who do not use nets are partly protected 'because fewer mosquitoes survive to spread the parasite'.",
+  "A": "The insecticide is on the threads of the net; the passage does not say it spreads.",
+  "C": "The passage says nets kill or drive away mosquitoes that land on them, not that whole houses are avoided.",
+  "D": "Nothing in the passage links crowding to the parasite's growth."
+ },
+ "eng-p012": {
+  "why": "Mosquitoes 'are not fussy about where it gathers': they will use tyres, pots, gutters or even bottle caps. Not being fussy means not being particular or choosy.",
+  "A": "The sentence is about where mosquitoes lay eggs, not the sound they make.",
+  "C": "Being 'not careless' would make no sense with the list of places that follows.",
+  "D": "The sentence is about choosing breeding places, not about feeding."
+ },
+ "eng-p013": {
+  "why": "The paragraph describes nets left in bags, used for seedlings or fishing, or full of holes, and ends by saying such nets offer far less protection than their owners believe.",
+  "A": "Heat is only one reason given for misuse; it is not the main point.",
+  "B": "Fishing is mentioned as a misuse, not as a better use.",
+  "C": "Cost is not discussed anywhere in the paragraph."
+ },
+ "eng-p014": {
+  "why": "The writer says some fevers are caused by other illnesses, such as typhoid, 'which need different drugs'. A person who assumes malaria may therefore never treat the actual illness.",
+  "A": "The writer calls the habit risky and recommends a clinic test as the safer path.",
+  "B": "Typhoid is mentioned as another cause of fever, not as a result of buying drugs.",
+  "C": "The writer presents a clinic test as a real alternative."
+ },
+ "eng-p015": {
+  "why": "The second paragraph states that Anopheles mosquitoes 'feed mainly between dusk and dawn', which is why nets at night are useful.",
+  "A": "The order is reversed: it goes to the liver first, then attacks red blood cells.",
+  "B": "The passage names the female Anopheles mosquito as the carrier.",
+  "D": "The passage says even bottle caps can hold enough water for larvae."
+ },
+ "eng-p016": {
+  "why": "Pride is not something one carries in the hands; it is placed beside the luggage to show that Tunde was holding on to his dignity. His stammered answer to the prefect shows how nervous he really was underneath.",
+  "A": "The phrase is about his feelings, not about the weight of his load.",
+  "C": "The bucket is only how the prefect identifies him; nothing shows he was proud of it.",
+  "D": "His father carried the metal box, so he did accept help."
+ },
+ "eng-p017": {
+  "why": "Silence cannot really be loud. The writer uses this to show how strongly Tunde felt the emptiness once his father had gone.",
+  "A": "The sentence compares feelings, not the weather; nothing says the rain stopped then.",
+  "C": "The sentence is about Tunde's feeling after the departure, not a comparison of places.",
+  "D": "There was no noise; the point is the silence."
+ },
+ "eng-p018": {
+  "why": "The sentence before mentions 'a thin boy reading a battered novel'. He is the one who looks up from his book and nods.",
+  "A": "Tunde's father is not reading; he speaks to the house master in the next sentence.",
+  "C": "The house master has not yet been mentioned at that point.",
+  "D": "Tunde had just arrived and was not reading a book."
+ },
+ "eng-p019": {
+  "why": "Lying awake, he thought of his mother's pepper soup, his sister and his own room, and decided to write 'begging to come home'.",
+  "A": "The letter was to beg to come home, not to give thanks.",
+  "B": "The prefect is not mentioned in connection with the letter.",
+  "C": "The socks were a detail of his arrival, not a reason for writing."
+ },
+ "eng-p020": {
+  "why": "The passage says Emeka 'rescued him' with talk of what the school offered. That Tunde never wrote the letter shows he no longer wanted to leave.",
+  "A": "Nothing suggests he lost the ability to write; he lost the wish to leave.",
+  "B": "If he had gone home, the rescue by Emeka would make no sense.",
+  "D": "The point is that no letter was written at all."
+ },
+ "eng-p021": {
+  "why": "The writer says early on that 'a total ban is the wrong answer' and later proposes 'a wiser policy' of clear limits. The whole passage builds this argument.",
+  "A": "The writer admits phones distract but never claims they cause failure.",
+  "B": "The hiding places are an example within the argument, not its purpose.",
+  "C": "The passage is about school policy, not about parents buying phones."
+ },
+ "eng-p022": {
+  "why": "The paragraph opens 'Let us admit the problem first' and ends by saying teachers 'are not exaggerating'. The writer grants the other side's point before arguing against a ban.",
+  "A": "The writer says the opposite: the teachers are not exaggerating.",
+  "C": "Quadratic equations are mentioned only as an example of a lesson being missed.",
+  "D": "Parents are not blamed anywhere in the paragraph."
+ },
+ "eng-p023": {
+  "why": "The full sentence is 'a ban does not remove these temptations; it merely moves them out of sight'. 'Them' points back to the temptations.",
+  "A": "The teachers are not what the ban moves out of sight.",
+  "C": "Rules are mentioned only later in the paragraph.",
+  "D": "Lunch boxes are named afterwards as hiding places; they are not what is being moved."
+ },
+ "eng-p024": {
+  "why": "The writer states that 'A rule that is broken daily teaches only that rules can be broken.'",
+  "A": "The writer argues for a different rule, not for stricter enforcement of the ban.",
+  "B": "The writer does not make this comparison.",
+  "D": "Breaking a rule daily shows the opposite of respect for it."
+ },
+ "eng-p025": {
+  "why": "The writer states firmly that school is the best place to learn to use screens and closes with a balanced sentence: 'A ban postpones that lesson; it does not replace it.' The tone is sure but calm.",
+  "A": "There are no harsh or resentful words in the paragraph.",
+  "B": "The paragraph makes a serious point without jokes.",
+  "D": "The writer makes firm statements and does not apologise for the view."
+ },
+ "eng-p026": {
+  "why": "A wall keeps people apart while a road connects them. The writer goes on to describe caravans linking North Africa with the savannah kingdoms.",
+  "B": "The passage calls the crossing dangerous and makes no comparison with the sea.",
+  "C": "'Road' is used figuratively; the caravans moved across sand from oasis to oasis.",
+  "D": "This is the opposite of the writer's point; the desert joined peoples rather than separating them."
+ },
+ "eng-p027": {
+  "why": "The third paragraph says that in the hot savannah 'people and animals lost salt through sweat', which made it so valuable that it was sometimes exchanged weight for weight with gold.",
+  "A": "The passage does not mention buying camels with salt.",
+  "B": "Salt came from the north; Timbuktu is mentioned as a market and centre of learning.",
+  "C": "Gold does not need preserving, and the passage says nothing of the kind."
+ },
+ "eng-p028": {
+  "why": "The writer lists what still remains of the trade: old cities, manuscripts and links between peoples. A legacy is what something leaves behind that continues to have an effect.",
+  "A": "Manuscripts are only one part of what remains; the legacy also includes cities and links between peoples.",
+  "C": "The paragraph is about the influence of the trade, not money held by families.",
+  "D": "The paragraph is about what survives, not about defeat."
+ },
+ "eng-p029": {
+  "why": "The fifth paragraph says European ships began to buy gold and other goods directly from the coast, 'which was quicker and cheaper than the long desert journey'.",
+  "A": "The passage never says the camels died out.",
+  "B": "The gold supply is not said to have run out; it was bought at the coast instead.",
+  "C": "Scholars are mentioned only as part of the trade's rise, not its decline."
+ },
+ "eng-p030": {
+  "why": "The fourth paragraph says towns like Timbuktu, Gao and Kano were famous 'not only as markets but as centres of learning'.",
+  "B": "Horses came from the north, according to the third paragraph.",
+  "C": "It 'declined gradually', and some caravans crossed into the twentieth century.",
+  "D": "Gold came from the south, from West Africa."
+ },
+ "eng-p031": {
+  "why": "The first paragraph explains that a large share of the harvest is lost because fresh cassava 'begins to spoil within two or three days'. The rest of the passage discusses ways of dealing with this.",
+  "A": "The passage says Nigeria grows more cassava than any other country.",
+  "C": "The passage says cassava flour is mixed with wheat flour to make bread.",
+  "D": "Farmers do process cassava; the difficulty is that it is slow and tiring by hand."
+ },
+ "eng-p032": {
+  "why": "The second paragraph says leaving roots in the ground 'works for a time, but roots left too long become woody and lose value'.",
+  "B": "The blue-black colour appears after the root is pulled out, not while it is in the ground.",
+  "C": "The passage does not say this; lorries are a problem because they may arrive late.",
+  "D": "Hard soil is not mentioned."
+ },
+ "eng-p033": {
+  "why": "Each processed product 'lasts far longer than the raw root and fetches a better price'. To fetch a price is to be sold for that amount.",
+  "B": "Products do not carry a price in this sense; the sentence is about what they earn.",
+  "C": "Products cannot search; the sentence is about selling.",
+  "D": "The point is that the products earn more, not that they cost more to make."
+ },
+ "eng-p034": {
+  "why": "The fourth paragraph says community centres 'allow farmers to share equipment that none of them could afford alone'.",
+  "A": "The passage says diesel is costly; it never says cooperatives provide it free.",
+  "B": "Fixed prices are not mentioned.",
+  "D": "The aim is to reduce wheat imports, not to switch farmers to wheat."
+ },
+ "eng-p035": {
+  "why": "The writer says 'Reducing waste may do as much for food security as planting more fields.' Saving what is already grown is presented as equal in value to growing more.",
+  "A": "The writer has just listed problems that remain, such as breakdowns and costly diesel.",
+  "C": "The writer compares the two as equally useful; planting is not dismissed.",
+  "D": "Electricity is one of several problems named."
+ },
+ "eng-p036": {
+  "why": "An uninvited relative is not wanted, yet custom does not allow you to send him away. In the same way, the villagers complained about the harmattan but had to live with it.",
+  "A": "An uninvited guest is not eagerly awaited, and the family complained about the season.",
+  "B": "The comparison is about being unwelcome, not about danger.",
+  "D": "No visitors arrive in the passage; the 'relative' is a figure of speech for the season."
+ },
+ "eng-p037": {
+  "why": "She contrasts it with the rains, when 'everything pretends to be green and young'. The harmattan strips away the disguise and shows what lies beneath, which is why she calls it 'the only honest season'.",
+  "A": "She is speaking figuratively about honesty, not about health.",
+  "C": "Nothing in the passage says the animals grew thin.",
+  "D": "She does not die in the harmattan; she dies in the rainy season."
+ },
+ "eng-p038": {
+  "why": "The writer adds 'every verse and every pause'. A favourite song is known completely and with love, and she knew every farm and who had first cleared it.",
+  "A": "The comparison is about her knowledge; she is never shown singing.",
+  "C": "The passage does not say where her knowledge came from.",
+  "D": "She could say which farm each fire belonged to, so this is the opposite."
+ },
+ "eng-p039": {
+  "why": "The narrator remembers her lessons with care and now copies her, sitting on a low stool, and says 'I understand her now'. This shows love and respect.",
+  "B": "The narrator does not criticise her; even the early lack of understanding is admitted without blame.",
+  "C": "Nothing suggests fear; the narrator sat with her and learnt from her.",
+  "D": "The narrator has come to accept her view, not dismiss it."
+ },
+ "eng-p040": {
+  "why": "Earlier she said that in the rains 'everything pretends to be green and young'. The narrator uses her words when describing the season in which she died.",
+  "A": "The narrator's friends are never mentioned.",
+  "C": "No mourners are described; the phrase refers to the season.",
+  "D": "The fires belong to the harmattan, but the phrase describes the rainy season."
+ },
+ "eng-p041": {
+  "why": "The paragraph's key sentence is that 'the number of vehicles has grown far faster than the roads that carry them'. The rest of it explains the effect of this.",
+  "A": "Motorcycles and buses are listed together; no preference is stated.",
+  "B": "The lorry is said to cause delays, not accidents.",
+  "C": "The paragraph describes a problem; it does not propose a ban."
+ },
+ "eng-p042": {
+  "why": "The third paragraph lists lost time for rest and family, tired workers, delayed deliveries and polluted air. Accidents are not mentioned.",
+  "A": "This is mentioned: workers have less time for rest, family and study.",
+  "B": "This is mentioned: businesses lose money when deliveries are delayed.",
+  "C": "This is mentioned: vehicles burn fuel without moving and fill the air with fumes."
+ },
+ "eng-p043": {
+  "why": "The fifth paragraph says that if more jobs, schools and markets were close to where people live, 'fewer would need to make long daily journeys'.",
+  "A": "The experts say planning is harder than building a road; they do not call roads cheapest.",
+  "B": "Ferries are one measure that helps, but 'none is enough on its own'.",
+  "C": "The suggestion is to bring work closer to homes, not to move every worker."
+ },
+ "eng-p044": {
+  "why": "The paragraph that begins with this word lists bus lanes, ferries and rail lines. These are attempts to solve the traffic problem.",
+  "A": "This is the word's medical meaning, but here it refers to transport measures.",
+  "B": "The paragraph lists measures taken, not complaints made.",
+  "D": "Bus lanes and ferries are not accidents."
+ },
+ "eng-p045": {
+  "why": "She reads on the bus and has finished eleven novels in a year. By using the hours of travel well, she gets back some of the time the traffic takes.",
+  "B": "She leaves in the dark precisely so that she will not be late.",
+  "C": "'Steal' is used playfully about time, not about books.",
+  "D": "She does not mention the government at all."
+ },
+ "eng-p046": {
+  "why": "The second paragraph says light 'gives energy to tiny particles called electrons within the silicon, setting them in motion'.",
+  "A": "Silicon is obtained from sand, but the panel contains no sand to be heated.",
+  "B": "That is the job of the inverter, not of light on the cell.",
+  "C": "The passage does not describe how the batteries are connected."
+ },
+ "eng-p047": {
+  "why": "The third paragraph says 'A device called an inverter changes the direct current into alternating current'.",
+  "A": "Storing energy is the job of the batteries.",
+  "B": "The panels must be wiped clean by hand; the inverter does not do this.",
+  "C": "That is what the solar cells do."
+ },
+ "eng-p048": {
+  "why": "The fourth paragraph says that during the harmattan dust settles on the panels and reduces their output, 'so they must be wiped clean regularly'.",
+  "A": "The rainy season is mentioned for lower sunshine, not for dust.",
+  "B": "Panels produce nothing at night, and dust is linked to the harmattan.",
+  "D": "The age of the batteries has nothing to do with dust on the panels."
+ },
+ "eng-p049": {
+  "why": "The paragraph beginning 'Solar systems are not without drawbacks' goes on to list high cost, replacing batteries and poor equipment. These are disadvantages.",
+  "B": "The paragraph lists problems in general, not just repairs.",
+  "C": "Nothing in the paragraph concerns delays.",
+  "D": "Disappointed buyers are mentioned, but not refunds."
+ },
+ "eng-p050": {
+  "why": "The writer lists real problems such as high cost and poor installation, but stresses falling prices and the advantages over diesel. The passage ends with the midwife's clear benefits.",
+  "B": "The writer gives a whole paragraph to the drawbacks.",
+  "C": "High cost is mentioned, but the writer still favours solar over diesel.",
+  "D": "The opening and closing paragraphs are all about its practical value."
+ },
+ "eng-p051": {
+  "why": "The passage describes moonlight storytelling in the past, explains its value, notes its decline and ends with the ways it is adapting today. This title covers both the old and the new.",
+  "A": "The tortoise is one character among many; the passage is about the whole tradition.",
+  "B": "Homework is mentioned only as something that keeps children busy.",
+  "C": "Electricity is mentioned only in passing in the first sentence."
+ },
+ "eng-p052": {
+  "why": "The paragraph goes on to say that through the stories children learnt values, history, the names of plants and animals, and proper behaviour. They were fun, but more than fun.",
+  "B": "The children clapped, swayed and sang, so they did enjoy them.",
+  "C": "Payment is never mentioned.",
+  "D": "'Never merely entertainment' means more than entertainment, not less."
+ },
+ "eng-p053": {
+  "why": "The second paragraph says a good storyteller 'paused at the right moments, changed her voice for each character and asked questions'.",
+  "A": "The passage lists kings, maidens and orphans as well.",
+  "B": "Such children were 'teased, but gently', not punished.",
+  "C": "The children joined in the chorus."
+ },
+ "eng-p054": {
+  "why": "The sentence begins 'There was the tortoise, small and slow, who used his wits'. Both 'his wits' and 'his greed' belong to the tortoise.",
+  "A": "The elder tells the stories; the sentence describes a character in them.",
+  "C": "The kings are mentioned in the next sentence.",
+  "D": "The servants also appear in the next sentence."
+ },
+ "eng-p055": {
+  "why": "The last paragraph says 'the tradition is adapting rather than dying', and gives examples from schools, books, radio and the internet.",
+  "A": "This is the fear of 'some people', which the writer answers with signs of hope.",
+  "C": "The examples given are schools, books, radio and online performances.",
+  "D": "The writer values the tradition and is pleased that schools are making room for it."
+ },
+ "eng-p056": {
+  "why": "The third paragraph says a trader who receives the pot early 'gets, in effect, an interest-free loan from her fellow members'.",
+  "A": "Everyone contributes the same fixed sum.",
+  "B": "She must keep contributing; stopping would cost her good name.",
+  "D": "The passage says the loan is interest-free, so no interest is paid."
+ },
+ "eng-p057": {
+  "why": "The same sentence explains it: 'since each person receives exactly what she has paid in'. The real gain, the writer says, lies in timing.",
+  "A": "No such fee is mentioned; a dishonest collector is a separate risk.",
+  "C": "The writer says the pot is enough to pay school fees or start a business.",
+  "D": "The cycle ends when every member has received the pot once."
+ },
+ "eng-p058": {
+  "why": "The fourth paragraph says a member who stops contributing 'risks losing her good name in the community, which can be more painful than losing money'.",
+  "A": "The passage says there is no court that will easily recover a loss.",
+  "B": "The passage says there is no insurance.",
+  "C": "Apps are a recent addition used by only some groups; the system worked long before them."
+ },
+ "eng-p059": {
+  "why": "When a member falls ill or her business fails, the group must decide whether to carry her or remove her. To carry her here means to keep her in the group and bear her burden for a while.",
+  "B": "This is the literal meaning, which makes no sense in a discussion of savings.",
+  "C": "Illness is one cause of trouble, but the choice is about her place in the group.",
+  "D": "That is the other choice, 'remove her', not 'carry her'."
+ },
+ "eng-p060": {
+  "why": "The writer praises its simplicity and 'the wisdom of those who first thought of it', but also gives a full paragraph to its risks.",
+  "B": "The writer admires the system and notes that even banks have learnt from it.",
+  "C": "The writer clearly states that 'The system is not perfect'.",
+  "D": "The writer stresses how useful the idea remains."
+ },
+ "eng-p061": {
+  "why": "The writer says young people 'are reading more words than any generation before them' and that the real question is 'what they are reading, and how'. The passage then contrasts skimming with deep reading.",
+  "A": "The writer rejects this fashionable claim in the first paragraph.",
+  "C": "The writer says 'The phone is not the enemy of reading'.",
+  "D": "Lecturers are the ones complaining; they are not blamed."
+ },
+ "eng-p062": {
+  "why": "Lecturers 'lament that undergraduates cannot write a clear paragraph'. The sentence lists complaints, so they are expressing regret or sorrow about it.",
+  "B": "The lecturers are complaining about a fact, not denying it.",
+  "C": "Nothing suggests the lecturers are pretending.",
+  "D": "They are expressing regret, not making a demand."
+ },
+ "eng-p063": {
+  "why": "The third paragraph states that 'Students who read deeply tend to write better, because they have absorbed the shapes of good sentences'.",
+  "A": "The passage does not compare their phone use with that of others.",
+  "B": "Novels and textbooks are both given as examples of deep reading.",
+  "D": "The passage says all young people read many words; depth, not quantity, is the point."
+ },
+ "eng-p064": {
+  "why": "The writer says 'We must make books available and attractive' and then gives locked libraries of outdated volumes as an example of the problem.",
+  "A": "The inspectors show how rarely the libraries are opened, not how often they visit.",
+  "C": "Reading at home is not discussed in that paragraph.",
+  "D": "The writer calls the volumes 'outdated', which is a criticism."
+ },
+ "eng-p065": {
+  "why": "The writer has contrasted the skimming of short messages with deep reading. The 'quick glance' is skimming; the 'long look' is patient, deep reading.",
+  "A": "The phrase is about kinds of reading, not where students look in class.",
+  "B": "Short messages are the 'quick glance', the habit the writer wants to move beyond.",
+  "C": "The writer says the phone can hold books and is not the enemy of reading."
+ },
+ "eng-p066": {
+  "why": "The second paragraph begins: 'Sachet water became popular because public water supply failed to keep pace with the growth of towns.'",
+  "A": "Taste is mentioned only as a warning sign of a bad sachet.",
+  "B": "Bottled water is described as too expensive, not banned.",
+  "D": "Regulators close down bad factories; wells are said to be contaminated, not closed."
+ },
+ "eng-p067": {
+  "why": "The third paragraph says 'Consumers are advised to check for a registration number printed on the pack'.",
+  "B": "The passage gives no advice about choosing hawkers.",
+  "C": "Boiling is not mentioned.",
+  "D": "The hot afternoon is only part of the opening scene, not a warning."
+ },
+ "eng-p068": {
+  "why": "The fourth paragraph says 'Because the thin plastic is light and difficult to collect, it is less attractive to recyclers than heavier bottles.'",
+  "A": "The passage does not give this as a reason.",
+  "C": "The passage says shredded plastic is sold to manufacturers.",
+  "D": "They drift into streams and the sea, so they clearly do not dissolve."
+ },
+ "eng-p069": {
+  "why": "Empty sachets 'clog gutters', and the next sentence speaks of 'Blocked drains' contributing to flooding. To clog is to block.",
+  "A": "Sachets in gutters make them dirty and blocked, not clean.",
+  "B": "Litter cannot widen a gutter.",
+  "D": "Flooding is the result of blocked drains, not the meaning of the word."
+ },
+ "eng-p070": {
+  "why": "The last paragraph says the aim 'is not to ban it but to make sure that what is inside is truly clean and that what remains outside does not choke our towns'.",
+  "B": "The writer says plainly that the aim is not to ban it.",
+  "C": "The writer says that for many families it remains the safest water available.",
+  "D": "The writer says it is unlikely to disappear soon."
+ },
+ "eng-p071": {
+  "why": "The passage says Ayo 'had been waiting for that word since he was old enough to understand what it meant'. The word 'Come' was the invitation he had wanted for years.",
+  "B": "Waiting eagerly for the invitation is the opposite of fear.",
+  "C": "His father wakes him 'gently', and there is no sign of anger.",
+  "D": "He had been waiting for this moment, so he was not unwilling."
+ },
+ "eng-p072": {
+  "why": "The water is called 'black and still' in the same sentence. Oil in a dark pot is dark and does not move.",
+  "A": "The comparison is about colour and stillness, not dirt; the lagoon is full of fish.",
+  "C": "Nothing in the scene suggests heat or danger.",
+  "D": "The fish are found later; the comparison describes the surface."
+ },
+ "eng-p073": {
+  "why": "He adds that 'The lagoon will tell you what to do, if you are patient enough to hear', and the passage shows him watching the sky, the birds and the ripples.",
+  "A": "He hands Ayo the net on the way back, so this is not his belief.",
+  "B": "He uses the net himself that same morning.",
+  "D": "He is teaching a method, not comparing pleasures."
+ },
+ "eng-p074": {
+  "why": "Earlier the passage says the father watched 'the ripples that told him where fish were feeding'. He casts the net at that spot, and it comes up heavy with fish.",
+  "A": "The morning is calm and the sun is rising; there is no storm.",
+  "B": "The trembling is on the lagoon's surface, not inside the canoe.",
+  "C": "The heron is heard earlier, not seen at that spot."
+ },
+ "eng-p075": {
+  "why": "The passage says that years later, when he had a son, 'he would understand that it was trust'.",
+  "A": "By then the fish were lying in the bottom of the canoe, not in the net, and the writer says he 'could not have named' the feeling.",
+  "B": "He was holding the net, not the paddle.",
+  "C": "The passage names the feeling as trust, not fear."
+ },
+ "eng-p076": {
+  "why": "The second paragraph says 'the master provides food, shelter and clothing. The apprentice receives no salary.'",
+  "A": "The passage states plainly that he receives no salary.",
+  "B": "School fees are not mentioned; apprentices often leave school early.",
+  "D": "Renting a shop is something the master may do for him at the end."
+ },
+ "eng-p077": {
+  "why": "The passage explains that settling 'may mean giving him a sum of money, renting a shop for him or supplying his first stock of goods', after which 'The new trader then starts his own business'.",
+  "A": "That is another meaning of the word, but no quarrel is described.",
+  "B": "The apprentice is not said to have any debts.",
+  "C": "He starts his own business, often in the same line of trade, not goes home."
+ },
+ "eng-p078": {
+  "why": "The fourth paragraph says 'Some masters fail to keep their promises, sending an apprentice away after years of service with nothing.'",
+  "A": "This is not stated, and it would not be a criticism.",
+  "B": "Five to eight years is not called too short; the critics complain of harshness.",
+  "D": "The passage says apprentices do learn the secrets of buying and selling."
+ },
+ "eng-p079": {
+  "why": "It lists practical experience, contacts and capital, and points out that a trained apprentice creates his own job. These are the benefits supporters claim.",
+  "B": "The daily duties are described in the second paragraph.",
+  "C": "That point belongs to the critics in the paragraph before.",
+  "D": "The choosing of apprentices is not discussed in that paragraph."
+ },
+ "eng-p080": {
+  "why": "The writer says 'education is not only what happens in classrooms. It also happens in shops and workshops'.",
+  "A": "The writer says education is 'not only' in classrooms, which still values them.",
+  "B": "The writer does not recommend apprenticeship for everyone.",
+  "C": "The writer defends its value despite 'its weaknesses'."
+ },
+ "eng-p081": {
+  "why": "The word 'than' follows the gap, so a comparative is needed: 'matters more than the time you spend'.",
+  "A": "'Most' is a superlative and cannot be followed by 'than'.",
+  "B": "'Much' is not a comparative, so 'matters much than' is ungrammatical.",
+  "C": "'Many' goes with countable nouns and cannot form a comparison with 'than'."
+ },
+ "eng-p082": {
+  "why": "After the modal verb 'may', the bare infinitive is used: 'may achieve less'.",
+  "A": "A modal verb is never followed by a verb ending in -s.",
+  "B": "'May achieving' is ungrammatical; the modal needs the base form.",
+  "D": "'May achieved' is ungrammatical; the past form cannot follow 'may'."
+ },
+ "eng-p083": {
+  "why": "The sentence is about finding out what the examination expects of candidates. 'Requires' means demands or expects, and it agrees with the singular 'examination'.",
+  "A": "To acquire is to obtain something; an examination does not obtain anything.",
+  "B": "An examination cannot inquire, or ask, about anything.",
+  "D": "What an examination 'deserves' makes no sense in this advice."
+ },
+ "eng-p084": {
+  "why": "Studying the syllabus helps you to organise how you use your time, giving more of it to weak areas. 'Manage your time wisely' is the natural collocation.",
+  "B": "'Waste your time wisely' contradicts itself.",
+  "C": "'Kill time' means to pass time idly, the opposite of planning.",
+  "D": "'Pass your time wisely' is not a natural expression and does not suggest planning."
+ },
+ "eng-p085": {
+  "why": "The second part of the sentence gives the reason practice is important: it trains you to work quickly and calmly. 'Because' introduces a reason.",
+  "A": "'Although' introduces a contrast, but there is no contrast here.",
+  "B": "'Unless' introduces a condition, which does not fit the meaning.",
+  "D": "'Until' refers to time and makes no sense here."
+ },
+ "eng-p086": {
+  "why": "The student stays awake the night before the examination and then forgets what was memorised. 'Before' gives the right time relationship.",
+  "A": "Staying awake after the examination could not make him forget things during it.",
+  "C": "Nobody can stay awake 'all night during' a daytime examination.",
+  "D": "'All night beyond the examination' is not meaningful English."
+ },
+ "eng-p087": {
+  "why": "After 'should not', the base form of the verb is needed: 'should not overwhelm you'.",
+  "A": "The -ing form cannot follow the modal 'should not'.",
+  "B": "'Should not overwhelmed you' is ungrammatical.",
+  "C": "A modal is never followed by a verb ending in -s."
+ },
+ "eng-p088": {
+  "why": "After 'will', the base form is used: 'you will find that the examination is less frightening'.",
+  "A": "'Will found' is ungrammatical; the past form cannot follow 'will'.",
+  "B": "'Will finding' is ungrammatical.",
+  "D": "The passive would mean you yourself are discovered, which makes no sense with 'that the examination'."
+ },
+ "eng-p089": {
+  "why": "The fixed expression is 'to wreak havoc', meaning to cause great damage.",
+  "B": "'Take havoc' is not an English expression.",
+  "C": "'Hold havoc' is not an English expression.",
+  "D": "'Keep havoc' is not an English expression."
+ },
+ "eng-p090": {
+  "why": "Human actions make a bad situation more serious, so the comparative 'worse' fits: 'make the situation worse'.",
+  "B": "The superlative needs 'the' and a comparison with a group, which is missing here.",
+  "C": "Floods are already bad; the sentence says human actions add to the problem, which needs a comparative.",
+  "D": "An adverb cannot describe 'the situation' after 'make'; an adjective is needed."
+ },
+ "eng-p091": {
+  "why": "The gap is explained by the words that follow: 'the low, flat land that water has always occupied during the rains'. That is a floodplain.",
+  "A": "Highlands are high ground, not low, flat land.",
+  "C": "A bridge is not land that water occupies.",
+  "D": "The source of a river is where it begins, not the low land beside it."
+ },
+ "eng-p092": {
+  "why": "The water spreads into homes as a result of having nowhere to go. 'So' introduces a result.",
+  "A": "'But' introduces a contrast, and there is none here.",
+  "B": "'Because' would make the spreading the cause of having nowhere to go, which reverses the logic.",
+  "D": "'Although' introduces a contrast, which does not fit."
+ },
+ "eng-p093": {
+  "why": "The expression is 'take something seriously'. In the passive with 'are not always', the past participle is needed: 'are not always taken seriously'.",
+  "A": "'Are took' is ungrammatical; the past tense cannot follow 'are'.",
+  "C": "'The warnings are not always taking seriously' would mean the warnings themselves do the taking.",
+  "D": "'Are take' is ungrammatical."
+ },
+ "eng-p094": {
+  "why": "The subject 'contaminated wells' is plural and the passage is in the present tense, so 'lead' is correct: 'wells lead to outbreaks'.",
+  "B": "'Leads' is singular and does not agree with the plural 'wells'.",
+  "C": "Without a helping verb, 'leading' leaves the clause with no main verb.",
+  "D": "The passage describes what happens every year in the present tense, so the past 'led' does not fit."
+ },
+ "eng-p095": {
+  "why": "The idiom is 'for their part', meaning as their own contribution.",
+  "B": "'To their part' is not an English expression.",
+  "C": "'By their part' is not an English expression.",
+  "D": "'At their part' is not an English expression."
+ },
+ "eng-p096": {
+  "why": "After 'will', the base form is used: 'will suffer far less'.",
+  "A": "A verb ending in -s cannot follow 'will'.",
+  "B": "'Will suffering' is ungrammatical.",
+  "C": "'Will suffered' is ungrammatical."
+ },
+ "eng-p097": {
+  "why": "The event was looked forward to by the whole school, which gathered early. 'The most anticipated event' means the one most eagerly expected.",
+  "A": "'Anticipating' would mean the event itself was doing the expecting.",
+  "B": "An event cannot be anxious; people are anxious.",
+  "D": "An event cannot be eager; people are eager."
+ },
+ "eng-p098": {
+  "why": "The passage is a story told in the past tense, so the past form 'believed' is needed after 'few people'.",
+  "B": "The present tense breaks the past-tense narrative.",
+  "C": "'Believes' is singular and present; it agrees with neither 'few people' nor the narrative.",
+  "D": "'Few people believing that' leaves the clause without a main verb."
+ },
+ "eng-p099": {
+  "why": "After 'played with surprising', a noun is needed. 'Determination' fits the description of defenders who refused to give any space.",
+  "B": "'Determined' is an adjective and cannot follow 'with surprising' alone.",
+  "C": "'Determine' is a verb and cannot follow 'with surprising'.",
+  "D": "'With surprising determining' is not English."
+ },
+ "eng-p100": {
+  "why": "The verb must match 'dribbled' in the same past-tense sentence: 'dribbled past two players and slotted the ball'.",
+  "A": "'And slotting' does not match the past-tense verb 'dribbled'.",
+  "C": "The present tense does not match 'dribbled'.",
+  "D": "The base form does not match 'dribbled'."
+ },
+ "eng-p101": {
+  "why": "In a past-tense story, 'a month earlier' means a month before the day of the match.",
+  "A": "'A month since' is not used in this way; 'since' needs a point in time after it.",
+  "B": "'A month after' leaves the sentence incomplete: after what?",
+  "D": "'Joined the team a month later' would place his joining after the match, which is impossible."
+ },
+ "eng-p102": {
+  "why": "The expression 'to everyone's ...' needs a noun, and 'amazement' fits a surprising penalty save.",
+  "A": "'Amazing' is an adjective, not a noun, so 'to everyone's amazing' is ungrammatical.",
+  "B": "'Amazed' is an adjective, not a noun.",
+  "C": "'Amaze' is a verb, not a noun."
+ },
+ "eng-p103": {
+  "why": "The beaten captain is admitting that the winners earned their victory: 'You deserved it'.",
+  "A": "To reserve is to book or keep something, which makes no sense here.",
+  "B": "To preserve is to keep something from harm, which makes no sense here.",
+  "D": "'You observed it' means you watched it, but the winners played the match."
+ },
+ "eng-p104": {
+  "why": "After 'praised both teams for their', a noun is needed, and the principal is praising fair and generous conduct, as the handshake shows.",
+  "A": "Praising teams 'for their sportsmen' does not make sense.",
+  "B": "'Sporty' is an adjective and cannot stand alone after 'their'.",
+  "D": "'Sportingly' is an adverb and cannot follow 'their'."
+ },
+ "eng-p105": {
+  "why": "The expression is 'turn something into something else': she turned a problem into an opportunity.",
+  "A": "'Turn onto' is used for roads and directions, not for changing one thing into another.",
+  "B": "'Turn a problem with an opportunity' is not English.",
+  "C": "'Turn a problem from an opportunity' reverses the meaning and is not idiomatic."
+ },
+ "eng-p106": {
+  "why": "'The outskirts of town' are its outer edges, a natural place for a recycling company.",
+  "B": "An outline is a shape or summary, not a place.",
+  "C": "An outlet is a shop or opening; 'on the outlets of town' is not English.",
+  "D": "An outcome is a result, not a place."
+ },
+ "eng-p107": {
+  "why": "She paid others to do the collecting on her behalf: 'collect bottles for her'.",
+  "A": "'Collect bottles at her' is not English.",
+  "B": "'Collect bottles of her' makes no sense.",
+  "D": "'Collect bottles over her' makes no sense."
+ },
+ "eng-p108": {
+  "why": "The neighbours laughed and said she should look for an office job, so they doubted the business. 'Sceptical of' means doubtful about.",
+  "A": "People who laugh at a business are not fond of it.",
+  "C": "Mocking her is the opposite of being proud of her.",
+  "D": "'Careful of her business' does not fit the laughter and advice that follow."
+ },
+ "eng-p109": {
+  "why": "After 'she was', an adjective is needed before 'to provide it'. 'Willing to' means ready and happy to do something.",
+  "A": "An adverb cannot complete 'she was ... to provide it'.",
+  "B": "'She was willingness' uses a noun where an adjective is needed.",
+  "C": "'She was will to provide it' is ungrammatical."
+ },
+ "eng-p110": {
+  "why": "The households receive payments within the scheme, so 'a scheme in which households receive' is correct.",
+  "A": "'Which' would need to be the subject or object of 'receive', but 'households' is already the subject.",
+  "B": "'Whom' refers to people, and a scheme is not a person.",
+  "D": "'A scheme whose households' wrongly suggests the scheme owns the households."
+ },
+ "eng-p111": {
+  "why": "The subject 'several of her collectors' is plural, and the present perfect matches 'Today' and 'they have earned': 'have been able'.",
+  "B": "'Has' is singular and does not agree with 'several of her collectors'.",
+  "C": "'Having been able' leaves the clause without a main verb.",
+  "D": "The past perfect does not match the present time of 'Today' and 'they have earned'."
+ },
+ "eng-p112": {
+  "why": "She contrasts her old view, that waste was 'the end of the story', with her new one: waste can be the beginning.",
+  "B": "This repeats her old view instead of contrasting with it.",
+  "C": "'The middle' does not make the contrast with 'the end' that the sentence sets up.",
+  "D": "A summary is not the opposite of an end, so the contrast is lost."
+ },
+ "eng-p113": {
+  "why": "The sentence contrasts how simple handwashing is with how often it is ignored. After 'one of the most', an adjective is needed, and 'neglected' gives that meaning.",
+  "A": "'Neglecting' would mean handwashing itself neglects something.",
+  "B": "'Neglect' is a verb or noun and cannot follow 'one of the most' here.",
+  "C": "A verb ending in -s cannot follow 'one of the most'."
+ },
+ "eng-p114": {
+  "why": "Germs are carried by means of unwashed hands. 'Passed ... through unwashed hands' expresses the route of infection.",
+  "A": "'Passed over unwashed hands' would mean moving above them, which is not the meaning.",
+  "C": "'Passed under unwashed hands' makes no sense.",
+  "D": "'Beside' means next to, which does not explain how germs spread."
+ },
+ "eng-p115": {
+  "why": "The writer contrasts the belief that water alone cleans with the fact that it removes only some dirt. 'However' marks the contrast.",
+  "A": "'Therefore' signals a result, but this sentence corrects a mistaken belief.",
+  "B": "'Moreover' adds a supporting point, but this sentence contradicts the belief.",
+  "C": "'Likewise' signals similarity, and there is none here."
+ },
+ "eng-p116": {
+  "why": "The words after the gap list parts of the hands to be covered. 'Including' introduces such a list.",
+  "A": "'Include' would need a subject of its own and cannot follow the comma here.",
+  "B": "'Included the backs' after a comma does not form a correct phrase.",
+  "D": "'Includes' has no subject and does not fit after the comma."
+ },
+ "eng-p117": {
+  "why": "After the preposition 'after', a verb takes the -ing form: 'after caring for someone who is sick', which matches 'after changing a baby'.",
+  "A": "A preposition is followed by the -ing form, not the base form.",
+  "C": "'After cared for' is ungrammatical.",
+  "D": "'After cares for' is ungrammatical."
+ },
+ "eng-p118": {
+  "why": "The device lets people wash 'with very little water', so it is meant for places where running water is in short supply. 'Scarce' gives that meaning.",
+  "B": "Where water is plentiful, there is no need for a device that saves water.",
+  "C": "'Abundant' means plentiful, which contradicts the need for the device.",
+  "D": "If running water is common, the water-saving device is not especially needed."
+ },
+ "eng-p119": {
+  "why": "The devices have been taken up and put to use in many villages and schools. 'Adopted' means accepted and put into use.",
+  "A": "To adjourn is to postpone a meeting, which does not apply to a device.",
+  "C": "'Admitted in many villages' makes no sense for a device.",
+  "D": "To adorn is to decorate, which makes no sense here."
+ },
+ "eng-p120": {
+  "why": "The benefit lasts for the whole of a person's life. 'Pays off throughout life' gives that meaning.",
+  "A": "'Beneath life' is not meaningful English.",
+  "C": "'Pays off against life' is not meaningful English.",
+  "D": "'Pays off upon life' is not meaningful English."
+ },
+ "eng-p121": {
+  "why": "The fixed pattern is 'from one end to the other', where 'the other' means the second of two.",
+  "B": "'The another' is ungrammatical, and a drum has only two ends.",
+  "C": "'Others' is plural, but a drum has only one other end.",
+  "D": "'From one end to the each' is not English."
+ },
+ "eng-p122": {
+  "why": "The sentence is in the present tense and the subject 'what' is singular, so 'enables' is correct: 'what enables the drum to talk'.",
+  "A": "'Enable' does not agree with the singular subject.",
+  "B": "'Is what enabling' is ungrammatical.",
+  "D": "The past tense does not fit a sentence describing what is always true of the drum."
+ },
+ "eng-p123": {
+  "why": "The verb 'depend' is followed by 'on': 'depends on whether'.",
+  "A": "'Depends in' is not correct English.",
+  "B": "'Depends at' is not correct English.",
+  "D": "'Depends with' is not correct English."
+ },
+ "eng-p124": {
+  "why": "After 'a means of', a noun is needed, and the following sentence describes sending messages. 'Communication' fits.",
+  "A": "A verb cannot follow 'a means of'.",
+  "B": "'Communicative' is an adjective and cannot stand alone after 'of'.",
+  "C": "'A means of communicated' is ungrammatical."
+ },
+ "eng-p125": {
+  "why": "In the passive 'were ... with great respect', the past participle is needed: 'were received with great respect'.",
+  "A": "'Were receiving with great respect' would mean the performances did the receiving.",
+  "B": "'Were receive' is ungrammatical.",
+  "C": "'Were receives' is ungrammatical."
+ },
+ "eng-p126": {
+  "why": "The phrasal verb 'pass down' means to hand on from an older generation to a younger one, as from father to son.",
+  "A": "To 'pass out' means to faint or to finish a course, not to hand on a skill.",
+  "B": "To 'pass off' means to pretend something is what it is not.",
+  "D": "To 'pass away' means to die."
+ },
+ "eng-p127": {
+  "why": "After 'has not', the past participle is needed: 'it has not lost its power'.",
+  "B": "'Has not lose' is ungrammatical.",
+  "C": "'Has not losing' is ungrammatical.",
+  "D": "'Has not loses' is ungrammatical."
+ },
+ "eng-p128": {
+  "why": "The subject 'some' refers to people and is plural, and the sentence is in the present tense like 'stop': 'some begin to dance'.",
+  "A": "'Begins' is singular and does not agree with 'some' (people).",
+  "C": "The past tense does not match 'people still stop to listen'.",
+  "D": "'Some beginning to dance' leaves the clause without a main verb."
  }
 }

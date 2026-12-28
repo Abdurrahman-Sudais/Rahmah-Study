@@ -12,3 +12,25 @@ describe('passages', () => {
     expect(gapNumber('Choose the gap')).toBeNull()
   })
 })
+
+import passages from '@/data/passages.json'
+import questions from '@/questions.json'
+
+describe('passage data', () => {
+  const ids = new Set((questions as unknown as Record<string, { id: string; question: string }[]>).english.map((q) => q.id))
+  const P = passages.passages as Record<string, { title: string; text: string }>
+  const Q = passages.q as Record<string, string>
+  it('links every passage question to a real question and passage', () => {
+    for (const [qid, pid] of Object.entries(Q)) {
+      expect(ids.has(qid), qid).toBe(true)
+      expect(P[pid], pid).toBeTruthy()
+    }
+  })
+  it('has every cloze gap a question asks about', () => {
+    const english = (questions as unknown as Record<string, { id: string; question: string }[]>).english
+    for (const q of english) {
+      const n = gapNumber(q.question)
+      if (n !== null) expect(P[Q[q.id]].text, q.id).toContain(`(${n}) ____`)
+    }
+  })
+})

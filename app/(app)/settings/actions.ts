@@ -58,7 +58,11 @@ export async function saveTarget(_: unknown, form: FormData): Promise<{ ok: bool
     .from('profile')
     .update({ target_score: score, target_course: score === null ? null : course, updated_at: new Date().toISOString() })
     .eq('user_id', uid)
-  if (error) return { ok: false, message: 'Couldn’t save. Check your connection and try again.' }
+  if (error) {
+    // PGRST204 / 42703: the target columns aren't in the database yet (migration 0014 not run).
+    const missing = error.code === 'PGRST204' || error.code === '42703'
+    return { ok: false, message: missing ? 'Targets aren’t switched on yet. The app’s database needs a quick update first.' : 'Couldn’t save. Check your connection and try again.' }
+  }
   revalidatePath('/', 'layout')
   return { ok: true, message: score === null ? 'Target cleared.' : `Saved. Aiming for ${score}.` }
 }

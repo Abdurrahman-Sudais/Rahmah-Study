@@ -128,7 +128,7 @@ export function PaletteRow() {
       <span id="palette-title" className="text-body font-semibold">
         Colours
       </span>
-      <div role="radiogroup" aria-labelledby="palette-title" className="grid grid-cols-2 gap-2">
+      <div role="radiogroup" aria-labelledby="palette-title" className="grid grid-cols-2 gap-2 sm:grid-cols-3">
         {PALETTES.map((p) => (
           <button
             key={p.id}

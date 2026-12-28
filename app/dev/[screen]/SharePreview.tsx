@@ -7,7 +7,7 @@ export function SharePreview() {
   const [urls, setUrls] = useState<string[]>([])
   useEffect(() => {
     Promise.all([
-      drawCard({ name: 'Rahmah', label: 'Biology', correct: 41, total: 50, date: '28 December 2026' }, 'Prep Room', 'rahmah-study.vercel.app'),
+      drawCard({ name: 'Rahmah', label: 'Biology', correct: 41, total: 50, date: '28 December 2026' }, 'Prep Room', 'exam-prep-room.vercel.app'),
       drawCard(
         {
           name: 'Rahmah',
@@ -24,7 +24,7 @@ export function SharePreview() {
           date: '28 December 2026',
         },
         'Prep Room',
-        'rahmah-study.vercel.app',
+        'exam-prep-room.vercel.app',
       ),
     ]).then((bs) => setUrls(bs.map((b) => URL.createObjectURL(b))))
   }, [])

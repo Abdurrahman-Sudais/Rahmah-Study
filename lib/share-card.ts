@@ -1,3 +1,6 @@
+/** Where shared results send friends: Prep Room, the app anyone can sign up to (Rahmah's copy is personal). */
+export const SHARE_HOST = 'exam-prep-room.vercel.app'
+
 /** What goes on a shareable result card. Plain data so it can be drawn and tested without a browser. */
 export interface ShareCardData {
   name: string

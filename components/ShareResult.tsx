@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { Button } from '@/components/ui/Button'
 import { Icon } from '@/components/ui/Icon'
-import { pct, shareFileName, shareText, type ShareCardData } from '@/lib/share-card'
+import { pct, SHARE_HOST, shareFileName, shareText, type ShareCardData } from '@/lib/share-card'
 
 const W = 1080
 const H = 1350
@@ -16,9 +16,9 @@ export function ShareResult({ data }: { data: ShareCardData }) {
     setBusy(true)
     try {
       const appName = document.querySelector<HTMLMetaElement>('meta[name="apple-mobile-web-app-title"]')?.content || 'Prep Room'
-      const link = location.origin
+      const link = `https://${SHARE_HOST}`
       const text = shareText(data, appName, link)
-      const blob = await drawCard(data, appName, location.host)
+      const blob = await drawCard(data, appName, SHARE_HOST)
       const file = new File([blob], shareFileName(data, appName), { type: 'image/png' })
       if (navigator.canShare?.({ files: [file] })) {
         try {
